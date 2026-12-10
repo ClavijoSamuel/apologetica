@@ -4,6 +4,22 @@
  * genesis.json e importarlo abajo en LIBROS.
  */
 import genesis from './genesis.json';
+import exodo from './exodo.json';
+import levitico from './levitico.json';
+import numeros from './numeros.json';
+import deuteronomio from './deuteronomio.json';
+import josue from './josue.json';
+import jueces from './jueces.json';
+import rut from './rut.json';
+import samuel1 from './1-samuel.json';
+import samuel2 from './2-samuel.json';
+import reyes1 from './1-reyes.json';
+import reyes2 from './2-reyes.json';
+import cronicas1 from './1-cronicas.json';
+import cronicas2 from './2-cronicas.json';
+import esdras from './esdras.json';
+import nehemias from './nehemias.json';
+import tobias from './tobias.json';
 
 export type Nivel = 'solido' | 'complementario' | 'fragil';
 export interface Ficha {
@@ -16,9 +32,13 @@ export interface Libro {
   fichas: Ficha[];
   descartados?: { pasaje: string; motivo: string }[];
   solidos?: { pasaje: string; porque: string; ficha?: number }[];
+  /** Título del bloque de «solidos» (por defecto, «Los pasajes más sólidos»). */
+  solidosTitulo?: string;
 }
 
-export const LIBROS: Libro[] = [genesis as Libro];
+export const LIBROS = [
+  genesis, exodo, levitico, numeros, deuteronomio, josue, jueces, rut, samuel1, samuel2, reyes1, reyes2, cronicas1, cronicas2, esdras, nehemias, tobias,
+] as Libro[];
 
 export const NIVELES: Record<Nivel, { nombre: string; explicacion: string }> = {
   solido: { nombre: 'Sólido', explicacion: 'El texto afirma directamente lo que se sostiene.' },

@@ -1,0 +1,147 @@
+{
+  "slug": "deuteronomio",
+  "libro": "Deuteronomio",
+  "abreviatura": "Dt",
+  "seccion": "Pentateuco",
+  "titulo": "Estudio Apologético del Deuteronomio",
+  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
+  "autor": "Samuel Clavijo",
+  "fichas": [
+    {
+      "n": 1,
+      "pasaje": "Dt 4,2; 12,32 (con Prov 30,5-6; Ap 22,18-19)",
+      "tema": "«No añadiréis ni quitaréis»: Sola Scriptura y nuevos dogmas",
+      "fuerza": "SÓLIDO (como respuesta a una objeción)",
+      "nivel": "solido",
+      "objecion": "Los protestantes que sostienen la Sola Scriptura citan estos textos para decir que está prohibido añadir a la Palabra de Dios; las doctrinas católicas no explícitas en la Biblia (Inmaculada, Asunción, purgatorio, infalibilidad) serían adiciones.",
+      "respuesta": "Si el texto prohibiera toda revelación posterior, excluiría el resto de la Biblia: después de Deuteronomio vienen Josué, los Salmos, los Profetas y el Nuevo Testamento. Dt 4,2 se refiere a los mandamientos que Moisés propone, y el propio Deuteronomio reformula y completa lo dado antes: Dt 12,15-22 permite matar animales para comer fuera del santuario, mientras que Lv 17,3-5 lo exigía; Dt 15,12-18 amplía la norma de Éx 21,2-6. Ap 22,18-19 se refiere al libro del Apocalipsis, no a todo el canon. Lo prohibido es alterar el mensaje, no explicitarlo bajo la guía de Dios. La Iglesia enseña que no hay nueva revelación pública tras los apóstoles y que los dogmas explicitan lo contenido en el depósito (Dei Verbum 4 y 8; san Vicente de Lerins, Conmonitorio 23: «progreso, no cambio»; verificar).",
+      "apoyo": "Jn 16,12-13; Dei Verbum 4 y 8-10; san Vicente de Lerins, Conmonitorio 23 (verificar); CIC 66-67 y 94.",
+      "replica": "«Los dogmas marianos no están en el depósito». Respuesta: ese es el debate de fondo; la Iglesia sostiene que están contenidos implícitamente en la Escritura y la Tradición (Gén 3,15; Lc 1,28; Ap 12). Dt 4,2 no lo resuelve, solo impide usarlo como argumento definitivo contra la Tradición."
+    },
+    {
+      "n": 2,
+      "pasaje": "Dt 5,6-21 (con Éx 20,1-17; 34,28)",
+      "tema": "La numeración del Decálogo",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Los reformados y muchos evangélicos acusan a los católicos de «suprimir» el segundo mandamiento (las imágenes) y de dividir el décimo para completar la cifra de diez.",
+      "respuesta": "La Biblia no numera los mandamientos: habla de «diez palabras» (Éx 34,28; Dt 4,13; 10,4) y la división es tradicional. La católica y la luterana siguen a san Agustín (Quaestiones in Heptateuchum II,71): el primer mandamiento incluye «no tendrás otros dioses» y «no harás imágenes» (Éx 20,3-6) y se separan los dos últimos. Dt 5,21 lo apoya: aparecen dos verbos distintos (jamad, «codiciar», y hitaweh, «desear»; verificar) y el orden mujer, casa y bienes, mientras Éx 20,17 antepone la casa. La tradición reformada cuenta las imágenes como segundo y une «no codiciarás»; los judíos cuentan Éx 20,2 como el primero. Es una convención, no una supresión: el Catecismo trata Éx 20,4-5 en el primer mandamiento (CIC 2129-2132).",
+      "apoyo": "Éx 34,28; Dt 4,13; 10,4; san Agustín, Quaestiones in Heptateuchum II,71; CIC 2065-2068 y 2129-2132.",
+      "replica": "«Los catecismos populares católicos omitían la prohibición de imágenes». Respuesta: es cierto que algunas fórmulas breves, pensadas para memorizar, abreviaban el primer mandamiento; no es doctrina, y el texto completo está en la Biblia y en el Catecismo. Reconocerlo ayuda a la credibilidad."
+    },
+    {
+      "n": 3,
+      "pasaje": "Dt 5,16",
+      "tema": "«Honra a tu padre y a tu madre» y la honra a María",
+      "fuerza": "FRÁGIL (como prueba de la devoción mariana)",
+      "nivel": "fragil",
+      "objecion": "Los protestantes aceptan honrar a María, pero rechazan que ese honor se convierta en devoción, invocación o títulos (Reina, Mediadora). Añaden Mt 12,46-50 y Lc 11,27-28, donde Jesús parece relativizar el vínculo con su madre.",
+      "respuesta": "Jesús, «nacido bajo la ley» (Gál 4,4), cumplió perfectamente el cuarto mandamiento: obedecía a María y José (Lc 2,51) y, desde la cruz, entrega a su madre a Juan (Jn 19,26-27). De ahí que la tradición vea en el honor a María una consecuencia filial, y Lc 1,48 profetiza que «todas las generaciones» la felicitarán. Pero Dt 5,16 es un principio general de honor filial: no prueba por sí solo la intercesión, la mediación ni los títulos marianos. Para eso se necesitan Lc 1,28.43; Jn 2,1-11; 19,26-27 y Ap 12.",
+      "apoyo": "Lc 1,28.43.48; 2,51; Jn 2,1-11; 19,26-27; Lumen gentium 53-58; CIC 963-970 y 2214-2220.",
+      "replica": "Mt 12,46-50 y Lc 11,27-28. Respuesta: Jesús no rebaja a su madre: la presenta como modelo de quien escucha la palabra y la cumple (Lc 1,38; 2,19.51)."
+    },
+    {
+      "n": 4,
+      "pasaje": "Dt 6,13; 10,20 (con Mt 4,10)",
+      "tema": "«Solo a Él darás culto»: latría, dulía e hiperdulía",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Muchos evangélicos sostienen que el culto es exclusivo de Dios: Jesús cita Dt 6,13 en Mt 4,10 («al Señor tu Dios adorarás y a él solo servirás»). Postrarse, rezar o dar honor religioso a María, los santos o las imágenes sería idolatría (Ap 19,10; 22,8-9).",
+      "respuesta": "La Iglesia acepta que la adoración (latría) pertenece solo a Dios y distingue de ella la veneración (dulía) a los santos y la hiperdulía a María (Nicea II, 787; san Agustín, La ciudad de Dios X,1, verificar). Hay que reconocer que Mt 4,10 usa el verbo proskynéō para la adoración a Dios, pero ese verbo no distingue por sí solo: el Nuevo Testamento lo usa también para el honor a personas (Mt 18,26, el siervo ante el rey; Ap 3,9, donde Cristo promete que se postrarán a los pies de los fieles de Filadelfia), y el hebreo shachah igual (Gén 23,7; 33,3; 1 Cr 29,20). El contexto decide. La Misa se ofrece solo a Dios; la oración a los santos pide su intercesión, no les atribuye poder propio.",
+      "apoyo": "Mt 18,26; Ap 3,9; Gén 23,7; 1 Cr 29,20; Nicea II (787); santo Tomás, STh II-II, q. 103; CIC 971, 2096-2097 y 2132.",
+      "replica": "Ap 19,10 y 22,8-9: Juan se postra ante el ángel y es corregido. Respuesta: Juan cae para «adorarlo» y el ángel rechaza la latría; eso confirma la distinción, no prohíbe todo gesto de honra (ver Gén 18)."
+    },
+    {
+      "n": 5,
+      "pasaje": "Dt 17,8-13 (con 17,18-19; 31,9-13.24-26; 33,10)",
+      "tema": "La instancia que decide las controversias y la autoridad de la Iglesia",
+      "fuerza": "SÓLIDO (como patrón) · COMPLEMENTARIO (infalibilidad)",
+      "nivel": "solido",
+      "objecion": "Sola Scriptura: la Biblia es la norma suprema y toda autoridad eclesial es falible: los de Berea examinan las Escrituras (Hch 17,11) y 2 Tim 3,15-17 dice que son útiles para enseñar. Dt 17 solo regularía un tribunal civil y religioso de Israel.",
+      "respuesta": "Dt 17,8-13 manda que, cuando un caso es «demasiado difícil», se acuda al lugar elegido por Yahvé, «a los sacerdotes levitas y al juez en funciones»; se debe cumplir la sentencia «sin desviarse ni a derecha ni a izquierda», y quien no obedezca «morirá». Esto sucede cuando ya existe la Ley escrita: Dios previó una autoridad viva que la aplica e interpreta. Los libros de la Ley se confían además a los sacerdotes levitas (17,18; 31,9.24-26), que son también maestros (33,10; Mal 2,7). Jesús reconoce ese patrón: «en la cátedra de Moisés se han sentado los escribas y fariseos; haced y cumplid lo que os digan» (Mt 23,2-3). Y la Iglesia primitiva resuelve la controversia sobre la circuncisión con un concilio: «hemos decidido el Espíritu Santo y nosotros» (Hch 15,28), con autoridad vinculante (Hch 16,4).",
+      "apoyo": "Mt 16,18-19; 18,17-18; 23,2-3; Hch 15,6-29; 16,4; 1 Tim 3,15; Dei Verbum 10; CIC 85-87 y 100.",
+      "replica": "«Los sacerdotes y escribas se equivocaron: condenaron a Jesús» (Jer 8,8; Mt 15,6). Respuesta: Jesús acepta la autoridad de la cátedra sin aprobar la conducta (Mt 23,3), y Dt 17 no promete infalibilidad: establece un patrón de autoridad que exige obediencia. Que Caifás profetice pese a su malicia (Jn 11,49-52) muestra que Dios obra por el oficio. La infalibilidad se apoya en las promesas del Nuevo Testamento (Jn 14,26; 16,13; Mt 16,18; 1 Tim 3,15), no en Dt 17."
+    },
+    {
+      "n": 6,
+      "pasaje": "Dt 24,1-4 (con Mt 19,3-9; Mc 10,2-12)",
+      "tema": "La concesión de Moisés y el divorcio",
+      "fuerza": "SÓLIDO",
+      "nivel": "solido",
+      "objecion": "Lutero y Calvino admitieron el divorcio por adulterio (Mt 5,32; 19,9) y por abandono (1 Cor 7,15), y muchos evangélicos amplían las causas. Dt 24,1-4 mostraría que la Ley regula el divorcio y que Dios no lo prohíbe en sí.",
+      "respuesta": "Dt 24,1-4 no ordena ni aprueba el divorcio: regula una práctica existente (prohíbe que el primer marido recupere a la mujer repudiada). Cuando los fariseos usan el texto, Jesús responde: «por la dureza de vuestro corazón os permitió Moisés repudiar a vuestras mujeres, pero al principio no fue así» (Mt 19,8) y vuelve a Gén 1,27 y 2,24: «lo que Dios unió no lo separe el hombre» (19,6). Marcos y Lucas recogen la prohibición sin excepción (Mc 10,11-12; Lc 16,18) y Pablo la repite (1 Cor 7,10-11).",
+      "apoyo": "Gén 2,24; Mal 2,14-16; Mt 19,3-9; Mc 10,2-12; Lc 16,18; 1 Cor 7,10-11; CIC 1614-1615 y 1649.",
+      "replica": "«Jesús mismo hace una excepción en Mt 19,9». Respuesta: ver las fichas de Lv 18 (uniones ilegítimas) y Gén 2,18-24; los exegetas católicos discuten el sentido de porneia. En cuanto a 1 Cor 7,15, se entiende como permiso de separación y no de nuevas nupcias; la Iglesia aplica en ciertos casos el «privilegio paulino» (Código de Derecho Canónico, c. 1143)."
+    },
+    {
+      "n": 7,
+      "pasaje": "Dt 30,11-20 (con Eclo 15,14-17)",
+      "tema": "Libertad para elegir la vida",
+      "fuerza": "SÓLIDO (la libertad) · COMPLEMENTARIO (la cooperación con la gracia)",
+      "nivel": "solido",
+      "objecion": "Calvinistas y luteranos (Lutero, De servo arbitrio, 1525, en respuesta a Erasmo) sostienen que los imperativos de Dt 30,19 («escoge la vida») no prueban capacidad: son mandatos que revelan la impotencia del hombre caído. Además, Dt 30,6 dice que «Yahvé circuncidará tu corazón»: es Dios quien actúa.",
+      "respuesta": "Dt 30,11-14 afirma que el mandamiento «no está fuera de tu alcance… muy cerca de ti está la palabra, en tu boca y en tu corazón, para que la cumplas»; Pablo lo cita en Rom 10,6-8 aplicado a la fe. «Pongo delante de ti la vida y la muerte… escoge la vida» (30,19) presupone una elección real; Eclo 15,14-17 lo dice con claridad: Dios «lo dejó en manos de su propio albedrío… lo que escoja le será dado» (libro que los protestantes no admiten como canónico). Esto no niega la gracia: Dt 30,6 muestra que la conversión es obra de Dios y de la libertad (CIC 1993 y 2001). Trento enseña que el libre albedrío, movido por la gracia, puede disponerse a la justificación y cooperar o rechazarla (Ses. VI, cap. 5 y cáns. 4-5).",
+      "apoyo": "Dt 11,26-28; Jos 24,15; Eclo 15,14-17; Flp 2,12-13; Ap 3,20; Trento, Ses. VI, cap. 5 y cáns. 4-5; Concilio de Orange II (529); CIC 1730-1742 y 1993.",
+      "replica": "«Dt 30,6 muestra que es Dios quien da el corazón», y Jn 6,44; Flp 2,13. Respuesta: católicos y reformados coinciden en que la gracia precede (Trento, Ses. VI, cap. 5; Orange II). La discusión no es si la gracia es necesaria, sino si la voluntad, movida por ella, puede resistirla y cooperar. Flp 2,12-13 une las dos cosas: «ocupaos de vuestra salvación… pues Dios es quien obra»."
+    }
+  ],
+  "descartados": [
+    {
+      "pasaje": "Dt 4,15-19; 5,8-9 (imágenes)",
+      "motivo": "Ver la ficha de imágenes de Éxodo (Éx 20,4-5): el sentido de la prohibición y los querubines del Arca."
+    },
+    {
+      "pasaje": "Dt 18,10-12 (nigromancia)",
+      "motivo": "Ver la ficha de Lv 19,31: distinguir consultar a los muertos de pedir la oración de los santos."
+    },
+    {
+      "pasaje": "Dt 12,5-14 (el lugar elegido por Yahvé)",
+      "motivo": "A veces se usa como figura de Roma o de la Iglesia; el texto habla de un solo santuario para el culto, no de un centro de autoridad. No es un buen argumento."
+    },
+    {
+      "pasaje": "Dt 26,14 («no he dado de ello a los muertos»)",
+      "motivo": "A veces se objeta contra la oración por los difuntos. Se refiere a ofrendas de culto a los muertos, no a la oración; ver 2 Mac 12,43-46 (libro que los protestantes no admiten) y 1 Cor 3,15."
+    },
+    {
+      "pasaje": "Dt 23,22-24 (votos)",
+      "motivo": "Ver la ficha de votos de Levítico (Lv 27)."
+    },
+    {
+      "pasaje": "Dt 34,6 (sepultura de Moisés oculta)",
+      "motivo": "Ver la ficha de reliquias de Génesis (Gén 50,24-26)."
+    }
+  ],
+  "solidos": [
+    {
+      "pasaje": "Dt 17,8-13 con Mt 23,2-3 y Hch 15",
+      "porque": "Israel tenía la Ley escrita y necesitaba un tribunal vivo.",
+      "ficha": 5
+    },
+    {
+      "pasaje": "Dt 24,1-4 con Mt 19,8",
+      "porque": "«Al principio no fue así»: la Ley mosaica concede, no aprueba.",
+      "ficha": 6
+    },
+    {
+      "pasaje": "Dt 30,19 con Eclo 15,14-17 y Rom 10,6-8",
+      "porque": "La libertad real y el papel primero de la gracia.",
+      "ficha": 7
+    },
+    {
+      "pasaje": "Dt 6,13 con Ap 3,9 y Mt 18,26",
+      "porque": "La postración no equivale a adoración: el contexto decide.",
+      "ficha": 4
+    },
+    {
+      "pasaje": "Dt 4,2 con Dt 12,15 y Lv 17,3-5",
+      "porque": "Deuteronomio modifica a Levítico: no prohíbe todo desarrollo.",
+      "ficha": 1
+    },
+    {
+      "pasaje": "Dt 5,21",
+      "porque": "Dato útil sobre la numeración de los diez mandamientos.",
+      "ficha": 2
+    }
+  ],
+  "solidosTitulo": "Los pasajes más sólidos"
+}

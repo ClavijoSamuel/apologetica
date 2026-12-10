@@ -1,0 +1,88 @@
+{
+  "slug": "tobias",
+  "libro": "Tobías",
+  "abreviatura": "Tob",
+  "seccion": "Históricos",
+  "titulo": "Estudio Apologético de Tobías",
+  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
+  "autor": "Samuel Clavijo",
+  "fichas": [
+    {
+      "n": 1,
+      "pasaje": "Tob 5,4-22; 12,6-15 (con Ap 5,8; 8,3-4; Mt 18,10; Heb 1,14; Sal 91,11-12)",
+      "tema": "El ángel Rafael: acompañante e intercesor",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Los protestantes aceptan que los ángeles son «espíritus servidores» (Heb 1,14), pero rechazan que se les pida ayuda o que se hable de su intercesión: la Biblia manda orar solo a Dios y Col 2,18 condena el «culto a los ángeles». Además, Tobías no es canónico para ellos.",
+      "respuesta": "En el relato, el arcángel Rafael, bajo aspecto humano, acompaña a Tobías y lo protege durante el viaje (5,4-22; «un buen ángel lo acompañará», 5,22), y al final se revela: «cuando tú y Sara orabais, yo presentaba el memorial de vuestra oración ante la gloria del Señor… Yo soy Rafael, uno de los siete ángeles que están siempre presentes y tienen entrada ante la gloria del Señor» (12,12.15). Es un testimonio, anterior a Cristo, de la creencia de que los ángeles presentan a Dios las oraciones de los hombres. Hay paralelos en libros canónicos: el ángel que ofrece con incienso «las oraciones de todos los santos» ante Dios (Ap 8,3-4), el ángel de Yahvé que intercede (Zac 1,12) y los ángeles que «ven continuamente el rostro de mi Padre» (Mt 18,10); y Heb 1,14 los llama «espíritus servidores enviados para servir a los que van a heredar la salvación». De ahí la doctrina de los ángeles custodios (CIC 336). Pedir su ayuda es oración de petición dirigida a quien Dios envía, no adoración (CIC 328-336).",
+      "apoyo": "Zac 1,12; Sal 91,11-12; Mt 18,10; Hch 12,15; Heb 1,14; Ap 5,8; 8,3-4; CIC 328-336.",
+      "replica": "«Col 2,18 y Ap 22,8-9 prohíben el culto a los ángeles, y en Ap 5,8 son los ancianos, no los ángeles, quienes presentan las oraciones». Respuesta: Ap 5,8 menciona a los veinticuatro ancianos con copas de perfumes, pero Ap 8,3-4 habla de un ángel que ofrece las oraciones con incienso. La Iglesia no rinde latría a los ángeles (ver Dt 6,13 y Gén 18). Tobías no establece una norma de invocación: muestra una creencia judía de la época y su continuidad con la Biblia canónica."
+    },
+    {
+      "n": 2,
+      "pasaje": "Tob 4,7-11; 12,8-10 (con Mt 6,1-18; Dan 4,24; Prov 16,6; Lc 11,41)",
+      "tema": "Oración, ayuno y limosna",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Los protestantes aceptan la limosna como fruto de la fe, pero rechazan que «libre de la muerte» y «purifique de todo pecado» (Tob 4,10; 12,9): sería atribuirle un valor expiatorio contrario a la suficiencia del sacrificio de Cristo. Tobías no es canónico para ellos.",
+      "respuesta": "Tobit exhorta a su hijo: «haz limosna con tus bienes… la limosna libra de la muerte y no deja caer en las tinieblas» (4,7-11), y Rafael dice: «mejor es la oración con ayuno y la limosna con justicia… la limosna libra de la muerte y purifica de todo pecado» (12,8-9). Aquí aparece la tríada de oración, ayuno y limosna que Jesús toma como las tres obras de piedad (Mt 6,1-18) y que la Iglesia propone en Cuaresma. Hay paralelos canónicos: «con amor y fidelidad se expía la culpa» (Prov 16,6), «redime tus pecados con obras de justicia» (Dan 4,24), «dad limosna y todo será puro para vosotros» (Lc 11,41), «el amor cubre multitud de pecados» (1 Pe 4,8), y el tesoro en el cielo (Mt 6,19-21; cf. Tob 4,9). La Iglesia no atribuye a la limosna un valor independiente de Cristo: es participación en su obra, expresión de caridad y práctica de penitencia (CIC 1434, 1438 y 2447). Policarpo ya cita Tob 4,10 («la limosna libra de la muerte») en su carta a los filipenses (10,2; verificar).",
+      "apoyo": "Mt 6,1-18; Lc 11,41; Dan 4,24; Prov 16,6; 1 Pe 4,8; san Policarpo, Filipenses 10,2 (verificar); CIC 1434, 1438 y 2447.",
+      "replica": "«Heb 10,12-14: un solo sacrificio; la limosna no expía». Respuesta: la expiación del pecado es obra de Cristo; la limosna y la penitencia tienen valor reparador y de conversión, unidas a su sacrificio (ver Núm 14 y Lv 25). Los textos canónicos (Prov 16,6; Dan 4,24; Lc 11,41) ya relacionan limosna y perdón. Ver también la ficha de Rut 2."
+    },
+    {
+      "n": 3,
+      "pasaje": "Tob 1,16-20; 2,3-10; 12,12-13 (con Gén 23; 50,1-14; Mt 27,57-61; Hch 8,2)",
+      "tema": "Enterrar a los muertos: una obra de misericordia",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Los protestantes preguntan por qué la Iglesia enumera «enterrar a los muertos» entre las obras de misericordia corporales si Mt 25,31-46 no lo menciona, y citan Mt 8,22 («deja que los muertos entierren a sus muertos»).",
+      "respuesta": "Tobit arriesga su vida para enterrar a los israelitas ejecutados por el rey, contra el edicto (1,16-20; 2,3-8), y Dios lo premia: «cuando enterrabas a los muertos, yo estaba contigo» (12,12-13). Fuera de Tobías, la Biblia presenta el entierro como obra piadosa: Abraham compra la cueva de Macpela (Gén 23), José honra a su padre (Gén 50,1-14), José de Arimatea y Nicodemo entierran a Jesús (Mt 27,57-61; Jn 19,38-42) y «unos hombres piadosos» entierran a Esteban y lo lloran (Hch 8,2). La tradición cristiana formó la lista de las obras de misericordia corporales a partir de Mt 25,35-36 y le añadió esta (CIC 2300 y 2447). Mt 8,22 no condena el entierro: Jesús, él mismo enterrado con honor, subraya la urgencia del seguimiento.",
+      "apoyo": "Gén 23; 50,1-14; Mt 27,57-61; Jn 19,38-42; Hch 8,2; CIC 2300 y 2447.",
+      "replica": "«Si la lista no está en Mt 25, es una invención posterior». Respuesta: es una síntesis tradicional apoyada en Mt 25 y en otros textos; los propios protestantes entierran a sus muertos con respeto. Tobías sirve para explicar el origen de la mención, no para imponerla."
+    }
+  ],
+  "descartados": [
+    {
+      "pasaje": "Tob 4,17 («derrama tu pan y tu vino sobre la tumba de los justos»)",
+      "motivo": "Texto ambiguo, a veces citado a favor de la oración por los difuntos; no basta. Mejor 2 Mac 12,38-46 (también deuterocanónico), 2 Tim 1,16-18 y 1 Cor 3,15; ver CIC 1030-1032 y Núm 14."
+    },
+    {
+      "pasaje": "Tob 6,8-9; 8,2-3 (el hígado, el corazón del pez y el demonio Asmodeo)",
+      "motivo": "No es un argumento sobre el exorcismo cristiano, cuyos ritos son otros (Mc 16,17; Hch 19,13-16; CIC 1673)."
+    },
+    {
+      "pasaje": "Tob 6,10-18; 7,11-14; 8,4-9 (el matrimonio de Tobías y Sara)",
+      "motivo": "Sin disputa con los protestantes; ver Gén 2,18-24. La oración de 8,5-8 muestra una visión sacra del matrimonio. La Vulgata (6,18-22) añade «tres noches» de continencia que no aparecen en el texto griego (verificar)."
+    },
+    {
+      "pasaje": "Tob 12,15 (los siete ángeles)",
+      "motivo": "Paralelo de Ap 8,2; la idea de siete ángeles es de origen judío; no es un argumento propio."
+    },
+    {
+      "pasaje": "Tob 13; 14,5-7 (himno de Tobit y Jerusalén futura)",
+      "motivo": "Paralelo de Ap 21; sin disputa específica."
+    },
+    {
+      "pasaje": "Tob 1,6-8 (diezmos y primicias)",
+      "motivo": "Ver Núm 18 y Neh 10; sin disputa."
+    }
+  ],
+  "solidos": [
+    {
+      "pasaje": "Tob 12,12.15 con Ap 8,3-4",
+      "porque": "Los ángeles presentan las oraciones: el paralelo canónico sostiene el testimonio de Tobías.",
+      "ficha": 1
+    },
+    {
+      "pasaje": "Tob 12,8 con Mt 6,1-18",
+      "porque": "La tríada de oración, ayuno y limosna que la Iglesia propone en Cuaresma.",
+      "ficha": 2
+    },
+    {
+      "pasaje": "Tob 4,10; 12,9 con Prov 16,6 y Lc 11,41",
+      "porque": "Limosna y perdón: los textos canónicos ya lo dicen.",
+      "ficha": 2
+    }
+  ],
+  "solidosTitulo": "Los pasajes más útiles"
+}
