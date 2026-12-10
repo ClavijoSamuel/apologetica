@@ -1,0 +1,263 @@
+---
+import Base from '../../layouts/Base.astro';
+import Encabezado from '../../components/Encabezado.astro';
+import Filete from '../../components/Filete.astro';
+import RamaCisma from '../../components/RamaCisma.astro';
+import { BLOQUES, CRONOLOGIA } from '../../data/cismas';
+import { url, normalizar } from '../../lib/url';
+
+const total = (h: any): number => (typeof h === 'string' || !h.hijos ? 1 : h.hijos.reduce((s: number, x: any) => s + total(x), 0));
+
+const escritura = [
+  ['Jn 10, 16', 'También tengo otras ovejas que no son de este redil; aquéllas también me conviene traer, y oirán mi voz; y habrá un rebaño, y un pastor.'],
+  ['Jn 17, 20-21', 'Mas no ruego solamente por éstos, sino también por los que han de creer en mí por la palabra de ellos. Para que todos sean una cosa; como tú, oh Padre, en mí, y yo en ti, que también ellos sean en nosotros una cosa: para que el mundo crea que tú me enviaste.'],
+  ['1 Co 1, 10', 'Os ruego pues, hermanos, por el nombre de nuestro Señor Jesucristo, que habléis todos una misma cosa, y que no haya entre vosotros disensiones, antes seáis perfectamente unidos en una misma mente y en un mismo parecer.'],
+  ['1 Co 12, 12-13', 'Porque de la manera que el cuerpo es uno, y tiene muchos miembros, empero todos los miembros del cuerpo, siendo muchos, son un cuerpo, así también Cristo. Porque por un Espíritu somos todos bautizados en un cuerpo, ora Judíos ó Griegos, ora siervos ó libres; y todos hemos bebido de un mismo Espíritu.'],
+  ['Rm 12, 4-5', 'Porque de la manera que en un cuerpo tenemos muchos miembros, empero todos los miembros no tienen la misma operación; así muchos somos un cuerpo en Cristo, mas todos miembros los unos de los otros.'],
+  ['Col 3, 14-15', 'Y sobre todas estas cosas vestíos de caridad, la cual es el vínculo de la perfección. Y la paz de Dios gobierne en vuestros corazones, á la cual asimismo sois llamados en un cuerpo; y sed agradecidos.'],
+];
+
+const padres = [
+  ['San Clemente I, Papa († c. 97)', 'Carta a los Corintios, 42', 'Los apóstoles recibieron el Evangelio para nosotros del Señor Jesucristo; Jesucristo fue enviado por Dios. Así pues, Cristo viene de Dios, y los apóstoles de Cristo. […] Y así, predicando por campos y ciudades, por todas partes, designaron a las primicias de sus labores, una vez hubieron sido probados por el Espíritu, para que fueran obispos y diáconos de los que creyeran.'],
+  ['San Clemente I, Papa († c. 97)', 'Carta a los Corintios, 44', 'Y nuestros apóstoles sabían por nuestro Señor Jesucristo que habría contiendas sobre el nombramiento del cargo de obispo. Por cuya causa, habiendo recibido conocimiento completo de antemano, designaron a las personas mencionadas, y después proveyeron a continuación que si éstas durmieran, otros hombres aprobados les sucedieran en su servicio.'],
+  ['San Ignacio de Antioquía († c. 107)', 'Carta a los magnesios, 6', 'Os aconsejo que seáis celosos para hacer todas las cosas en buena armonía, el obispo presidiendo a la semejanza de Dios y los presbíteros según la semejanza del concilio de los apóstoles, con los diáconos también que me son muy caros, habiéndoles sido confiado el diaconado de Jesucristo.'],
+  ['San Ignacio de Antioquía († c. 107)', 'Carta a los esmirniotas, 8', 'Allí donde aparezca el obispo, allí debe estar el pueblo; tal como allí donde está Jesús, allí está la Iglesia católica.'],
+  ['San Ireneo de Lyon († c. 202)', 'Contra las herejías, III, 3, 2', 'Indicamos solamente la de una de ellas, la de la Iglesia más grande, más antigua y más conocida de todos, que la fundaron y establecieron en Roma los más gloriosos apóstoles Pedro y Pablo […]; porque con esta Iglesia, a causa de su origen más excelente, debe necesariamente estar de acuerdo toda la Iglesia, es decir, los fieles de todas partes.'],
+  ['San Cipriano de Cartago († 258)', 'La unidad de la Iglesia, 5', 'La Iglesia es una sola, aunque se extiende ampliamente formando una multitud debido a su creciente fecundidad. Igual que son muchos los rayos del sol, pero una sola es la luz […]. Separa del sol uno de sus rayos, y la unidad de la luz no se romperá; arranca del árbol una rama y ésta no podrá ya germinar; corta del manantial un riachuelo y éste se secará.'],
+];
+---
+<Base titulo="Cismas y Reformas" descripcion="Infografía interactiva: el árbol de los cismas orientales, la Reforma protestante y las denominaciones posteriores.">
+  <Encabezado titulo="Cismas y Reformas" antetitulo="Infografía" latin="El desgarramiento del Cuerpo de Cristo">
+    <p>«Donde está Pedro, allí está la Iglesia; donde está la Iglesia, allí está Cristo». <span class="versalitas">San Ambrosio de Milán</span></p>
+  </Encabezado>
+
+  <section class="contenedor intro prosa">
+    <p class="capitular">A lo largo de veinte siglos de cristianismo, innumerables grupos y movimientos han ido desgajándose del tronco vivo de la Iglesia que Cristo fundó sobre Pedro, la única que ha permanecido fiel en doctrina, sacramentos y autoridad apostólica.</p>
+    <p>Desde los primeros cismas orientales hasta las reformas del siglo XVI y la proliferación contemporánea de denominaciones evangélicas, el mundo ha presenciado cómo la desobediencia, el orgullo doctrinal y la interpretación privada de la Escritura han fragmentado el Cuerpo de Cristo en una multitud de voces contradictorias. Cada división ha debilitado la fe común, sembrando confusión donde antes había certeza.</p>
+    <p>Solo la Iglesia Católica, guardiana de la Tradición apostólica y de la Eucaristía, ha resistido los embates del tiempo y del error, permaneciendo como la única Esposa de Cristo, contra la cual, según su promesa, las puertas del infierno no prevalecerán (Mt 16, 18).</p>
+  </section>
+
+  <Filete />
+
+  <section class="contenedor">
+    <div class="seccion-titulo"><span class="etiqueta">Cronología</span><h2>Las grandes rupturas</h2><p>Pulsa una fecha para ir a esa rama del árbol.</p></div>
+    <ol class="crono">
+      {CRONOLOGIA.map((c) => (
+        <li>
+          <button type="button" data-ir={c.ir}>
+            <span class="anio">{c.fecha}</span>
+            <span class="txt">{c.texto}</span>
+          </button>
+        </li>
+      ))}
+    </ol>
+  </section>
+
+  <Filete />
+
+  <section class="contenedor arbol-zona" id="arbol">
+    <div class="seccion-titulo"><span class="etiqueta">El árbol</span><h2>Del tronco a las ramas</h2><p>Abre cada rama para ver su origen y las Iglesias o denominaciones que la forman.</p></div>
+
+    <div class="controles lamina">
+      <div class="buscar">
+        <label for="buscar-cisma">Buscar una Iglesia o denominación</label>
+        <input id="buscar-cisma" type="search" placeholder="Ej.: bautistas, Moscú, Testigos de Jehová…" autocomplete="off" />
+      </div>
+      <div class="botones">
+        <button type="button" class="boton secundario" id="abrir-todo">Abrir todo</button>
+        <button type="button" class="boton secundario" id="cerrar-todo">Cerrar todo</button>
+      </div>
+      <p class="aviso" id="sin-resultados" hidden>No hay coincidencias.</p>
+    </div>
+
+    <div class="tronco">
+      <div class="raiz">
+        <span class="etiqueta">Una, Santa, Católica y Apostólica</span>
+        <strong>Iglesia Católica</strong>
+        <span class="sub">fundada por Cristo sobre Pedro · Roma</span>
+      </div>
+
+      {BLOQUES.map((b) => (
+        <section class="bloque">
+          <h3 class="bloque-titulo">{b.titulo}</h3>
+          <ul class="familias">
+            {b.familias.map((f) => (
+              <li class="familia" id={`f-${f.id}`} style={`--c:${f.color}`} data-texto={normalizar(f.nombre)}>
+                <details>
+                  <summary>
+                    <span class="punto" aria-hidden="true"></span>
+                    <span class="nombre">{f.nombre}</span>
+                    {f.fecha && <span class="fecha">{f.fecha}</span>}
+                    <span class="cuenta" title="Iglesias o grupos">{total(f)}</span>
+                  </summary>
+                  <div class="cuerpo">
+                    {f.desc && <p class="desc">{f.desc}</p>}
+                    <ul>{f.hijos?.map((h) => <RamaCisma nodo={h} color={f.color!} />)}</ul>
+                  </div>
+                </details>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </div>
+  </section>
+
+  <Filete />
+
+  <section class="contenedor">
+    <div class="seccion-titulo"><span class="etiqueta">Testimonios</span><h2>La unidad querida por Cristo</h2></div>
+    <div class="pestanas" role="tablist">
+      <button type="button" role="tab" aria-selected="true" data-tab="escritura">Sagrada Escritura</button>
+      <button type="button" role="tab" aria-selected="false" data-tab="padres">Padres de la Iglesia</button>
+    </div>
+    <div class="panel-tab" data-panel="escritura">
+      {escritura.map(([r, t]) => <blockquote class="cita"><p>{t}</p><cite>{r}</cite></blockquote>)}
+      <p class="fuente">Texto bíblico: Reina-Valera 1909 (dominio público).</p>
+    </div>
+    <div class="panel-tab" data-panel="padres" hidden>
+      {padres.map(([a, o, t]) => <blockquote class="cita"><p>«{t}»</p><cite>{a} · <em>{o}</em></cite></blockquote>)}
+    </div>
+  </section>
+
+  <section class="contenedor">
+    <blockquote class="conclusion lamina">
+      «Cristo fundó una sola Iglesia sobre Pedro para que su pueblo viviera en la verdad y la unidad. Por ello, toda la cristiandad está llamada a volver a la comunión con Roma, donde permanece la cátedra apostólica que custodia íntegra la fe de los siglos. Volver a Roma no es someterse a un poder humano, sino reconocer el deseo de Cristo: que su Iglesia sea una sola, unida en la misma fe, el mismo bautismo y el mismo amor, para que el mundo crea en Él.»
+    </blockquote>
+    <p class="creditos">Infografía original de <strong>Ignacio Torres Solís</strong>. <a href={url('/img/infografias/cismas-y-reformas.jpg')} download>Descargar la versión en imagen</a> · <a href={url('/infografias/concilios')}>Ver los 21 concilios ecuménicos</a></p>
+  </section>
+</Base>
+
+<style>
+  .intro { margin: 0 auto; }
+  .crono { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 0.8rem; counter-reset: c; }
+  .crono button {
+    width: 100%; height: 100%; text-align: left; cursor: pointer; font: inherit; color: inherit;
+    background: rgba(255, 252, 243, 0.6); border: 1px solid var(--linea); border-left: 3px solid var(--rubrica);
+    padding: 0.8rem 1rem; display: flex; flex-direction: column; gap: 0.2rem; transition: background 0.2s, transform 0.2s;
+  }
+  .crono button:hover { background: #fffcf2; transform: translateY(-2px); }
+  .anio { font-family: var(--capitales); font-size: 1.35rem; color: var(--rubrica); line-height: 1.1; }
+  .txt { font-size: 1rem; line-height: 1.4; }
+
+  .controles { display: flex; flex-wrap: wrap; gap: 1rem; align-items: end; margin-bottom: 2rem; padding: 1.3rem 1.6rem; }
+  .buscar { flex: 1 1 18rem; }
+  .botones { display: flex; gap: 0.6rem; }
+  .botones .boton { padding: 0.6em 1em; font-size: 0.72rem; }
+  .aviso { width: 100%; margin: 0; font-style: italic; color: var(--tinta-suave); }
+
+  .tronco { position: relative; padding-left: 2.2rem; }
+  .tronco::before { content: ''; position: absolute; left: 0.75rem; top: 0; bottom: 0; width: 10px; border-radius: 5px; background: linear-gradient(#a8872f, #8a6a3a 60%, #6e4f2a); }
+  .raiz {
+    position: relative; display: flex; flex-direction: column; padding: 1rem 1.4rem; margin-bottom: 1.5rem;
+    background: linear-gradient(90deg, #8a6a3a, #a8872f); color: #fff8e6; border-radius: 3px;
+  }
+  .raiz .etiqueta { color: #fbe9b5; }
+  .raiz strong { font-family: var(--capitales); font-weight: 400; font-size: 1.6rem; letter-spacing: 0.08em; }
+  .raiz .sub { font-style: italic; }
+  .bloque-titulo { font-size: 0.95rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--tinta-suave); margin: 2rem 0 0.8rem; }
+  .familias { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; }
+  .familia { position: relative; scroll-margin-top: 2rem; }
+  .familia::before { content: ''; position: absolute; left: -1.45rem; top: 1.45rem; width: 1.45rem; height: 4px; background: var(--c); border-radius: 2px; }
+  .familia > details { background: rgba(255, 252, 243, 0.75); border: 1px solid var(--linea); border-left: 5px solid var(--c); }
+  .familia > details[open] { background: #fffcf2; box-shadow: 0 10px 24px -16px rgba(43, 33, 27, 0.55); }
+  .familia.destello > details { animation: destello 1.6s ease; }
+  @keyframes destello { 0%, 100% { box-shadow: none; } 30% { box-shadow: 0 0 0 4px color-mix(in srgb, var(--c) 45%, transparent); } }
+  .tronco :global(summary) { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 0.7rem; padding: 0.75rem 1rem; }
+  .tronco :global(summary::-webkit-details-marker) { display: none; }
+  .familia > details > summary .nombre { font-family: var(--capitales); font-size: 1.12rem; letter-spacing: 0.05em; color: var(--c); filter: brightness(0.8); }
+  .punto { width: 0.8rem; height: 0.8rem; border-radius: 50%; background: var(--c); flex: none; transition: transform 0.2s; }
+  details[open] > summary .punto { transform: scale(1.3); }
+  .tronco :global(.fecha) { font-family: var(--capitales); font-size: 0.8rem; color: var(--rubrica); border: 1px solid var(--linea); border-radius: 999px; padding: 0 0.6rem; }
+  .tronco :global(.cuenta) { margin-left: auto; font-size: 0.85rem; color: var(--tinta-suave); }
+  .tronco :global(.cuenta::after) { content: ' ▾'; color: var(--c); }
+  .tronco :global(details[open] > summary .cuenta::after) { content: ' ▴'; }
+  .cuerpo { padding: 0 1.2rem 1.2rem 1.5rem; }
+  .desc { font-size: 1.05rem; color: var(--tinta-suave); margin: 0 0 0.8rem; max-width: 52rem; }
+  .cuerpo ul, :global(.rama ul) { list-style: none; margin: 0; padding: 0 0 0 1rem; border-left: 3px solid var(--c); }
+  :global(.rama), :global(.hoja) { position: relative; }
+  :global(.hoja) { padding: 0.25rem 0 0.25rem 0.9rem; font-size: 1.05rem; line-height: 1.35; }
+  :global(.hoja)::before, :global(.rama)::before { content: ''; position: absolute; left: -1rem; top: 0.95rem; width: 1.6rem; height: 3px; background: var(--c); }
+  :global(.hoja .nombre) { font-weight: 500; }
+  :global(.hoja .nota) { display: block; font-size: 0.9rem; font-style: italic; color: var(--tinta-suave); }
+  :global(.hoja .fecha), :global(.rama .fecha) { margin-left: 0.4rem; font-size: 0.7rem; }
+  :global(.rama > details > summary) { padding: 0.35rem 0 0.35rem 0.9rem; gap: 0.5rem; }
+  :global(.rama > details > summary .nombre) { font-weight: 600; color: var(--c); filter: brightness(0.8); }
+  :global(.rama > details > summary .cuenta) { margin-left: 0.3rem; }
+  :global(.rama > details > .desc) { margin-left: 0.9rem; font-size: 0.98rem; }
+  :global(.rama > details > ul) { margin-left: 0.9rem; margin-bottom: 0.5rem; }
+  :global(.coincide > .nombre), :global(.coincide > details > summary .nombre) { background: rgba(205, 178, 103, 0.45); }
+
+  .pestanas { display: flex; justify-content: center; gap: 0.5rem; margin-bottom: 1.5rem; }
+  .pestanas button {
+    font-family: var(--capitales); font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer;
+    background: transparent; border: 1px solid var(--linea); padding: 0.55rem 1.2rem; color: var(--tinta);
+  }
+  .pestanas button[aria-selected='true'] { background: var(--burdeos); color: var(--pergamino); border-color: var(--burdeos); }
+  .panel-tab { max-width: 46rem; margin: 0 auto; }
+  .cita { margin: 0 0 1.4rem; padding: 0.3rem 0 0.3rem 1.3rem; border-left: 2px solid var(--oro); }
+  .cita p { margin: 0; font-style: italic; }
+  .cita cite { display: block; font-style: normal; font-variant: small-caps; color: var(--rubrica); margin-top: 0.3rem; }
+  .fuente { font-size: 0.9rem; font-style: italic; color: var(--tinta-suave); }
+  .conclusion { max-width: 46rem; margin: 3rem auto 1rem; text-align: center; font-size: 1.3rem; font-style: italic; color: var(--burdeos-osc); }
+  .creditos { text-align: center; font-size: 1rem; color: var(--tinta-suave); }
+
+  @media (max-width: 600px) {
+    .tronco { padding-left: 1.4rem; }
+    .tronco::before { left: 0.3rem; width: 6px; }
+    .familia::before { left: -1.1rem; width: 1.1rem; }
+    .tronco :global(summary) { flex-wrap: wrap; }
+  }
+</style>
+
+<script>
+  const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
+  const arbol = document.querySelector<HTMLElement>('.tronco')!;
+  const todos = () => [...arbol.querySelectorAll<HTMLDetailsElement>('details')];
+
+  document.getElementById('abrir-todo')!.addEventListener('click', () => todos().forEach((d) => (d.open = true)));
+  document.getElementById('cerrar-todo')!.addEventListener('click', () => todos().forEach((d) => (d.open = false)));
+
+  // Cronología → rama
+  document.querySelectorAll<HTMLButtonElement>('[data-ir]').forEach((b) =>
+    b.addEventListener('click', () => {
+      const f = document.getElementById(`f-${b.dataset.ir}`)!;
+      f.querySelector('details')!.open = true;
+      f.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      f.classList.remove('destello');
+      void f.offsetWidth;
+      f.classList.add('destello');
+    }),
+  );
+
+  // Buscador: muestra solo las ramas con coincidencias y las abre
+  const input = document.getElementById('buscar-cisma') as HTMLInputElement;
+  const items = [...arbol.querySelectorAll<HTMLLIElement>('li[data-texto]')];
+  input.addEventListener('input', () => {
+    const q = norm(input.value);
+    items.forEach((li) => { li.hidden = false; li.classList.remove('coincide'); });
+    document.querySelectorAll<HTMLElement>('.bloque').forEach((b) => (b.hidden = false));
+    if (!q) { todos().forEach((d) => (d.open = false)); document.getElementById('sin-resultados')!.hidden = true; return; }
+    let hay = 0;
+    // de dentro hacia fuera: un elemento se ve si coincide él o algún descendiente
+    [...items].reverse().forEach((li) => {
+      const propio = li.dataset.texto!.includes(q);
+      const hijos = [...li.querySelectorAll<HTMLLIElement>(':scope > details > ul > li, :scope > details > .cuerpo > ul > li')];
+      const algunHijo = hijos.some((h) => !h.hidden);
+      if (propio) { li.classList.add('coincide'); hay++; }
+      if (propio && hijos.length) hijos.forEach((h) => { h.hidden = false; h.querySelectorAll('li').forEach((x) => ((x as HTMLElement).hidden = false)); });
+      li.hidden = !(propio || algunHijo);
+      const d = li.querySelector<HTMLDetailsElement>(':scope > details');
+      if (d) d.open = algunHijo || propio;
+    });
+    document.getElementById('sin-resultados')!.hidden = hay > 0;
+    document.querySelectorAll<HTMLElement>('.bloque').forEach((b) => (b.hidden = !b.querySelector('.familia:not([hidden])')));
+  });
+
+  // Pestañas
+  const tabs = [...document.querySelectorAll<HTMLButtonElement>('[data-tab]')];
+  tabs.forEach((t) => t.addEventListener('click', () => {
+    tabs.forEach((x) => x.setAttribute('aria-selected', String(x === t)));
+    document.querySelectorAll<HTMLElement>('[data-panel]').forEach((p) => (p.hidden = p.dataset.panel !== t.dataset.tab));
+  }));
+</script>
