@@ -4,25 +4,25 @@
    del sistema (ver el guion en src/layouts/Base.astro). */
 [data-tema='oscuro'] {
   color-scheme: dark;
-  --pergamino: #161012;
+  --pergamino: #1a1413;
   --pergamino-2: #23171a;
   --pergamino-3: #2e2022;
   --tinta: #ebe3d3;
   --tinta-suave: #b9ab95;
-  --burdeos: #dcb463;
-  --burdeos-osc: #efd591;
+  --burdeos: #d96a82;
+  --burdeos-osc: #f0e4c8;
   --rubrica: #e2705f;
   --oro: #c9a447;
   --oro-claro: #e0c57e;
   --linea: #4a3a2c;
-  --papel: #211819;
+  --papel: #1f1716;
   --velo: rgba(40, 29, 30, 0.85);
   --menu: #1d1416;
   --brillo: rgba(201, 164, 71, 0.06);
 }
-[data-tema='oscuro'] a { text-decoration-color: rgba(220, 180, 99, 0.4); }
-[data-tema='oscuro'] .boton.secundario { background: transparent; color: #efd591; border-color: #c9a447; box-shadow: none; }
-[data-tema='oscuro'] .boton.secundario:hover { background: #6e1423; color: #fff8ea; }
+[data-tema='oscuro'] a { text-decoration-color: rgba(217, 106, 130, 0.4); }
+[data-tema='oscuro'] .boton.secundario { background: transparent; color: #efd591; border-color: #c9a447; }
+[data-tema='oscuro'] .boton.secundario:hover { background: #7a1c2e; color: #fff8ea; }
 [data-tema='oscuro'] .nav a { color: var(--tinta); }
 [data-tema='oscuro'] .nav a:hover,
 [data-tema='oscuro'] .nav a[aria-current='page'] { color: var(--oro-claro); }

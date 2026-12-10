@@ -1,56 +1,65 @@
-/* ───────── Capa barroca ─────────
-   Se carga después de global.css. Para volver al estilo anterior basta con
-   quitar su importación en src/layouts/Base.astro. */
+/* ───────── Capa «Catedral» ─────────
+   Se carga después de global.css. Blanco limpio, franjas granate bajas con
+   flor de lis suave, filetes finos dorados. */
 @import '@fontsource/im-fell-double-pica/400.css';
 @import '@fontsource/im-fell-double-pica/400-italic.css';
 
 :root {
-  --titulares: 'IM Fell Double Pica', 'EB Garamond', serif;
-  --carmesi: #4a0d17;
-  --noche: #23060c;
-  --marco: url('../assets/marco.svg') 36 / 22px / 0 round;
+  --titulares: 'EB Garamond', serif;
+  --carmesi: #5a1424;
+  --noche: #3a0c17;
   --damasco: url('../assets/damasco.svg');
+  --franja: linear-gradient(135deg, #5a1424, #3a0c17);
 }
 
-h1, h2 { font-family: var(--titulares); letter-spacing: 0.005em; }
-h1 { font-size: clamp(2.5rem, 5.5vw, 4rem); line-height: 1.08; }
-h2 { font-size: clamp(1.9rem, 3.6vw, 2.6rem); }
-.prosa h2 { font-size: 1.9rem; }
+h1, h2 { font-family: var(--titulares); font-weight: 400; letter-spacing: 0; }
+h1 { font-size: clamp(2.2rem, 5vw, 3.2rem); line-height: 1.08; }
+h2 { font-size: clamp(1.7rem, 3.2vw, 2.2rem); }
+.prosa h2 { font-size: 1.7rem; }
 
-/* Marco dorado con volutas */
+/* Franja granate con flor de lis suave (portada y cabeceras interiores) */
+.franja {
+  position: relative;
+  color: #f4e8cc;
+  background:
+    radial-gradient(ellipse at 18% 50%, rgba(150, 40, 62, 0.8), transparent 62%),
+    var(--franja);
+  border-top: 1px solid var(--oro-claro);
+  border-bottom: 1px solid var(--oro-claro);
+  overflow: hidden;
+}
+.franja::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: var(--damasco) 0 0 / 90px;
+  opacity: 0.14;
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+.franja > * { position: relative; z-index: 1; }
+
+/* Recuadro: filete fino con doble marco */
 .lamina {
-  outline: 0;
-  border: 22px solid transparent;
-  border-image: var(--marco);
-  background: var(--papel) border-box;
-  padding: 1rem 1.2rem;
+  background: var(--papel);
+  border: 1px solid var(--oro-claro);
+  outline: 1px solid var(--oro-claro);
+  outline-offset: 5px;
+  padding: 1.4rem 1.6rem;
+  margin: 6px;
 }
 
-/* Filete de volutas */
-.filete { display: block; height: 2.6rem; max-width: 20rem; background: url('../assets/voluta.svg') center / contain no-repeat; }
-.filete::before, .filete::after { content: none; }
-.filete > * { display: none; }
+/* Separador: filete dorado con flor de lis */
+.filete { gap: 1rem; margin: 2.2rem auto; max-width: 22rem; }
 
-/* Botones: burdeos liso con filete dorado, o blanco con filete burdeos */
-.boton {
-  background: #6e1423;
-  border: 1px solid #6e1423;
-  box-shadow: inset 0 0 0 2px #6e1423, inset 0 0 0 3px rgba(201, 164, 71, 0.85);
-  color: #fff8ea;
-  padding: 0.9em 1.7em;
-}
-.boton:hover { background: var(--carmesi); border-color: var(--carmesi); box-shadow: inset 0 0 0 2px var(--carmesi), inset 0 0 0 3px #c9a447; color: #fff; }
-.boton.secundario { background: #fff; color: #6e1423; border-color: #6e1423; box-shadow: inset 0 0 0 2px #fff, inset 0 0 0 3px rgba(110, 20, 35, 0.35); }
-.boton.secundario:hover { background: #6e1423; color: #fff8ea; box-shadow: inset 0 0 0 2px #6e1423, inset 0 0 0 3px rgba(201, 164, 71, 0.85); }
-.boton.oro { background: #6e1423; border-color: #6e1423; color: #fff8ea; }
-.boton.oro:hover { background: var(--carmesi); }
+/* Botones: burdeos liso con filete dorado, o contorno */
+.boton { background: #7a1c2e; border: 1px solid var(--oro-claro); color: #fff; padding: 0.85em 1.6em; font-size: 0.78rem; letter-spacing: 0.18em; }
+.boton:hover { background: #5a1424; color: #fff; }
+.boton.secundario { background: transparent; color: var(--burdeos); border-color: var(--burdeos); }
+.boton.secundario:hover { background: var(--burdeos); color: #fff; }
+.boton.oro { background: #7a1c2e; border-color: var(--oro-claro); color: #fff; }
+.boton.oro:hover { background: #5a1424; }
+.franja .boton.secundario { color: var(--oro-claro); border-color: var(--oro-claro); }
+.franja .boton.secundario:hover { background: var(--oro-claro); color: #3a0c17; }
 
-/* Capitular iluminada en oro sobre carmesí */
-.capitular::first-letter {
-  font-family: var(--titulares);
-  color: #f1d27a;
-  background: var(--carmesi);
-  border: 3px double #c9a447;
-  margin: 0.08em 0.14em 0 0;
-  padding: 0.08em 0.16em;
-}
+/* Capitular roja, al estilo de los misales */
+.capitular::first-letter { font-family: var(--capitales); color: var(--rubrica); }

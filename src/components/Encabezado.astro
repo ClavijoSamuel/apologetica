@@ -5,7 +5,7 @@ import corazones from '../assets/sagrados-corazones.webp';
 interface Props { titulo: string; antetitulo?: string; latin?: string }
 const { titulo, antetitulo, latin } = Astro.props;
 ---
-<section class="encabezado">
+<section class="encabezado franja">
   <div class="contenedor">
     <img class="corazones" src={corazones.src} width={corazones.width} height={corazones.height} alt="" />
     {antetitulo && <span class="etiqueta">{antetitulo}</span>}
@@ -14,21 +14,15 @@ const { titulo, antetitulo, latin } = Astro.props;
     <div class="intro"><slot /></div>
   </div>
 </section>
-<Filete />
-
 <style>
-  .encabezado {
-    text-align: center;
-    padding: 0.9rem 0 1.6rem;
-    color: #f8edcc;
-    background: var(--damasco), radial-gradient(ellipse at 50% 40%, #6e1423, var(--noche) 90%);
-    border-bottom: 6px double #c9a447;
-  }
-  .corazones { display: block; width: 6.5rem; height: auto; margin: 0 auto 0.5rem; }
-  .etiqueta { color: #f1d98f; }
-  h1 { margin: 0.2em 0; color: #fbe8ac; text-shadow: 0 3px 10px rgba(0, 0, 0, 0.6); }
-  .latin { font-family: var(--titulares); font-style: italic; font-size: 1.45rem; color: #f1d98f; margin: 0 0 0.8rem; }
-  .intro { max-width: 42rem; margin: 0 auto; font-size: 1.25rem; }
-  .intro :global(a) { color: #fbe8ac; }
+  .encabezado { padding: 1.6rem 0; }
+  .encabezado .contenedor { display: grid; grid-template-columns: auto 1fr; column-gap: 2.2rem; align-items: center; text-align: left; }
+  .corazones { grid-row: 1 / span 4; width: 6rem; height: auto; filter: drop-shadow(0 0 22px rgba(201, 169, 90, 0.45)); }
+  .etiqueta { color: var(--oro-claro); letter-spacing: 0.4em; }
+  h1 { margin: 0.1em 0; color: #fbf3dc; }
+  .latin { font-style: italic; font-size: 1.25rem; color: #e6d9b8; margin: 0 0 0.3rem; }
+  .intro { max-width: 46rem; font-size: 1.1rem; color: #e6d9b8; }
+  .intro :global(a) { color: #fbf3dc; }
   .intro :global(p:last-child) { margin-bottom: 0; }
+  @media (max-width: 600px) { .encabezado .contenedor { grid-template-columns: 1fr; text-align: center; } .corazones { grid-row: auto; margin: 0 auto 0.6rem; width: 4.5rem; } }
 </style>
