@@ -34,8 +34,15 @@ const grupoActivo = (g: { href: string }[]) => g.some((x) => activo(x.href));
       </ul>
     </nav>
     <button type="button" class="tema" id="boton-tema" aria-label="Cambiar a modo oscuro" title="Modo oscuro">
-      <svg class="luna" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" /></svg>
-      <svg class="sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" /><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1" /></svg>
+      <span class="op op-lux">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" /><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1" /></svg>
+        <b lang="la">Lux</b>
+      </span>
+      <span class="punto" aria-hidden="true">·</span>
+      <span class="op op-nox">
+        <b lang="la">Nox</b>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" /></svg>
+      </span>
     </button>
     <details class="menu-movil">
       <summary aria-label="Menú"><span>Menú</span></summary>
@@ -101,15 +108,20 @@ const grupoActivo = (g: { href: string }[]) => g.some((x) => activo(x.href));
   .nav a:hover { color: var(--burdeos); }
   .nav a[aria-current='page'], .menu-movil a[aria-current='page'] { color: var(--burdeos); border-bottom-color: var(--burdeos); }
   .tema {
-    display: grid; place-items: center; width: 2.2rem; height: 2.2rem; flex: none;
-    background: transparent; border: 1px solid var(--linea); border-radius: 50%; color: var(--burdeos); cursor: pointer;
+    display: inline-flex; align-items: center; gap: 0.55rem; flex: none; cursor: pointer;
+    background: none; border: 0; padding: 0.2rem 0; color: var(--tinta);
+    font-family: var(--capitales); font-size: 0.68rem; letter-spacing: 0.15em; text-transform: uppercase;
   }
-  .tema:hover { border-color: var(--burdeos); }
-  .tema svg { width: 1.1rem; height: 1.1rem; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
-  .tema .luna { fill: currentColor; stroke: none; }
-  .tema .sol { display: none; }
-  :global([data-tema='oscuro']) .tema .sol { display: block; }
-  :global([data-tema='oscuro']) .tema .luna { display: none; }
+  .punto { color: var(--oro); }
+  .op { display: inline-flex; align-items: center; gap: 0.35rem; opacity: 0.5; border-bottom: 1px solid transparent; padding-bottom: 2px; transition: opacity 0.2s, border-color 0.2s; }
+  .op b { font-weight: 400; }
+  .op svg { width: 0.95rem; height: 0.95rem; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
+  .op-nox svg { fill: currentColor; stroke: none; }
+  .tema:hover .op { opacity: 0.85; }
+  /* El modo activo se subraya en dorado */
+  .op-lux { opacity: 1; border-bottom-color: var(--oro); }
+  :global([data-tema='oscuro']) .op-lux { opacity: 0.5; border-bottom-color: transparent; }
+  :global([data-tema='oscuro']) .op-nox { opacity: 1; border-bottom-color: var(--oro); }
   .menu-movil { display: none; position: relative; }
   .menu-movil summary { white-space: nowrap; list-style: none; cursor: pointer; padding: 0.4rem 0.2rem; font-family: var(--capitales); letter-spacing: 0.2em; text-transform: uppercase; font-size: 0.75rem; color: var(--burdeos); }
   .menu-movil summary::-webkit-details-marker { display: none; }
@@ -123,7 +135,8 @@ const grupoActivo = (g: { href: string }[]) => g.some((x) => activo(x.href));
   @media (max-width: 860px) {
     .nav { display: none; }
     .menu-movil { display: block; margin-left: auto; }
-    .tema { order: 3; }
+    .tema { order: 3; gap: 0.4rem; }
+    .tema b { display: none; }
     .crucifijo { height: 2.1rem; }
     .apellido { display: none; }
     .nombre { font-size: 0.8rem; letter-spacing: 0.12em; }
