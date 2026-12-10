@@ -12,6 +12,7 @@ const { titulo, antetitulo, latin } = Astro.props;
     {latin && <p class="latin">{latin}</p>}
     <div class="intro"><slot /></div>
   </div>
+  <span class="remate" aria-hidden="true">⚜</span>
 </section>
 <style>
   .encabezado { padding: 1.1rem 0; }
