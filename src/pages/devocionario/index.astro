@@ -1,0 +1,62 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Encabezado from '../../components/Encabezado.astro';
+import { url } from '../../lib/url';
+
+const oraciones = (await getCollection('devocionario')).sort((a, b) => a.data.orden - b.data.orden);
+const categorias = [...new Set(oraciones.map((o) => o.data.categoria))];
+---
+<Base titulo="Devocionario" descripcion="Oraciones tradicionales en latín y castellano y el Santo Rosario.">
+  <Encabezado titulo="Devocionario" antetitulo="Preces" latin="Domine, doce nos orare">
+    <p>Las oraciones de siempre, en latín y en castellano, para rezar en familia, ante el Santísimo o en cualquier momento del día.</p>
+  </Encabezado>
+
+  <section class="contenedor">
+    <aside class="hoy lamina" id="hoy" aria-live="polite">
+      <span class="etiqueta">Santo Rosario de hoy</span>
+      <p class="misterios"><span id="dia">Hoy</span> se contemplan los <a id="mist" href={url('/devocionario/santo-rosario')}>misterios del día</a>.</p>
+    </aside>
+
+    {categorias.map((c) => (
+      <section class="grupo">
+        <h2>{c}</h2>
+        <ul class="oraciones">
+          {oraciones.filter((o) => o.data.categoria === c).map((o) => (
+            <li>
+              <a href={url(`/devocionario/${o.id}`)}>
+                <span class="titulo">{o.data.titulo}</span>
+                {o.data.latin && <span class="latin">{o.data.latin}</span>}
+                <span class="resumen">{o.data.resumen}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </section>
+</Base>
+
+<style>
+  .hoy { text-align: center; max-width: 40rem; margin: 0 auto 1rem; }
+  .misterios { font-size: 1.3rem; margin: 0.4rem 0 0; }
+  .grupo h2 { text-align: center; }
+  .oraciones { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 1rem; }
+  .oraciones a {
+    display: flex; flex-direction: column; height: 100%; padding: 1.2rem 1.4rem; text-decoration: none; color: inherit;
+    border: 1px solid var(--linea); border-left: 3px solid var(--rubrica); background: rgba(255, 252, 243, 0.6); transition: background 0.2s;
+  }
+  .oraciones a:hover { background: #fffcf2; }
+  .titulo { font-weight: 600; font-size: 1.2rem; color: var(--burdeos-osc); }
+  .latin { font-style: italic; color: var(--rubrica); }
+  .resumen { font-size: 1rem; color: var(--tinta-suave); margin-top: 0.3rem; }
+</style>
+
+<script>
+  // Días según la distribución tradicional de los misterios.
+  const dias = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
+  const misterios = ['gloriosos', 'gozosos', 'dolorosos', 'gloriosos', 'gozosos', 'dolorosos', 'gloriosos'];
+  const d = new Date().getDay();
+  document.getElementById('dia')!.textContent = `Hoy, ${dias[d]},`;
+  document.getElementById('mist')!.textContent = `misterios ${misterios[d]}`;
+</script>

@@ -1,0 +1,148 @@
+---
+import Base from '../layouts/Base.astro';
+import Encabezado from '../components/Encabezado.astro';
+import Filete from '../components/Filete.astro';
+
+// Horas aproximadas según la costumbre tradicional (hora solar).
+const horas = [
+  { id: 'maitines', nombre: 'Maitines', latin: 'Matutinum', h: 3, desde: 0, hasta: 5, texto: 'El oficio nocturno de vigilia. Salmos y lecturas de la Escritura y de los Padres. Hoy se llama también Oficio de Lectura y puede rezarse a cualquier hora.' },
+  { id: 'laudes', nombre: 'Laudes', latin: 'Ad Laudes', h: 6, desde: 5, hasta: 7, texto: 'La alabanza de la aurora, en honor de Cristo resucitado, Sol que nace de lo alto. Culmina con el Benedictus.' },
+  { id: 'prima', nombre: 'Prima', latin: 'Ad Primam', h: 7, desde: 7, hasta: 9, texto: 'Oración al comenzar el trabajo del día, ofreciéndolo a Dios. Se conserva en el Breviario tradicional.' },
+  { id: 'tercia', nombre: 'Tercia', latin: 'Ad Tertiam', h: 9, desde: 9, hasta: 12, texto: 'Hacia las nueve: la hora de la venida del Espíritu Santo en Pentecostés.' },
+  { id: 'sexta', nombre: 'Sexta', latin: 'Ad Sextam', h: 12, desde: 12, hasta: 15, texto: 'Mediodía: la hora en que Cristo fue clavado en la Cruz.' },
+  { id: 'nona', nombre: 'Nona', latin: 'Ad Nonam', h: 15, desde: 15, hasta: 18, texto: 'Hacia las tres de la tarde: la hora de la muerte del Señor.' },
+  { id: 'visperas', nombre: 'Vísperas', latin: 'Ad Vesperas', h: 18, desde: 18, hasta: 21, texto: 'La oración del atardecer, en acción de gracias por el día. Culmina con el Magnificat.' },
+  { id: 'completas', nombre: 'Completas', latin: 'Ad Completorium', h: 21, desde: 21, hasta: 24, texto: 'La última oración antes del descanso nocturno, con examen de conciencia y antífona final a la Virgen.' },
+];
+const R = 150;
+const pos = (h: number, r = R) => {
+  const a = (h / 24) * 2 * Math.PI + Math.PI / 2; // mediodía arriba
+  return { x: 200 + r * Math.cos(a), y: 200 + r * Math.sin(a) };
+};
+---
+<Base titulo="Liturgia de las Horas" descripcion="Qué es el Oficio Divino, sus horas y dónde rezarlo cada día.">
+  <Encabezado titulo="Liturgia de las Horas" antetitulo="Officium Divinum" latin="Septies in die laudem dixi tibi (Sal 118, 164)">
+    <p>La oración pública de la Iglesia, con la que sacerdotes, religiosos y fieles santifican las horas del día y de la noche con los salmos.</p>
+  </Encabezado>
+
+  <section class="contenedor reloj-zona" id="reloj">
+    <svg viewBox="0 0 400 400" class="reloj" role="img" aria-label="Reloj de las horas canónicas">
+      <circle cx="200" cy="200" r="185" class="aro" />
+      <circle cx="200" cy="200" r="178" class="aro fino" />
+      <path d={`M ${pos(6, 185).x} ${pos(6, 185).y} A 185 185 0 0 1 ${pos(18, 185).x} ${pos(18, 185).y} L 200 200 Z`} class="dia" />
+      {Array.from({ length: 24 }, (_, i) => {
+        const a = pos(i, 178), b = pos(i, i % 6 === 0 ? 165 : 172);
+        return <line x1={a.x} y1={a.y} x2={b.x} y2={b.y} class="marca" />;
+      })}
+      <line id="aguja" x1="200" y1="200" x2="200" y2="70" class="aguja" />
+      <circle cx="200" cy="200" r="6" class="eje" />
+      {horas.map((h) => {
+        const p = pos(h.id === 'laudes' ? 5.6 : h.id === 'prima' ? 7.4 : h.h, 140);
+        return (
+          <g class="hora" data-id={h.id} tabindex="0" role="button" aria-label={h.nombre}>
+            <circle cx={p.x} cy={p.y} r="22" />
+            <text x={p.x} y={p.y + 5} text-anchor="middle">{h.nombre.slice(0, 1)}</text>
+          </g>
+        );
+      })}
+    </svg>
+
+    <div class="panel lamina" aria-live="polite">
+      <span class="etiqueta" id="ahora">Ahora</span>
+      {horas.map((h) => (
+        <div class="detalle" data-id={h.id} data-desde={h.desde} data-hasta={h.hasta} hidden>
+          <h2>{h.nombre}</h2>
+          <p class="latin">{h.latin} · hacia las {h.h}:00</p>
+          <p>{h.texto}</p>
+        </div>
+      ))}
+      <p class="aviso">Pulsa en cada hora para conocerla.</p>
+    </div>
+  </section>
+
+  <Filete />
+
+  <section class="contenedor texto centrado prosa">
+    <h2>Dónde rezar el oficio de hoy</h2>
+    <p>Los textos del día cambian según el tiempo litúrgico y el santoral. Mientras preparamos nuestra propia versión, recomendamos estos recursos gratuitos:</p>
+  </section>
+  <section class="contenedor recursos">
+    <a class="lamina" href="https://www.divinumofficium.com/" target="_blank" rel="noopener">
+      <span class="etiqueta">Rito tradicional</span>
+      <h3>Divinum Officium ↗</h3>
+      <p>El Breviario Romano tradicional, en latín con traducción, para cada día del año.</p>
+    </a>
+    <a class="lamina" href="https://www.ibreviary.com/" target="_blank" rel="noopener">
+      <span class="etiqueta">Forma actual</span>
+      <h3>iBreviary ↗</h3>
+      <p>La Liturgia de las Horas de 1971 en castellano, en la web y en el móvil.</p>
+    </a>
+  </section>
+
+  <Filete />
+
+  <section class="contenedor">
+    <div class="seccion-titulo"><span class="etiqueta">Ad Completorium</span><h2>Himno de Completas</h2><p>Te lucis ante terminum, himno ambrosiano para antes del descanso nocturno.</p></div>
+    <div class="bilingue centrado himno">
+      <div class="lat">
+        <p>Te lucis ante términum,<br />rerum Creátor, póscimus,<br />ut pro tua cleméntia<br />sis præsul et custódia.</p>
+        <p>Procul recédant sómnia,<br />et nóctium phantásmata;<br />hostémque nostrum cómprime,<br />ne polluántur córpora.</p>
+        <p>Præsta, Pater piíssime,<br />Patríque compar Unice,<br />cum Spíritu Paráclito<br />regnans per omne sǽculum. Amen.</p>
+      </div>
+      <div>
+        <p>Antes de que acabe la luz,<br />te pedimos, Creador de todo,<br />que por tu clemencia<br />seas nuestro guardián y custodia.</p>
+        <p>Lejos se vayan los sueños<br />y los fantasmas de la noche;<br />reprime a nuestro enemigo,<br />para que no se manchen nuestros cuerpos.</p>
+        <p>Concédelo, Padre piadosísimo,<br />y Tú, Unigénito igual al Padre,<br />que con el Espíritu Paráclito<br />reinas por todos los siglos. Amén.</p>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .reloj-zona { display: grid; grid-template-columns: minmax(0, 26rem) minmax(0, 1fr); gap: 3rem; align-items: center; }
+  .reloj { width: 100%; height: auto; }
+  .aro { fill: #fffcf2; stroke: var(--oro); stroke-width: 2; }
+  .aro.fino { fill: none; stroke-width: 0.6; }
+  .dia { fill: rgba(205, 178, 103, 0.14); }
+  .marca { stroke: var(--oro); stroke-width: 1; }
+  .aguja { stroke: var(--rubrica); stroke-width: 2.5; stroke-linecap: round; transform-origin: 200px 200px; }
+  .eje { fill: var(--rubrica); }
+  .hora { cursor: pointer; }
+  .hora circle { fill: var(--pergamino); stroke: var(--burdeos); stroke-width: 1.2; transition: fill 0.2s; }
+  .hora text { font-family: var(--capitales); font-size: 18px; fill: var(--burdeos); pointer-events: none; }
+  .hora:hover circle, .hora:focus circle { fill: var(--pergamino-3); outline: none; }
+  .hora.activa circle { fill: var(--burdeos); }
+  .hora.activa text { fill: var(--oro-claro); }
+  .hora:focus { outline: none; }
+  .panel h2 { margin: 0.3rem 0 0; }
+  .latin { font-style: italic; color: var(--rubrica); }
+  .aviso { font-size: 0.95rem; font-style: italic; color: var(--tinta-suave); margin: 0; }
+  .recursos { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; max-width: 52rem; }
+  .recursos a { text-decoration: none; color: inherit; text-align: center; transition: transform 0.2s; }
+  .recursos a:hover { transform: translateY(-3px); }
+  .recursos h3 { margin: 0.3rem 0 0.5rem; color: var(--burdeos); }
+  .recursos p { margin: 0; color: var(--tinta-suave); }
+  .himno { text-align: left; font-size: 1.25rem; }
+  @media (max-width: 800px) { .reloj-zona, .recursos { grid-template-columns: 1fr; } .reloj { max-width: 22rem; margin: 0 auto; } }
+</style>
+
+<script>
+  const ahora = new Date();
+  const h = ahora.getHours() + ahora.getMinutes() / 60;
+  document.getElementById('aguja')!.style.transform = `rotate(${((h - 12) / 24) * 360}deg)`;
+  const detalles = [...document.querySelectorAll<HTMLElement>('.detalle')];
+  const botones = [...document.querySelectorAll<SVGGElement>('.hora')];
+  const actual = detalles.find((d) => h >= Number(d.dataset.desde) && h < Number(d.dataset.hasta))!;
+
+  function mostrar(id: string) {
+    detalles.forEach((d) => (d.hidden = d.dataset.id !== id));
+    botones.forEach((b) => b.classList.toggle('activa', b.dataset.id === id));
+    document.getElementById('ahora')!.textContent =
+      id === actual.dataset.id ? `Ahora (${ahora.toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' })}) corresponde rezar` : 'Hora canónica';
+  }
+  botones.forEach((b) => {
+    b.addEventListener('click', () => mostrar(b.dataset.id!));
+    b.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); mostrar(b.dataset.id!); } });
+  });
+  mostrar(actual.dataset.id!);
+</script>

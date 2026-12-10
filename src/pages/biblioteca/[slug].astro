@@ -1,0 +1,83 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Portada from '../../components/Portada.astro';
+import Filete from '../../components/Filete.astro';
+import Tarjeta from '../../components/Tarjeta.astro';
+import { TIPOS } from '../../content.config';
+import { url, fechaLarga } from '../../lib/url';
+
+export async function getStaticPaths() {
+  const todos = await getCollection('biblioteca');
+  return todos.map((r) => ({ params: { slug: r.id }, props: { recurso: r, todos } }));
+}
+
+const { recurso, todos } = Astro.props;
+const d = recurso.data;
+const { Content } = await render(recurso);
+const externo = (u?: string) => !!u && /^https?:/.test(u);
+const relacionados = todos
+  .filter((r) => r.id !== recurso.id && (r.data.tema === d.tema || r.data.autor === d.autor))
+  .slice(0, 4);
+---
+<Base titulo={d.titulo} descripcion={d.descripcion}>
+  <article class="contenedor ficha">
+    <nav class="migas" aria-label="Ruta"><a href={url('/biblioteca')}>Biblioteca</a> › <a href={url(`/biblioteca?tipo=${d.tipo}`)}>{TIPOS[d.tipo].plural}</a></nav>
+
+    <div class:list={['cabeza', { 'sin-portada': d.tipo === 'articulo' }]}>
+      {d.tipo !== 'articulo' && (
+        <div class="lado"><Portada titulo={d.titulo} autor={d.autor} tipo={d.tipo} portada={d.portada} epoca={d.epoca} grande /></div>
+      )}
+      <div>
+        <span class="etiqueta">{TIPOS[d.tipo].nombre} · {d.tema}</span>
+        <h1>{d.titulo}</h1>
+        <p class="autor">{d.autor}{d.epoca && <> · {d.epoca}</>}</p>
+        <p class="desc">{d.descripcion}</p>
+        <div class="acciones">
+          {d.descarga && <a class="boton" href={url(d.descarga)} download>⤓ Descargar</a>}
+          {d.enlace && (
+            <a class:list={['boton', { secundario: !!d.descarga }]} href={url(d.enlace)} target={externo(d.enlace) ? '_blank' : undefined} rel={externo(d.enlace) ? 'noopener' : undefined}>
+              {d.tipo === 'infografia' ? 'Abrir infografía' : externo(d.enlace) ? 'Leer en línea ↗' : 'Abrir'}
+            </a>
+          )}
+        </div>
+        {d.etiquetas.length > 0 && (
+          <ul class="etiquetas">{d.etiquetas.map((e) => <li><a href={url(`/biblioteca?q=${encodeURIComponent(e)}`)}>{e}</a></li>)}</ul>
+        )}
+      </div>
+    </div>
+
+    <Filete />
+    <div class:list={['prosa', { 'capitular-primera': d.tipo !== 'articulo' }]}><Content /></div>
+    <p class="anadido">Añadido el {fechaLarga(d.fecha)}</p>
+
+    {relacionados.length > 0 && (
+      <section class="relacionados">
+        <h2>Recursos relacionados</h2>
+        <ul class="rejilla">{relacionados.map((r) => <Tarjeta recurso={r} />)}</ul>
+      </section>
+    )}
+  </article>
+</Base>
+
+<style>
+  .ficha { padding-top: 2rem; }
+  .migas { font-size: 0.95rem; color: var(--tinta-suave); margin-bottom: 2rem; }
+  .cabeza { display: grid; grid-template-columns: 17rem 1fr; gap: 3rem; align-items: start; }
+  .cabeza.sin-portada { grid-template-columns: 1fr; max-width: var(--ancho-texto); margin: 0 auto; text-align: center; }
+  .sin-portada .acciones, .sin-portada .etiquetas { justify-content: center; }
+  h1 { margin: 0.3em 0 0.3em; }
+  .autor { font-style: italic; font-size: 1.3rem; color: var(--tinta-suave); }
+  .desc { font-size: 1.25rem; }
+  .acciones { display: flex; flex-wrap: wrap; gap: 0.8rem; margin: 1.5rem 0; }
+  .etiquetas { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .etiquetas a { font-size: 0.95rem; text-decoration: none; border: 1px solid var(--linea); padding: 0.1rem 0.7rem; border-radius: 999px; }
+  .prosa { margin: 0 auto; }
+  .capitular-primera :global(> p:first-of-type::first-letter) {
+    float: left; font-family: var(--capitales); font-size: 3.6em; line-height: 0.82; padding: 0.06em 0.12em 0 0; color: var(--rubrica);
+  }
+  .anadido { text-align: center; font-style: italic; color: var(--tinta-suave); font-size: 0.95rem; margin-top: 3rem; }
+  .relacionados h2 { text-align: center; }
+  .rejilla { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); gap: 2rem 1.5rem; }
+  @media (max-width: 720px) { .cabeza { grid-template-columns: 1fr; } .lado { max-width: 14rem; margin: 0 auto; } }
+</style>

@@ -1,0 +1,145 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Filete from '../components/Filete.astro';
+import Videos from '../components/Videos.astro';
+import Tarjeta from '../components/Tarjeta.astro';
+import { SITE } from '../config';
+import { url, fechaLarga } from '../lib/url';
+
+const hoy = new Date();
+const anuncios = (await getCollection('anuncios', (a) => !a.data.caduca || a.data.caduca >= hoy))
+  .sort((a, b) => Number(b.data.fijado) - Number(a.data.fijado) || b.data.fecha.valueOf() - a.data.fecha.valueOf())
+  .slice(0, 4);
+const anunciosRender = await Promise.all(anuncios.map(async (a) => ({ a, Content: (await render(a)).Content })));
+
+const destacados = (await getCollection('biblioteca', (r) => r.data.destacado))
+  .sort((a, b) => b.data.fecha.valueOf() - a.data.fecha.valueOf())
+  .slice(0, 4);
+
+const secciones = [
+  { href: '/devocionario', titulo: 'Devocionario', latin: 'Orate fratres', texto: 'Oraciones en latín y castellano y el Santo Rosario.' },
+  { href: '/liturgia-de-las-horas', titulo: 'Liturgia de las Horas', latin: 'Septies in die', texto: 'La oración de la Iglesia que santifica el día.' },
+  { href: '/gregoriano', titulo: 'Canto Gregoriano', latin: 'Cantate Domino', texto: 'Aprende a cantar la oración propia de la liturgia romana.' },
+  { href: '/vocacion', titulo: '¿Dudas vocacionales?', latin: 'Veni, sequere me', texto: 'Para quien siente que Dios le llama a algo más.' },
+];
+---
+<Base>
+  <section class="portico">
+    <div class="contenedor">
+      <p class="etiqueta">Sursum corda</p>
+      <h1>Dar razón de la esperanza</h1>
+      <p class="cita">«Estad siempre dispuestos a dar respuesta a todo el que os pida razón de vuestra esperanza»<br /><span class="versalitas">1 Pe 3, 15</span></p>
+      <div class="acciones">
+        <a class="boton" href={url('/biblioteca')}>Entrar en la biblioteca</a>
+        <a class="boton secundario" href={SITE.youtube.url} target="_blank" rel="noopener">Ver el canal</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion contenedor tablon-y-videos">
+    <div class="tablon">
+      <div class="seccion-titulo izq">
+        <span class="etiqueta">Avisos</span>
+        <h2>Tablón de anuncios</h2>
+      </div>
+      {anunciosRender.length ? (
+        <ul class="anuncios">
+          {anunciosRender.map(({ a, Content }) => (
+            <li class:list={{ fijado: a.data.fijado }}>
+              <time datetime={a.data.fecha.toISOString()}>{fechaLarga(a.data.fecha)}</time>
+              <h3>{a.data.titulo}</h3>
+              <div class="cuerpo"><Content /></div>
+              {a.data.enlace && <a href={url(a.data.enlace)}>{a.data.textoEnlace ?? 'Saber más'} →</a>}
+            </li>
+          ))}
+        </ul>
+      ) : <p><em>No hay avisos por ahora.</em></p>}
+    </div>
+
+    <div class="ultimos">
+      <div class="seccion-titulo izq">
+        <span class="etiqueta">Desde el canal</span>
+        <h2>Últimos vídeos</h2>
+      </div>
+      <Videos max={6} />
+      <p class="mas"><a href={url('/canal')}>Todo sobre el canal →</a></p>
+    </div>
+  </section>
+
+  <Filete />
+
+  <section class="seccion contenedor">
+    <div class="seccion-titulo">
+      <span class="etiqueta">Biblioteca</span>
+      <h2>Recursos destacados</h2>
+      <p>Documentos, libros, infografías y artículos para formarse en la fe.</p>
+    </div>
+    <ul class="rejilla">{destacados.map((r) => <Tarjeta recurso={r} />)}</ul>
+    <p class="centrado mas"><a class="boton secundario" href={url('/biblioteca')}>Ver toda la biblioteca</a></p>
+  </section>
+
+  <section class="seccion bandas">
+    <div class="contenedor secciones">
+      {secciones.map((s) => (
+        <a class="seccion-tarjeta" href={url(s.href)}>
+          <span class="latin">{s.latin}</span>
+          <h3>{s.titulo}</h3>
+          <p>{s.texto}</p>
+        </a>
+      ))}
+    </div>
+  </section>
+</Base>
+
+<style>
+  .portico {
+    text-align: center;
+    padding: 4.5rem 0 4rem;
+    border-bottom: 1px solid var(--linea);
+    background:
+      radial-gradient(circle at 50% 120%, rgba(110, 20, 35, 0.08), transparent 60%);
+  }
+  .portico h1 { margin: 0.3em 0 0.5em; font-size: clamp(2.2rem, 5.5vw, 3.8rem); }
+  .cita { font-size: 1.35rem; font-style: italic; max-width: 36rem; margin: 0 auto 2rem; color: var(--tinta-suave); }
+  .cita .versalitas { font-style: normal; color: var(--rubrica); font-size: 1rem; }
+  .acciones { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+
+  .tablon-y-videos { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr); gap: 3.5rem; }
+  .izq { text-align: left; margin-bottom: 1.2rem; }
+  .anuncios { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
+  .anuncios li {
+    background: #fffcf2;
+    border: 1px solid var(--linea);
+    border-top: 3px solid var(--burdeos);
+    padding: 1.1rem 1.3rem;
+    box-shadow: 0 6px 14px -10px rgba(43, 33, 27, 0.5);
+  }
+  .anuncios li.fijado { border-top-color: var(--oro); position: relative; }
+  .anuncios li.fijado::before { content: '✠'; position: absolute; top: 0.6rem; right: 0.9rem; color: var(--oro); }
+  .anuncios time { font-family: var(--capitales); font-size: 0.66rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--burdeos); }
+  .anuncios h3 { font-family: var(--serif); font-weight: 600; font-size: 1.2rem; letter-spacing: 0; margin: 0.2rem 0 0.4rem; color: var(--tinta); }
+  .cuerpo { font-size: 1.02rem; line-height: 1.5; }
+  .cuerpo :global(p) { margin-bottom: 0.5em; }
+  .mas { margin-top: 1.5rem; }
+
+  .rejilla { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem 1.6rem; }
+
+  .bandas { background: var(--pergamino-2); border-top: 1px solid var(--linea); border-bottom: 1px solid var(--linea); margin-top: 2rem; }
+  .secciones { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+  .seccion-tarjeta {
+    display: block; text-align: center; text-decoration: none; color: inherit;
+    padding: 2rem 1.3rem; border: 1px solid var(--linea); outline: 1px solid var(--linea); outline-offset: -6px; background: var(--pergamino);
+    transition: transform 0.25s, box-shadow 0.25s;
+  }
+  .seccion-tarjeta:hover { transform: translateY(-3px); box-shadow: 0 10px 22px -12px rgba(43, 33, 27, 0.5); }
+  .latin { font-style: italic; color: var(--rubrica); }
+  .seccion-tarjeta h3 { margin: 0.3rem 0 0.6rem; font-size: 1.1rem; }
+  .seccion-tarjeta p { font-size: 1rem; color: var(--tinta-suave); margin: 0; }
+
+  @media (max-width: 960px) {
+    .tablon-y-videos { grid-template-columns: 1fr; }
+    .rejilla, .secciones { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 520px) { .secciones { grid-template-columns: 1fr; } .rejilla { gap: 1.5rem 1rem; } }
+</style>

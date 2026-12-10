@@ -1,0 +1,38 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Encabezado from '../../components/Encabezado.astro';
+import { url } from '../../lib/url';
+
+export async function getStaticPaths() {
+  const todas = (await getCollection('devocionario')).sort((a, b) => a.data.orden - b.data.orden);
+  return todas.map((o, i) => ({ params: { slug: o.id }, props: { oracion: o, ant: todas[i - 1], sig: todas[i + 1] } }));
+}
+const { oracion, ant, sig } = Astro.props;
+const { Content } = await render(oracion);
+---
+<Base titulo={oracion.data.titulo} descripcion={oracion.data.resumen}>
+  <Encabezado titulo={oracion.data.titulo} antetitulo={oracion.data.categoria} latin={oracion.data.latin}>
+    <p>{oracion.data.resumen}</p>
+  </Encabezado>
+  <article class="contenedor oracion">
+    {oracion.data.latin && <div class="cols" aria-hidden="true"><span>Latine</span><span>En castellano</span></div>}
+    <Content />
+    <nav class="pasos">
+      {ant ? <a href={url(`/devocionario/${ant.id}`)}>← {ant.data.titulo}</a> : <span />}
+      <a href={url('/devocionario')}>Devocionario</a>
+      {sig ? <a href={url(`/devocionario/${sig.id}`)}>{sig.data.titulo} →</a> : <span />}
+    </nav>
+  </article>
+</Base>
+
+<style>
+  .oracion { display: flex; flex-direction: column; align-items: center; font-size: 1.3rem; }
+  .oracion :global(.bilingue) { width: 100%; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; width: 100%; max-width: 56rem; margin-bottom: 0.8rem; }
+  .cols span { font-family: var(--capitales); font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--rubrica); border-bottom: 1px solid var(--linea); padding-bottom: 0.3rem; }
+  .oracion :global(.prosa) { font-size: 1.2rem; }
+  .oracion :global(.dias) { display: block; font-family: var(--serif); font-style: italic; font-size: 1rem; color: var(--rubrica); letter-spacing: 0; text-transform: none; }
+  .pasos { display: flex; justify-content: space-between; gap: 1rem; width: 100%; max-width: 56rem; margin-top: 3.5rem; padding-top: 1rem; border-top: 1px solid var(--linea); font-size: 1.05rem; }
+  @media (max-width: 720px) { .cols { display: none; } }
+</style>

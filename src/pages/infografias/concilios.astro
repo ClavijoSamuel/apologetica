@@ -1,0 +1,185 @@
+---
+import Base from '../../layouts/Base.astro';
+import Encabezado from '../../components/Encabezado.astro';
+import { url } from '../../lib/url';
+
+type Epoca = 'antigua' | 'medieval' | 'moderna';
+const concilios: { n: number; nombre: string; anio: number; fechas: string; papa: string; epoca: Epoca; claves: string[] }[] = [
+  { n: 1, nombre: 'Nicea I', anio: 325, fechas: '325', papa: 'San Silvestre I', epoca: 'antigua', claves: ['Condena el arrianismo.', 'Define que el Hijo es consustancial (homoousios) al Padre.', 'Primera redacción del Credo; criterios para fijar la fecha de la Pascua.'] },
+  { n: 2, nombre: 'Constantinopla I', anio: 381, fechas: '381', papa: 'San Dámaso I', epoca: 'antigua', claves: ['Afirma la divinidad del Espíritu Santo frente a los macedonianos.', 'Completa el Credo niceno-constantinopolitano.'] },
+  { n: 3, nombre: 'Éfeso', anio: 431, fechas: '431', papa: 'San Celestino I', epoca: 'antigua', claves: ['Condena a Nestorio.', 'Proclama a María Theotókos, Madre de Dios.'] },
+  { n: 4, nombre: 'Calcedonia', anio: 451, fechas: '451', papa: 'San León Magno', epoca: 'antigua', claves: ['Condena el monofisismo.', 'Define dos naturalezas, divina y humana, en la única Persona de Cristo.', '«Pedro ha hablado por boca de León».'] },
+  { n: 5, nombre: 'Constantinopla II', anio: 553, fechas: '553', papa: 'Vigilio', epoca: 'antigua', claves: ['Condena los llamados «Tres Capítulos», de tendencia nestoriana.'] },
+  { n: 6, nombre: 'Constantinopla III', anio: 680, fechas: '680–681', papa: 'San Agatón y San León II', epoca: 'antigua', claves: ['Condena el monotelismo.', 'Define dos voluntades en Cristo, la divina y la humana.'] },
+  { n: 7, nombre: 'Nicea II', anio: 787, fechas: '787', papa: 'Adriano I', epoca: 'antigua', claves: ['Condena la iconoclasia.', 'Legitima la veneración de las sagradas imágenes.'] },
+  { n: 8, nombre: 'Constantinopla IV', anio: 869, fechas: '869–870', papa: 'Adriano II', epoca: 'antigua', claves: ['Pone fin al cisma de Focio.'] },
+  { n: 9, nombre: 'Letrán I', anio: 1123, fechas: '1123', papa: 'Calixto II', epoca: 'medieval', claves: ['Ratifica el Concordato de Worms, que cierra la querella de las investiduras.'] },
+  { n: 10, nombre: 'Letrán II', anio: 1139, fechas: '1139', papa: 'Inocencio II', epoca: 'medieval', claves: ['Pone fin al cisma del antipapa Anacleto II.', 'Decretos de reforma del clero.'] },
+  { n: 11, nombre: 'Letrán III', anio: 1179, fechas: '1179', papa: 'Alejandro III', epoca: 'medieval', claves: ['Establece la mayoría de dos tercios de los cardenales para elegir al Papa.', 'Medidas contra los cátaros.'] },
+  { n: 12, nombre: 'Letrán IV', anio: 1215, fechas: '1215', papa: 'Inocencio III', epoca: 'medieval', claves: ['Emplea el término «transustanciación».', 'Prescribe la confesión y la comunión al menos una vez al año.', 'Condena a los albigenses.'] },
+  { n: 13, nombre: 'Lyon I', anio: 1245, fechas: '1245', papa: 'Inocencio IV', epoca: 'medieval', claves: ['Depone al emperador Federico II.'] },
+  { n: 14, nombre: 'Lyon II', anio: 1274, fechas: '1274', papa: 'Beato Gregorio X', epoca: 'medieval', claves: ['Unión con los griegos, que aceptan el Filioque.', 'Regula el cónclave.'] },
+  { n: 15, nombre: 'Vienne', anio: 1311, fechas: '1311–1312', papa: 'Clemente V', epoca: 'medieval', claves: ['Supresión de la Orden del Temple.', 'Enseña que el alma racional es forma del cuerpo.'] },
+  { n: 16, nombre: 'Constanza', anio: 1414, fechas: '1414–1418', papa: 'Gregorio XII y Martín V', epoca: 'medieval', claves: ['Pone fin al Cisma de Occidente con la elección de Martín V.', 'Condena los errores de Wyclif y de Hus.'] },
+  { n: 17, nombre: 'Basilea-Ferrara-Florencia', anio: 1431, fechas: '1431–1445', papa: 'Eugenio IV', epoca: 'medieval', claves: ['Unión con griegos, armenios y coptos.', 'Define el primado del Romano Pontífice, el purgatorio y los siete sacramentos.'] },
+  { n: 18, nombre: 'Letrán V', anio: 1512, fechas: '1512–1517', papa: 'Julio II y León X', epoca: 'moderna', claves: ['Define la inmortalidad del alma individual.', 'Decretos de reforma.'] },
+  { n: 19, nombre: 'Trento', anio: 1545, fechas: '1545–1563', papa: 'Paulo III, Julio III y Pío IV', epoca: 'moderna', claves: ['Responde a la reforma protestante.', 'Escritura y Tradición, justificación, siete sacramentos, la Misa como verdadero sacrificio.', 'Impulsa los seminarios y el Catecismo Romano.'] },
+  { n: 20, nombre: 'Vaticano I', anio: 1869, fechas: '1869–1870', papa: 'Beato Pío IX', epoca: 'moderna', claves: ['Constitución Dei Filius sobre la fe y la razón.', 'Constitución Pastor Aeternus: primado e infalibilidad del Papa.'] },
+  { n: 21, nombre: 'Vaticano II', anio: 1962, fechas: '1962–1965', papa: 'San Juan XXIII y San Pablo VI', epoca: 'moderna', claves: ['Concilio de carácter pastoral.', 'Constituciones Sacrosanctum Concilium, Lumen gentium, Dei Verbum y Gaudium et spes.'] },
+];
+const epocas: Record<Epoca, string> = { antigua: 'Antigüedad', medieval: 'Edad Media', moderna: 'Edad Moderna y Contemporánea' };
+const min = 300, max = 2000;
+const x = (a: number) => ((a - min) / (max - min)) * 100;
+const romanos = ['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV','XVI','XVII','XVIII','XIX','XX','XXI'];
+---
+<Base titulo="Los veintiún concilios ecuménicos" descripcion="Infografía interactiva de los concilios ecuménicos de la Iglesia católica.">
+  <Encabezado titulo="Los veintiún concilios ecuménicos" antetitulo="Infografía" latin="Visum est Spiritui Sancto et nobis (Hch 15, 28)">
+    <p>Veinte siglos de fe definida. Pulsa en cada concilio de la línea del tiempo para conocer su fecha, el Papa que lo confirmó y sus principales enseñanzas.</p>
+  </Encabezado>
+
+  <section class="contenedor">
+    <div class="filtros" role="group" aria-label="Filtrar por época">
+      <button type="button" data-epoca="" aria-pressed="true">Todos</button>
+      {Object.entries(epocas).map(([k, v]) => <button type="button" data-epoca={k} aria-pressed="false">{v}</button>)}
+    </div>
+
+    <div class="crono">
+    <div class="eje" aria-hidden="true"></div>
+    {[400, 600, 800, 1000, 1200, 1400, 1600, 1800].map((s) => (
+      <span class="siglo" aria-hidden="true" style={`left:${x(s)}%`}>{s}</span>
+    ))}
+    <ol class="puntos">
+      {concilios.map((c, i) => (
+        <li class:list={['punto', c.epoca, i % 2 ? 'abajo' : 'arriba']} style={`left:${x(c.anio)}%`}>
+          <button type="button" data-n={c.n} aria-label={`${c.nombre}, ${c.fechas}`}>
+            <span>{romanos[c.n - 1]}</span>
+          </button>
+        </li>
+      ))}
+    </ol>
+    </div>
+
+    <div class="fichas">
+      {concilios.map((c) => (
+        <article class:list={['ficha', 'lamina', c.epoca]} data-n={c.n} hidden={c.n !== 19}>
+          <div class="num">{romanos[c.n - 1]}</div>
+          <div>
+            <span class="etiqueta">{epocas[c.epoca]}</span>
+            <h2>{c.nombre}</h2>
+            <p class="meta"><strong>{c.fechas}</strong> · {c.papa}</p>
+            <ul>{c.claves.map((k) => <li>{k}</li>)}</ul>
+          </div>
+        </article>
+      ))}
+      <nav class="pasar">
+        <button type="button" id="ant" class="boton secundario">← Anterior</button>
+        <button type="button" id="sig" class="boton secundario">Siguiente →</button>
+      </nav>
+    </div>
+
+    <h2 class="lista-titulo">Todos los concilios</h2>
+    <ol class="lista">
+      {concilios.map((c) => <li class={c.epoca}><button type="button" data-n={c.n}><span>{romanos[c.n - 1]}.</span> {c.nombre} <em>({c.fechas})</em></button></li>)}
+    </ol>
+    <p class="volver"><a href={url('/biblioteca?tipo=infografia')}>← Más infografías</a></p>
+  </section>
+</Base>
+
+<style>
+  .filtros { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; margin-bottom: 2.5rem; }
+  .filtros button {
+    font-family: var(--capitales); font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase;
+    background: transparent; border: 1px solid var(--linea); border-radius: 999px; padding: 0.45rem 1rem; cursor: pointer; color: var(--tinta);
+  }
+  .filtros button[aria-pressed='true'] { background: var(--burdeos); color: var(--pergamino); border-color: var(--burdeos); }
+
+  .crono { position: relative; height: 8.5rem; margin: 0 1.5rem 2.5rem; }
+  .eje { position: absolute; top: 6rem; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, var(--oro), var(--burdeos)); }
+  .siglo { position: absolute; top: 6.4rem; transform: translateX(-50%); font-size: 0.85rem; color: var(--tinta-suave); }
+  .siglo::before { content: ''; position: absolute; left: 50%; top: -0.55rem; width: 1px; height: 0.4rem; background: var(--oro); }
+  .puntos { list-style: none; position: absolute; inset: 0; margin: 0; padding: 0; }
+  .punto { position: absolute; transform: translateX(-50%); transition: opacity 0.3s; }
+  .punto.arriba { top: 0.6rem; }
+  .punto.abajo { top: 3.1rem; }
+  .punto::after { content: ''; position: absolute; left: 50%; top: 2.3rem; width: 1px; background: var(--linea); }
+  .punto.arriba::after { height: 3.1rem; }
+  .punto.abajo::after { height: 0.6rem; }
+  .punto button {
+    width: 2.3rem; height: 2.3rem; border-radius: 50%; cursor: pointer;
+    font-family: var(--capitales); font-size: 0.62rem; letter-spacing: 0;
+    background: var(--pergamino); border: 1.5px solid var(--burdeos); color: var(--burdeos);
+    transition: transform 0.2s, background 0.2s;
+  }
+  .punto.antigua button { border-color: var(--oro); color: #7a5f17; }
+  .punto.moderna button { border-color: #1f2d3d; color: #1f2d3d; }
+  .punto button:hover { transform: scale(1.15); }
+  .punto button.activo { background: var(--burdeos); color: var(--oro-claro); border-color: var(--burdeos); transform: scale(1.2); }
+  .atenuado { opacity: 0.18; }
+
+  .fichas { max-width: 46rem; margin: 0 auto; }
+  .ficha { display: grid; grid-template-columns: 6rem 1fr; gap: 1.5rem; align-items: start; }
+  .num { font-family: var(--capitales); font-size: 3.2rem; color: var(--rubrica); text-align: center; line-height: 1; padding-top: 0.5rem; }
+  .ficha h2 { margin: 0.2rem 0 0.2rem; }
+  .meta { color: var(--tinta-suave); }
+  .ficha ul { padding-left: 1.1em; margin: 0; }
+  .ficha li::marker { content: '✠  '; color: var(--oro); }
+  .pasar { display: flex; justify-content: space-between; margin-top: 1rem; }
+
+  .lista-titulo { text-align: center; margin-top: 4rem; }
+  .lista { list-style: none; padding: 0; columns: 3; column-gap: 2rem; }
+  .lista li { break-inside: avoid; }
+  .lista button { background: none; border: 0; font: inherit; color: var(--burdeos); cursor: pointer; text-align: left; padding: 0.2rem 0; }
+  .lista button:hover { color: var(--rubrica); text-decoration: underline; }
+  .lista span { font-family: var(--capitales); font-size: 0.85rem; color: var(--oro); }
+  .lista em { color: var(--tinta-suave); font-size: 0.95rem; }
+  .volver { text-align: center; margin-top: 2rem; }
+
+  @media (max-width: 760px) {
+    .crono { display: none; }
+    .ficha { grid-template-columns: 1fr; text-align: center; }
+    .ficha ul { text-align: left; }
+    .lista { columns: 1; }
+  }
+</style>
+
+<script>
+  const fichas = [...document.querySelectorAll<HTMLElement>('.ficha')];
+  const botones = [...document.querySelectorAll<HTMLButtonElement>('.punto button')];
+  const filtros = [...document.querySelectorAll<HTMLButtonElement>('.filtros button')];
+  let actual = 19;
+  let epoca = '';
+
+  function mostrar(n: number, desplazar = false) {
+    actual = n;
+    fichas.forEach((f) => (f.hidden = Number(f.dataset.n) !== n));
+    botones.forEach((b) => b.classList.toggle('activo', Number(b.dataset.n) === n));
+    if (desplazar) document.querySelector('.fichas')!.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+  const visibles = () => fichas.filter((f) => !epoca || f.classList.contains(epoca)).map((f) => Number(f.dataset.n));
+  function mover(paso: number) {
+    const v = visibles();
+    const i = v.indexOf(actual);
+    mostrar(v[(i + paso + v.length) % v.length] ?? v[0]);
+  }
+
+  document.querySelectorAll<HTMLButtonElement>('button[data-n]').forEach((b) =>
+    b.addEventListener('click', () => mostrar(Number(b.dataset.n), b.closest('.lista') !== null)),
+  );
+  document.getElementById('ant')!.addEventListener('click', () => mover(-1));
+  document.getElementById('sig')!.addEventListener('click', () => mover(1));
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowLeft') mover(-1);
+    if (e.key === 'ArrowRight') mover(1);
+  });
+  filtros.forEach((f) =>
+    f.addEventListener('click', () => {
+      epoca = f.dataset.epoca ?? '';
+      filtros.forEach((x) => x.setAttribute('aria-pressed', String(x === f)));
+      document.querySelectorAll<HTMLElement>('.punto, .lista li').forEach((p) =>
+        p.classList.toggle('atenuado', !!epoca && !p.classList.contains(epoca)),
+      );
+      if (!visibles().includes(actual)) mostrar(visibles()[0]);
+    }),
+  );
+  mostrar(actual);
+</script>

@@ -1,0 +1,81 @@
+---
+import Base from '../layouts/Base.astro';
+import Encabezado from '../components/Encabezado.astro';
+import Filete from '../components/Filete.astro';
+import { SITE } from '../config';
+
+const modos = [
+  { n: 'I', nombre: 'Protus auténtico', final: 'Re', tenor: 'La', caracter: 'grave' },
+  { n: 'II', nombre: 'Protus plagal', final: 'Re', tenor: 'Fa', caracter: 'triste' },
+  { n: 'III', nombre: 'Deuterus auténtico', final: 'Mi', tenor: 'Do', caracter: 'místico' },
+  { n: 'IV', nombre: 'Deuterus plagal', final: 'Mi', tenor: 'La', caracter: 'armonioso' },
+  { n: 'V', nombre: 'Tritus auténtico', final: 'Fa', tenor: 'Do', caracter: 'alegre' },
+  { n: 'VI', nombre: 'Tritus plagal', final: 'Fa', tenor: 'La', caracter: 'devoto' },
+  { n: 'VII', nombre: 'Tetrardus auténtico', final: 'Sol', tenor: 'Re', caracter: 'angélico' },
+  { n: 'VIII', nombre: 'Tetrardus plagal', final: 'Sol', tenor: 'Do', caracter: 'perfecto' },
+];
+---
+<Base titulo="Aprender Gregoriano" descripcion="Introducción al canto gregoriano y enlace al curso de Breviarium Gregorianum.">
+  <Encabezado titulo="Canto Gregoriano" antetitulo="Cantus Gregorianus" latin="Qui bene cantat, bis orat">
+    <p>El canto propio de la liturgia romana: oración cantada, sobria y serena, que ha acompañado a la Iglesia durante más de mil años.</p>
+  </Encabezado>
+
+  <section class="contenedor dos">
+    <div class="prosa">
+      <p class="capitular">El Concilio Vaticano II recordó que la Iglesia reconoce el canto gregoriano como «el propio de la liturgia romana» y que, en igualdad de circunstancias, debe ocupar en ella «el primer lugar» (<em>Sacrosanctum Concilium</em>, 116).</p>
+      <p>No es música para escuchar desde fuera, sino la Palabra de Dios cantada: casi todos sus textos proceden de la Sagrada Escritura, sobre todo de los salmos. Su melodía, sin compás fijo, sigue el ritmo de las palabras latinas y las sirve.</p>
+      <h2>Primeros pasos</h2>
+      <ol>
+        <li><strong>El tetragrama.</strong> El gregoriano se escribe en cuatro líneas, no en cinco.</li>
+        <li><strong>Las claves.</strong> La clave de <em>Do</em> o la de <em>Fa</em> indican dónde está cada nota.</li>
+        <li><strong>Los neumas.</strong> Las notas cuadradas se agrupan en neumas, que se cantan unidos sobre una misma sílaba.</li>
+        <li><strong>Los modos.</strong> Ocho escalas, cada una con su nota final y su carácter propio.</li>
+        <li><strong>Cantar lo que se reza.</strong> Empezar por piezas sencillas y conocidas: el <em>Salve Regina</em> simple, el <em>Pater noster</em> o la Misa <em>de Angelis</em>.</li>
+      </ol>
+    </div>
+
+    <aside class="curso lamina">
+      <span class="etiqueta">Curso recomendado</span>
+      <h2>Breviarium Gregorianum</h2>
+      <p>Para aprender a leer y cantar gregoriano paso a paso, recomendamos el proyecto Breviarium Gregorianum.</p>
+      <a class="boton oro" href={SITE.gregoriano} target="_blank" rel="noopener">Ir a Breviarium Gregorianum ↗</a>
+    </aside>
+  </section>
+
+  <Filete />
+
+  <section class="contenedor">
+    <div class="seccion-titulo"><span class="etiqueta">Octo toni</span><h2>Los ocho modos</h2><p>Pulsa cada modo para ver su nota final, su nota de recitación y el carácter que le atribuía la tradición medieval.</p></div>
+    <ul class="modos">
+      {modos.map((m) => (
+        <li>
+          <details>
+            <summary><span class="n">{m.n}</span><span class="nom">{m.nombre}</span></summary>
+            <dl>
+              <dt>Final</dt><dd>{m.final}</dd>
+              <dt>Tenor</dt><dd>{m.tenor}</dd>
+              <dt>Carácter</dt><dd><em>{m.caracter}</em></dd>
+            </dl>
+          </details>
+        </li>
+      ))}
+    </ul>
+  </section>
+</Base>
+
+<style>
+  .dos { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 3rem; align-items: start; }
+  .curso { text-align: center; position: sticky; top: 1.5rem; }
+  .curso h2 { margin: 0.3rem 0 0.8rem; font-size: 1.5rem; }
+  .modos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+  details { border: 1px solid var(--linea); background: rgba(255, 252, 243, 0.6); }
+  summary { list-style: none; cursor: pointer; padding: 1rem; text-align: center; display: flex; flex-direction: column; }
+  summary::-webkit-details-marker { display: none; }
+  .n { font-family: var(--capitales); font-size: 1.8rem; color: var(--rubrica); line-height: 1.1; }
+  .nom { font-size: 1rem; color: var(--tinta-suave); }
+  details[open] { background: #fffcf2; border-color: var(--oro); }
+  dl { display: grid; grid-template-columns: auto 1fr; gap: 0.2rem 0.8rem; margin: 0; padding: 0 1.2rem 1rem; font-size: 1.05rem; }
+  dt { font-family: var(--capitales); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--burdeos); align-self: center; }
+  dd { margin: 0; }
+  @media (max-width: 860px) { .dos { grid-template-columns: 1fr; } .modos { grid-template-columns: repeat(2, 1fr); } .curso { position: static; } }
+</style>

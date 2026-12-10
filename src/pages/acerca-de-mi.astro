@@ -1,0 +1,39 @@
+---
+import Base from '../layouts/Base.astro';
+import Encabezado from '../components/Encabezado.astro';
+import Filete from '../components/Filete.astro';
+import Contacto from '../components/Contacto.astro';
+import { SITE } from '../config';
+---
+<Base titulo="Acerca de mí" descripcion="Quién es Samuel Clavijo y cómo contactar con él.">
+  <Encabezado titulo="Acerca de mí" antetitulo="Quis sum" latin="Non nobis, Domine, non nobis, sed nomini tuo da gloriam" />
+
+  <section class="contenedor perfil">
+    <!-- PENDIENTE: sustituir el monograma por una foto (public/img/samuel.jpg). -->
+    <div class="retrato" aria-hidden="true"><span>S·C</span></div>
+    <div class="prosa">
+      <p class="capitular">Me llamo Samuel Clavijo y soy católico. Desde el canal de YouTube intento explicar y defender la fe de la Iglesia con la Sagrada Escritura, la Tradición y la recta razón, con caridad y sin complejos.</p>
+      <p><em>[Texto provisional. Aquí irá la presentación de Samuel: quién es, cómo nació el canal, su formación y su intención con esta web.]</em></p>
+      <p>Esta web nace para ofrecer en un solo lugar los recursos que voy usando y recomendando: documentos del Magisterio, libros clásicos de dominio público, artículos, oraciones e infografías.</p>
+      <p><a href={SITE.youtube.url} target="_blank" rel="noopener">Visita el canal en YouTube ↗</a></p>
+    </div>
+  </section>
+
+  <Filete />
+
+  <section class="contenedor" id="contacto">
+    <div class="seccion-titulo"><span class="etiqueta">Contacto</span><h2>Escríbeme</h2><p>Preguntas, propuestas de colaboración o simplemente un saludo.</p></div>
+    <Contacto />
+  </section>
+</Base>
+
+<style>
+  .perfil { display: grid; grid-template-columns: 16rem 1fr; gap: 3rem; align-items: start; }
+  .retrato {
+    aspect-ratio: 4 / 5; display: grid; place-items: center;
+    background: linear-gradient(135deg, var(--burdeos), var(--burdeos-osc)); color: var(--oro-claro);
+    border: 6px double var(--oro); font-family: var(--capitales); font-size: 2.6rem; letter-spacing: 0.1em;
+    border-radius: 50% 50% 4px 4px / 32% 32% 4px 4px;
+  }
+  @media (max-width: 720px) { .perfil { grid-template-columns: 1fr; } .retrato { max-width: 12rem; margin: 0 auto; } }
+</style>
