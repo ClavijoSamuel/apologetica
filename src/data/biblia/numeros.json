@@ -1,0 +1,165 @@
+{
+  "slug": "numeros",
+  "libro": "Números",
+  "abreviatura": "Núm",
+  "seccion": "Pentateuco",
+  "titulo": "Estudio Apologético de Números",
+  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
+  "autor": "Samuel Clavijo",
+  "fichas": [
+    {
+      "n": 1,
+      "pasaje": "Núm 5,5-10",
+      "tema": "Confesión y reparación del daño",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Los reformados sostienen que el perdón es gratuito y se pide directamente a Dios (1 Jn 1,9), y que Cristo ya satisfizo, de modo que no hace falta «satisfacción» alguna por parte del pecador. Los luteranos conservan la confesión y la absolución, pero rechazan las satisfacciones penitenciales (Confesión de Augsburgo, art. XII).",
+      "respuesta": "Núm 5,6-7 manda que quien haya pecado «confesará el pecado que cometió» y «restituirá lo defraudado, añadiendo un quinto», y además ofrecerá un carnero de expiación por medio del sacerdote (5,8). El perdón de Dios no dispensa de reparar el daño: Zaqueo promete devolver cuatro veces y Jesús responde que «hoy ha llegado la salvación a esta casa» (Lc 19,8-9); Juan Bautista pide «frutos dignos de conversión» (Mt 3,8); y Jesús manda reconciliarse con el hermano antes de ofrecer (Mt 5,23-24). La Iglesia llama «satisfacción» a esa reparación: no compra el perdón ni añade nada al sacrificio de Cristo; expresa la conversión y repara el daño (CIC 1459-1460).",
+      "apoyo": "Lc 19,8-9; Mt 3,8; 5,23-24; Hch 26,20; Trento, Ses. XIV, cap. 8; CIC 1459-1460.",
+      "replica": "Col 2,13-14 (Cristo canceló el acta de deuda) e Is 53,5. Respuesta: la cancelación del acta es el perdón de la culpa; la reparación del daño causado sigue siendo exigencia de justicia (Lc 19,8-9). La satisfacción no sustituye a Cristo, es respuesta a su gracia."
+    },
+    {
+      "n": 2,
+      "pasaje": "Núm 5,17; 19,1-22 (con Ez 36,25; Heb 9,13-14)",
+      "tema": "Sacramentales: el agua santa y los signos materiales",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Para muchos protestantes, el agua bendita, la sal, los aceites y los objetos bendecidos son superstición: la gracia llega solo por la fe y la Palabra, sin ayuda de objetos materiales.",
+      "respuesta": "Dios mismo instituye en la Ley el uso de materia consagrada: «agua santa» con polvo del santuario (5,17) y «agua de purificación» con cenizas de la vaca roja para quien se había contaminado (19,9.13.17-21). Hebreos 9,13-14 compara esa agua con la sangre de Cristo, que es superior; Ez 36,25 anuncia: «os rociaré con agua pura». Dios usa signos materiales para disponer al culto y a la purificación. Los sacramentales católicos no producen la gracia por sí mismos: disponen a recibirla por la oración de la Iglesia y la fe del que los usa (CIC 1667-1670).",
+      "apoyo": "Ez 36,25; Heb 9,13-14; 10,22; 2 Re 5,10-14; Jn 9,6; CIC 1667-1673.",
+      "replica": "«Eran ritos ceremoniales abolidos (Mc 7,1-8)». Respuesta: ya no hay obligación ritual de la Ley y la Iglesia no considera los sacramentales necesarios para la salvación; el principio de que Dios obra por signos materiales sigue vigente en la Encarnación y los sacramentos. Conviene distinguirlos de la magia: nada actúa sin Dios."
+    },
+    {
+      "n": 3,
+      "pasaje": "Núm 9,6-13 (con 1 Cor 11,27-29)",
+      "tema": "Dignidad y examen antes de la Eucaristía",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Muchos protestantes admiten a la Cena a todo creyente que se examine a sí mismo (1 Cor 11,28), sin confesión previa; algunas comunidades practican la «comunión abierta».",
+      "respuesta": "En Núm 9,6-13, unos hombres impuros por contacto con un muerto no podían celebrar la Pascua y piden una solución; Dios establece una «segunda Pascua» un mes después, tras purificarse (9,10-11), y advierte que quien, estando puro, no la celebra será cortado (9,13). Pablo dice de la Eucaristía que quien come y bebe indignamente «come su propia condena» (1 Cor 11,27-29), y por eso pide examinarse. La Iglesia pide comulgar en estado de gracia, con la confesión previa si hay pecado grave (CIC 1385-1387).",
+      "apoyo": "1 Cor 10,21; 11,27-32; Mt 5,23-24; Didaché 14,1; CIC 1385-1387.",
+      "replica": "«1 Cor 11,28 pide examen, no confesión a un sacerdote». Respuesta: el principio —no acercarse impuro al banquete sagrado— lo fija el propio texto de Pablo; la Didaché pide confesar las transgresiones antes de la Eucaristía (verificar el texto exacto)."
+    },
+    {
+      "n": 4,
+      "pasaje": "Núm 14,13-23; 20,7-12 (con 2 Sam 12,13-14)",
+      "tema": "Perdón de la culpa y pena temporal",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Calvinistas y luteranos sostienen que Cristo pagó toda la pena (Is 53,5; Rom 8,1), así que no queda pena que purificar; las pruebas del creyente son disciplina paternal y no castigo (Calvino, Institución III,4,30-35). Rechazan, por tanto, el purgatorio y las indulgencias.",
+      "respuesta": "En Núm 14, Moisés intercede y Dios responde: «Los he perdonado según tu palabra» (14,20); sin embargo, aquella generación no entrará en la tierra (14,21-23). Algo parecido ocurre con el propio Moisés (20,12) y con David: «Yahvé ha perdonado tu pecado… pero el hijo morirá» (2 Sam 12,13-14). El perdón de la culpa no suprime siempre la consecuencia penal. De ahí la doctrina de la pena temporal y de una purificación posterior al pecado perdonado (1 Cor 3,13-15; Heb 12,6-11), que fundamenta el purgatorio y las indulgencias.",
+      "apoyo": "2 Sam 12,13-14; 1 Cor 3,13-15; 11,30-32; Heb 12,5-11; CIC 1030-1032 y 1472-1473.",
+      "replica": "«Dios disciplina como Padre, no castiga (Heb 12)». Respuesta: la distinción es real y la Iglesia también habla de pena «medicinal» (CIC 1472). El desacuerdo real es si esa purificación puede continuar después de la muerte, lo que se apoya en 1 Cor 3,15, en 2 Mac 12,45 (libro que los protestantes no admiten) y en la Tradición."
+    },
+    {
+      "n": 5,
+      "pasaje": "Núm 15,22-31",
+      "tema": "Pecado por inadvertencia y con «mano levantada» (mortal y venial)",
+      "fuerza": "SÓLIDO (junto con 1 Jn 5,16-17)",
+      "nivel": "solido",
+      "objecion": "Para muchos protestantes todo pecado merece la muerte (Rom 6,23; Stg 2,10) y la distinción católica entre pecado mortal y venial no es bíblica. Matiz: la tradición reformada admite que unos pecados son más graves que otros (Confesión de Westminster; Catecismo Mayor, preguntas 150-151), aunque todos merezcan condena.",
+      "respuesta": "Núm 15,22-29 prevé expiación para el pecado cometido «por inadvertencia», pero quien peca «con mano levantada» (deliberadamente) «será cortado de su pueblo» (15,30-31). Es la misma gradación de Lv 4-5. El Nuevo Testamento la recoge: «hay pecado que lleva a la muerte… y hay pecado que no lleva a la muerte» (1 Jn 5,16-17); también Stg 3,2, Mt 5,19 («uno de los mandamientos más pequeños») y Jn 19,11 («mayor pecado»). La Iglesia distingue pecado mortal (materia grave, plena conciencia y deliberado consentimiento) y venial (CIC 1854-1864).",
+      "apoyo": "Lv 4-5; 1 Jn 5,16-17; Stg 3,2; Mt 5,19; Jn 19,11; CIC 1854-1864.",
+      "replica": "Stg 2,10 («quien tropieza en un punto es culpable de todo»). Respuesta: Santiago habla de la unidad de la Ley (quien desprecia al legislador), no niega la diferencia de gravedad; 1 Jn 5,17 la establece de forma explícita."
+    },
+    {
+      "n": 6,
+      "pasaje": "Núm 16–18",
+      "tema": "Coré, la vara de Aarón y la vocación ministerial",
+      "fuerza": "SÓLIDO (principio de vocación) · COMPLEMENTARIO (aplicación al Nuevo Testamento)",
+      "nivel": "solido",
+      "objecion": "Es el argumento del sacerdocio universal (Lutero): «toda la comunidad es santa» (16,3) sería el principio que el Nuevo Testamento confirma (1 Pe 2,9), de modo que el ministerio proviene de la comunidad y de su llamada. Los presbiterianos y reformados exigen vocación interior y llamada de la Iglesia, pero niegan una sucesión histórica.",
+      "respuesta": "Coré, Datán y Abirán reclaman: «toda la comunidad es santa, ¿por qué os alzáis sobre ella?» (16,3). Moisés responde que Dios mismo elige a quien debe acercarse (16,5.40); la tierra se traga a los rebeldes y el fuego consume a quienes ofrecían incienso sin autorización (16,31-35). Dios confirma la elección de Aarón con la vara que florece (17,16-26) y manda que solo los hijos de Aarón sirvan en el altar (18,1-7). Hebreos dice: «nadie se arroga este honor, sino el que es llamado por Dios, como Aarón» (5,4), y Judas 11 advierte contra quienes perecen «en la rebelión de Coré». Por eso la Iglesia sostiene que el ministerio se recibe por llamada y envío (Rom 10,15; Hch 13,1-3; 14,23), no por autoproclamación. Clemente Romano recurre a la vara de Aarón para fundar el orden y la sucesión (1 Corintios 43; verificar). En 16,46-48, Aarón con el incensario se coloca entre los muertos y los vivos y cesa la plaga: intercesión sacerdotal eficaz.",
+      "apoyo": "Heb 5,4; Judas 11; Rom 10,15; Hch 13,1-3; 14,23; san Clemente Romano, 1 Corintios 42-44; Lumen gentium 10 y 20-21; CIC 1536-1538.",
+      "replica": "«Eso era el Antiguo Testamento; ahora todos somos sacerdotes (1 Pe 2,9)». Respuesta: la Iglesia también enseña el sacerdocio común (Lumen gentium 10); el argumento es que la comunidad no se otorga el ministerio a sí misma. Honestidad: Heb 5,4 se refiere primero a Cristo y a Aarón; aplicarlo a los ministros es una aplicación secundaria."
+    },
+    {
+      "n": 7,
+      "pasaje": "Núm 21,4-9 (con Jn 3,14-15)",
+      "tema": "La serpiente de bronce y el crucifijo",
+      "fuerza": "SÓLIDO",
+      "nivel": "solido",
+      "objecion": "Reformados y muchos evangélicos rechazan el crucifijo y las imágenes (Catecismo de Heidelberg, pregunta 98); la serpiente de bronce fue destruida por Ezequías porque el pueblo le quemaba incienso (2 Re 18,4), lo que mostraría el peligro de las imágenes. Algunos objetan además que Cristo ya resucitó y no debe representarse en la cruz.",
+      "respuesta": "Dios manda hacer una imagen de bronce y mirarla para sanar (21,8-9). Jesús aplica el signo a sí mismo: «como Moisés levantó la serpiente en el desierto, así tiene que ser levantado el Hijo del hombre» (Jn 3,14-15); mirar la cruz es mirar a Cristo (Jn 19,37; Zac 12,10). Sab 16,6-7 aclara que la salud no venía de lo que se veía, sino de Dios. Ezequías rompe la serpiente cuando se convierte en objeto de culto idolátrico (2 Re 18,4): la Iglesia condena también la idolatría, no la imagen. Pablo predica «a Cristo crucificado» (1 Cor 1,23; 2,2) y recuerda a los gálatas que «ante sus ojos fue presentado Jesucristo crucificado» (Gál 3,1). Los luteranos conservan crucifijos.",
+      "apoyo": "Jn 3,14-15; 19,37; Sab 16,6-7; 2 Re 18,4; 1 Cor 1,23; Nicea II (787); CIC 1159-1162 y 2129-2132.",
+      "replica": "2 Re 18,4. Respuesta: Ezequías destruyó la serpiente por el abuso del pueblo, no porque Dios hubiera errado al mandarla. La veneración se dirige al original, no a la materia (Nicea II)."
+    },
+    {
+      "n": 8,
+      "pasaje": "Núm 25,6-13 (con Sal 106,30-31)",
+      "tema": "«Contado como justicia»: la fórmula aplicada a una obra",
+      "fuerza": "COMPLEMENTARIO (argumento de matiz)",
+      "nivel": "complementario",
+      "objecion": "Los reformados leen Gén 15,6 como imputación de una justicia ajena por la fe sola (Rom 4); la fórmula «le fue contado por justicia» significaría siempre una imputación sin obras.",
+      "respuesta": "Sal 106,30-31 aplica esa misma fórmula a una acción de Fineés: «se levantó… y le fue contado por justicia». Fineés actúa con celo en Núm 25,7-8 y Dios le concede «mi alianza de paz» y un sacerdocio perpetuo (25,11-13). Si la fórmula puede aplicarse a una obra, «contar como justicia» no equivale por sí sola a «imputación de justicia ajena sin obras»: expresa que Dios reconoce y acepta un acto como justo. Esto no refuta a Pablo (Rom 4 contrasta las «obras de la Ley» como salario con la fe), pero obliga a no atribuir a la fórmula un sentido técnico que el texto no le da.",
+      "apoyo": "Gén 15,6; Sal 106,30-31; Rom 4,3-5; Stg 2,21-24; Eclo 45,23-24; 1 Mac 2,26.54; Trento, Ses. VI, caps. 7-10.",
+      "replica": "«En Sal 106 se reconoce su celo; no es la justificación de un pecador». Respuesta: es la objeción reformada habitual, y tiene fuerza; conviene admitir que la diferencia de contexto impide concluir demasiado. Úsalo como matiz del lenguaje, no como prueba principal: la prueba está en Stg 2,21-24."
+    },
+    {
+      "n": 9,
+      "pasaje": "Núm 27,15-23 (con 11,16-25; 20,23-28; Dt 34,9)",
+      "tema": "Imposición de manos y sucesión",
+      "fuerza": "SÓLIDO (el rito transmite un don) · COMPLEMENTARIO (la sucesión histórica)",
+      "nivel": "solido",
+      "objecion": "Los protestantes practican la imposición de manos en sus ordenaciones, pero la entienden como signo de envío por la comunidad, sin carácter sacramental ni sucesión episcopal; esta última sería una construcción posterior (reformados y evangélicos). Anglicanos y algunos luteranos escandinavos mantienen una cierta sucesión.",
+      "respuesta": "Moisés impone las manos a Josué y le transmite «parte de tu autoridad» (27,18-20), y Dt 34,9 dice que Josué quedó «lleno del espíritu de sabiduría porque Moisés había puesto sus manos sobre él»: el gesto transmite un don real. Dios comparte también el espíritu de Moisés con setenta ancianos (11,16-17.24-25) y las vestiduras de Aarón pasan a Eleazar (20,25-28). En el Nuevo Testamento, Pablo recuerda a Timoteo «el don de Dios que hay en ti por la imposición de mis manos» (2 Tim 1,6; cf. 1 Tim 4,14; Hch 6,6; 13,3; Tit 1,5). La Iglesia ve ahí la ordenación como sacramento, transmitido sin interrupción por los apóstoles y sus sucesores (san Ireneo, Contra los herejes III,3,1-3; san Clemente Romano, 1 Corintios 42-44).",
+      "apoyo": "Dt 34,9; Hch 6,6; 13,1-3; 1 Tim 4,14; 2 Tim 1,6; Tit 1,5; san Ireneo, Contra los herejes III,3,1-3; san Clemente Romano, 1 Corintios 42-44; CIC 1536-1538.",
+      "replica": "«La imposición de manos es un símbolo de envío (Hch 13,3), no confiere nada». Respuesta: 2 Tim 1,6 y 1 Tim 4,14 hablan de un «don» (cháris·ma) recibido, y Dt 34,9 atribuye al gesto la plenitud del espíritu de sabiduría. Sobre la sucesión histórica reconoce que los protestantes la discuten: el argumento se apoya en Clemente e Ireneo."
+    }
+  ],
+  "descartados": [
+    {
+      "pasaje": "Núm 11,2; 21,6-7 (el pueblo pide a Moisés que ruegue)",
+      "motivo": "Confirma la intercesión entre vivos, algo que los protestantes aceptan; ver Gén 18 y Éx 32 para el argumento completo."
+    },
+    {
+      "pasaje": "Núm 18,20-24 (diezmos y sustento de ministros)",
+      "motivo": "No hay controversia: los protestantes admiten ministros sostenidos por la comunidad (cf. 1 Cor 9,13-14)."
+    },
+    {
+      "pasaje": "Núm 24,17 («una estrella sale de Jacob»)",
+      "motivo": "Texto mesiánico sin disputa interconfesional. Útil al tratar de los Magos (Mt 2,2)."
+    },
+    {
+      "pasaje": "Núm 6,22-27 (bendición sacerdotal)",
+      "motivo": "Los protestantes también la usan en su liturgia; no distingue posturas."
+    },
+    {
+      "pasaje": "Núm 6,1-21; 30 (nazireato y votos)",
+      "motivo": "Ver la ficha de votos de Levítico (Lv 27)."
+    }
+  ],
+  "solidos": [
+    {
+      "pasaje": "Núm 16–18 con Heb 5,4",
+      "porque": "El principio de vocación: nadie se otorga el ministerio a sí mismo.",
+      "ficha": 6
+    },
+    {
+      "pasaje": "Núm 21,8-9 con Jn 3,14-15",
+      "porque": "Dios manda una imagen y la usa para sanar; Jesús la aplica a la cruz.",
+      "ficha": 7
+    },
+    {
+      "pasaje": "Núm 27,18-20 con Dt 34,9 y 2 Tim 1,6",
+      "porque": "La imposición de manos transmite un don real.",
+      "ficha": 9
+    },
+    {
+      "pasaje": "Núm 15,30-31 con 1 Jn 5,16-17",
+      "porque": "Gradación del pecado: la base bíblica de mortal y venial.",
+      "ficha": 5
+    },
+    {
+      "pasaje": "Núm 14,20-23 con 2 Sam 12,13-14",
+      "porque": "Perdón de la culpa con consecuencia penal: base de la pena temporal.",
+      "ficha": 4
+    },
+    {
+      "pasaje": "Núm 5,6-8 con Lc 19,8",
+      "porque": "Confesión y reparación van juntas.",
+      "ficha": 1
+    }
+  ],
+  "solidosTitulo": "Los pasajes más sólidos"
+}

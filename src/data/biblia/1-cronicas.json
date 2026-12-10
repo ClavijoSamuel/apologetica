@@ -1,0 +1,88 @@
+{
+  "slug": "1-cronicas",
+  "libro": "1 Crónicas",
+  "abreviatura": "1 Cr",
+  "seccion": "Históricos",
+  "titulo": "Estudio Apologético de 1 Crónicas",
+  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
+  "autor": "Samuel Clavijo",
+  "fichas": [
+    {
+      "n": 1,
+      "pasaje": "1 Cr 15,2.11-15; 16,4-6.37; 23,30-31; 25,1-7; 28,11-19 (con Hch 3,1; 10,9; Sal 119,164)",
+      "tema": "Liturgia ordenada y oración a las horas",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Los reformados con principio regulativo y muchos evangélicos prefieren una oración espontánea y ven en la oración a horas fijas (la Liturgia de las Horas) un formalismo; Jesús critica la oración mecánica (Mt 6,5-7). Además, los textos de Crónicas describen el culto del Templo, superado en Cristo (Heb 8-10).",
+      "respuesta": "Crónicas insiste en que el culto debe celebrarse «según la norma» (15,13) y con ministros señalados: tras la muerte de Uzá, David reconoce que «no lo consultamos según la norma» y manda que solo los levitas lleven el Arca, previa santificación (15,2.11-15). Instituye además una liturgia permanente: levitas «ante el Arca de Yahvé para invocar, dar gracias y alabar» (16,4-6.37), cantores y músicos (25,1-7), y que cada mañana y cada tarde den gracias y alaben a Yahvé (23,30-31). David afirma haber recibido el plan del culto «por escrito, de la mano de Yahvé» (28,11-19; cf. Éx 25,40). En el Nuevo Testamento, los apóstoles siguen una oración a horas fijas: Pedro y Juan suben al Templo «a la hora de la oración, a la hora nona» (Hch 3,1), Pedro ora «hacia la hora sexta» (Hch 10,9), Pablo y Silas oran a medianoche (Hch 16,25), y el Sal 119,164 habla de alabar «siete veces al día». La Didaché manda rezar el Padrenuestro tres veces al día (8,3). La Liturgia de las Horas es la oración pública de la Iglesia a lo largo del día, hecha sobre todo con Salmos (Sacrosanctum Concilium 83-101; CIC 1174-1178).",
+      "apoyo": "Sal 119,62.164; Dn 6,11; Hch 3,1; 10,9; 16,25; Didaché 8,3; Sacrosanctum Concilium 83-101; CIC 1174-1178.",
+      "replica": "«Mt 6,5-7 condena la oración pública a horas fijas». Respuesta: Jesús critica la ostentación y la palabrería, no la oración regular: él mismo frecuenta la sinagoga y el culto (Lc 4,16), y Pedro y Juan van al Templo a la hora de la oración (Hch 3,1). Heb 8-10 declara superado el sacrificio del Templo, no la oración común."
+    },
+    {
+      "n": 2,
+      "pasaje": "1 Cr 23-24 (con Lc 1,5-9; Hch 6,1-6; 14,23; 1 Tim 3,1-13; Tit 1,5)",
+      "tema": "El orden del servicio sagrado y los tres grados del ministerio",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Los protestantes sostienen que en el Nuevo Testamento no hay una jerarquía de tres grados (obispo, presbítero, diácono): «presbítero» y «obispo» son el mismo oficio (Hch 20,17.28; Tit 1,5-7), y la estructura posterior sería una evolución humana. El propio san Jerónimo lo afirmó (Carta 146; verificar).",
+      "respuesta": "El culto de Israel tenía una jerarquía establecida por Dios: sumo sacerdote, sacerdotes organizados en veinticuatro turnos (1 Cr 24,1-19) y levitas que los auxiliaban (23,28-32). Esa organización seguía vigente en tiempos de Jesús: Zacarías sirve «en el turno de Abías» (Lc 1,5-9; cf. 1 Cr 24,10). En el Nuevo Testamento aparecen apóstoles con autoridad (Mt 16,18-19; Hch 15), presbíteros nombrados (Hch 14,23; Tit 1,5), un «obispo» o supervisor (1 Tim 3,1-7) y diáconos (Hch 6,1-6; 1 Tim 3,8-13). A comienzos del siglo II, san Ignacio de Antioquía habla de un obispo con presbíteros y diáconos en cada Iglesia (Magnesios 6,1; Esmirniotas 8,1; verificar), y la tradición ve en la triple jerarquía del Templo una figura de la Iglesia (san Jerónimo, Carta 146,1; verificar). Hay que reconocer con honestidad que «obispo» y «presbítero» se usan casi como sinónimos en el Nuevo Testamento y que la distinción se consolidó en el siglo II; la Iglesia lo entiende como un desarrollo bajo la guía del Espíritu, con Timoteo y Tito como figuras de supervisión sobre presbíteros (1 Tim 5,17-22; Tit 1,5).",
+      "apoyo": "1 Cr 24,1-19; Lc 1,5-9; Hch 6,1-6; 14,23; 1 Tim 3,1-13; Tit 1,5; san Ignacio de Antioquía, Magnesios 6,1 (verificar); san Jerónimo, Carta 146 (verificar); Lumen gentium 28; CIC 1554 y 1593.",
+      "replica": "«Si Jerónimo dice que obispo y presbítero eran lo mismo, no hay tres grados desde los apóstoles». Respuesta: la Iglesia reconoce la fluidez terminológica inicial; sostiene que la función de supervisión apostólica (Timoteo y Tito) está presente desde el principio y que Ignacio atestigua el episcopado monárquico hacia el año 107. Es un debate real entre historiadores y conviene presentarlo con matices."
+    },
+    {
+      "n": 3,
+      "pasaje": "1 Cr 28,9 (con 2 Cr 15,2; Ez 18,24; Rom 11,22; 1 Cor 10,12; Heb 6,4-6)",
+      "tema": "Perseverancia y posibilidad de perder la gracia",
+      "fuerza": "SÓLIDO (la condicionalidad) · COMPLEMENTARIO (el alcance)",
+      "nivel": "solido",
+      "objecion": "Calvinistas y muchos bautistas sostienen la «perseverancia de los santos» o «seguridad eterna»: quien ha sido verdaderamente salvado no puede perderse (Jn 10,28-29; Rom 8,38-39; Flp 1,6). Las advertencias bíblicas se dirigirían a falsos creyentes o serían medios de perseverancia.",
+      "respuesta": "David dice a Salomón: «conoce al Dios de tu padre y sírvele… si lo buscas, lo hallarás; si lo abandonas, te rechazará para siempre» (28,9; cf. 2 Cr 15,2: «Yahvé está con vosotros mientras vosotros estéis con él»). La promesa es condicional: la comunión con Dios depende de la perseverancia. El Nuevo Testamento se hace eco: «el que crea estar en pie, mire no caiga» (1 Cor 10,12); Pablo teme ser «reprobado» tras haber predicado (1 Cor 9,27); el sarmiento que no permanece se seca y se echa al fuego (Jn 15,6); «si permaneces en su bondad; de lo contrario, también tú serás cortado» (Rom 11,22); Ez 18,24; Heb 6,4-6; Flp 2,12 («ocupaos de vuestra salvación con temor y temblor»). La Iglesia enseña que se puede perder la gracia por el pecado mortal y que nadie puede tener certeza absoluta de su perseverancia sin una revelación especial (Trento, Ses. VI, cap. 13 y cáns. 15-16 y 23; CIC 162 y 1446). Pero la esperanza es firme: Dios da la gracia de perseverar a quien se lo pide (CIC 2016).",
+      "apoyo": "2 Cr 15,2; Ez 18,24; Jn 15,6; Rom 11,22; 1 Cor 9,27; 10,12; Flp 2,12; Heb 6,4-6; 10,26-29; Trento, Ses. VI, cap. 13 y cáns. 15-16 y 23; CIC 162, 1446 y 2016.",
+      "replica": "«Las advertencias describen a falsos creyentes (1 Jn 2,19: “salieron de entre nosotros, pero no eran de los nuestros”) y Jn 10,28-29 y Rom 8,38-39 prometen que nadie nos arrebatará». Respuesta: 1 Jn 2,19 se refiere a quienes se separaron de la comunidad; Jn 10,28 y Rom 8,38-39 afirman que ninguna fuerza externa nos separa, pero no excluyen que podamos apartarnos por decisión propia (Rom 11,22; Heb 3,12-14). Ambos lados citan la Escritura: preséntalo como un debate genuino entre lecturas, con matices."
+    }
+  ],
+  "descartados": [
+    {
+      "pasaje": "1 Cr 10,13-14 (Saúl y la nigromante)",
+      "motivo": "Ver 1 Sam 28 y la ficha de Lv 19,31 sobre la nigromancia."
+    },
+    {
+      "pasaje": "1 Cr 17 (la alianza con David)",
+      "motivo": "Paralelo de 2 Sam 7; ver la ficha de 2 Samuel."
+    },
+    {
+      "pasaje": "1 Cr 21,1 (Satanás incita a David) frente a 2 Sam 24,1",
+      "motivo": "Una tensión aparente de causas; no es tema interconfesional."
+    },
+    {
+      "pasaje": "1 Cr 21,24; 29,20 (ofrenda costosa; postración ante Yahvé y el rey)",
+      "motivo": "Ver 2 Sam 24,24 y la ficha de Dt 6,13."
+    },
+    {
+      "pasaje": "1 Cr 29,29 (crónicas de Samuel, Natán y Gad)",
+      "motivo": "La Biblia remite a escritos que no están en el canon; es un dato sobre el canon, no un argumento. Ver Judas 14-15."
+    },
+    {
+      "pasaje": "1 Cr 1-9 (genealogías)",
+      "motivo": "Sin disputa; Mt 1 y Lc 3 las continúan."
+    }
+  ],
+  "solidos": [
+    {
+      "pasaje": "1 Cr 28,9 con Ez 18,24 y 1 Cor 10,12",
+      "porque": "La condicionalidad de la fidelidad: base del debate sobre la perseverancia.",
+      "ficha": 3
+    },
+    {
+      "pasaje": "1 Cr 23,30-31 con Hch 3,1 y Sal 119,164",
+      "porque": "Oración a horas fijas: base bíblica de la Liturgia de las Horas.",
+      "ficha": 1
+    },
+    {
+      "pasaje": "1 Cr 24,1-19 con Lc 1,5-9",
+      "porque": "El orden del servicio sagrado, vigente en tiempos de Jesús.",
+      "ficha": 2
+    }
+  ],
+  "solidosTitulo": "Los pasajes más útiles"
+}

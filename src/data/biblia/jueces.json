@@ -1,0 +1,100 @@
+{
+  "slug": "jueces",
+  "libro": "Jueces",
+  "abreviatura": "Jue",
+  "seccion": "Históricos",
+  "titulo": "Estudio Apologético de Jueces",
+  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
+  "autor": "Samuel Clavijo",
+  "fichas": [
+    {
+      "n": 1,
+      "pasaje": "Jue 4,4-5,31 (con Mc 3,13-19; Hch 18,26; 21,9)",
+      "tema": "Débora: mujeres con autoridad y sacerdocio ministerial",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Varias denominaciones protestantes citan a Débora, profetisa y «juez» que gobierna Israel (4,4-5), junto con Miriam, Hulda, Priscila y Febe, para sostener que Dios llama a mujeres a la autoridad y al ministerio pastoral, y que excluirlas del sacerdocio es una costumbre cultural. Otras (por ejemplo, luteranos del Sínodo de Misuri y muchos bautistas del Sur) no ordenan mujeres.",
+      "respuesta": "La Iglesia católica no niega que Dios llame a mujeres a la autoridad y a la profecía: Débora es profetisa y juez (4,4-5), y Barac se niega a ir a la guerra sin ella (4,8-9); en el Nuevo Testamento hay mujeres que profetizan, enseñan o colaboran en la misión (Hch 18,26; 21,9; Rom 16,1-7). Pero Débora no era sacerdote: el sacerdocio levítico era exclusivamente masculino, aunque hubiera profetisas y jueces. Jesús, que trató a las mujeres con una libertad notable, eligió a doce varones como apóstoles (Mc 3,13-19), y los apóstoles establecieron presbíteros y obispos varones (1 Tim 3,2; Tit 1,6). Juan Pablo II enseña que la Iglesia «no tiene en modo alguno la facultad» de conferir la ordenación sacerdotal a las mujeres (Ordinatio sacerdotalis, 1994, n. 4; CIC 1577). Se distingue así entre autoridad, profecía y sacerdocio ministerial.",
+      "apoyo": "Mc 3,13-19; Lc 22,19; Hch 18,26; 21,9; Rom 16,1-7; 1 Tim 3,2; Juan Pablo II, Ordinatio sacerdotalis 4; Mulieris dignitatem 26; CIC 1577.",
+      "replica": "«Los doce eran varones por cultura, no por norma (Gál 3,28)». Respuesta: Jesús no se plegó a la cultura en otros asuntos (trató con samaritanas, permitió que mujeres lo siguieran) y pudo haber incluido a mujeres entre los Doce; Gál 3,28 habla de igualdad en la dignidad y en la salvación, no de identidad de funciones. Conviene reconocer que el argumento histórico-cultural es serio y que los exegetas lo debaten."
+    },
+    {
+      "n": 2,
+      "pasaje": "Jue 4,17-22; 5,24-27 (con Lc 1,42; Jdt 13,18-20)",
+      "tema": "Yael, Judit y María: «bendita entre las mujeres»",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Los protestantes aceptan Lc 1,42, pero rechazan que sirva de base a la devoción mariana (el Ave María) y suelen descartar los paralelos tipológicos con Yael y Judit; Judit es un libro deuterocanónico que no admiten.",
+      "respuesta": "Isabel saluda a María con las palabras «bendita tú entre las mujeres» (Lc 1,42), eco de Jue 5,24, donde Débora dice «bendita entre las mujeres Yael» (la fórmula es muy parecida en la versión griega; verificar), y de Jdt 13,18, donde Ozías dice a Judit que es bendita «entre todas las mujeres». Yael (4,21; 5,26) y Judit (13,8) vencen al enemigo hiriéndole la cabeza, rasgo que la tradición asocia con el Protoevangelio (Gén 3,15). Lucas coloca a María en la línea de mujeres a través de las cuales Dios salva a su pueblo. El Ave María toma las palabras de Gabriel (Lc 1,28) y de Isabel (1,42): es una oración que sale de la Biblia. Aclaración: no es María quien vence, sino Dios (Jue 4,23; Lc 1,49).",
+      "apoyo": "Gén 3,15; Lc 1,28.42-49; Jdt 13,18-20; Lumen gentium 55-56; CIC 148-149 y 971.",
+      "replica": "«Es una lectura alegórica: Lucas no cita a Yael». Respuesta: es cierto; se trata de un eco verbal y de una tipología tradicional, no de dogma. Úsalo como apoyo bíblico del saludo del Ave María, no como prueba de doctrina."
+    },
+    {
+      "n": 3,
+      "pasaje": "Jue 17,1–21,25 (esp. 17,6; 18,1; 19,1; 21,25)",
+      "tema": "«Cada cual hacía lo que le parecía bien»: autoridad y unidad",
+      "fuerza": "COMPLEMENTARIO (argumento de analogía)",
+      "nivel": "complementario",
+      "objecion": "Los protestantes responden que la causa del caos en Jueces es la desobediencia a la Ley de Dios, no la falta de una autoridad visible central, y que la Sola Scriptura no equivale a individualismo: las confesiones reformadas y luteranas, los credos y las iglesias locales regulan la interpretación. Añaden que los católicos también discrepan en la práctica.",
+      "respuesta": "El estribillo del libro dice: «en aquellos días no había rey en Israel y cada cual hacía lo que le parecía bien» (17,6; 21,25; cf. 18,1; 19,1). El texto muestra lo que ocurre cuando falta una autoridad reconocida: el culto privado de Micaías, con imagen fundida, efod, terafim y un levita contratado como sacerdote (17,1-13), el traslado de ese culto por la tribu de Dan (cap. 18) y la violencia de los cap. 19-21. En clave católica, es una advertencia sobre el riesgo de que cada uno decida por su cuenta lo que Dios quiere, y dialoga con Dt 17,8-13 (la instancia que decide), con Mt 18,17 y con 1 Tim 3,15. Jesús ora por la unidad visible de los creyentes (Jn 17,20-23), y la Iglesia ve la división de los cristianos como herida y escándalo (Unitatis redintegratio 1).",
+      "apoyo": "Dt 17,8-20; Mt 18,17; Jn 17,20-23; 1 Cor 1,10-13; Ef 4,3-6; Unitatis redintegratio 1 y 3; CIC 813-822.",
+      "replica": "«El desorden de Jueces es moral y religioso, no la falta de un papa». Respuesta: es cierto; el argumento es de analogía, no de demostración. Conviene no usar cifras discutibles como las «33.000 denominaciones» (proceden de un recuento de la World Christian Encyclopedia que incluye movimientos locales e independientes; verificar). La unidad católica no es uniformidad: hay diferencias legítimas y también disenso real."
+    },
+    {
+      "n": 4,
+      "pasaje": "Jue 11,29-40 (con Ecl 5,3-4; Heb 11,32)",
+      "tema": "El voto de Jefté",
+      "fuerza": "COMPLEMENTARIO (responde a una objeción)",
+      "nivel": "complementario",
+      "objecion": "Los reformadores y muchos protestantes usan a Jefté como ejemplo de lo peligrosos que son los votos (Lutero y Calvino rechazaron los votos monásticos), y los críticos preguntan si Dios acepta un sacrificio humano.",
+      "respuesta": "El texto no dice que Dios mandara o aprobara el voto: el Espíritu de Yahvé viene sobre Jefté (11,29), pero es él quien, por iniciativa propia, promete ofrecer lo primero que salga de su casa (11,30-31). El relato termina con duelo (11,35-40) y no con alabanza del cumplimiento. La Ley prohíbe el sacrificio de niños (Lv 18,21; Dt 12,31; 18,10) y advierte contra los votos temerarios (Ecl 5,3-4; Prov 20,25). Santo Tomás considera el voto imprudente y su cumplimiento un mal (STh II-II, q. 88, a. 2, ad 2; verificar). Heb 11,32 menciona a Jefté entre los hombres de fe, pero por su confianza en la victoria, no por el voto. Algunos exegetas antiguos y medievales entienden que la hija fue consagrada a una virginidad perpetua (11,37-40; verificar): es una lectura discutida y la Iglesia no la impone.",
+      "apoyo": "Lv 18,21; Dt 12,31; Ecl 5,3-4; Heb 11,32; santo Tomás, STh II-II, q. 88; CIC 2101-2103.",
+      "replica": "«Si los votos son legítimos, ¿por qué Dios no impidió el de Jefté?». Respuesta: que el texto narre un voto no lo convierte en modelo; la doctrina exige que el voto verse sobre algo bueno y posible (STh II-II, q. 88, a. 2). El caso se cita como advertencia, no como ejemplo."
+    }
+  ],
+  "descartados": [
+    {
+      "pasaje": "Jue 6,11-24; 13,3-23 (el Ángel de Yahvé)",
+      "motivo": "Manoa dice «hemos visto a Dios» (13,22): el «ángel» se identifica con Dios mismo, así que no prueba la intercesión de ángeles creados. Ver Gén 32 y Éx 23,20-23."
+    },
+    {
+      "pasaje": "Jue 6,36-40 (el vellón de Gedeón)",
+      "motivo": "Algunos Padres lo leyeron como figura mariana (verificar); pedir señales a Dios puede ser, además, una muestra de duda (cf. Mt 12,39). No es un buen argumento."
+    },
+    {
+      "pasaje": "Jue 13,2-7; 16,17 (Sansón, nazireo desde el seno)",
+      "motivo": "Consagración vocacional desde antes del nacimiento; ver Núm 6, Lv 27 y Lc 1,15. Sobre Jue 16,28-30, san Agustín explica que Sansón obró por impulso del Espíritu (La ciudad de Dios I,21; verificar); no justifica el suicidio (CIC 2280-2283)."
+    },
+    {
+      "pasaje": "Jue 2,11-19 (el ciclo de infidelidad)",
+      "motivo": "Sin disputa interconfesional; útil para homilías, no para debate."
+    },
+    {
+      "pasaje": "Jue 20,26-28 (ayuno comunitario)",
+      "motivo": "Apoyo menor para el ayuno; ver la ficha de Éx 24,18; 34,28. No es un argumento propio."
+    }
+  ],
+  "solidos": [
+    {
+      "pasaje": "Jue 5,24 con Lc 1,42",
+      "porque": "«Bendita entre las mujeres»: la fuente bíblica del Ave María.",
+      "ficha": 2
+    },
+    {
+      "pasaje": "Jue 17,6; 21,25 con Dt 17,8-13",
+      "porque": "Autoridad y desorden: analogía sugerente, no prueba.",
+      "ficha": 3
+    },
+    {
+      "pasaje": "Jue 4,4-9 con Mc 3,13-19",
+      "porque": "Autoridad femenina sí; sacerdocio ministerial, cosa distinta.",
+      "ficha": 1
+    },
+    {
+      "pasaje": "Jue 11 con Ecl 5,3-4",
+      "porque": "Advertencia contra el voto temerario: también doctrina católica.",
+      "ficha": 4
+    }
+  ],
+  "solidosTitulo": "Los pasajes más sólidos"
+}

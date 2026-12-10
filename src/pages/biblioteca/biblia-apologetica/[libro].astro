@@ -74,7 +74,7 @@ const PARTES = [
     <>
       <Filete />
       <section class="contenedor">
-        <div class="seccion-titulo"><span class="etiqueta">En resumen</span><h2>Los pasajes más sólidos</h2></div>
+        <div class="seccion-titulo"><span class="etiqueta">En resumen</span><h2>{libro.solidosTitulo ?? 'Los pasajes más sólidos'}</h2></div>
         <ul class="tabla">
           {libro.solidos.map((s) => (
             <li><strong>{s.ficha ? <a href={`#ficha-${s.ficha}`}>{s.pasaje}</a> : s.pasaje}</strong><span>{s.porque}</span></li>
