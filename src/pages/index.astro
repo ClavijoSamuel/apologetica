@@ -6,8 +6,7 @@ import Videos from '../components/Videos.astro';
 import Tarjeta from '../components/Tarjeta.astro';
 import { SITE } from '../config';
 import { url, fechaLarga } from '../lib/url';
-import jesus from '../assets/corazon-jesus.svg';
-import maria from '../assets/corazon-maria.svg';
+import corazones from '../assets/sagrados-corazones.webp';
 
 const hoy = new Date();
 const anuncios = (await getCollection('anuncios', (a) => !a.data.caduca || a.data.caduca >= hoy))
@@ -28,8 +27,8 @@ const secciones = [
 ---
 <Base>
   <section class="portico">
-    <div class="retablo contenedor">
-      <img class="corazon" src={jesus.src} alt="Sagrado Corazón de Jesús" />
+    <div class="contenedor">
+      <img class="corazones" src={corazones.src} width={corazones.width} height={corazones.height} alt="Sagrado Corazón de Jesús e Inmaculado Corazón de María" />
       <div class="hornacina">
         <p class="etiqueta">Sursum corda</p>
         <h1>Dar razón de la esperanza</h1>
@@ -39,7 +38,6 @@ const secciones = [
           <a class="boton" href={SITE.youtube.url} target="_blank" rel="noopener">Ver el canal</a>
         </div>
       </div>
-      <img class="corazon derecha" src={maria.src} alt="Inmaculado Corazón de María" />
     </div>
   </section>
 
@@ -100,14 +98,13 @@ const secciones = [
 
 <style>
   .portico {
-    background: url('../assets/resplandor.svg') center 42% / 58rem no-repeat, var(--damasco), radial-gradient(ellipse at center, #6e1423, var(--noche) 85%);
+    background: url('../assets/resplandor.svg') center -15rem / 52rem no-repeat, var(--damasco), radial-gradient(ellipse at center, #6e1423, var(--noche) 85%);
     border-bottom: 6px double #c9a447;
-    padding: 3rem 0;
+    padding: 2rem 0 3rem;
     text-align: center;
     color: #f8edcc;
   }
-  .retablo { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 1rem; }
-  .corazon { width: clamp(7rem, 17vw, 13rem); filter: drop-shadow(0 10px 14px rgba(0, 0, 0, 0.55)); }
+  .corazones { width: min(18rem, 70%); height: auto; margin: 0 auto 0.5rem; filter: drop-shadow(0 0 28px rgba(255, 214, 110, 0.45)); }
   .hornacina { text-shadow: 0 2px 14px #23060c, 0 0 4px #23060c; background: radial-gradient(closest-side, rgba(35, 6, 12, 0.7), rgba(35, 6, 12, 0.45) 60%, transparent); padding: 1.5rem 0; }
   .hornacina .etiqueta { color: #f1d98f; font-size: 0.85rem; }
   .portico h1 { color: #fbe8ac; margin: 0.2em 0 0.4em; font-size: clamp(2.5rem, 6vw, 4.6rem); text-wrap: balance; }
@@ -151,11 +148,6 @@ const secciones = [
   @media (max-width: 960px) {
     .tablon-y-videos { grid-template-columns: 1fr; }
     .rejilla, .secciones { grid-template-columns: repeat(2, 1fr); }
-  }
-  @media (max-width: 760px) {
-    .retablo { grid-template-columns: repeat(2, minmax(0, auto)); justify-content: center; column-gap: 1.5rem; }
-    .corazon { width: 8rem; grid-row: 1; }
-    .hornacina { grid-column: 1 / -1; grid-row: 2; }
   }
   @media (max-width: 520px) { .secciones { grid-template-columns: 1fr; } .rejilla { gap: 1.5rem 1rem; } }
 </style>
