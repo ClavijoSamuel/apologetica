@@ -1,13 +1,14 @@
 ---
 /** Encabezado solemne para cada página interior. */
 import Filete from './Filete.astro';
-import fronton from '../assets/fronton.svg';
+import jesus from '../assets/corazon-jesus.svg';
+import maria from '../assets/corazon-maria.svg';
 interface Props { titulo: string; antetitulo?: string; latin?: string }
 const { titulo, antetitulo, latin } = Astro.props;
 ---
 <section class="encabezado">
   <div class="contenedor">
-    <img class="fronton" src={fronton.src} alt="" />
+    <div class="corazones" aria-hidden="true"><img src={jesus.src} alt="" /><img src={maria.src} alt="" /></div>
     {antetitulo && <span class="etiqueta">{antetitulo}</span>}
     <h1>{titulo}</h1>
     {latin && <p class="latin">{latin}</p>}
@@ -24,7 +25,8 @@ const { titulo, antetitulo, latin } = Astro.props;
     background: var(--damasco), radial-gradient(ellipse at 50% 40%, #6e1423, var(--noche) 90%);
     border-bottom: 6px double #c9a447;
   }
-  .fronton { display: block; width: min(100%, 28rem); margin: 0 auto 0.8rem; }
+  .corazones { display: flex; justify-content: center; gap: 1.5rem; margin-bottom: 0.5rem; }
+  .corazones img { width: 5.5rem; }
   .etiqueta { color: #f1d98f; }
   h1 { margin: 0.2em 0; color: #fbe8ac; text-shadow: 0 3px 10px rgba(0, 0, 0, 0.6); }
   .latin { font-family: var(--titulares); font-style: italic; font-size: 1.45rem; color: #f1d98f; margin: 0 0 0.8rem; }
