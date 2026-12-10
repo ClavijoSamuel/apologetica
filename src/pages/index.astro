@@ -33,7 +33,7 @@ const secciones = [
       <div class="hornacina">
         <p class="etiqueta">Apologética católica</p>
         <h1>Dar razón de la esperanza</h1>
-        <p class="cita">«Estad siempre dispuestos a dar respuesta a todo el que os pida razón de vuestra esperanza»<br /><span class="versalitas">1 Pe 3, 15</span></p>
+        <p class="cita">«Estad siempre dispuestos a dar respuesta a todo el que os pida razón de vuestra esperanza» <span class="versalitas">1 Pe 3, 15</span></p>
         <div class="acciones">
           <a class="boton" href={url('/biblioteca')}>Entrar en la biblioteca</a>
           <a class="boton secundario" href={SITE.youtube.url} target="_blank" rel="noopener">Ver el canal</a>
@@ -109,14 +109,19 @@ const secciones = [
 </Base>
 
 <style>
-  .portico { padding: 2.2rem 0; text-align: left; }
-  .portico .contenedor { display: flex; align-items: center; gap: 3rem; }
-  .corazones { width: 11rem; height: auto; flex: none; filter: drop-shadow(0 0 30px rgba(201, 169, 90, 0.5)); }
+  .portico { padding: 1.3rem 0; text-align: left; }
+  .portico .contenedor { display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
+  .corazones { order: 2; width: 9.5rem; height: auto; flex: none; margin: -0.4rem 3% -0.4rem 0; filter: drop-shadow(0 0 30px rgba(201, 169, 90, 0.5)); }
   .hornacina .etiqueta { color: var(--oro-claro); letter-spacing: 0.45em; font-size: 0.72rem; }
-  .portico h1 { color: #fbf3dc; margin: 0.2em 0 0.4em; text-wrap: balance; }
-  .cita { font-size: 1.2rem; font-style: italic; max-width: 38rem; margin: 0 0 0.6rem; color: #e6d9b8; }
-  .cita .versalitas { font-style: normal; color: var(--oro-claro); font-size: 1rem; }
-  .acciones { display: flex; gap: 0.9rem; flex-wrap: wrap; margin-top: 1rem; }
+  .portico h1 { color: #fbf3dc; margin: 0.1em 0 0.25em; text-wrap: balance; font-size: clamp(1.9rem, 4vw, 2.6rem); }
+  .cita { font-size: 1.1rem; font-style: italic; max-width: 46rem; margin: 0; line-height: 1.4; color: #e6d9b8; }
+  .cita .versalitas { white-space: nowrap; font-style: normal; color: var(--oro-claro); font-size: 1rem; }
+  .acciones { display: flex; gap: 0.7rem; flex-wrap: wrap; margin-top: 0.9rem; }
+  .portico .boton { padding: 0.65em 1.4em; }
+  .portico .boton:not(.secundario) { background: #f3e3b4; color: #3a0c17; border-color: #f3e3b4; font-weight: 600; }
+  .portico .boton:not(.secundario):hover { background: #fff; color: #3a0c17; }
+  .portico .boton.secundario { color: #fbf3dc; border-color: #fbf3dc; }
+  .portico .boton.secundario:hover { background: #fbf3dc; color: #3a0c17; }
 
   .tablon-y-videos { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3.5rem; }
   .izq { text-align: left; margin-bottom: 1.2rem; }
@@ -153,7 +158,7 @@ const secciones = [
   }
   @media (max-width: 640px) {
     .portico .contenedor { flex-direction: column; text-align: center; gap: 1rem; }
-    .corazones { width: 7rem; }
+    .corazones { order: 0; width: 6rem; margin: 0; }
     .acciones { justify-content: center; }
     .rejilla { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
