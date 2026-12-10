@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Encabezado from '../components/Encabezado.astro';
 import Filete from '../components/Filete.astro';
+import { SITE } from '../config';
 
 // Horas aproximadas según la costumbre tradicional (hora solar).
 const horas = [
@@ -62,40 +63,44 @@ const pos = (h: number, r = R) => {
 
   <Filete />
 
-  <section class="contenedor texto centrado prosa">
-    <h2>Dónde rezar el oficio de hoy</h2>
-    <p>Los textos del día cambian según el tiempo litúrgico y el santoral. Mientras preparamos nuestra propia versión, recomendamos estos recursos gratuitos:</p>
-  </section>
-  <section class="contenedor recursos">
-    <a class="lamina" href="https://www.divinumofficium.com/" target="_blank" rel="noopener">
-      <span class="etiqueta">Rito tradicional</span>
-      <h3>Divinum Officium ↗</h3>
-      <p>El Breviario Romano tradicional, en latín con traducción, para cada día del año.</p>
-    </a>
-    <a class="lamina" href="https://www.ibreviary.com/" target="_blank" rel="noopener">
-      <span class="etiqueta">Forma actual</span>
-      <h3>iBreviary ↗</h3>
-      <p>La Liturgia de las Horas de 1971 en castellano, en la web y en el móvil.</p>
-    </a>
-  </section>
+  <section class="contenedor rezar" id="rezar">
+    <div class="seccion-titulo"><span class="etiqueta">Orate</span><h2>Rezar el Oficio de hoy</h2><p>Elige el rito y la hora. El texto se muestra completo, listo para rezar.</p></div>
 
-  <Filete />
+    <div class="ritos" role="tablist" aria-label="Rito">
+      <button type="button" role="tab" aria-selected="true" data-rito="vetus">
+        <span class="rito-nombre">Vetus Ordo</span>
+        <span class="rito-sub">Breviarium Romanum (1962) · latín y castellano</span>
+      </button>
+      <button type="button" role="tab" aria-selected="false" data-rito="novus">
+        <span class="rito-nombre">Novus Ordo</span>
+        <span class="rito-sub">Liturgia Horarum · Breviarium Gregorianum</span>
+      </button>
+    </div>
 
-  <section class="contenedor">
-    <div class="seccion-titulo"><span class="etiqueta">Ad Completorium</span><h2>Himno de Completas</h2><p>Te lucis ante terminum, himno ambrosiano para antes del descanso nocturno.</p></div>
-    <div class="bilingue centrado himno">
-      <div class="lat">
-        <p>Te lucis ante términum,<br />rerum Creátor, póscimus,<br />ut pro tua cleméntia<br />sis præsul et custódia.</p>
-        <p>Procul recédant sómnia,<br />et nóctium phantásmata;<br />hostémque nostrum cómprime,<br />ne polluántur córpora.</p>
-        <p>Præsta, Pater piíssime,<br />Patríque compar Unice,<br />cum Spíritu Paráclito<br />regnans per omne sǽculum. Amen.</p>
+    <div class="rito-panel" data-panel="vetus">
+      <div class="barra lamina">
+        <div class="campo">
+          <label for="oficio-fecha">Día</label>
+          <select id="oficio-fecha"><option>Cargando…</option></select>
+        </div>
+        <div class="horas-botones" id="oficio-horas" role="group" aria-label="Hora"></div>
       </div>
-      <div>
-        <p>Antes de que acabe la luz,<br />te pedimos, Creador de todo,<br />que por tu clemencia<br />seas nuestro guardián y custodia.</p>
-        <p>Lejos se vayan los sueños<br />y los fantasmas de la noche;<br />reprime a nuestro enemigo,<br />para que no se manchen nuestros cuerpos.</p>
-        <p>Concédelo, Padre piadosísimo,<br />y Tú, Unigénito igual al Padre,<br />que con el Espíritu Paráclito<br />reinas por todos los siglos. Amén.</p>
+      <p class="titulo-dia" id="oficio-dia"></p>
+      <div class="cols-oficio" aria-hidden="true"><span>Latine</span><span>En castellano</span></div>
+      <article class="oficio" id="oficio-texto" aria-live="polite">
+        <p class="cargando">Cargando el Oficio…</p>
+      </article>
+      <p class="fuente">Textos y cómputo litúrgico: <a href="https://www.divinumofficium.com/" target="_blank" rel="noopener">Divinum Officium</a>, proyecto libre, según las rúbricas de 1960. Se actualiza cada día.</p>
+    </div>
+
+    <div class="rito-panel" data-panel="novus" hidden>
+      <div class="marco-novus">
+        <iframe id="novus-frame" title="Liturgia de las Horas en Breviarium Gregorianum" data-src={SITE.gregoriano} loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
       </div>
+      <p class="fuente">Contenido de <a href={SITE.gregoriano} target="_blank" rel="noopener">Breviarium Gregorianum</a>, con el oficio del día y sus partituras. Si no se ve bien aquí, <a href={SITE.gregoriano} target="_blank" rel="noopener">ábrelo en una pestaña nueva ↗</a>.</p>
     </div>
   </section>
+
 </Base>
 
 <style>
@@ -117,13 +122,53 @@ const pos = (h: number, r = R) => {
   .panel h2 { margin: 0.3rem 0 0; }
   .latin { font-style: italic; color: var(--rubrica); }
   .aviso { font-size: 0.95rem; font-style: italic; color: var(--tinta-suave); margin: 0; }
-  .recursos { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; max-width: 52rem; }
-  .recursos a { text-decoration: none; color: inherit; text-align: center; transition: transform 0.2s; }
-  .recursos a:hover { transform: translateY(-3px); }
-  .recursos h3 { margin: 0.3rem 0 0.5rem; color: var(--burdeos); }
-  .recursos p { margin: 0; color: var(--tinta-suave); }
-  .himno { text-align: left; font-size: 1.25rem; }
-  @media (max-width: 800px) { .reloj-zona, .recursos { grid-template-columns: 1fr; } .reloj { max-width: 22rem; margin: 0 auto; } }
+
+  .ritos { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; max-width: 46rem; margin: 0 auto 1.8rem; }
+  .ritos button {
+    cursor: pointer; font: inherit; color: var(--tinta); text-align: center; padding: 1rem;
+    background: rgba(255, 252, 243, 0.6); border: 1px solid var(--linea); outline: 1px solid var(--linea); outline-offset: -5px;
+    display: flex; flex-direction: column; gap: 0.2rem; transition: background 0.2s;
+  }
+  .ritos button[aria-selected='true'] { background: var(--burdeos); color: var(--pergamino); outline-color: var(--oro); border-color: var(--burdeos); }
+  .rito-nombre { font-family: var(--capitales); letter-spacing: 0.12em; font-size: 1.15rem; }
+  .rito-sub { font-style: italic; font-size: 0.95rem; opacity: 0.85; }
+  .barra { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; align-items: end; padding: 1.2rem 1.5rem; }
+  .barra .campo { min-width: 13rem; }
+  .horas-botones { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .horas-botones :global(button) {
+    font-family: var(--capitales); font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer;
+    background: transparent; color: var(--tinta); border: 1px solid var(--linea); border-radius: 999px; padding: 0.45rem 0.85rem;
+  }
+  .horas-botones :global(button:hover) { border-color: var(--burdeos); color: var(--burdeos); }
+  .horas-botones :global(button[aria-pressed='true']) { background: var(--burdeos); color: var(--pergamino); border-color: var(--burdeos); }
+  .titulo-dia { text-align: center; margin: 1.8rem 0 0.5rem; font-size: 1.2rem; }
+  .cols-oficio { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; margin-bottom: 0.5rem; }
+  .cols-oficio span { font-family: var(--capitales); font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--rubrica); border-bottom: 1px solid var(--linea); padding-bottom: 0.3rem; }
+  .oficio { font-size: 1.12rem; line-height: 1.6; }
+  .oficio :global(.dia) { text-align: center; margin-bottom: 1rem; }
+  .oficio :global(.parte) { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; padding: 0.9rem 0; border-bottom: 1px solid rgba(203, 185, 143, 0.45); }
+  .oficio :global(.lat) { color: var(--tinta-suave); }
+  .oficio :global(h4) { font-family: var(--capitales); font-weight: 400; font-size: 0.95rem; letter-spacing: 0.1em; color: var(--rubrica); margin: 0 0 0.4rem; }
+  .oficio :global(.r), .titulo-dia :global(.r) { color: var(--rubrica); }
+  .oficio :global(.ini) { font-family: var(--capitales); color: var(--rubrica); font-size: 1.5em; line-height: 1; }
+  .oficio :global(.v) { color: var(--rubrica); font-size: 0.65em; margin-right: 0.2em; }
+  .oficio :global(.nota) { display: block; font-size: 0.85em; font-style: italic; color: var(--rubrica); opacity: 0.8; }
+  .oficio :global(.clase), .titulo-dia :global(.clase) { color: var(--burdeos); font-variant: small-caps; }
+  .oficio :global(.peq), .titulo-dia :global(.peq) { font-size: 0.85em; }
+  .titulo-dia :global(.c-purple), .oficio :global(.c-purple) { color: #5b2a74; }
+  .titulo-dia :global(.c-blue), .oficio :global(.c-blue) { color: #1e4b8f; }
+  .titulo-dia :global(.c-green), .oficio :global(.c-green) { color: #2c6e2f; }
+  .cargando, .fallo { text-align: center; font-style: italic; color: var(--tinta-suave); padding: 2rem 0; }
+  .fuente { text-align: center; font-size: 0.95rem; font-style: italic; color: var(--tinta-suave); margin-top: 1.5rem; }
+  .marco-novus { border: 1px solid var(--linea); outline: 1px solid var(--linea); outline-offset: 4px; background: #fff; }
+  .marco-novus iframe { display: block; width: 100%; height: 85vh; min-height: 36rem; border: 0; }
+  @media (max-width: 720px) {
+    .ritos { grid-template-columns: 1fr; }
+    .cols-oficio { display: none; }
+    .oficio :global(.parte) { grid-template-columns: 1fr; gap: 0.6rem; }
+    .oficio :global(.lat) { border-left: 2px solid var(--oro); padding-left: 0.8rem; font-size: 0.95em; }
+  }
+  @media (max-width: 800px) { .reloj-zona { grid-template-columns: 1fr; } .reloj { max-width: 22rem; margin: 0 auto; } }
 </style>
 
 <script>
@@ -145,4 +190,65 @@ const pos = (h: number, r = R) => {
     b.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); mostrar(b.dataset.id!); } });
   });
   mostrar(actual.dataset.id!);
+
+  // ---------- Rezar el Oficio ----------
+  const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
+  const relojAOficio: Record<string, string> = { maitines: 'matutinum', laudes: 'laudes', prima: 'prima', tercia: 'tertia', sexta: 'sexta', nona: 'nona', visperas: 'vesperae', completas: 'completorium' };
+  const selFecha = document.getElementById('oficio-fecha') as HTMLSelectElement;
+  const cajaHoras = document.getElementById('oficio-horas')!;
+  const texto = document.getElementById('oficio-texto')!;
+  const tituloDia = document.getElementById('oficio-dia')!;
+  let horaOficio = relojAOficio[actual.dataset.id!];
+  let indice: { horas: { id: string; nombre: string }[]; dias: Record<string, string> } | null = null;
+
+  const local = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  const fechaBonita = (iso: string) => new Date(iso + 'T12:00:00').toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long' });
+
+  async function cargarHora() {
+    if (!indice) return;
+    cajaHoras.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.hora === horaOficio)));
+    texto.innerHTML = '<p class="cargando">Cargando el Oficio…</p>';
+    try {
+      const r = await fetch(`${BASE}/oficio/${selFecha.value}/${horaOficio}.html`);
+      if (!r.ok) throw new Error();
+      const html = await r.text();
+      const m = html.match(/<header class="dia">([\s\S]*?)<\/header>/);
+      tituloDia.innerHTML = m ? m[1] : '';
+      texto.innerHTML = html.replace(/<header class="dia">[\s\S]*?<\/header>/, '');
+    } catch {
+      texto.innerHTML = '<p class="fallo">No se ha podido cargar esta hora. Puedes rezarla en <a href="https://www.divinumofficium.com/" target="_blank" rel="noopener">divinumofficium.com</a>.</p>';
+    }
+  }
+
+  async function iniciarOficio() {
+    try {
+      const r = await fetch(`${BASE}/oficio/indice.json`);
+      if (!r.ok) throw new Error();
+      indice = await r.json();
+    } catch {
+      selFecha.innerHTML = '<option>—</option>';
+      texto.innerHTML = '<p class="fallo">El Oficio de hoy aún no está disponible aquí. Puedes rezarlo en <a href="https://www.divinumofficium.com/" target="_blank" rel="noopener">divinumofficium.com</a>.</p>';
+      return;
+    }
+    const hoy = local(new Date());
+    const fechas = Object.keys(indice!.dias).filter((f) => f >= hoy);
+    selFecha.innerHTML = fechas.map((f) => `<option value="${f}">${f === hoy ? 'Hoy, ' : ''}${fechaBonita(f)}</option>`).join('');
+    cajaHoras.innerHTML = indice!.horas.map((h) => `<button type="button" data-hora="${h.id}" aria-pressed="false">${h.nombre}</button>`).join('');
+    cajaHoras.querySelectorAll<HTMLButtonElement>('button').forEach((b) => b.addEventListener('click', () => { horaOficio = b.dataset.hora!; cargarHora(); }));
+    selFecha.addEventListener('change', cargarHora);
+    cargarHora();
+  }
+  iniciarOficio();
+
+  // Al pulsar una hora en el reloj, se abre también en el Oficio tradicional
+  botones.forEach((b) => b.addEventListener('click', () => { horaOficio = relojAOficio[b.dataset.id!]; cargarHora(); }));
+
+  // Pestañas de rito; el marco de Breviarium solo se carga al abrirlo
+  const ritos = [...document.querySelectorAll<HTMLButtonElement>('[data-rito]')];
+  ritos.forEach((t) => t.addEventListener('click', () => {
+    ritos.forEach((x) => x.setAttribute('aria-selected', String(x === t)));
+    document.querySelectorAll<HTMLElement>('.rito-panel').forEach((p) => (p.hidden = p.dataset.panel !== t.dataset.rito));
+    const f = document.getElementById('novus-frame') as HTMLIFrameElement;
+    if (t.dataset.rito === 'novus' && !f.src) f.src = f.dataset.src!;
+  }));
 </script>

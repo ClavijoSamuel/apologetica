@@ -28,6 +28,20 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      # Oficio Divino tradicional (latín y castellano) para los próximos días,
+      # generado con el motor libre de Divinum Officium.
+      - name: Preparar Divinum Officium
+        continue-on-error: true
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q libcgi-pm-perl libdate-calc-perl libtimedate-perl liburi-perl liburl-encode-perl libalgorithm-diff-perl libcgi-session-perl
+          git clone -q --depth 1 --filter=blob:none --no-checkout https://github.com/DivinumOfficium/divinum-officium.git "$RUNNER_TEMP/do"
+          cd "$RUNNER_TEMP/do"
+          git sparse-checkout set --no-cone '/web/cgi-bin/' '/web/www/Tabulae/' '/web/www/horas/Latin/' '/web/www/horas/Espanol/' '/web/www/horas/English/' '/web/www/horas/Ordinarium/' '/web/www/horas/*.*'
+          git checkout -q
+      - name: Generar el Oficio de los próximos días
+        continue-on-error: true
+        run: node scripts/oficio-tradicional.mjs "$RUNNER_TEMP/do" 10
       - run: npm run build
         env:
           # Con dominio propio: SITE_URL=https://midominio.com y BASE_PATH=/
