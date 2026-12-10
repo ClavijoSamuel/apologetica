@@ -1,6 +1,5 @@
 ---
 /** Encabezado solemne para cada página interior. */
-import Filete from './Filete.astro';
 import corazones from '../assets/sagrados-corazones.webp';
 interface Props { titulo: string; antetitulo?: string; latin?: string }
 const { titulo, antetitulo, latin } = Astro.props;
@@ -15,14 +14,21 @@ const { titulo, antetitulo, latin } = Astro.props;
   </div>
 </section>
 <style>
-  .encabezado { padding: 1.6rem 0; }
-  .encabezado .contenedor { display: grid; grid-template-columns: auto 1fr; column-gap: 2.2rem; align-items: center; text-align: left; }
-  .corazones { grid-row: 1 / span 4; width: 6rem; height: auto; filter: drop-shadow(0 0 22px rgba(201, 169, 90, 0.45)); }
-  .etiqueta { color: var(--oro-claro); letter-spacing: 0.4em; }
-  h1 { margin: 0.1em 0; color: #fbf3dc; }
-  .latin { font-style: italic; font-size: 1.25rem; color: #e6d9b8; margin: 0 0 0.3rem; }
-  .intro { max-width: 46rem; font-size: 1.1rem; color: #e6d9b8; }
+  .encabezado { padding: 1.1rem 0; }
+  .encabezado .contenedor { display: grid; grid-template-columns: 1fr auto; column-gap: 2rem; align-items: center; text-align: left; }
+  .encabezado .contenedor > :not(.corazones) { grid-column: 1; }
+  .corazones { grid-column: 2; grid-row: 1 / span 4; width: 8.5rem; height: auto; margin: -0.4rem 3% -0.4rem 0; filter: drop-shadow(0 0 28px rgba(201, 169, 90, 0.5)); }
+  .etiqueta { color: var(--oro-claro); letter-spacing: 0.4em; font-size: 0.72rem; }
+  h1 { margin: 0.1em 0 0.15em; color: #fbf3dc; font-size: clamp(1.9rem, 4vw, 2.6rem); }
+  .latin { font-style: italic; font-size: 1.2rem; color: #e6d9b8; margin: 0 0 0.3rem; }
+  .intro { max-width: 46rem; font-size: 1.1rem; line-height: 1.45; color: #e6d9b8; }
   .intro :global(a) { color: #fbf3dc; }
-  .intro :global(p:last-child) { margin-bottom: 0; }
-  @media (max-width: 600px) { .encabezado .contenedor { grid-template-columns: 1fr; text-align: center; } .corazones { grid-row: auto; margin: 0 auto 0.6rem; width: 4.5rem; } }
+  .intro :global(p) { margin: 0.3rem 0 0; }
+  .intro :global(.boton:not(.secundario)) { background: #f3e3b4; color: #3a0c17; border-color: #f3e3b4; font-weight: 600; }
+  .intro :global(.boton.secundario) { color: #fbf3dc; border-color: #fbf3dc; }
+  @media (max-width: 600px) {
+    .encabezado .contenedor { grid-template-columns: 1fr; text-align: center; }
+    .encabezado .contenedor > :not(.corazones) { grid-column: 1; }
+    .corazones { grid-column: 1; grid-row: 1; order: -1; margin: 0 auto 0.4rem; width: 5.5rem; }
+  }
 </style>
