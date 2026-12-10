@@ -81,9 +81,16 @@ const t = TIPOS[tipo];
   .grande .titulo { font-size: 1.35rem; -webkit-line-clamp: 7; }
   .grande .autor { font-size: 1.1rem; }
   .grande .marco { gap: 0.8rem; padding: 1.5rem; }
-  /* Hierros dorados de encuadernación */
-  .portada:not(.imagen) { padding: 0.45rem; }
-  .marco { border: 14px solid transparent; outline: 0; border-image: url('../assets/marco.svg') 36 / 14px round; padding: 0.35rem; }
-  .titulo { font-family: var(--titulares); font-size: 1.12rem; letter-spacing: 0; }
-  .grande .titulo { font-size: 1.8rem; }
+  /* Marco fino doble */
+  .portada:not(.imagen) { padding: 6px; }
+  .marco { border: 1px solid currentColor; outline: 1px solid currentColor; outline-offset: -5px; padding: 0.5rem; gap: 0.3rem; }
+  .tipo { font-size: 0.5rem; letter-spacing: 0.2em; }
+  .signo { font-size: 1rem; }
+  .titulo { font-family: var(--titulares); font-size: 0.85rem; letter-spacing: 0; line-height: 1.2; }
+  .autor { font-size: 0.68rem; }
+  .raya { display: none; }
+  .grande .tipo { font-size: 0.7rem; }
+  .grande .titulo { font-size: 1.7rem; }
+  .grande .autor { font-size: 1.05rem; }
+  .grande .marco { padding: 1.5rem; gap: 0.8rem; }
 </style>

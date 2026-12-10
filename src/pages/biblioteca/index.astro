@@ -17,13 +17,13 @@ const autores = [...new Set(recursos.map((r) => r.data.autor))].sort((a, b) => a
   </Encabezado>
 
   <section class="contenedor">
-    <a class="biblia lamina" href={url('/biblioteca/biblia-apologetica')}>
+    <a class="biblia" href={url('/biblioteca/biblia-apologetica')}>
       <span class="etiqueta">Nueva sección</span>
       <strong>Biblia Apologética</strong>
       <span>La Escritura explicada apologéticamente, libro a libro. Ya disponible: Génesis.</span>
     </a>
 
-    <form class="buscador lamina" id="buscador" role="search" onsubmit="return false">
+    <form class="buscador" id="buscador" role="search" onsubmit="return false">
       <div class="campo-busqueda">
         <label for="q">Buscar</label>
         <input id="q" name="q" type="search" placeholder="Ej.: modernismo, San Agustín, Eucaristía…" autocomplete="off" />
@@ -77,9 +77,9 @@ const autores = [...new Set(recursos.map((r) => r.data.autor))].sort((a, b) => a
 </Base>
 
 <style>
-  .biblia { display: grid; gap: 0.2rem; text-align: center; text-decoration: none; color: inherit; max-width: 40rem; margin: 0 auto 2.2rem; transition: transform 0.25s; }
-  .biblia:hover { transform: translateY(-2px); }
-  .biblia strong { font-family: var(--titulares); font-weight: 400; font-size: 2rem; color: var(--burdeos-osc); line-height: 1.1; }
+  .biblia { display: flex; align-items: baseline; gap: 1rem; flex-wrap: wrap; text-decoration: none; color: inherit; margin: 1.6rem 0; padding: 0.9rem 1.3rem; background: var(--pergamino-2); border-left: 3px solid var(--burdeos); }
+  .biblia:hover strong { color: var(--burdeos); }
+  .biblia strong { font-weight: 500; font-size: 1.25rem; color: var(--burdeos-osc); }
   .biblia span:last-child { color: var(--tinta-suave); font-style: italic; }
 
   .buscador { display: grid; gap: 1.3rem; margin-bottom: 1.5rem; }
@@ -87,17 +87,17 @@ const autores = [...new Set(recursos.map((r) => r.data.autor))].sort((a, b) => a
   .tipos { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.6rem; }
   .chip {
     font-family: var(--capitales); font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase;
-    background: transparent; color: var(--tinta); border: 1px solid var(--linea); border-radius: 999px;
-    padding: 0.45rem 1rem; cursor: pointer; transition: all 0.2s;
+    background: transparent; color: var(--tinta); border: 1px solid var(--linea); border-radius: 0;
+    padding: 0.55rem 1rem; cursor: pointer; transition: all 0.2s;
   }
   .chip i { font-style: normal; color: var(--oro); }
   .chip span { font-family: var(--serif); letter-spacing: 0; opacity: 0.6; margin-left: 0.2rem; }
   .chip:hover { border-color: var(--burdeos); color: var(--burdeos); }
-  .chip[aria-pressed='true'] { background: var(--burdeos); border-color: var(--burdeos); color: var(--pergamino); }
+  .chip[aria-pressed='true'] { background: var(--burdeos); border-color: var(--burdeos); color: #fff; }
   .chip[aria-pressed='true'] i { color: var(--oro-claro); }
   .selectores { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
   .resultado { font-style: italic; color: var(--tinta-suave); margin: 0 0 1.2rem; }
-  .rejilla { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(13.5rem, 1fr)); gap: 2.5rem 1.8rem; }
+  .rejilla { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr)); gap: 1.8rem 1.3rem; }
   .vacio { text-align: center; padding: 3rem 0; font-style: italic; }
   @media (max-width: 680px) { .selectores { grid-template-columns: 1fr; } .rejilla { grid-template-columns: 1fr 1fr; gap: 1.8rem 1rem; } }
 </style>

@@ -1,7 +1,6 @@
 ---
 import { NAV, SITE } from '../config';
 import { url } from '../lib/url';
-import crucifijo from '../assets/cristo.webp';
 
 const actual = Astro.url.pathname.replace(import.meta.env.BASE_URL.replace(/\/$/, ''), '') || '/';
 const casa = (href: string) =>
@@ -11,33 +10,27 @@ const elegida = NAV.filter((n) => casa(n.href)).sort((a, b) => b.href.length - a
 const activo = (href: string) => href === elegida;
 ---
 <header class="cabecera">
-  <div class="contenedor marca">
+  <div class="contenedor barra">
     <a href={url('/')} class="logo">
-      <img class="crucifijo" src={crucifijo.src} alt="" width={crucifijo.width} height={crucifijo.height} />
-      <span class="rotulo">
-        <span class="nombre">{SITE.nombre}</span>
-        <span class="sub">{SITE.subtitulo}</span>
-      </span>
+      <span class="flor" aria-hidden="true">⚜</span>
+      <span class="nombre">{SITE.nombre}</span>
     </a>
-    <div class="lado">
-      <span class="lema" lang="la">Ad maiorem Dei gloriam</span>
-      <button type="button" class="tema" id="boton-tema" aria-label="Cambiar a modo oscuro" title="Modo oscuro">
-        <svg class="luna" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" /></svg>
-        <svg class="sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" /><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1" /></svg>
-      </button>
-    </div>
-  </div>
-  <nav class="nav" aria-label="Principal">
+    <nav class="nav" aria-label="Principal">
+      <ul class="menu">
+        {NAV.map((n) => <li><a href={url(n.href)} aria-current={activo(n.href) ? 'page' : undefined}>{n.label}</a></li>)}
+      </ul>
+    </nav>
+    <button type="button" class="tema" id="boton-tema" aria-label="Cambiar a modo oscuro" title="Modo oscuro">
+      <svg class="luna" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" /></svg>
+      <svg class="sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" /><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1" /></svg>
+    </button>
     <details class="menu-movil">
-      <summary><span>Menú</span></summary>
+      <summary aria-label="Menú"><span>Menú</span></summary>
       <ul>
         {NAV.map((n) => <li><a href={url(n.href)} aria-current={activo(n.href) ? 'page' : undefined}>{n.label}</a></li>)}
       </ul>
     </details>
-    <ul class="contenedor menu">
-      {NAV.map((n) => <li><a href={url(n.href)} aria-current={activo(n.href) ? 'page' : undefined}>{n.label}</a></li>)}
-    </ul>
-  </nav>
+  </div>
 </header>
 
 <script>
@@ -46,7 +39,7 @@ const activo = (href: string) => href === elegida;
     const oscuro = document.documentElement.dataset.tema === 'oscuro';
     boton?.setAttribute('aria-label', oscuro ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro');
     boton?.setAttribute('title', oscuro ? 'Modo claro' : 'Modo oscuro');
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', oscuro ? '#1a1012' : '#4a0d17');
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', oscuro ? '#1a1413' : '#ffffff');
   };
   boton?.addEventListener('click', () => {
     const nuevo = document.documentElement.dataset.tema === 'oscuro' ? 'claro' : 'oscuro';
@@ -58,73 +51,42 @@ const activo = (href: string) => href === elegida;
 </script>
 
 <style>
-  .cabecera { background: var(--carmesi) var(--damasco); }
-  .marca { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.3rem 0; }
-  .logo { display: inline-flex; align-items: center; gap: 0.85rem; text-decoration: none; }
-  .crucifijo { height: 5rem; width: auto; filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.45)); }
-  .rotulo { display: flex; flex-direction: column; border-left: 1px solid #a8872f; padding-left: 0.9rem; }
-  .nombre {
-    font-family: var(--capitales);
-    font-weight: 600;
-    font-size: clamp(1.25rem, 4.6vw, 1.85rem);
-    letter-spacing: 0.09em;
-    line-height: 1.1;
-    background: linear-gradient(180deg, #fff3c4 20%, #e3bd5c 60%, #b98c2c);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-    white-space: nowrap;
+  .cabecera { background: var(--papel); position: relative; z-index: 5; }
+  .barra { display: flex; align-items: center; gap: 1.5rem; padding: 0.9rem 0; width: min(100% - 2.5rem, 78rem); }
+  .logo { display: inline-flex; align-items: center; gap: 0.6rem; text-decoration: none; color: var(--tinta); white-space: nowrap; }
+  .flor { color: var(--burdeos); font-size: 1.3rem; line-height: 1; }
+  .nombre { font-family: var(--capitales); font-weight: 600; font-size: 1.05rem; letter-spacing: 0.22em; text-transform: uppercase; }
+  .nav { margin-left: auto; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  .menu { display: flex; gap: 1.3rem; }
+  .nav a {
+    font-family: var(--capitales); font-size: 0.68rem; letter-spacing: 0.15em; white-space: nowrap; text-transform: uppercase;
+    text-decoration: none; color: var(--tinta); padding: 0.25rem 0; border-bottom: 1px solid transparent;
   }
-  .sub {
-    font-family: var(--capitales);
-    font-size: clamp(0.58rem, 2.1vw, 0.74rem);
-    letter-spacing: 0.34em;
-    text-transform: uppercase;
-    color: #f3e6c4;
-    margin-top: 0.25rem;
-    white-space: nowrap;
-  }
-  .lado { display: flex; align-items: center; gap: 1.2rem; }
+  .nav a:hover { color: var(--burdeos); }
+  .nav a[aria-current='page'], .menu-movil a[aria-current='page'] { color: var(--burdeos); border-bottom-color: var(--burdeos); }
   .tema {
-    display: grid; place-items: center; width: 2.4rem; height: 2.4rem; flex: none;
-    background: transparent; border: 1px solid #a8872f; border-radius: 50%; color: #e9d08a; cursor: pointer;
+    display: grid; place-items: center; width: 2.2rem; height: 2.2rem; flex: none;
+    background: transparent; border: 1px solid var(--linea); border-radius: 50%; color: var(--burdeos); cursor: pointer;
   }
-  .tema:hover { background: rgba(233, 208, 138, 0.12); }
-  .tema svg { width: 1.2rem; height: 1.2rem; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
+  .tema:hover { border-color: var(--burdeos); }
+  .tema svg { width: 1.1rem; height: 1.1rem; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
   .tema .luna { fill: currentColor; stroke: none; }
   .tema .sol { display: none; }
   :global([data-tema='oscuro']) .tema .sol { display: block; }
   :global([data-tema='oscuro']) .tema .luna { display: none; }
-  .lema { font-family: var(--titulares); font-style: italic; font-size: 1.15rem; color: #e9d08a; }
-  @media (max-width: 700px) { .lema { display: none; } .crucifijo { height: 4.4rem; } }
-  .nav { background: var(--menu); border-top: 2px solid var(--oro); border-bottom: 1px solid var(--linea); box-shadow: 0 2px 10px -6px rgba(43, 33, 27, 0.25); }
-  ul { list-style: none; margin: 0; padding: 0; }
-  .menu { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.2rem 1.15rem; padding: 0.55rem 0; flex-wrap: nowrap; width: min(100% - 1.5rem, 80rem); margin-inline: auto; }
-  .nav a {
-    font-family: var(--capitales);
-    font-size: 0.72rem;
-    letter-spacing: 0.1em;
-    white-space: nowrap;
-    text-transform: uppercase;
-    text-decoration: none;
-    color: var(--tinta);
-    padding: 0.25rem 0;
-    border-bottom: 1px solid transparent;
-  }
-  .nav a:hover { color: var(--burdeos); }
-  .nav a[aria-current='page'] { color: var(--burdeos); border-bottom-color: var(--oro); }
-  .menu-movil { display: none; }
-  @media (max-width: 1180px) {
-    .menu { display: none; }
-    .menu-movil { display: block; text-align: center; }
-    .menu-movil summary {
-      list-style: none; cursor: pointer; padding: 0.7rem;
-      font-family: var(--capitales); letter-spacing: 0.2em; text-transform: uppercase; font-size: 0.85rem; color: var(--burdeos);
-    }
-    .menu-movil summary::-webkit-details-marker { display: none; }
-    .menu-movil summary::before { content: '☰  '; }
-    .menu-movil[open] summary::before { content: '✕  '; }
-    .menu-movil ul { padding: 0 0 1rem; }
-    .menu-movil li { padding: 0.35rem 0; }
+  .menu-movil { display: none; position: relative; }
+  .menu-movil summary { list-style: none; cursor: pointer; padding: 0.4rem 0.2rem; font-family: var(--capitales); letter-spacing: 0.2em; text-transform: uppercase; font-size: 0.75rem; color: var(--burdeos); }
+  .menu-movil summary::-webkit-details-marker { display: none; }
+  .menu-movil summary::before { content: '☰  '; }
+  .menu-movil[open] summary::before { content: '✕  '; }
+  .menu-movil ul { position: absolute; right: 0; top: 100%; min-width: 15rem; background: var(--papel); border: 1px solid var(--linea); padding: 0.6rem 1.1rem; box-shadow: 0 10px 24px -12px rgba(0,0,0,0.5); }
+  .menu-movil li { padding: 0.35rem 0; }
+  .menu-movil a { font-family: var(--capitales); font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; text-decoration: none; color: var(--tinta); border-bottom: 1px solid transparent; }
+  @media (max-width: 1420px) {
+    .nav { display: none; }
+    .menu-movil { display: block; margin-left: auto; }
+    .tema { order: 3; }
+    .menu-movil { order: 2; }
   }
 </style>

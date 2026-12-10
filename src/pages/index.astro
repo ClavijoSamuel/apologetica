@@ -9,6 +9,7 @@ import { url, fechaLarga } from '../lib/url';
 import corazones from '../assets/sagrados-corazones.webp';
 
 const hoy = new Date();
+const mes = (d: Date) => d.toLocaleDateString('es-ES', { month: 'short', timeZone: 'UTC' }).replace('.', '').toUpperCase();
 const anuncios = (await getCollection('anuncios', (a) => !a.data.caduca || a.data.caduca >= hoy))
   .sort((a, b) => Number(b.data.fijado) - Number(a.data.fijado) || b.data.fecha.valueOf() - a.data.fecha.valueOf())
   .slice(0, 4);
@@ -26,16 +27,16 @@ const secciones = [
 ];
 ---
 <Base>
-  <section class="portico">
+  <section class="portico franja">
     <div class="contenedor">
       <img class="corazones" src={corazones.src} width={corazones.width} height={corazones.height} alt="Sagrado Corazón de Jesús e Inmaculado Corazón de María" />
       <div class="hornacina">
-        <p class="etiqueta">Sursum corda</p>
+        <p class="etiqueta">Apologética católica</p>
         <h1>Dar razón de la esperanza</h1>
         <p class="cita">«Estad siempre dispuestos a dar respuesta a todo el que os pida razón de vuestra esperanza»<br /><span class="versalitas">1 Pe 3, 15</span></p>
         <div class="acciones">
-          <a class="boton secundario" href={url('/biblioteca')}>Entrar en la biblioteca</a>
-          <a class="boton" href={SITE.youtube.url} target="_blank" rel="noopener">Ver el canal</a>
+          <a class="boton" href={url('/biblioteca')}>Entrar en la biblioteca</a>
+          <a class="boton secundario" href={SITE.youtube.url} target="_blank" rel="noopener">Ver el canal</a>
         </div>
       </div>
     </div>
@@ -51,10 +52,12 @@ const secciones = [
         <ul class="anuncios">
           {anunciosRender.map(({ a, Content }) => (
             <li class:list={{ fijado: a.data.fijado }}>
-              <time datetime={a.data.fecha.toISOString()}>{fechaLarga(a.data.fecha)}</time>
-              <h3>{a.data.titulo}</h3>
-              <div class="cuerpo"><Content /></div>
-              {a.data.enlace && <a href={url(a.data.enlace)}>{a.data.textoEnlace ?? 'Saber más'} →</a>}
+              <time datetime={a.data.fecha.toISOString()}><b>{a.data.fecha.getUTCDate()}</b><small>{mes(a.data.fecha)}</small></time>
+              <div class="texto-anuncio">
+                <h3>{a.data.fijado && <span class="cruz">✠ </span>}{a.data.titulo}</h3>
+                <div class="cuerpo"><Content /></div>
+                {a.data.enlace && <a href={url(a.data.enlace)}>{a.data.textoEnlace ?? 'Saber más'} →</a>}
+              </div>
             </li>
           ))}
         </ul>
@@ -92,7 +95,7 @@ const secciones = [
     <p class="centrado mas"><a class="boton secundario" href={url('/biblioteca')}>Ver toda la biblioteca</a></p>
   </section>
 
-  <section class="seccion bandas">
+  <section class="seccion bandas franja">
     <div class="contenedor secciones">
       {secciones.map((s) => (
         <a class="seccion-tarjeta" href={url(s.href)}>
@@ -106,62 +109,53 @@ const secciones = [
 </Base>
 
 <style>
-  .portico {
-    background: url('../assets/resplandor.svg') center -11rem / 36rem no-repeat, var(--damasco), radial-gradient(ellipse at center, #6e1423, var(--noche) 85%);
-    border-bottom: 6px double #c9a447;
-    padding: 1.2rem 0 1.8rem;
-    text-align: center;
-    color: #f8edcc;
-  }
-  .corazones { width: min(10.5rem, 45%); height: auto; margin: 0 auto 0.2rem; filter: drop-shadow(0 0 28px rgba(255, 214, 110, 0.45)); }
-  .hornacina { text-shadow: 0 2px 14px #23060c, 0 0 4px #23060c; background: radial-gradient(closest-side, rgba(35, 6, 12, 0.7), rgba(35, 6, 12, 0.45) 60%, transparent); padding: 0.6rem 0 0.4rem; }
-  .hornacina .etiqueta { color: #f1d98f; font-size: 0.85rem; }
-  .portico h1 { color: #fbe8ac; margin: 0.1em 0 0.3em; font-size: clamp(2.1rem, 4.6vw, 3.4rem); text-wrap: balance; }
-  .cita { font-size: 1.2rem; font-style: italic; max-width: 38rem; margin: 0 auto 1.3rem; text-wrap: balance; }
-  .cita .versalitas { font-style: normal; color: #f1d98f; font-size: 1.05rem; }
-  .acciones { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; text-shadow: none; }
+  .portico { padding: 2.2rem 0; text-align: left; }
+  .portico .contenedor { display: flex; align-items: center; gap: 3rem; }
+  .corazones { width: 11rem; height: auto; flex: none; filter: drop-shadow(0 0 30px rgba(201, 169, 90, 0.5)); }
+  .hornacina .etiqueta { color: var(--oro-claro); letter-spacing: 0.45em; font-size: 0.72rem; }
+  .portico h1 { color: #fbf3dc; margin: 0.2em 0 0.4em; text-wrap: balance; }
+  .cita { font-size: 1.2rem; font-style: italic; max-width: 38rem; margin: 0 0 0.6rem; color: #e6d9b8; }
+  .cita .versalitas { font-style: normal; color: var(--oro-claro); font-size: 1rem; }
+  .acciones { display: flex; gap: 0.9rem; flex-wrap: wrap; margin-top: 1rem; }
 
-  .tablon-y-videos { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr); gap: 3.5rem; }
+  .tablon-y-videos { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3.5rem; }
   .izq { text-align: left; margin-bottom: 1.2rem; }
-  .anuncios { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
-  .anuncios li {
-    background: var(--papel) border-box;
-    border: 20px solid transparent;
-    border-image: var(--marco);
-    border-image-width: 20px;
-    padding: 0.2rem 0.5rem;
-    box-shadow: 0 6px 14px -10px rgba(43, 33, 27, 0.5);
-  }
-  .anuncios li.fijado { position: relative; }
-  .anuncios li.fijado::before { content: '✠'; position: absolute; top: 0; right: 0.3rem; color: var(--oro); }
-  .anuncios time { font-family: var(--capitales); font-size: 0.66rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--burdeos); }
-  .anuncios h3 { font-family: var(--titulares); font-size: 1.4rem; letter-spacing: 0; margin: 0.2rem 0 0.4rem; color: var(--tinta); }
-  .cuerpo { font-size: 1.02rem; line-height: 1.5; }
-  .cuerpo :global(p) { margin-bottom: 0.5em; }
+  .anuncios { list-style: none; margin: 0; padding: 0; }
+  .anuncios li { display: grid; grid-template-columns: 4.2rem 1fr; gap: 1.1rem; padding: 1.1rem 0; border-top: 1px solid var(--linea); }
+  .anuncios time { text-align: center; color: var(--burdeos); }
+  .anuncios time b { display: block; font-family: var(--capitales); font-weight: 400; font-size: 2.3rem; line-height: 1; }
+  .anuncios time small { font-family: var(--capitales); font-size: 0.62rem; letter-spacing: 0.2em; color: var(--tinta-suave); }
+  .anuncios h3 { font-size: 1.35rem; letter-spacing: 0; margin: 0 0 0.3rem; color: var(--tinta); font-family: var(--titulares); font-weight: 500; }
+  .cruz { color: var(--oro); }
+  .cuerpo { font-size: 1.02rem; line-height: 1.5; color: var(--tinta-suave); }
+  .cuerpo :global(p) { margin-bottom: 0.4em; }
   .mas { margin-top: 1.5rem; }
 
   .biblia { display: grid; gap: 0.3rem; text-align: center; text-decoration: none; color: inherit; max-width: 46rem; margin: 0 auto; transition: transform 0.25s; }
   .biblia:hover { transform: translateY(-2px); }
-  .biblia strong { font-family: var(--titulares); font-weight: 400; font-size: clamp(2rem, 4vw, 2.6rem); color: var(--burdeos-osc); line-height: 1.1; }
+  .biblia strong { font-weight: 400; font-size: clamp(1.8rem, 4vw, 2.3rem); color: var(--burdeos-osc); line-height: 1.1; }
   .biblia .sub { color: var(--tinta-suave); font-style: italic; }
   .biblia .ir { color: var(--burdeos); margin-top: 0.3rem; }
-  .rejilla { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem 1.6rem; }
+  .rejilla { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 12rem)); justify-content: center; gap: 1.6rem 1.8rem; }
 
-  .bandas { background: var(--carmesi) var(--damasco); border-top: 6px double #c9a447; border-bottom: 6px double #c9a447; margin-top: 2rem; }
-  .secciones { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
-  .seccion-tarjeta {
-    display: block; text-align: center; text-decoration: none; color: inherit;
-    padding: 1.2rem 0.4rem; border: 22px solid transparent; border-image: var(--marco); background: var(--papel) border-box;
-    transition: transform 0.25s, box-shadow 0.25s;
-  }
-  .seccion-tarjeta:hover { transform: translateY(-3px); box-shadow: 0 10px 22px -12px rgba(43, 33, 27, 0.5); }
-  .latin { font-style: italic; color: var(--rubrica); }
-  .seccion-tarjeta h3 { font-family: var(--titulares); margin: 0.3rem 0 0.6rem; font-size: 1.5rem; line-height: 1.15; }
-  .seccion-tarjeta p { font-size: 1rem; color: var(--tinta-suave); margin: 0; }
+  .bandas { margin-top: 2rem; padding: 2.2rem 0; }
+  .secciones { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+  .seccion-tarjeta { display: block; text-align: left; text-decoration: none; color: inherit; border-left: 1px solid var(--oro-claro); padding-left: 1.2rem; transition: transform 0.25s; }
+  .seccion-tarjeta:hover { transform: translateY(-3px); }
+  .latin { font-style: italic; color: var(--oro-claro); }
+  .seccion-tarjeta h3 { margin: 0.2rem 0 0.4rem; font-size: 1.35rem; line-height: 1.15; color: #fbf3dc; font-family: var(--titulares); font-weight: 500; letter-spacing: 0; }
+  .seccion-tarjeta p { font-size: 1rem; color: #e6d9b8; margin: 0; }
 
   @media (max-width: 960px) {
     .tablon-y-videos { grid-template-columns: 1fr; }
-    .rejilla, .secciones { grid-template-columns: repeat(2, 1fr); }
+    .rejilla { grid-template-columns: repeat(3, minmax(0, 12rem)); }
+    .secciones { grid-template-columns: repeat(2, 1fr); }
   }
-  @media (max-width: 520px) { .secciones { grid-template-columns: 1fr; } .rejilla { gap: 1.5rem 1rem; } }
+  @media (max-width: 640px) {
+    .portico .contenedor { flex-direction: column; text-align: center; gap: 1rem; }
+    .corazones { width: 7rem; }
+    .acciones { justify-content: center; }
+    .rejilla { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 520px) { .secciones { grid-template-columns: 1fr; } }
 </style>
