@@ -23,6 +23,12 @@ const autores = [...new Set(recursos.map((r) => r.data.autor))].sort((a, b) => a
       <span>La Escritura explicada apologéticamente, libro a libro. Ya disponible toda la Biblia, del Génesis al Apocalipsis.</span>
     </a>
 
+    <a class="biblia" href={url('/biblioteca/doctrinas-explicadas')}>
+      <span class="etiqueta">Nueva sección</span>
+      <strong>Doctrinas explicadas</strong>
+      <span>Las doctrinas de la Iglesia, una a una, con sus fuentes.</span>
+    </a>
+
     <form class="buscador" id="buscador" role="search" onsubmit="return false">
       <div class="campo-busqueda">
         <label for="q">Buscar</label>

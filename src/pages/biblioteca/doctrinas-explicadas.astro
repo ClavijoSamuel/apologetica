@@ -1,0 +1,24 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Encabezado from '../../components/Encabezado.astro';
+import Tarjeta from '../../components/Tarjeta.astro';
+import { url } from '../../lib/url';
+
+// Para añadir un documento a esta sección, pon «seccion: doctrinas» en su ficha.
+const doctrinas = (await getCollection('biblioteca', (r) => r.data.seccion === 'doctrinas'))
+  .sort((a, b) => a.data.fecha.valueOf() - b.data.fecha.valueOf());
+---
+<Base titulo="Doctrinas explicadas" descripcion="Las doctrinas católicas explicadas con sus fuentes en la Escritura, la Tradición y el Magisterio.">
+  <Encabezado titulo="Doctrinas explicadas" latin="Fides quaerens intellectum">
+    <p>Las doctrinas de la Iglesia explicadas con sus fuentes en la Escritura, la Tradición y el Magisterio.</p>
+  </Encabezado>
+  <section class="contenedor">
+    <p><a href={url('/biblioteca')}>Volver a la Biblioteca</a></p>
+    <ul class="rejilla">{doctrinas.map((r) => <Tarjeta recurso={r} />)}</ul>
+  </section>
+</Base>
+
+<style>
+  .rejilla { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); gap: 2rem 1.5rem; }
+</style>

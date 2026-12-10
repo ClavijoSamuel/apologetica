@@ -29,6 +29,8 @@ const biblioteca = defineCollection({
     titulo: z.string(),
     tipo: z.enum(Object.keys(TIPOS) as [keyof typeof TIPOS, ...(keyof typeof TIPOS)[]]),
     tema: z.enum(TEMAS),
+    /** Sección especial de la biblioteca en la que aparece. */
+    seccion: z.enum(['doctrinas']).optional(),
     autor: z.string(),
     /** Año o fecha de la obra (texto libre: «1907», «s. IV»…). */
     epoca: z.string().optional(),
