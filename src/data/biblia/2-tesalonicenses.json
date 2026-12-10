@@ -1,0 +1,51 @@
+{
+  "slug": "2-tesalonicenses",
+  "libro": "2 Tesalonicenses",
+  "abreviatura": "2 Tes",
+  "seccion": "Cartas y Apocalipsis",
+  "titulo": "Estudio Apologético de la Segunda Carta a los Tesalonicenses",
+  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
+  "autor": "Samuel Clavijo",
+  "fichas": [
+    {
+      "n": 1,
+      "pasaje": "2 Tes 2,15; 3,6 (con 1 Cor 11,2; 2 Tim 2,2)",
+      "tema": "«Mantened las tradiciones que os hemos enseñado, de palabra o por carta»",
+      "fuerza": "SÓLIDO",
+      "nivel": "solido",
+      "objecion": "Los protestantes sostienen que la Escritura es la única regla infalible de fe (Westminster I,6: «todo el consejo de Dios… está expresamente establecido en la Escritura o puede deducirse de ella»), y que no hay tradiciones apostólicas vinculantes fuera de ella.",
+      "respuesta": "Pablo escribe: «Así pues, hermanos, manteneos firmes y conservad las tradiciones (paradóseis) que os hemos enseñado, ya sea de palabra, ya por carta nuestra» (2,15); y: «os mandamos, hermanos, en nombre del Señor Jesucristo, que os apartéis de todo hermano que viva desordenadamente y no según la tradición que recibieron de nosotros» (3,6). Pablo pone al mismo nivel lo transmitido oralmente y lo transmitido por escrito, y manda conservar ambas cosas. No dice que lo oral vaya a ponerse por escrito ni que, una vez escrito el Nuevo Testamento, la tradición oral pierda su valor. Es el texto clásico de la Tradición apostólica (Dei Verbum 8; CIC 76-82). La Escritura misma no dice en ningún lugar que solo ella sea regla de fe: esa doctrina no está «expresamente establecida» en la Escritura.",
+      "apoyo": "1 Cor 11,2.23; 15,1-3; 1 Tes 2,13; 2 Tes 2,15; 3,6; 2 Tim 1,13-14; 2,2; Jds 3; Basilio, Sobre el Espíritu Santo 27,66 (verificar); Dei Verbum 7-10; CIC 76-83.",
+      "replica": "«Las tradiciones orales de Pablo se incorporaron luego al Nuevo Testamento; hoy no podemos saber cuáles eran fuera de él». Respuesta: la Escritura no afirma que todas se escribieran. Y hay tradiciones que todos los cristianos reciben y no están escritas en la Biblia: el canon, el domingo en lugar del sábado, el bautismo de niños (para la mayoría), la fórmula trinitaria de Nicea. Basilio menciona prácticas recibidas por tradición no escrita, como la señal de la cruz y la orientación hacia el oriente en la oración."
+    },
+    {
+      "n": 2,
+      "pasaje": "2 Tes 2,3-12 (con 1 Tim 4,1; 2 Tim 4,3-4)",
+      "tema": "La apostasía y el «hombre de la impiedad»: ¿es el Papa el Anticristo?",
+      "fuerza": "SÓLIDO (respuesta)",
+      "nivel": "solido",
+      "objecion": "Los reformadores identificaron al Papa con el Anticristo y con el «hombre de la impiedad que se sienta en el templo de Dios» (2,4): así lo dicen los Artículos de Esmalcalda luteranos (II,4) y la Confesión de Westminster en su versión original (XXV,6). Hoy muchas iglesias protestantes han abandonado esa identificación, pero sigue viva en ambientes fundamentalistas y adventistas.",
+      "respuesta": "Pablo habla de una apostasía y de un personaje concreto, «el hombre de la impiedad, el hijo de la perdición, que se opone y se alza contra todo lo que se llama Dios o es objeto de culto, hasta sentarse en el santuario de Dios, presentándose como si fuera Dios» (2,3-4). El Papa no se presenta como Dios, sino como «siervo de los siervos de Dios», y enseña la divinidad de Cristo y la Trinidad. La tradición cristiana antigua entendió el texto como referido a un personaje del final de los tiempos (Ireneo, Contra las herejías V,25; Agustín, Ciudad de Dios XX,19), no a una institución. La identificación del Papa con el Anticristo surgió en la polémica medieval y de la Reforma, y la Westminster revisada por muchas iglesias presbiterianas la ha suprimido (verificar la revisión estadounidense de 1903 y otras). La Iglesia enseña que antes de la venida de Cristo la Iglesia pasará por una prueba final y una impostura religiosa, la del Anticristo (CIC 675-677).",
+      "apoyo": "Dan 7,25; 11,36; Mt 24,23-24; 2 Tes 2,1-12; 1 Jn 2,18-22 («el anticristo es el que niega al Padre y al Hijo»); 4,3; Ireneo, Contra las herejías V,25-30; Agustín, Ciudad de Dios XX,19; CIC 675-677.",
+      "replica": "«\"Se sienta en el templo de Dios\" significa que estará dentro de la Iglesia, y el Papa recibe honores casi divinos». Respuesta: Juan define al anticristo como «el que niega al Padre y al Hijo» (1 Jn 2,22) y «el que no confiesa a Jesucristo venido en la carne» (4,3). El Papa confiesa ambas cosas. La veneración que recibe como pastor no es adoración."
+    }
+  ],
+  "descartados": [
+    {
+      "pasaje": "2 Tes 3,10 («el que no quiera trabajar, que no coma»)",
+      "motivo": "Sin disputa."
+    },
+    {
+      "pasaje": "2 Tes 1,8-9 (castigo eterno lejos del Señor)",
+      "motivo": "Ver Is 66,24."
+    }
+  ],
+  "solidos": [
+    {
+      "pasaje": "2 Tes 2,15",
+      "porque": "Tradiciones «de palabra o por carta»: las dos formas, al mismo nivel.",
+      "ficha": 1
+    }
+  ],
+  "solidosTitulo": "El pasaje más sólido"
+}

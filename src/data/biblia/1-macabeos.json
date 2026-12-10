@@ -1,0 +1,75 @@
+{
+  "slug": "1-macabeos",
+  "libro": "1 Macabeos",
+  "abreviatura": "1 Mac",
+  "seccion": "Históricos",
+  "titulo": "Estudio Apologético de 1 Macabeos",
+  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
+  "autor": "Samuel Clavijo",
+  "fichas": [
+    {
+      "n": 1,
+      "pasaje": "1 Mac 4,36-59 (con Jn 10,22-23)",
+      "tema": "La Dedicación del Templo: una fiesta que Jesús celebra",
+      "fuerza": "SÓLIDO (Jn 10,22) · COMPLEMENTARIO (canon)",
+      "nivel": "solido",
+      "objecion": "Los protestantes excluyen 1 Macabeos del canon y, con frecuencia, afirman que Jesús y los apóstoles nunca citan ni aluden a los deuterocanónicos. La tradición reformada estricta, además, rechaza las fiestas que no ha mandado Dios expresamente (principio regulador del culto).",
+      "respuesta": "Judas Macabeo purifica el Templo profanado por Antíoco IV, levanta un altar nuevo y lo dedica con ocho días de fiesta; luego «Judas, sus hermanos y toda la asamblea de Israel establecieron que cada año se celebrasen los días de la dedicación del altar» (4,52-59). Es la fiesta de Janucá. San Juan anota: «se celebraba en Jerusalén la fiesta de la Dedicación; era invierno, y Jesús se paseaba en el Templo por el pórtico de Salomón» (Jn 10,22-23). Dos consecuencias: (1) Jesús participa en una fiesta cuyo origen solo narra 1 Macabeos, lo que muestra que el Nuevo Testamento da por supuesta su historia (no prueba por sí solo su canonicidad, pero desmiente que los deuterocanónicos fueran ajenos al mundo de Jesús); (2) una fiesta instituida por la autoridad del pueblo de Dios, sin mandato mosaico, es aceptada por Jesús, que en ella se revela: «el Padre y yo somos uno» (Jn 10,30) y «el Padre me consagró» (10,36), en clara alusión a la consagración del altar.",
+      "apoyo": "Jn 10,22-38; Est 9,20-32 (Purim, ver estudio de Ester); 2 Mac 1,9.18; 10,1-8; Agustín, Ciudad de Dios XVIII,36 (verificar); Trento, Ses. IV.",
+      "replica": "«Que Jesús celebrara una fiesta no hace canónico el libro que la cuenta». Respuesta: es verdad, y conviene decirlo así. El argumento es doble y modesto: refuta el tópico de que los deuterocanónicos son ajenos al Nuevo Testamento y muestra que Jesús no rechazó una fiesta de institución humana. Para el canon hay que usar otros argumentos (recepción de la Iglesia, uso de la Septuaginta, Heb 11,35 con 2 Mac 6-7)."
+    },
+    {
+      "n": 2,
+      "pasaje": "1 Mac 2,49-64, en especial 2,52 (con Gén 22; Sant 2,21-23)",
+      "tema": "«Abrahán fue hallado fiel en la prueba y le fue reputado como justicia»",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Luteranos y reformados leen Gén 15,6 con Rom 4,3: Abrahán fue justificado solo por la fe, antes y sin las obras. La fe que justifica es pura confianza en la promesa, y la obediencia posterior (Gén 22) es fruto, no parte, de la justificación.",
+      "respuesta": "En su testamento, Matatías recorre las obras de los padres y pregunta: «¿No fue hallado Abrahán fiel en la prueba, y se le reputó como justicia?» (2,52). Une Gén 15,6 con la prueba del sacrificio de Isaac (Gén 22). Es exactamente la lectura de Santiago: «Abrahán, nuestro padre, ¿no fue justificado por las obras cuando ofreció a su hijo Isaac sobre el altar? … y se cumplió la Escritura: \"Creyó Abrahán a Dios y le fue reputado como justicia\"» (Sant 2,21-23). El texto muestra que la tradición judía anterior a Cristo entendía la fe de Abrahán como fidelidad probada, no como un acto aislado. La doctrina católica no niega que la justificación sea gratuita (Trento, Ses. VI, cap. 8), pero enseña que la fe viva actúa por la caridad (Gál 5,6) y que el justo crece en la justicia por las obras hechas en gracia (Trento, Ses. VI, cap. 10; CIC 1987-1995 y 2006-2011).",
+      "apoyo": "Gén 15,6; 22,1-18; Sant 2,14-26; Gál 5,6; Heb 11,17-19; Eclo 44,19-21; Trento, Ses. VI, caps. 7-10 y can. 24; CIC 1987-1995.",
+      "replica": "«Santiago habla de justificación ante los hombres (demostrar la fe); Pablo, ante Dios». Respuesta: Santiago cita la misma frase de Gén 15,6 que Pablo y dice «ya veis que el hombre es justificado por las obras y no solo por la fe» (2,24). Que 1 Mac 2,52 y Eclo 44,20 lean así a Abrahán, antes de Cristo, muestra que la lectura de Santiago no es una excentricidad. Remite al estudio de Génesis (Gén 15 y 22) y de Santiago."
+    },
+    {
+      "n": 3,
+      "pasaje": "1 Mac 4,46; 9,27; 14,41 (con Josefo, Contra Apión I,8)",
+      "tema": "«Hasta que surja un profeta»: ¿se cerró la inspiración?",
+      "fuerza": "COMPLEMENTARIO (respuesta defensiva)",
+      "nivel": "complementario",
+      "objecion": "Es un argumento clásico de apologistas protestantes (por ejemplo, los que siguen a Roger Beckwith o a Norman Geisler): el propio 1 Macabeos reconoce que en su tiempo no había profetas (4,46; 9,27; 14,41); Flavio Josefo dice que, desde Artajerjes, los libros no merecen la misma fe «por no haber habido una sucesión exacta de profetas». Luego los libros de esa época no pueden ser Escritura.",
+      "respuesta": "El argumento supone que solo un profeta puede escribir un libro inspirado, y eso no lo enseña la Escritura: Proverbios, Eclesiastés, Rut, Ester o Crónicas no son obra de profetas, y los evangelios de Marcos y Lucas tampoco son de apóstoles. Inspiración y oficio profético no coinciden (CIC 105-106). Además, 1 Macabeos no pretende hablar en nombre de Dios: narra, y su honestidad al reconocer que falta un profeta es un dato de fiabilidad, no de falta de inspiración. En cuanto a Josefo, su testimonio es el de un judío fariseo de finales del siglo I, no el de Cristo ni el de los apóstoles; y el canon judío no estaba cerrado de modo uniforme en tiempos de Jesús (los saduceos, por ejemplo, daban primacía a la Torá). La Iglesia recibió el canon de los apóstoles, que usaban la Biblia griega, no de la sinagoga posterior.",
+      "apoyo": "2 Tim 3,16; 2 Pe 1,20-21; Lc 1,1-4; Dei Verbum 11; CIC 105-106 y 120; Agustín, Ciudad de Dios XVIII,36 (verificar).",
+      "replica": "«Jesús habla de \"la Ley y los Profetas\" y de la sangre desde Abel hasta Zacarías (Lc 11,51), es decir, de Génesis a Crónicas, el canon hebreo». Respuesta: Lc 11,51 cita el primer y el último asesinato de un justo narrados en la Biblia, no define un canon; además, el orden que termina en Crónicas es tardío y no consta que existiera fijado en tiempos de Jesús (verificar). «La Ley y los Profetas» es una expresión global que no excluye otros libros (los Salmos, por ejemplo, se citan aparte en Lc 24,44)."
+    }
+  ],
+  "descartados": [
+    {
+      "pasaje": "1 Mac 12,9 («tenemos como consuelo los libros santos»)",
+      "motivo": "A veces lo usan los protestantes a favor de la suficiencia de la Escritura. El contexto es una carta diplomática a Esparta; no dice nada sobre la exclusividad de la Escritura. Sin valor en ningún sentido."
+    },
+    {
+      "pasaje": "1 Mac 3,47-48 (ayuno, saco y ceniza; consultan el libro de la Ley)",
+      "motivo": "Ver Judit 4 y Ester 4: misma práctica penitencial."
+    },
+    {
+      "pasaje": "1 Mac 1,54-57 («la abominación de la desolación»)",
+      "motivo": "Clave para entender Dan 11,31 y Mt 24,15; sin disputa con los protestantes. Ver estudio de Daniel."
+    },
+    {
+      "pasaje": "1 Mac 2,29-41 (combatir en sábado)",
+      "motivo": "Interesante frente a sabatistas (la ley del sábado cede ante la vida; cf. Mc 2,27; 3,4), pero secundario. Ver Éx 20 en el estudio del Éxodo."
+    }
+  ],
+  "solidos": [
+    {
+      "pasaje": "1 Mac 4,59 con Jn 10,22",
+      "porque": "Jesús celebra una fiesta instituida en un libro deuterocanónico.",
+      "ficha": 1
+    },
+    {
+      "pasaje": "1 Mac 2,52 con Sant 2,21-23",
+      "porque": "La fe de Abrahán probada por la obra: lectura judía anterior a Santiago.",
+      "ficha": 2
+    }
+  ],
+  "solidosTitulo": "Los pasajes más útiles"
+}

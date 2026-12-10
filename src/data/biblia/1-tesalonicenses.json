@@ -1,0 +1,55 @@
+{
+  "slug": "1-tesalonicenses",
+  "libro": "1 Tesalonicenses",
+  "abreviatura": "1 Tes",
+  "seccion": "Cartas y Apocalipsis",
+  "titulo": "Estudio Apologético de la Primera Carta a los Tesalonicenses",
+  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
+  "autor": "Samuel Clavijo",
+  "fichas": [
+    {
+      "n": 1,
+      "pasaje": "1 Tes 2,13 (con 2 Tes 2,15; Lc 10,16)",
+      "tema": "«Acogisteis la palabra que os predicamos no como palabra de hombres, sino como palabra de Dios»",
+      "fuerza": "SÓLIDO",
+      "nivel": "solido",
+      "objecion": "Los protestantes sostienen que la única Palabra de Dios infalible y vinculante que tenemos hoy es la Escritura; la predicación es palabra humana sobre la Palabra de Dios.",
+      "respuesta": "1 Tesalonicenses es probablemente el escrito más antiguo del Nuevo Testamento (hacia el año 50). Pablo da gracias porque, «al recibir la palabra de Dios que os predicamos, la acogisteis no como palabra de hombres, sino como lo que es en verdad, palabra de Dios, que actúa en vosotros, los creyentes» (2,13). La palabra de Dios llegó a los tesalonicenses por la predicación oral, antes de que existiera ningún escrito del Nuevo Testamento, y Pablo la llama «palabra de Dios», no simple palabra humana sobre Dios. La Iglesia enseña que la Palabra de Dios se transmite por la Escritura y por la Tradición apostólica, que «brotan de la misma fuente» (Dei Verbum 9; CIC 80-82).",
+      "apoyo": "Lc 10,16; Rom 10,17; 1 Cor 15,1-3; 1 Tes 2,13; 4,2; 2 Tes 2,15; 3,6; 2 Tim 2,2; Dei Verbum 7-10; CIC 75-82.",
+      "replica": "«La predicación de los apóstoles era palabra de Dios porque eran apóstoles; la de hoy no». Respuesta: la Iglesia no afirma que la predicación de cualquier ministro sea palabra de Dios en el mismo sentido. Lo que el texto muestra es que la palabra de Dios no se limita a lo escrito, y que la Tradición apostólica, transmitida oralmente, tiene la misma autoridad. La pregunta es dónde se conserva esa Tradición: la Iglesia responde que en la sucesión apostólica."
+    },
+    {
+      "n": 2,
+      "pasaje": "1 Tes 5,17-22 (con Lc 18,1; Ef 6,18)",
+      "tema": "«Orad sin cesar… examinadlo todo y quedaos con lo bueno»",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Algunos evangélicos usan 1 Tes 5,21 («examinadlo todo, quedaos con lo bueno») para defender que cada creyente juzga por sí mismo toda enseñanza, también la de la Iglesia; otros critican la oración litúrgica y monástica como formalismo.",
+      "respuesta": "Pablo exhorta: «Orad sin cesar. Dad gracias en toda ocasión… No apaguéis el Espíritu, no despreciéis las profecías; examinadlo todo, quedaos con lo bueno» (5,17-21). (1) «Orad sin cesar»: es el fundamento de la Liturgia de las Horas y de la oración continua de los monasterios, que santifican todo el día (CIC 1174; 2742-2745). (2) «Examinadlo todo» se refiere a las «profecías» en la comunidad (5,20): Pablo pide discernimiento, no desprecio. Ese discernimiento lo hacía la comunidad con sus pastores, a los que Pablo acaba de mandar reconocer: «os rogamos que apreciéis a los que trabajan entre vosotros, os presiden en el Señor y os amonestan» (5,12). La Iglesia enseña que el juicio sobre la autenticidad de los carismas corresponde a los pastores, que no deben apagar el Espíritu (Lumen gentium 12; CIC 801).",
+      "apoyo": "Lc 18,1; Ef 6,18; 1 Tes 5,12-22; 1 Jn 4,1; Lumen gentium 12; CIC 801, 1174 y 2742-2745.",
+      "replica": "«\"Examinadlo todo\" incluye la enseñanza de los pastores». Respuesta: Pablo habla de profecías en la comunidad, y él mismo pide reconocer a los que presiden (5,12). Examinar no es lo mismo que ser juez supremo de la fe."
+    }
+  ],
+  "descartados": [
+    {
+      "pasaje": "1 Tes 4,13-18 (los que estén vivos serán arrebatados)",
+      "motivo": "Base del «rapto» dispensacionalista; debate interno del protestantismo evangélico. La Iglesia enseña la venida gloriosa de Cristo y la resurrección, sin un «rapto» previo (CIC 668-682)."
+    },
+    {
+      "pasaje": "1 Tes 4,3-8 (santificación y castidad)",
+      "motivo": "Sin disputa."
+    },
+    {
+      "pasaje": "1 Tes 5,23 (espíritu, alma y cuerpo)",
+      "motivo": "Sin disputa confesional."
+    }
+  ],
+  "solidos": [
+    {
+      "pasaje": "1 Tes 2,13",
+      "porque": "La predicación oral de los apóstoles es palabra de Dios.",
+      "ficha": 1
+    }
+  ],
+  "solidosTitulo": "El pasaje más útil"
+}

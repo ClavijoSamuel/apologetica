@@ -1,0 +1,91 @@
+{
+  "slug": "judit",
+  "libro": "Judit",
+  "abreviatura": "Jdt",
+  "seccion": "Históricos",
+  "titulo": "Estudio Apologético de Judit",
+  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
+  "autor": "Samuel Clavijo",
+  "fichas": [
+    {
+      "n": 1,
+      "pasaje": "Jdt 1,1; 4,1-3; 5,18-19 (con DV 11-12)",
+      "tema": "Los «errores históricos» de Judit y la inspiración",
+      "fuerza": "COMPLEMENTARIO (respuesta defensiva)",
+      "nivel": "complementario",
+      "objecion": "Apologistas evangélicos y reformados (y también críticos no creyentes) señalan que Judit llama a Nabucodonosor «rey de los asirios» que reina en Nínive (1,1), cuando fue rey de Babilonia y Nínive ya había caído (612 a. C.), y que mezcla épocas (el regreso del destierro en 4,3 y 5,18-19). Concluyen que un libro con errores históricos no puede ser inspirado y que eso confirma su exclusión del canon.",
+      "respuesta": "La inspiración garantiza que el libro enseña sin error «la verdad que Dios quiso consignar para nuestra salvación» (Dei Verbum 11), y para saber qué afirma el autor hay que atender a los «géneros literarios» (DV 12; CIC 110). Judit acumula de forma deliberada anacronismos tan evidentes para un lector judío (el rey de Babilonia reinando en Nínive, la capital del enemigo de siempre) que funcionan como señal: es un relato didáctico, no una crónica. Nabucodonosor encarna a todos los imperios enemigos de Dios, y «Judit» significa «la judía»: Israel débil que vence por la fe y la oración. Muchos exegetas católicos, con la Biblia de Jerusalén, lo clasifican así (verificar en la introducción de tu edición). El mismo criterio se aplica a libros que los protestantes sí admiten: Jonás (Nínive «grande como tres días de camino», Jon 3,3) o las parábolas de Jesús, que no son falsas por no ser historia.",
+      "apoyo": "Dei Verbum 11-12; CIC 105-110; Pío XII, Divino afflante Spiritu (1943) sobre los géneros literarios; Jerónimo, Prefacio a Judit (verificar); Concilios de Hipona (393) y Cartago (397) y Trento, Ses. IV, que incluyen Judit en el canon.",
+      "replica": "«Si admitís géneros no históricos en Judit, haréis lo mismo con la resurrección». Respuesta: el género se determina por los indicios del propio texto. Los evangelios se presentan como testimonio de testigos (Lc 1,1-4; 1 Cor 15,3-8; Jn 19,35); Judit, en cambio, multiplica señales de relato ejemplar. Además, el canon no se decide por la precisión cronológica: los protestantes aceptan libros cuyas cifras o cronologías también plantean dificultades (comparar 2 Sam 24,9 con 1 Cr 21,5)."
+    },
+    {
+      "n": 2,
+      "pasaje": "Jdt 4,9-15; 8,5-6; 9,1 (con Jon 3,5-10; Dan 9,3; Mt 6,16-18)",
+      "tema": "Ayuno, ceniza y penitencia corporal",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Muchos evangélicos y bautistas ven en la ceniza del Miércoles de Ceniza, el ayuno prescrito y la penitencia corporal una práctica externa o ritualista que Jesús criticó (Mt 6,16-18; Is 58,3-7) y que no añade nada a la obra de Cristo. Luteranos y anglicanos, en cambio, conservan el Miércoles de Ceniza y la Cuaresma, así que la objeción es sobre todo de la tradición evangélica libre.",
+      "respuesta": "Ante el peligro, todo Israel «clamó a Dios con gran fervor», se humilló con ayuno, se vistió de saco y se echó ceniza sobre la cabeza, hasta el punto de cubrir el altar de saco (4,9-15). Judit vive en viudez con ayuno constante y saco (8,5-6) y, antes de actuar, se postra, pone ceniza en su cabeza y ora a la hora del incienso de la tarde (9,1). Es exactamente la penitencia pública que Dios acepta en libros canónicos: Nínive con saco y ceniza (Jon 3,5-10), Daniel «con ayuno, saco y ceniza» (Dan 9,3), Esdras y Nehemías (Esd 8,21-23; Neh 9,1), y Jesús, que la da por supuesta: «se habrían convertido hace tiempo en saco y ceniza» (Mt 11,21). Jesús no prohíbe el ayuno, sino ayunar para ser visto: «cuando ayunéis…» (Mt 6,16-18), y anuncia que sus discípulos ayunarán (Mt 9,15). La Iglesia enseña que los gestos externos son signo y ayuda de la conversión interior, nunca sustituto (CIC 1430-1431; 1434; 1438).",
+      "apoyo": "Jon 3,5-10; Dan 9,3; Neh 9,1; Jl 2,12-13; Mt 6,16-18; 9,15; 11,21; Hch 13,2-3; 14,23; CIC 1430-1438.",
+      "replica": "«Is 58,5-7 dice que el ayuno que Dios quiere es la justicia, no la ceniza». Respuesta: Isaías condena el ayuno sin justicia, no el ayuno; el mismo texto supone que se ayuna. Jl 2,12-13 une las dos cosas: «convertíos a mí… con ayuno, con llanto… rasgad vuestros corazones y no vuestros vestidos». La ceniza es signo de la penitencia del corazón."
+    },
+    {
+      "n": 3,
+      "pasaje": "Jdt 8,11-27 (con Gén 22,1; Heb 12,5-11; 1 Pe 1,6-7; Col 1,24)",
+      "tema": "El sufrimiento como prueba y purificación",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Algunos evangélicos, sobre todo del ámbito de la «teología de la prosperidad», sostienen que el creyente fiel no debe sufrir y que la enfermedad o la desgracia indican falta de fe. Otros protestantes rechazan que el sufrimiento tenga valor para la propia santificación o para los demás, porque lo ven como un añadido a la obra de Cristo.",
+      "respuesta": "Judit reprende a los jefes de Betulia por «poner a prueba al Señor» fijándole un plazo de cinco días (8,11-17) y les explica el sentido de la tribulación: «demos gracias al Señor, nuestro Dios, que nos pone a prueba como a nuestros padres… recordad lo que hizo con Abraham, cómo probó a Isaac… pues no nos ha pasado por el fuego como a ellos para probar su corazón… el Señor azota a los que se acercan a él para corregirlos» (8,25-27). La misma enseñanza está en libros canónicos: Dios «probó» a Abraham (Gén 22,1), corrige a los hijos que ama (Prov 3,11-12; Heb 12,5-11), y la fe se acrisola «como el oro en el fuego» (1 Pe 1,6-7). Pablo va más allá: «completo en mi carne lo que falta a las tribulaciones de Cristo, en favor de su cuerpo, que es la Iglesia» (Col 1,24). La doctrina católica no dice que el sufrimiento sea bueno en sí, sino que, unido a Cristo, purifica y puede ofrecerse por los demás (CIC 1500-1505; 1521; san Juan Pablo II, Salvifici doloris, 1984).",
+      "apoyo": "Gén 22,1; Dt 8,2-5; Prov 3,11-12; Rom 5,3-5; 2 Cor 12,7-10; Heb 12,5-11; 1 Pe 1,6-7; Col 1,24; CIC 1500-1505 y 1521.",
+      "replica": "«Col 1,24 no puede significar que a la cruz le falte algo». Respuesta: lo que «falta» no es en el valor del sacrificio de Cristo, que es infinito, sino en su aplicación a los miembros del Cuerpo: Cristo quiso asociar a la Iglesia a su obra. Así lo leen ya muchos comentaristas antiguos (verificar Crisóstomo, Homilías sobre Colosenses 4)."
+    },
+    {
+      "n": 4,
+      "pasaje": "Jdt 13,18-20; 15,9-10 (con Lc 1,42; Gén 3,15)",
+      "tema": "«Bendita entre todas las mujeres»: Judit, figura de María",
+      "fuerza": "COMPLEMENTARIO (tipología)",
+      "nivel": "complementario",
+      "objecion": "Los protestantes que reconocen a María como «bienaventurada» (Lc 1,48) rechazan, sin embargo, aplicarle textos del Antiguo Testamento y la llaman «gloria de Jerusalén» o «honor de nuestro pueblo» en la liturgia: les parece una exaltación sin base. Además, Judit no es canónico para ellos.",
+      "respuesta": "Tras cortar la cabeza de Holofernes, Ozías bendice a Judit: «Bendita eres, hija, por el Dios altísimo, más que todas las mujeres de la tierra; y bendito el Señor Dios… que te guió para cortar la cabeza del jefe de nuestros enemigos» (13,18). Y el sumo sacerdote: «Tú eres la exaltación de Jerusalén, tú el gran orgullo de Israel, tú la gran gloria de nuestra raza» (15,9; Vulgata 15,10: tu gloria Ierusalem…). Isabel saluda a María con una fórmula casi idéntica: «Bendita tú entre las mujeres y bendito el fruto de tu vientre» (Lc 1,42), que también recuerda a Yael (Jue 5,24). Judit, como Yael, «hiere la cabeza» del enemigo del pueblo, eco de Gén 3,15. Los Padres y la liturgia vieron en estas mujeres figuras de María, que coopera en la victoria de Cristo sobre el Maligno. La antífona Tota pulchra es, Maria toma de Judit su «tu gloria Ierusalem, tu laetitia Israel, tu honorificentia populi nostri». No se trata de una prueba, sino de una lectura tipológica como la que el Nuevo Testamento hace con Adán, Melquisedec o el maná.",
+      "apoyo": "Jue 5,24-27; Lc 1,42-48; Gén 3,15; Ap 12,1-17; Lumen gentium 55; CIC 489; liturgia de la Inmaculada (antífona Tota pulchra).",
+      "replica": "«La tipología la inventáis vosotros: Judit no es María». Respuesta: la tipología está en el propio Nuevo Testamento (Rom 5,14; 1 Cor 10,1-11; Heb 7). La coincidencia de Lc 1,42 con Jdt 13,18 y Jue 5,24 no es casual: Lucas presenta a María en la línea de las mujeres por las que Dios salva a su pueblo. Si Judit no les convence, Yael (Jue 5,24) es canónica para todos."
+    }
+  ],
+  "descartados": [
+    {
+      "pasaje": "Jdt 9,10.13; 10-12 (Judit engaña a Holofernes)",
+      "motivo": "No es un argumento católico, sino una objeción moral («la Biblia aprueba la mentira»). La Iglesia enseña que la mentira nunca es lícita (CIC 2482-2486); el relato alaba la fe y el valor de Judit, no cada medio que emplea, como ocurre con las parteras de Éx 1 o con Rajab (Jos 2). Ver estudio de Josué."
+    },
+    {
+      "pasaje": "Jdt 8,4-8 (viudez y vida de oración)",
+      "motivo": "Ilustra la viudez consagrada, pero la base es Lc 2,36-37 (Ana) y 1 Tim 5,3-16. Mejor tratarlo en el estudio de Lucas."
+    },
+    {
+      "pasaje": "Jdt 16,17 («fuego y gusanos» para las naciones)",
+      "motivo": "Paralelo de Is 66,24 y Mc 9,48 sobre el castigo eterno. No hay disputa con la mayoría de protestantes; solo frente a aniquilacionistas o adventistas. Ver estudio de Isaías y de Marcos."
+    },
+    {
+      "pasaje": "Jdt 9,2-4 (la venganza de Simeón por Dina)",
+      "motivo": "Sin disputa doctrinal; plantea más bien la cuestión de la violencia en el Antiguo Testamento."
+    }
+  ],
+  "solidos": [
+    {
+      "pasaje": "Jdt 13,18 con Jue 5,24 y Lc 1,42",
+      "porque": "La bendición de María tiene raíces en la de las mujeres que salvan a Israel.",
+      "ficha": 4
+    },
+    {
+      "pasaje": "Jdt 4,9-15 con Jon 3 y Mt 11,21",
+      "porque": "Saco, ceniza y ayuno: la penitencia corporal es bíblica.",
+      "ficha": 2
+    },
+    {
+      "pasaje": "Jdt 8,25-27 con Heb 12,5-11",
+      "porque": "La prueba de los justos frente a la teología de la prosperidad.",
+      "ficha": 3
+    }
+  ],
+  "solidosTitulo": "Los pasajes más útiles"
+}

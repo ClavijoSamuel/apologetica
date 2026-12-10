@@ -1,0 +1,40 @@
+{
+  "slug": "ageo",
+  "libro": "Ageo",
+  "abreviatura": "Ag",
+  "seccion": "Proféticos",
+  "titulo": "Estudio Apologético de Ageo",
+  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
+  "autor": "Samuel Clavijo",
+  "fichas": [
+    {
+      "n": 1,
+      "pasaje": "Ag 2,10-14 (con Mal 2,7; Dt 17,8-12; Mt 23,2-3)",
+      "tema": "«Pregunta a los sacerdotes sobre la ley»",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Los protestantes sostienen que cada creyente puede y debe interpretar la Escritura por sí mismo, guiado por el Espíritu (libre examen, en su versión más popular), y que no hay en la Iglesia una autoridad con potestad para dar respuestas vinculantes sobre la Palabra de Dios.",
+      "respuesta": "El Señor manda al profeta: «Pregunta a los sacerdotes sobre la ley» (2,11). Ageo plantea un caso de pureza ritual y los sacerdotes responden (2,12-13); el profeta parte de esa respuesta para su enseñanza (2,14). En Israel, la interpretación de la Ley en los casos dudosos correspondía a los sacerdotes (Dt 17,8-12; Lv 10,10-11), y el propio Dios manda acudir a ellos. Malaquías lo formula así: «los labios del sacerdote guardan la ciencia, y de su boca se busca la ley» (Mal 2,7). Jesús reconoce la autoridad de enseñanza de los escribas y fariseos, sentados en «la cátedra de Moisés» (Mt 23,2-3), aunque critique su conducta. En la Iglesia, esta función la ejercen los apóstoles y sus sucesores: «quien a vosotros escucha, a mí me escucha» (Lc 10,16; CIC 85-88; 888-892).",
+      "apoyo": "Lv 10,10-11; Dt 17,8-12; 33,10; 2 Cr 19,8-11; Ag 2,10-14; Mal 2,7; Mt 23,2-3; Lc 10,16; Hch 15; 1 Tim 3,15; Dei Verbum 10; CIC 85-88 y 888-892.",
+      "replica": "«Eso era el sacerdocio levítico; en la nueva alianza todos somos sacerdotes y tenemos el Espíritu». Respuesta: el principio (Dios da al pueblo autoridades que enseñan con su respaldo) continúa en el Nuevo Testamento, donde Cristo constituye apóstoles y pastores para enseñar (Mt 28,19-20; Ef 4,11-14). El sacerdocio común no suprime el ministerial (CIC 1547). Ver la ficha de Jr 31,34."
+    }
+  ],
+  "descartados": [
+    {
+      "pasaje": "Ag 2,7-9 («la gloria de este segundo templo será mayor que la del primero»)",
+      "motivo": "Cumplida en la presencia de Cristo en el Templo (Lc 2,22-38); sin disputa."
+    },
+    {
+      "pasaje": "Ag 1,4 («¿es tiempo de vivir en casas lujosas mientras esta casa está en ruinas?»)",
+      "motivo": "A veces se usa para justificar la belleza de los templos. Sin disputa doctrinal propia."
+    }
+  ],
+  "solidos": [
+    {
+      "pasaje": "Ag 2,11 con Mal 2,7",
+      "porque": "Dios manda consultar a los sacerdotes sobre la Ley.",
+      "ficha": 1
+    }
+  ],
+  "solidosTitulo": "El pasaje más útil"
+}

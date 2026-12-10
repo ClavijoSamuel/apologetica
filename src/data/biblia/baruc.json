@@ -1,0 +1,59 @@
+{
+  "slug": "baruc",
+  "libro": "Baruc",
+  "abreviatura": "Bar",
+  "seccion": "Proféticos",
+  "titulo": "Estudio Apologético de Baruc",
+  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
+  "autor": "Samuel Clavijo",
+  "fichas": [
+    {
+      "n": 1,
+      "pasaje": "Bar 3,1-8 (con 2 Mac 15,12-16; Ap 6,9-10)",
+      "tema": "«Escucha la oración de los muertos de Israel»",
+      "fuerza": "FRÁGIL",
+      "nivel": "fragil",
+      "objecion": "Los protestantes niegan que los difuntos oren por los vivos o que Dios escuche sus oraciones. Algunos apologistas católicos citan Bar 3,4 para la intercesión de los santos; los protestantes responden que el texto se refiere a otra cosa.",
+      "respuesta": "La oración de los desterrados dice: «Señor todopoderoso, Dios de Israel, escucha la oración de los muertos de Israel, de los hijos de los que pecaron contra ti» (3,4). El texto griego dice literalmente «muertos» (tethnekóton); muchos exegetas creen que el original hebreo decía «hombres de Israel», porque las mismas consonantes hebreas se leen «hombres» (metê) o «muertos» (mêtê) según la vocalización (verificar), o que «muertos» se usa en sentido figurado: los desterrados, que viven como muertos en Babilonia (cf. 3,10-11: «contado con los que bajan al Hades»). Por eso el texto es frágil como prueba de la intercesión de los santos. Conviene presentarlo con honradez: en la lectura griega, que es la que la Iglesia recibió, se pide a Dios que escuche a los «muertos de Israel»; y la tradición lo leyó en ocasiones en ese sentido. Pero para el argumento hay textos mucho mejores: 2 Mac 15,12-16, Jr 15,1 y Ap 5,8; 6,9-10.",
+      "apoyo": "2 Mac 15,12-16; Jr 15,1; Lc 16,27-28; Ap 5,8; 6,9-10; CIC 956 y 2683.",
+      "replica": "«El contexto muestra que \"muertos\" significa los desterrados». Respuesta: es una lectura razonable y conviene admitirla. Por eso la ficha es frágil: no uses este texto como argumento principal."
+    },
+    {
+      "n": 2,
+      "pasaje": "Bar 1,10-13 (con 1 Tim 2,1-2; Jr 29,7; Rom 15,30)",
+      "tema": "«Orad por la vida de Nabucodonosor… y orad también por nosotros»",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Muchos evangélicos ven innecesario pedir a otros que oren por uno ante Dios, y sobre todo rechazan que se ofrezcan sacrificios u ofrendas por las necesidades de otros (la misa «aplicada» por una intención).",
+      "respuesta": "Los desterrados envían a Jerusalén una colecta con este encargo: «comprad holocaustos, sacrificios por el pecado e incienso, y presentad ofrendas sobre el altar del Señor, nuestro Dios. Orad por la vida de Nabucodonosor, rey de Babilonia… y orad también por nosotros al Señor, nuestro Dios, porque hemos pecado contra él» (1,10-13). Hay aquí tres prácticas: (1) enviar dinero para que se ofrezcan sacrificios en el Templo por otros (como en 2 Mac 12,43); (2) orar por las autoridades, incluso paganas, como manda Jeremías (Jr 29,7) y Pablo (1 Tim 2,1-2); (3) pedir a otros que oren por uno, como Pablo pide a los romanos (Rom 15,30). Es el fundamento de la práctica de ofrecer la misa por una intención, con un estipendio que sostiene a los ministros del altar (1 Cor 9,13-14; CIC 1371; Código de Derecho Canónico, cáns. 945-947).",
+      "apoyo": "Jr 29,7; 2 Mac 12,43; Rom 15,30; 1 Cor 9,13-14; Ef 6,18-19; 1 Tim 2,1-2; Sant 5,16; CIC 1371 y 2634-2636.",
+      "replica": "«Eso era la ley antigua; hoy el único sacrificio es la cruz». Respuesta: la Iglesia lo enseña así, y la misa es la presencia sacramental de ese único sacrificio (CIC 1366-1367); ofrecerla por alguien es aplicarle sus frutos. Pedir oraciones a otros y orar por las autoridades es práctica neotestamentaria indiscutible (1 Tim 2,1-2; Rom 15,30)."
+    }
+  ],
+  "descartados": [
+    {
+      "pasaje": "Bar 3,36-38 («después apareció en la tierra y convivió con los hombres»)",
+      "motivo": "Los Padres lo leyeron como profecía de la Encarnación; en su contexto, el sujeto es la Sabiduría (la Ley). Sin disputa con los protestantes."
+    },
+    {
+      "pasaje": "Bar 6 (Carta de Jeremías: los ídolos de Babilonia)",
+      "motivo": "Se usa contra las imágenes. Describe ídolos tenidos por dioses; ver Sal 115. Paralelo canónico de Jr 10."
+    },
+    {
+      "pasaje": "Bar 3,9-4,4 (la Sabiduría es la Ley)",
+      "motivo": "Sin disputa; lectura de la Vigilia Pascual."
+    },
+    {
+      "pasaje": "Bar 2,17-18 («no son los muertos del Hades los que dan gloria al Señor»)",
+      "motivo": "Lo usan grupos que niegan la conciencia tras la muerte. Habla desde la perspectiva del Antiguo Testamento sobre el sheol; ver la ficha de Ecl 9,5."
+    }
+  ],
+  "solidos": [
+    {
+      "pasaje": "Bar 1,10-13 con 1 Tim 2,1-2",
+      "porque": "Sacrificios y oraciones por otros, incluidas las autoridades.",
+      "ficha": 2
+    }
+  ],
+  "solidosTitulo": "Los pasajes más útiles"
+}

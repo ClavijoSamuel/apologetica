@@ -1,0 +1,64 @@
+{
+  "slug": "oseas",
+  "libro": "Oseas",
+  "abreviatura": "Os",
+  "seccion": "Proféticos",
+  "titulo": "Estudio Apologético de Oseas",
+  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
+  "autor": "Samuel Clavijo",
+  "fichas": [
+    {
+      "n": 1,
+      "pasaje": "Os 6,6 (con Mt 9,13; 12,7; Os 14,3)",
+      "tema": "«Misericordia quiero y no sacrificio»",
+      "fuerza": "SÓLIDO (respuesta)",
+      "nivel": "solido",
+      "objecion": "Evangélicos y reformados citan Os 6,6 (que Jesús repite en Mt 9,13 y 12,7) contra el sacrificio de la misa y contra el culto ritual en general: Dios no quiere ritos ni sacrificios, sino un corazón misericordioso.",
+      "respuesta": "El versículo completo dice: «porque quiero amor y no sacrificio, conocimiento de Dios más que holocaustos» (6,6). La segunda mitad da la clave: es una comparación («más que»), típica del hebreo, que establece una prioridad, no una exclusión. Oseas no suprime el culto: denuncia un culto separado de la fidelidad, como Isaías (1,11-17) y Amós (5,21-24). Jesús cita el texto contra los fariseos que anteponían la pureza ritual a la misericordia (comer con pecadores, Mt 9,13; arrancar espigas en sábado, Mt 12,7), no contra el culto del Templo, al que acude y cuyos sacrificios supone (Mt 5,23-24; 8,4). Y el mismo Oseas termina con la promesa de una ofrenda renovada: «te ofreceremos el fruto de nuestros labios» (14,3; cf. Heb 13,15). La misa no es un rito sin corazón: es la ofrenda del amor de Cristo, a la que los fieles se unen con su vida (CIC 2099-2100; 1368).",
+      "apoyo": "1 Sam 15,22; Sal 51,18-21; Is 1,11-17; Os 6,6; 14,3; Mt 5,23-24; 8,4; 9,13; 12,7; Mc 12,33; Heb 13,15; CIC 1368 y 2099-2100.",
+      "replica": "«Jesús dice \"id y aprended qué significa\": la religión del corazón sustituye al rito». Respuesta: Jesús instituye él mismo un rito, la Eucaristía («haced esto», Lc 22,19), y el bautismo (Mt 28,19). No opone corazón y rito; opone el rito vacío a la misericordia. Ver la ficha de Sal 51."
+    },
+    {
+      "n": 2,
+      "pasaje": "Os 11,1 (con Mt 2,15)",
+      "tema": "«De Egipto llamé a mi hijo»: el sentido típico de la Escritura",
+      "fuerza": "SÓLIDO (para el método)",
+      "nivel": "solido",
+      "objecion": "Muchos evangélicos rechazan las interpretaciones tipológicas o espirituales del Antiguo Testamento que usan los católicos (María como arca, la Eucaristía en el maná, etc.) como alegorías arbitrarias: la Escritura solo tendría un sentido, el literal que quiso el autor humano.",
+      "respuesta": "Oseas dice: «Cuando Israel era niño, lo amé, y de Egipto llamé a mi hijo» (11,1). En su sentido literal, el texto mira al pasado, al Éxodo del pueblo de Israel, y no es una profecía. Sin embargo, Mateo afirma que, con el regreso de la Sagrada Familia de Egipto, «se cumplió lo que dijo el Señor por el profeta: \"De Egipto llamé a mi hijo\"» (Mt 2,15). Mateo, inspirado, lee en el texto un sentido más pleno que el que el autor humano veía: la historia de Israel prefigura la de Cristo. Es el «sentido típico» o espiritual, que la Iglesia distingue del literal, apoyándose en la práctica de los propios apóstoles (1 Cor 10,1-11; Gál 4,21-31; Heb 9-10). Si se rechaza toda lectura tipológica, hay que rechazar también la de Mateo. Lo que la Iglesia exige es que el sentido espiritual se funde en el literal y en la analogía de la fe (CIC 115-119).",
+      "apoyo": "Os 11,1; Mt 2,15; Jn 3,14; 1 Cor 10,1-11; Gál 4,24; Rom 5,14; Heb 8,5; 10,1; 1 Pe 3,20-21; Dei Verbum 12 y 16; CIC 115-119 y 128-130.",
+      "replica": "«Los apóstoles podían hacer tipología porque eran inspirados; nosotros no». Respuesta: la Iglesia no inventa tipos a capricho: sigue el método que el Nuevo Testamento enseña y la lectura de los Padres. Muchas tipologías católicas (María-arca, Eucaristía-maná) se apoyan además en conexiones textuales del propio Nuevo Testamento (Lc 1 con 2 Sam 6; Jn 6 con Éx 16)."
+    }
+  ],
+  "descartados": [
+    {
+      "pasaje": "Os 2,16-25 (los desposorios de Dios con su pueblo)",
+      "motivo": "Base de la imagen esponsal Cristo-Iglesia (Ef 5); sin disputa."
+    },
+    {
+      "pasaje": "Os 4,6 («mi pueblo perece por falta de conocimiento»)",
+      "motivo": "Se usa a favor de la lectura personal de la Biblia o contra el clero; en el texto, el reproche es a los sacerdotes que han abandonado la enseñanza (4,6b): supone su función de enseñar. Ver la ficha de Mal 2,7."
+    },
+    {
+      "pasaje": "Os 6,2 («al tercer día nos resucitará»)",
+      "motivo": "Lectura cristológica de los Padres; sin disputa."
+    },
+    {
+      "pasaje": "Os 13,14 («¿dónde está, muerte, tu victoria?»)",
+      "motivo": "Citado en 1 Cor 15,55; sin disputa."
+    }
+  ],
+  "solidos": [
+    {
+      "pasaje": "Os 6,6 completo",
+      "porque": "«Más que holocaustos»: prioridad, no exclusión.",
+      "ficha": 1
+    },
+    {
+      "pasaje": "Os 11,1 con Mt 2,15",
+      "porque": "El Nuevo Testamento practica la lectura tipológica.",
+      "ficha": 2
+    }
+  ],
+  "solidosTitulo": "Los pasajes más útiles"
+}

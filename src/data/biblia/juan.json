@@ -1,0 +1,186 @@
+{
+  "slug": "juan",
+  "libro": "Juan",
+  "abreviatura": "Jn",
+  "seccion": "Evangelios y Hechos",
+  "titulo": "Estudio Apologético del Evangelio según san Juan",
+  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
+  "autor": "Samuel Clavijo",
+  "fichas": [
+    {
+      "n": 1,
+      "pasaje": "Jn 6,48-69",
+      "tema": "«Mi carne es verdadera comida y mi sangre verdadera bebida»",
+      "fuerza": "SÓLIDO",
+      "nivel": "solido",
+      "objecion": "Reformados y evangélicos leen el discurso del pan de vida en sentido figurado: «comer» es creer (6,35.47), y Jesús mismo lo aclara al final: «el espíritu es el que da vida, la carne no sirve de nada; las palabras que os he dicho son espíritu y vida» (6,63). Calvino admite una comunión espiritual real; Zuinglio, solo un símbolo. Los luteranos aceptan la presencia real, pero discuten que Jn 6 hable de la Eucaristía.",
+      "respuesta": "El discurso tiene dos partes. En la primera (6,35-47), Jesús es el pan del cielo y hay que «creer» en él. En la segunda (6,48-58) el lenguaje cambia: «el pan que yo daré es mi carne para la vida del mundo» (6,51). Los oyentes entienden literalmente y discuten: «¿cómo puede este darnos a comer su carne?» (6,52). Jesús, en lugar de aclarar que habla en figura, insiste cuatro veces más: «si no coméis la carne del Hijo del hombre y no bebéis su sangre, no tenéis vida en vosotros… mi carne es verdadera comida y mi sangre verdadera bebida» (6,53-55). Y pasa del verbo común phagéin («comer») a trógo («masticar, roer», 6,54.56.57.58). Cuando muchos discípulos se marchan escandalizados (6,60.66), Jesús los deja ir y pregunta a los Doce si también ellos quieren irse (6,67). En la Biblia, «comer la carne» de alguien en sentido figurado significaba atacarlo o calumniarlo (Sal 27,2; Miq 3,3); no podía significar «creer en él». Los Padres leyeron el texto en sentido eucarístico (Ignacio, Romanos 7,3; Cirilo de Jerusalén, Catequesis mistagógicas IV,1-6; verificar). Ver CIC 1336 y 1384.",
+      "apoyo": "Éx 16; Sal 27,2; Mt 26,26-28; Jn 6,22-71; 1 Cor 10,16; 11,27-29; Ignacio, Esmirniotas 7,1; Justino, I Apología 66; Trento, Ses. XIII, caps. 1-4; CIC 1336, 1374 y 1384.",
+      "replica": "«6,63: \"la carne no sirve de nada; mis palabras son espíritu y vida\"». Respuesta: Jesús no dice «mi carne no sirve de nada» (acaba de decir que su carne da la vida eterna, 6,54), sino «la carne», es decir, la mentalidad humana sin el Espíritu, que no puede entender estas palabras (cf. 3,6; 8,15; Mt 16,17: «no te lo ha revelado la carne ni la sangre»). Las palabras son «espíritu» porque solo se aceptan con fe, no porque sean metáforas. Si fueran metáfora, ¿por qué deja Jesús que se marchen tantos discípulos por un malentendido?"
+    },
+    {
+      "n": 2,
+      "pasaje": "Jn 3,1-8 (con Ez 36,25-27; Tit 3,5)",
+      "tema": "«El que no nazca del agua y del Espíritu no puede entrar en el Reino de Dios»",
+      "fuerza": "SÓLIDO",
+      "nivel": "solido",
+      "objecion": "Bautistas y la mayoría de evangélicos sostienen que el «nuevo nacimiento» es la conversión interior por la fe, y que el «agua» de Jn 3,5 es la Palabra (Ef 5,26), el nacimiento natural (el líquido amniótico) o una imagen del Espíritu, no el bautismo. Luteranos y anglicanos, en cambio, enseñan la regeneración bautismal.",
+      "respuesta": "Jesús dice a Nicodemo: «En verdad te digo: el que no nazca del agua y del Espíritu no puede entrar en el Reino de Dios» (3,5). (1) Jesús reprocha a Nicodemo, «maestro de Israel», que no lo entienda (3,10): debía conocer Ez 36,25-27, donde Dios promete «agua pura» y «un espíritu nuevo» (ver estudio de Ezequiel). (2) Justo después del diálogo, Juan cuenta que Jesús «bautizaba» en Judea (3,22; cf. 4,1-2): el contexto es bautismal. (3) La interpretación como «nacimiento natural» no encaja: Jesús no exige nacer físicamente para entrar en el Reino. (4) Todos los Padres de los primeros siglos leyeron el texto como referido al bautismo (por ejemplo, Justino, I Apología 61; Ireneo, fragmento 34; verificar). (5) Pablo usa la misma imagen: «nos salvó por el baño de regeneración y de renovación del Espíritu Santo» (Tit 3,5).",
+      "apoyo": "Ez 36,25-27; Jn 1,33; 3,1-8.22; Hch 2,38; 22,16; Rom 6,3-4; Tit 3,5; 1 Pe 3,21; Justino, I Apología 61; Trento, Ses. VII, can. 2 sobre el bautismo; CIC 1213, 1215, 1257 y 1262.",
+      "replica": "«Si el bautismo es necesario para salvarse, ¿qué pasa con el buen ladrón y con los que no pueden bautizarse?». Respuesta: la Iglesia enseña que Dios ha ligado la salvación al bautismo, pero él no está ligado a sus sacramentos: existe el bautismo de deseo y de sangre (CIC 1257-1260). Que haya excepciones no significa que el agua sea un simple símbolo."
+    },
+    {
+      "n": 3,
+      "pasaje": "Jn 20,21-23 (con Mt 16,19; 18,18; 2 Cor 5,18-20)",
+      "tema": "«A quienes perdonéis los pecados, les quedan perdonados»",
+      "fuerza": "SÓLIDO",
+      "nivel": "solido",
+      "objecion": "Casi todos los protestantes rechazan la confesión sacramental: solo Dios perdona los pecados, y el creyente se confiesa directamente con él (1 Jn 1,9). El texto de Jn 20 significaría, según muchos, que los apóstoles anuncian el perdón a quien cree el Evangelio. Los luteranos conservan la absolución privada, pero no la consideran obligatoria.",
+      "respuesta": "El día de la resurrección, Jesús dice a los discípulos: «Como el Padre me envió, así os envío yo». Sopla sobre ellos y les dice: «Recibid el Espíritu Santo: a quienes perdonéis los pecados, les quedan perdonados; a quienes se los retengáis, les quedan retenidos» (20,21-23). (1) Jesús transmite su propia misión («como el Padre me envió»), que incluye el poder de perdonar pecados (Mt 9,6). (2) El gesto de soplar recuerda la creación del hombre (Gén 2,7): es una nueva creación, y es el único lugar en que Jesús «sopla» sobre alguien. (3) El poder tiene dos posibilidades, perdonar o retener, lo que exige un juicio; y para juzgar hay que conocer los pecados, es decir, que se confiesen. Un mero anuncio del Evangelio no puede «retener» pecados de personas concretas. Trento definió que estas palabras se refieren al poder de perdonar y retener pecados en el sacramento de la penitencia (Ses. XIV, can. 3; CIC 1441-1445; 1461).",
+      "apoyo": "Gén 2,7; Mt 9,6-8; 16,19; 18,18; Jn 20,21-23; 2 Cor 2,10; 5,18-20; Sant 5,16; Trento, Ses. XIV, caps. 1, 5-6 y cáns. 3, 6-7; CIC 1441-1445, 1456 y 1461.",
+      "replica": "«1 Jn 1,9: si confesamos nuestros pecados, Dios es fiel para perdonarlos; no menciona a ningún sacerdote». Respuesta: 1 Jn 1,9 dice que hay que confesar, no a quién; y el mismo Juan escribió Jn 20,23. Sant 5,16 («confesaos los pecados unos a otros») y Hch 19,18 («venían muchos de los que habían creído a confesar y declarar sus prácticas») muestran una confesión ante otros."
+    },
+    {
+      "n": 4,
+      "pasaje": "Jn 21,15-17 (con Lc 22,31-32; Mt 16,18-19)",
+      "tema": "«Apacienta mis corderos… pastorea mis ovejas»",
+      "fuerza": "SÓLIDO",
+      "nivel": "solido",
+      "objecion": "Los protestantes ven en Jn 21 una restauración personal de Pedro tras sus tres negaciones, no la entrega de un oficio de pastor universal.",
+      "respuesta": "Jesús resucitado pregunta tres veces a Pedro: «Simón, hijo de Juan, ¿me amas más que estos?», y tras cada respuesta le encarga: «apacienta mis corderos», «pastorea mis ovejas», «apacienta mis ovejas» (21,15-17). Hay restauración personal (tres confesiones de amor tras tres negaciones), pero también una misión: el rebaño es de Cristo («mis ovejas»), el mismo rebaño único del que él es el buen Pastor (10,11-16), y lo confía a Pedro de forma singular, «más que estos», delante de los demás apóstoles. «Pastorear» (poimáino) incluye gobernar (Mt 2,6; Ap 2,27). En el Antiguo Testamento, Dios prometió apacentar a su pueblo por medio de pastores (Jr 3,15; Ez 34; ver estudio de Ezequiel). Es, con Mt 16 y Lc 22, el tercer gran texto del primado de Pedro (Vaticano I, Pastor aeternus, cap. 1; CIC 553; 881).",
+      "apoyo": "Ez 34,11.23; Mt 16,18-19; Lc 22,31-32; Jn 10,11-16; 21,15-19; Hch 20,28; 1 Pe 5,1-4; Vaticano I, Pastor aeternus, cap. 1; CIC 553 y 881.",
+      "replica": "«Pedro mismo llama a los presbíteros \"copresbítero\" (1 Pe 5,1), no se presenta como jefe». Respuesta: Pedro habla con humildad, como Jesús enseñó (Mt 20,25-28), pero en la misma carta ejerce su autoridad exhortando a los pastores. El Papa se llama a sí mismo «siervo de los siervos de Dios» y eso no anula su oficio."
+    },
+    {
+      "n": 5,
+      "pasaje": "Jn 2,1-11 (con 1 Re 2,19-20; Est 5)",
+      "tema": "Caná: «No tienen vino… Haced lo que él os diga»",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Los protestantes rechazan la intercesión de María: en Caná, Jesús la reprende («¿qué tengo yo contigo, mujer?», 2,4), lo que mostraría que no admite su intervención; y su última palabra, «haced lo que él os diga», remite todo a Cristo, no a ella.",
+      "respuesta": "María advierte una necesidad que nadie le ha pedido resolver («no tienen vino», 2,3) y la presenta a su Hijo. Jesús responde: «¿Qué a ti y a mí, mujer? Todavía no ha llegado mi hora» (2,4). La expresión hebrea (mah li walak) puede indicar distancia, pero también significa «¿qué nos importa?», según el contexto; y «mujer» no es un trato despectivo: Jesús lo usa en la cruz con cariño al confiarla a Juan (19,26), y evoca a la «mujer» de Gén 3,15. El hecho es que Jesús, después de esa respuesta, realiza el milagro que ella había sugerido, y adelanta su «hora». María dice a los sirvientes: «Haced lo que él os diga» (2,5): su intercesión lleva a Cristo, no se pone en su lugar. Es exactamente lo que la Iglesia enseña de la mediación de María: subordinada, dependiente de Cristo y orientada a él (Lumen gentium 60-62; CIC 2618; 2674).",
+      "apoyo": "Gén 3,15; 1 Re 2,19-20; Est 5,1-8; Jn 2,1-11; 19,25-27; Lumen gentium 58 y 60-62; CIC 2618 y 2674-2679.",
+      "replica": "«Jesús no hizo el milagro por María, sino porque quiso». Respuesta: sin duda Jesús obra libremente; lo mismo ocurre con cualquier intercesión. Pero el relato muestra que la petición de su madre fue la ocasión, querida por Dios, del primer signo, y que Jesús la atendió aunque «no era su hora». Juan lo cuenta precisamente para que el lector lo note."
+    },
+    {
+      "n": 6,
+      "pasaje": "Jn 19,25-27 (con Ap 12,17)",
+      "tema": "«Ahí tienes a tu madre»",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Los protestantes leen esta escena como un gesto de piedad filial: Jesús, antes de morir, encarga a Juan que cuide de su madre viuda. No ven en ella la maternidad espiritual de María sobre todos los discípulos.",
+      "respuesta": "Junto a la cruz estaban su madre y el discípulo amado. Jesús dice: «Mujer, ahí tienes a tu hijo», y al discípulo: «Ahí tienes a tu madre». «Y desde aquella hora el discípulo la recibió en su casa» (19,26-27). (1) La escena tiene un evidente sentido familiar, que es además un argumento a favor de la virginidad perpetua: si María hubiera tenido otros hijos, no habría hecho falta confiarla a Juan. (2) Pero tiene también un sentido más amplio: en Juan, «el discípulo amado» nunca se nombra y representa a todo discípulo; Jesús llama a María «mujer», como en Caná (2,4), evocando a Eva, «madre de todos los vivientes» (Gén 3,20); y lo hace en «la hora» de la cruz, cuando todo se consuma (19,28-30). En el Apocalipsis, la «mujer» tiene una descendencia: «los que guardan los mandamientos de Dios y tienen el testimonio de Jesús» (Ap 12,17). La Iglesia enseña que María es madre de los creyentes en el orden de la gracia (Lumen gentium 61; CIC 964; 968-970).",
+      "apoyo": "Gén 3,15.20; Jn 2,4; 19,25-30; Ap 12,1-17; Lumen gentium 58 y 61; CIC 501, 964 y 968-970.",
+      "replica": "«El texto habla de Juan, no de todos los cristianos». Respuesta: en sentido literal, sí. Por eso la ficha es complementaria: el sentido amplio se apoya en el simbolismo de Juan (la «mujer», la «hora», el discípulo sin nombre) y en Ap 12,17. Los Padres, desde Orígenes, lo leyeron así (Comentario a Juan, prefacio 6; verificar)."
+    },
+    {
+      "n": 7,
+      "pasaje": "Jn 20,30-31; 21,25 (con 2 Tes 2,15)",
+      "tema": "«Muchas otras cosas hizo Jesús que no están escritas»",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Los protestantes citan Jn 20,31 («estas se han escrito para que creáis… y para que, creyendo, tengáis vida») como prueba de la suficiencia de la Escritura: lo escrito basta para la fe y la salvación.",
+      "respuesta": "El versículo anterior dice: «Jesús hizo en presencia de sus discípulos muchos otros signos que no están escritos en este libro» (20,30), y el final del evangelio: «hay otras muchas cosas que hizo Jesús; si se escribieran una por una, pienso que ni el mundo entero podría contener los libros» (21,25). Juan dice que lo escrito basta para su propósito (que se crea que Jesús es el Mesías), no que todo lo que Jesús enseñó a los apóstoles esté escrito. La Iglesia recibió la enseñanza de Cristo por la predicación oral de los apóstoles antes que por escrito, y esa predicación se conservó en la Tradición (Dei Verbum 7-9). Si Jn 20,31 probara la suficiencia de la Escritura, probaría que basta el Evangelio de Juan, sin las cartas de Pablo.",
+      "apoyo": "Lc 1,1-4; Jn 16,12-13; 20,30-31; 21,24-25; 1 Cor 11,2; 2 Tes 2,15; 2 Tim 2,2; 2 Jn 12; 3 Jn 13-14; Dei Verbum 7-9; CIC 76-83.",
+      "replica": "«Lo no escrito se ha perdido; no podemos saber qué era, y no hay que suponer que lo conserve la Tradición católica». Respuesta: la Tradición no consiste en «dichos secretos» de Jesús, sino en la fe y la vida de la Iglesia transmitidas por los apóstoles: el canon mismo, el bautismo de niños, la celebración del domingo, la estructura de la Eucaristía. Sin la Tradición, el protestante no sabría qué libros componen el Nuevo Testamento."
+    },
+    {
+      "n": 8,
+      "pasaje": "Jn 14,25-26; 16,12-13 (con Mt 28,20; 1 Tim 3,15)",
+      "tema": "«El Espíritu de la verdad os guiará hasta la verdad completa»",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Los protestantes sostienen que la promesa del Espíritu que «guía hasta la verdad completa» se cumplió en los apóstoles al escribir el Nuevo Testamento, y que no se refiere a una Iglesia que defina dogmas a lo largo de los siglos (como la Asunción o la infalibilidad).",
+      "respuesta": "Jesús promete: «El Paráclito, el Espíritu Santo que el Padre enviará en mi nombre, os lo enseñará todo y os recordará todo lo que os he dicho» (14,26), y «tengo muchas cosas que deciros, pero no podéis cargar con ellas ahora; cuando venga el Espíritu de la verdad, os guiará hasta la verdad completa» (16,12-13). El Espíritu está con la Iglesia «para siempre» (14,16), no solo durante la vida de los apóstoles. La Iglesia católica no enseña que el Espíritu revele verdades nuevas: la revelación pública terminó con los apóstoles (CIC 66). Pero el Espíritu hace que la Iglesia comprenda cada vez mejor la verdad recibida: es el desarrollo del dogma, que la Iglesia ha vivido siempre (la Trinidad en Nicea, las dos naturalezas en Calcedonia, el canon). Los protestantes aceptan esos desarrollos de los primeros siglos, que no están formulados así en la Escritura.",
+      "apoyo": "Jn 14,16-17.25-26; 15,26-27; 16,12-15; Mt 28,20; Hch 15,28; 1 Tim 3,15; Dei Verbum 8; Vicente de Lerins, Conmonitorio 23 (desarrollo sin cambio de sentido; verificar); J. H. Newman, Ensayo sobre el desarrollo de la doctrina cristiana (1845); CIC 66 y 94.",
+      "replica": "«Si el Espíritu guía a la Iglesia, ¿por qué hubo tantos escándalos y errores en su historia?». Respuesta: la promesa es que la Iglesia no perderá la verdad, no que sus miembros no pequen. El Espíritu guía a la Iglesia «hasta la verdad completa» incluso a través de crisis."
+    },
+    {
+      "n": 9,
+      "pasaje": "Jn 17,20-23; 10,16 (con Ef 4,3-6)",
+      "tema": "«Que todos sean uno… para que el mundo crea»",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Muchos evangélicos entienden la unidad de la Iglesia como una unidad espiritual e invisible entre todos los creyentes, compatible con la existencia de muchas denominaciones separadas.",
+      "respuesta": "Jesús ora: «que todos sean uno, como tú, Padre, en mí y yo en ti… para que el mundo crea que tú me has enviado» (17,21), y antes había dicho: «habrá un solo rebaño y un solo pastor» (10,16). Una unidad que el mundo pueda ver y que sea motivo de fe no puede ser invisible. El Nuevo Testamento describe esa unidad con rasgos visibles: «un solo cuerpo… una sola fe, un solo bautismo» (Ef 4,4-5), la comunión con los apóstoles (Hch 2,42), y la condena de las divisiones y partidos (1 Cor 1,10-13). La Iglesia católica enseña que la Iglesia de Cristo «subsiste» en ella, con los vínculos visibles de la fe, los sacramentos y el gobierno, y reconoce elementos de santificación fuera de sus límites (Lumen gentium 8; Unitatis redintegratio 3; CIC 815-822).",
+      "apoyo": "Jn 10,16; 11,52; 17,20-23; Hch 2,42; 4,32; 1 Cor 1,10-13; 12,12-27; Ef 4,3-6; Lumen gentium 8; Unitatis redintegratio 1-4; CIC 813-822.",
+      "replica": "«La unidad se da en lo esencial, no en lo secundario (bautismo, Eucaristía, gobierno)». Respuesta: Pablo pone «un solo bautismo» entre los elementos de unidad (Ef 4,5) y la Eucaristía como fundamento de la unidad del cuerpo (1 Cor 10,17). ¿Quién decide qué es esencial? Sin una autoridad común, cada denominación lo define de manera distinta."
+    },
+    {
+      "n": 10,
+      "pasaje": "Jn 14,6 (con 1 Tim 2,5; Col 1,24)",
+      "tema": "«Nadie va al Padre sino por mí»: ¿sobran los santos y María?",
+      "fuerza": "SÓLIDO (respuesta)",
+      "nivel": "solido",
+      "objecion": "Es una objeción frecuente entre evangélicos: si Jesús es «el camino» y «nadie va al Padre sino por mí» (14,6), acudir a María o a los santos es buscar otro camino.",
+      "respuesta": "La Iglesia católica afirma lo mismo que Jn 14,6: Cristo es el único camino al Padre, y nadie se salva sino por él (Hch 4,12; CIC 846). Los santos no son otro camino, sino personas que van por el mismo camino y ayudan a otros a recorrerlo, como lo hace cualquier cristiano que reza por un amigo o le anuncia el Evangelio. Pablo pide constantemente oraciones (Rom 15,30; Ef 6,18-19; 1 Tes 5,25) y se pone como modelo: «sed imitadores míos, como yo lo soy de Cristo» (1 Cor 11,1). Pedirle a un santo que interceda es como pedírselo a un hermano: la oración llega al Padre por Cristo. Toda oración litúrgica de la Iglesia termina «por Jesucristo nuestro Señor».",
+      "apoyo": "Jn 14,6; Hch 4,12; Rom 15,30; 1 Cor 11,1; Ef 6,18-19; 1 Tes 5,25; 1 Tim 2,1-5; Sant 5,16; Lumen gentium 49-50 y 62; CIC 846, 956 y 2634-2636.",
+      "replica": "«Una cosa es pedir a un hermano vivo y otra a un muerto». Respuesta: la diferencia no está en el camino, que es el mismo, sino en si los santos difuntos pueden oírnos e interceder. Eso se trata en otras fichas (Lc 16; Ap 5,8; 2 Mac 15; Jr 15,1). Jn 14,6 no excluye la intercesión de nadie."
+    },
+    {
+      "n": 11,
+      "pasaje": "Jn 15,1-6 (con Rom 11,22; Ez 18,24)",
+      "tema": "«Todo sarmiento que en mí no da fruto, lo arranca»",
+      "fuerza": "SÓLIDO",
+      "nivel": "solido",
+      "objecion": "Reformados, bautistas y muchos evangélicos sostienen que quien está verdaderamente en Cristo no puede perder la salvación («una vez salvo, siempre salvo»); los sarmientos cortados serían quienes nunca estuvieron unidos de verdad.",
+      "respuesta": "Jesús dice: «Yo soy la vid verdadera y mi Padre es el viñador. Todo sarmiento que en mí no da fruto, lo arranca… El que no permanece en mí es arrojado fuera como el sarmiento y se seca; luego los recogen, los echan al fuego y arden» (15,1-6). Los sarmientos que se cortan están «en mí»: estaban unidos a la vid. Jesús manda «permaneced en mí» (15,4), lo que supone que se puede dejar de permanecer. Y el fruto es necesario: el sarmiento sin fruto es cortado. Es la misma enseñanza que Ez 18,24 y Rom 11,22 («de lo contrario, también tú serás cortado»). La gracia de la justificación se puede perder por el pecado mortal y recuperar por la penitencia (Trento, Ses. VI, cap. 15 y can. 23; CIC 1861).",
+      "apoyo": "Ez 18,24; Mt 24,13; Jn 15,1-10; Rom 11,17-22; 1 Cor 9,27; 10,12; Gál 5,4; Heb 6,4-6; 2 Pe 2,20-22; Trento, Ses. VI, caps. 13 y 15 y can. 23; CIC 1861.",
+      "replica": "«Jn 10,28: \"nadie las arrebatará de mi mano\"». Respuesta: nadie puede arrebatarlas desde fuera, pero las ovejas pueden alejarse por su libre voluntad, como muestran Jn 15 y Heb 6. Jn 10,27 describe a las ovejas que «escuchan mi voz y me siguen»: la promesa se cumple en quien persevera."
+    }
+  ],
+  "descartados": [
+    {
+      "pasaje": "Jn 19,34 (sangre y agua del costado)",
+      "motivo": "Los Padres vieron en ella los sacramentos de la Eucaristía y el bautismo, y el nacimiento de la Iglesia (CIC 766, 1225). Imagen; sin valor de prueba."
+    },
+    {
+      "pasaje": "Jn 4,23-24 («en espíritu y en verdad»)",
+      "motivo": "Ver la ficha de Sal 141 (incienso y liturgia)."
+    },
+    {
+      "pasaje": "Jn 3,16; 5,24 («el que cree tiene vida eterna»)",
+      "motivo": "Se usa para la seguridad absoluta de la salvación. La fe de que habla Juan es la que permanece y guarda los mandamientos (Jn 14,15.21; 15,10; 1 Jn 2,3-6). Ver 1 Jn 5,13."
+    },
+    {
+      "pasaje": "Jn 7,3-5 (sus hermanos no creían en él)",
+      "motivo": "Se usa contra la virginidad perpetua. Ver la ficha de Mt 13,55 (parientes)."
+    },
+    {
+      "pasaje": "Jn 10,34-35 («dioses sois»; la Escritura no puede fallar)",
+      "motivo": "Inerrancia, aceptada por todos; sin disputa."
+    },
+    {
+      "pasaje": "Jn 13,1-15 (lavatorio de los pies)",
+      "motivo": "Algunos grupos lo consideran sacramento; la Iglesia lo celebra el Jueves Santo como signo, no como sacramento."
+    }
+  ],
+  "solidos": [
+    {
+      "pasaje": "Jn 6,53-66",
+      "porque": "Jesús insiste en el sentido literal y deja que los discípulos se vayan.",
+      "ficha": 1
+    },
+    {
+      "pasaje": "Jn 3,5 con Ez 36,25-27",
+      "porque": "Agua y Espíritu: lo que Nicodemo debía saber.",
+      "ficha": 2
+    },
+    {
+      "pasaje": "Jn 20,22-23",
+      "porque": "Perdonar y retener exige conocer los pecados.",
+      "ficha": 3
+    },
+    {
+      "pasaje": "Jn 21,15-17",
+      "porque": "Apacienta mis ovejas: el tercer texto petrino.",
+      "ficha": 4
+    },
+    {
+      "pasaje": "Jn 2,5",
+      "porque": "«Haced lo que él os diga»: la mediación de María orientada a Cristo.",
+      "ficha": 5
+    }
+  ],
+  "solidosTitulo": "Los pasajes más sólidos"
+}

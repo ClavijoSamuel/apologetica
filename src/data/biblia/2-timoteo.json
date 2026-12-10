@@ -1,0 +1,91 @@
+{
+  "slug": "2-timoteo",
+  "libro": "2 Timoteo",
+  "abreviatura": "2 Tim",
+  "seccion": "Cartas y Apocalipsis",
+  "titulo": "Estudio Apologético de la Segunda Carta a Timoteo",
+  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
+  "autor": "Samuel Clavijo",
+  "fichas": [
+    {
+      "n": 1,
+      "pasaje": "2 Tim 3,14-17 (con 2 Tes 2,15; 2 Pe 3,16)",
+      "tema": "«Toda Escritura es inspirada por Dios y útil para enseñar»",
+      "fuerza": "SÓLIDO (respuesta)",
+      "nivel": "solido",
+      "objecion": "Es el texto principal de la «sola Escritura»: la Escritura es inspirada y hace al hombre de Dios «perfecto, preparado para toda obra buena» (3,16-17); luego es suficiente, y no hace falta Tradición ni Magisterio.",
+      "respuesta": "La Iglesia afirma con fuerza la inspiración de toda la Escritura (Dei Verbum 11). Pero el texto no dice lo que se le atribuye. (1) Pablo habla de las Escrituras que Timoteo conoce «desde niño» (3,15), es decir, el Antiguo Testamento; si el texto probara la suficiencia, probaría la del Antiguo Testamento solo. (2) Dice que la Escritura es «útil» (ophélimos) para enseñar, argüir, corregir y educar, no que sea la única regla; ser útil no es ser suficiente. (3) En el contexto inmediato, Pablo manda a Timoteo permanecer «en lo que aprendiste… sabiendo de quién lo aprendiste» (3,14), es decir, en la enseñanza recibida de Pablo, y le encarga transmitir lo que oyó «a hombres fieles, capaces de enseñar a otros» (2,2). (4) «Perfecto y preparado» se dice del «hombre de Dios», el ministro, que con la Escritura queda equipado para su tarea; la misma expresión no excluye otros medios (en Sant 1,4 la paciencia hace al creyente «perfecto»). La Iglesia enseña que Escritura, Tradición y Magisterio están unidos, de modo que ninguno subsiste sin los otros (Dei Verbum 10; CIC 95).",
+      "apoyo": "2 Tim 1,13-14; 2,2; 3,14-17; 2 Tes 2,15; 2 Pe 1,20-21; 3,15-16; Sant 1,4; Dei Verbum 9-11; CIC 80-83, 95 y 105-107.",
+      "replica": "«Si Pablo dice que la Escritura basta para que el hombre de Dios esté preparado para toda obra buena, no hace falta nada más». Respuesta: entonces, aplicando el mismo razonamiento a Sant 1,4 («que la paciencia haga su obra perfecta, para que seáis perfectos y cabales»), bastaría la paciencia. El texto describe la utilidad de la Escritura, no su exclusividad. Y no indica cuáles son los libros de la Escritura: esa lista la da la Tradición."
+    },
+    {
+      "n": 2,
+      "pasaje": "2 Tim 1,13-14; 2,2 (con 1 Tim 6,20; 1 Clemente 42)",
+      "tema": "«Lo que me oíste… confíalo a hombres fieles, capaces de enseñar a otros»",
+      "fuerza": "SÓLIDO",
+      "nivel": "solido",
+      "objecion": "Los protestantes niegan que la enseñanza apostólica se transmita por una cadena de sucesores con autoridad; lo que se transmite es la doctrina, que hoy está en la Escritura.",
+      "respuesta": "Pablo escribe: «Ten por norma las sanas palabras que me oíste, con la fe y el amor de Cristo Jesús. Guarda el buen depósito por medio del Espíritu Santo que habita en nosotros» (1,13-14), y: «Lo que me oíste en presencia de muchos testigos, confíalo a hombres fieles, que sean capaces de enseñar a su vez a otros» (2,2). En un solo versículo aparecen cuatro generaciones: Pablo, Timoteo, «hombres fieles» y «otros». La enseñanza se transmite oralmente («lo que me oíste») y por una cadena de personas encargadas de ello. Es la descripción de la sucesión apostólica en la enseñanza, que Clemente de Roma (hacia 96) e Ireneo (hacia 180) describen después con la lista de los obispos (1 Clemente 42-44; Contra las herejías III,3). La Iglesia enseña que la Tradición se transmite «por la sucesión de los obispos» (Dei Verbum 8; CIC 77).",
+      "apoyo": "1 Cor 11,2; 15,1-3; 2 Tes 2,15; 1 Tim 6,20; 2 Tim 1,6.13-14; 2,2; Tit 1,5.9; 1 Clemente 42-44; Ireneo, Contra las herejías III,3,1-3; Dei Verbum 7-8; CIC 77-79 y 861-862.",
+      "replica": "«Lo que Pablo transmitió de palabra es lo mismo que escribió en sus cartas». Respuesta: el texto no lo dice. Y el mecanismo que Pablo establece para conservar la enseñanza no es «leed mis cartas», sino una cadena de maestros fieles. Es la sucesión."
+    },
+    {
+      "n": 3,
+      "pasaje": "2 Tim 1,6 (con 1 Tim 4,14; Hch 6,6)",
+      "tema": "«Reaviva el don de Dios que está en ti por la imposición de mis manos»",
+      "fuerza": "SÓLIDO",
+      "nivel": "solido",
+      "objecion": "Muchas iglesias evangélicas consideran la ordenación un reconocimiento público de un llamamiento, no un sacramento que confiera un don permanente.",
+      "respuesta": "Pablo escribe: «te recuerdo que reavives el don (chárisma) de Dios que está en ti por la imposición de mis manos» (1,6). Hay un rito (imposición de manos), un ministro (el apóstol), y un efecto interior y permanente: un don que «está en ti» y que se puede reavivar, como un fuego. No es un mero acto de reconocimiento. Es el sacramento del orden, que imprime un carácter permanente (Trento, Ses. XXIII, can. 4; CIC 1581-1584).",
+      "apoyo": "Núm 27,18-23; Hch 6,6; 13,3; 14,23; 1 Tim 4,14; 5,22; 2 Tim 1,6; Trento, Ses. XXIII, cáns. 3-4; CIC 1538, 1573 y 1581-1584.",
+      "replica": "«El \"don\" es el carisma para el ministerio que Dios ya le había dado; la imposición de manos solo lo reconoce». Respuesta: Pablo dice que el don está en Timoteo «por» (diá) la imposición de manos, es decir, por medio de ella. 1 Tim 4,14 dice lo mismo."
+    },
+    {
+      "n": 4,
+      "pasaje": "2 Tim 1,16-18 (con 2 Mac 12,43-46)",
+      "tema": "«Que el Señor le conceda hallar misericordia en aquel día»: ¿una oración por un difunto?",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Los protestantes niegan que el Nuevo Testamento contenga ningún ejemplo de oración por los difuntos.",
+      "respuesta": "Pablo escribe: «Que el Señor conceda misericordia a la familia de Onesíforo, porque muchas veces me reconfortó y no se avergonzó de mis cadenas… Que el Señor le conceda hallar misericordia ante el Señor en aquel día» (1,16-18). Y al final de la carta saluda «a la familia de Onesíforo» (4,19), no a Onesíforo. Muchos exegetas, también no católicos, consideran probable que Onesíforo hubiera muerto (verificar en un comentario a las pastorales): Pablo habla de él en pasado, pide misericordia para su familia en el presente y para él «en aquel día», el del juicio. Si es así, Pablo ora por un difunto para que encuentre misericordia en el juicio, como hacía la piedad judía (2 Mac 12,43-46). La Iglesia ora por los difuntos desde los primeros siglos (inscripciones de las catacumbas, Tertuliano, Agustín; CIC 958; 1032).",
+      "apoyo": "2 Mac 12,43-46; Mt 12,32; 1 Cor 3,15; 2 Tim 1,16-18; 4,19; Tertuliano, Sobre la corona 3; Agustín, Confesiones IX,13; CIC 958 y 1032.",
+      "replica": "«El texto no dice que Onesíforo hubiera muerto; pudo estar de viaje». Respuesta: es cierto, y por eso la ficha es complementaria. Pero es la lectura más coherente con los tiempos verbales y con el saludo solo a la familia. En cualquier caso, Pablo pide misericordia para él «en aquel día», el del juicio."
+    }
+  ],
+  "descartados": [
+    {
+      "pasaje": "2 Tim 4,6-8 («estoy a punto de ser derramado en libación… me está reservada la corona de justicia»)",
+      "motivo": "Ver la ficha de Flp 3,12-14 y Flp 2,17."
+    },
+    {
+      "pasaje": "2 Tim 2,11-13 («si lo negamos, también él nos negará»)",
+      "motivo": "Perseverancia condicional; ver Rom 8,17."
+    },
+    {
+      "pasaje": "2 Tim 4,3-4 («acumularán maestros a la medida de sus deseos»)",
+      "motivo": "Apoyo de Ef 4,14 (viento de doctrina)."
+    },
+    {
+      "pasaje": "2 Tim 2,10 («todo lo soporto por los elegidos»)",
+      "motivo": "Ver la ficha de Col 1,24."
+    }
+  ],
+  "solidos": [
+    {
+      "pasaje": "2 Tim 3,14-17 (respuesta)",
+      "porque": "Útil no es suficiente; y Timoteo conocía el Antiguo Testamento desde niño.",
+      "ficha": 1
+    },
+    {
+      "pasaje": "2 Tim 2,2",
+      "porque": "Cuatro generaciones de transmisión en un versículo.",
+      "ficha": 2
+    },
+    {
+      "pasaje": "2 Tim 1,6",
+      "porque": "El don que está en ti por la imposición de mis manos.",
+      "ficha": 3
+    }
+  ],
+  "solidosTitulo": "Los pasajes más sólidos"
+}

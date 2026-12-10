@@ -1,0 +1,48 @@
+{
+  "slug": "jonas",
+  "libro": "Jonás",
+  "abreviatura": "Jon",
+  "seccion": "Proféticos",
+  "titulo": "Estudio Apologético de Jonás",
+  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
+  "autor": "Samuel Clavijo",
+  "fichas": [
+    {
+      "n": 1,
+      "pasaje": "Jon 3,5-10 (con Mt 12,41; Lc 11,32)",
+      "tema": "«Vio Dios sus obras»: la penitencia de Nínive",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Luteranos y reformados insisten en que Dios perdona por la fe, no por las obras de penitencia; el ayuno, el saco y la ceniza de Nínive serían fruto de la fe, pero no tendrían relación con el perdón. Muchos evangélicos rechazan las obras penitenciales como «obras muertas».",
+      "respuesta": "Los ninivitas «creyeron en Dios, proclamaron un ayuno y se vistieron de saco, desde el mayor hasta el menor»; el rey se cubre de saco y se sienta en la ceniza, y manda: «conviértase cada uno de su mal camino… ¡Quién sabe si Dios se arrepentirá!» (3,5-9). Y el texto concluye: «Vio Dios sus obras, que se habían convertido de su mal camino, y se arrepintió Dios del mal que había dicho» (3,10). La fe (3,5) y las obras de penitencia (3,6-9) aparecen juntas, y es al ver «sus obras» cuando Dios perdona. Jesús pone a Nínive como modelo: «se convirtieron por la predicación de Jonás» (Mt 12,41; Lc 11,32). La Iglesia enseña que la penitencia interior se expresa en obras exteriores, que no compran el perdón, pero que Dios mira y acepta como fruto de la conversión (CIC 1430-1438; Trento, Ses. XIV, cap. 8).",
+      "apoyo": "Jl 2,12-14; Jon 3,5-10; Mt 3,8 («dad frutos dignos de conversión»); 11,21; 12,41; Hch 26,20; CIC 1430-1438 y 1459-1460.",
+      "replica": "«Las obras de Nínive manifiestan su fe; Dios perdona la fe que ve en ellas». Respuesta: la fe y las obras no se oponen, y la doctrina católica no las separa. Pero el texto dice que Dios vio «sus obras», no solo su fe interior: la conversión verdadera es visible, como dice Juan Bautista: «dad frutos dignos de conversión» (Mt 3,8; Hch 26,20)."
+    }
+  ],
+  "descartados": [
+    {
+      "pasaje": "Jon 2,1 (tres días en el vientre del pez)",
+      "motivo": "Signo de Jonás (Mt 12,40); sin disputa."
+    },
+    {
+      "pasaje": "Historicidad del libro",
+      "motivo": "Muchos exegetas católicos lo leen como relato didáctico; Jesús lo cita como figura (Mt 12,40-41). Es un debate entre exegetas, no entre católicos y protestantes. Ver la ficha 1 de Judit sobre los géneros literarios."
+    },
+    {
+      "pasaje": "Jon 3,10; 4,2 («Dios se arrepintió»)",
+      "motivo": "Lenguaje antropomórfico (Núm 23,19); sin disputa confesional."
+    },
+    {
+      "pasaje": "Jon 4,11 (la compasión de Dios por Nínive)",
+      "motivo": "Voluntad salvífica universal; ver la ficha de Sab 11,23-26."
+    }
+  ],
+  "solidos": [
+    {
+      "pasaje": "Jon 3,10 con Mt 3,8",
+      "porque": "«Vio Dios sus obras»: la conversión se hace visible.",
+      "ficha": 1
+    }
+  ],
+  "solidosTitulo": "El pasaje más útil"
+}

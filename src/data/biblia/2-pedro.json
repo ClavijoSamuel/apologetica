@@ -1,0 +1,86 @@
+{
+  "slug": "2-pedro",
+  "libro": "2 Pedro",
+  "abreviatura": "2 Pe",
+  "seccion": "Cartas y Apocalipsis",
+  "titulo": "Estudio Apologético de la Segunda Carta de san Pedro",
+  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
+  "autor": "Samuel Clavijo",
+  "fichas": [
+    {
+      "n": 1,
+      "pasaje": "2 Pe 1,20-21 (con Hch 8,30-31)",
+      "tema": "«Ninguna profecía de la Escritura es de interpretación privada»",
+      "fuerza": "SÓLIDO",
+      "nivel": "solido",
+      "objecion": "El protestantismo sostiene, en la práctica, el libre examen: cada creyente, guiado por el Espíritu, puede interpretar la Escritura por sí mismo, sin necesidad de un magisterio.",
+      "respuesta": "Pedro escribe: «Ante todo tened presente que ninguna profecía de la Escritura es de interpretación privada (idías epilýseos ou gínetai), pues nunca fue proferida profecía alguna por voluntad humana, sino que, movidos por el Espíritu Santo, hablaron los hombres de parte de Dios» (1,20-21). El sentido directo es que la profecía no nació de la interpretación propia del profeta, sino del Espíritu; pero la consecuencia es la misma: si la Escritura procede del Espíritu y no de una opinión privada, tampoco puede interpretarse según la opinión privada, sino en la Iglesia que tiene el Espíritu. Y la carta lo ilustra inmediatamente con los falsos maestros (2,1) que la tergiversan. La Iglesia enseña que la Escritura debe leerse «en el mismo Espíritu con que fue escrita», en la Tradición viva de la Iglesia y bajo el Magisterio (Dei Verbum 10 y 12; CIC 85-86 y 113).",
+      "apoyo": "Neh 8,8; Lc 24,27.45; Hch 8,30-31; 15; 2 Tim 3,16; 2 Pe 1,19-21; 3,15-16; Ireneo, Adv. haer. III,4,1; Dei Verbum 10 y 12; CIC 85-86, 111-113.",
+      "replica": "«El versículo habla del origen de la profecía, no de su interpretación por los lectores». Respuesta: esa es la lectura de muchos exegetas, también católicos; pero el término epílysis significa «explicación, interpretación», y el contexto (2,1; 3,16) se ocupa de los que interpretan mal. Incluso en la lectura «de origen», el principio se mantiene: lo que no nació de la voluntad privada no se puede someter a ella."
+    },
+    {
+      "n": 2,
+      "pasaje": "2 Pe 3,15-16 (con 2 Pe 1,20)",
+      "tema": "«Hay en ellas cosas difíciles de entender, que los ignorantes tergiversan para su perdición»",
+      "fuerza": "SÓLIDO",
+      "nivel": "solido",
+      "objecion": "La doctrina de la claridad (perspicuidad) de la Escritura sostiene que lo necesario para la salvación es claro para cualquier lector sincero, sin necesidad de un intérprete autorizado.",
+      "respuesta": "Pedro, refiriéndose a las cartas de Pablo, dice: «Hay en ellas cosas difíciles de entender (dysnóetá tina), que los ignorantes y los inestables tergiversan, como hacen con las demás Escrituras, para su propia perdición» (3,16). Tres datos: (1) la Escritura tiene pasajes difíciles; (2) se pueden tergiversar «para perdición», luego afectan a la salvación; (3) las cartas de Pablo ya se cuentan entre «las demás Escrituras». Es una advertencia directa contra la idea de que cada uno puede leer la Biblia solo y sin riesgo. Y lo dice Pedro de Pablo, precisamente sobre los textos de la justificación que más división han causado.",
+      "apoyo": "Hch 8,30-31; 2 Pe 1,20-21; 3,15-17; Dei Verbum 10 y 12; CIC 85-87 y 113.",
+      "replica": "«Pedro habla de \"ignorantes e inestables\"; el creyente formado y sincero puede entender». Respuesta: los reformadores eran formados y sinceros, y llegaron a conclusiones contrarias sobre el bautismo, la Eucaristía o la predestinación. Pedro no da la solución de «estudiar más», sino «estar en guardia… para no caer de vuestra firmeza» (3,17)."
+    },
+    {
+      "n": 3,
+      "pasaje": "2 Pe 1,3-4 (con Jn 17,22-23; Gál 4,6)",
+      "tema": "«Partícipes de la naturaleza divina»",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "En la teología protestante clásica, la justificación es un acto forense: Dios declara justo al pecador imputándole la justicia de Cristo, sin transformarlo interiormente (la santificación es otra cosa). Los católicos enseñan, en cambio, que la gracia transforma realmente el alma.",
+      "respuesta": "Pedro dice que Dios nos ha dado «preciosas y grandísimas promesas, para que por ellas lleguéis a ser partícipes de la naturaleza divina (theías koinonoì phýseos), huyendo de la corrupción que hay en el mundo» (1,4). La salvación es participación real en la vida de Dios, no solo una declaración externa. Es la doctrina de la gracia santificante: Dios infunde su vida en el alma, la hace hija suya y templo del Espíritu (CIC 1996-1999). Los Padres lo resumieron con la fórmula de Atanasio: «Dios se hizo hombre para que el hombre se hiciera Dios» (De incarnatione 54). Y Pedro añade inmediatamente que hay que «poner todo empeño» en añadir a la fe la virtud, el conocimiento, el dominio propio… (1,5-7).",
+      "apoyo": "Jn 1,12-13; 15,4-5; 17,22-23; Rom 5,5; 8,15-17; 2 Cor 5,17; Gál 4,6; 2 Pe 1,3-11; 1 Jn 3,1-2; Atanasio, De incarnatione 54; Trento, Ses. VI, cap. 7; CIC 460, 1987-1999.",
+      "replica": "«Los protestantes también creemos en la regeneración y la santificación». Respuesta: es verdad, y conviene reconocerlo; la discusión es si esa transformación forma parte de la justificación (católicos) o es su consecuencia separable (protestantes clásicos). Pedro une la participación en la naturaleza divina con el esfuerzo moral y con «afianzar vuestra vocación y elección» (1,10)."
+    },
+    {
+      "n": 4,
+      "pasaje": "2 Pe 1,10 (con Flp 2,12)",
+      "tema": "«Poned el mayor empeño en afianzar vuestra vocación y elección»",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "La tradición reformada sostiene que la elección es incondicional e inamovible; el creyente no hace nada para «afianzarla».",
+      "respuesta": "Pedro escribe: «Por eso, hermanos, poned el mayor empeño en afianzar (bebaían poieîsthai) vuestra vocación y elección; haciendo esto, nunca caeréis» (1,10). La elección tiene un aspecto que depende del esfuerzo del creyente, y se puede caer si no se hace. Más adelante, Pedro habla de falsos maestros que «negaron al Señor que los rescató» (2,1) y de los que, tras «conocer al Señor», vuelven a enredarse en el mundo, y «su situación final es peor que la primera» (2,20-22). La Iglesia enseña que nadie puede saber con certeza absoluta, sin revelación especial, si perseverará (Trento, Ses. VI, cap. 12-13).",
+      "apoyo": "Mt 24,13; 1 Cor 9,27; 10,12; Flp 2,12; Heb 3,14; 2 Pe 1,5-11; 2,1.20-22; 3,17; Trento, Ses. VI, caps. 12-13; CIC 2016.",
+      "replica": "«\"Afianzar\" significa confirmarla subjetivamente, tener seguridad de ella». Respuesta: puede incluir eso, pero «haciendo esto, nunca caeréis» supone que si no se hace se puede caer. Junto con 2,20-22, la carta no presupone la perseverancia infalible."
+    }
+  ],
+  "descartados": [
+    {
+      "pasaje": "2 Pe 1,16-18 (la Transfiguración)",
+      "motivo": "Testimonio apostólico; sin disputa."
+    },
+    {
+      "pasaje": "2 Pe 3,8 («un día es como mil años»)",
+      "motivo": "Se usa en debates sobre la creación; fuera del tema."
+    },
+    {
+      "pasaje": "2 Pe 3,9 («no quiere que nadie perezca»)",
+      "motivo": "Ver la ficha de 1 Tim 2,4 (voluntad salvífica universal)."
+    },
+    {
+      "pasaje": "2 Pe 2,4 (ángeles arrojados al tártaro)",
+      "motivo": "Ver Judas 6."
+    }
+  ],
+  "solidos": [
+    {
+      "pasaje": "2 Pe 1,20",
+      "porque": "La Escritura no es de interpretación privada.",
+      "ficha": 1
+    },
+    {
+      "pasaje": "2 Pe 3,16",
+      "porque": "Hay cosas difíciles de entender que se tergiversan para perdición.",
+      "ficha": 2
+    }
+  ],
+  "solidosTitulo": "Los pasajes más sólidos"
+}

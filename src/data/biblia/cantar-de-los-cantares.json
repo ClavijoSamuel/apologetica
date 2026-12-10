@@ -1,0 +1,71 @@
+{
+  "slug": "cantar-de-los-cantares",
+  "libro": "Cantar de los Cantares",
+  "abreviatura": "Cant",
+  "seccion": "Sapienciales",
+  "titulo": "Estudio Apologético del Cantar de los Cantares",
+  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
+  "autor": "Samuel Clavijo",
+  "fichas": [
+    {
+      "n": 1,
+      "pasaje": "Cant 4,7 (con Ef 5,27; Lc 1,28)",
+      "tema": "«Toda hermosa eres, amada mía, no hay mancha en ti»",
+      "fuerza": "COMPLEMENTARIO (tipología)",
+      "nivel": "complementario",
+      "objecion": "Los protestantes rechazan el dogma de la Inmaculada Concepción (1854) por falta de base bíblica, y consideran que aplicar a María textos del Cantar es una alegoría arbitraria.",
+      "respuesta": "El esposo dice a la esposa: «Toda hermosa eres, amada mía, y no hay mancha en ti» (4,7; Vulgata: tota pulchra es, amica mea, et macula non est in te). Pablo usa el mismo lenguaje para la Iglesia, esposa de Cristo, a la que él quiere presentar «sin mancha ni arruga ni nada semejante, sino santa e inmaculada» (Ef 5,27). La tradición vio en María la realización anticipada y perfecta de lo que la Iglesia será al final: por eso la liturgia de la Inmaculada canta el Tota pulchra es, Maria, et macula originalis non est in te. La base bíblica del dogma no es el Cantar, sino el saludo del ángel, «llena de gracia» (Lc 1,28, kecharitoméne), y la enemistad total entre la mujer y la serpiente (Gén 3,15). El Cantar presta el lenguaje.",
+      "apoyo": "Gén 3,15; Lc 1,28.42; Ef 5,25-27; Ap 21,2; Pío IX, Ineffabilis Deus (1854); Lumen gentium 65; CIC 490-493 y 773.",
+      "replica": "«Cant 4,7 habla de la amada del poema, no de María». Respuesta: sí, en sentido literal. Pero Ef 5,27 muestra que la Escritura misma lee la relación esposo-esposa como figura de Cristo y la Iglesia; la Iglesia aplica a María lo que dice de sí misma, porque María es su figura y su primer miembro (Lumen gentium 63-65)."
+    },
+    {
+      "n": 2,
+      "pasaje": "Cant 4,12 (con Ez 44,1-2; Lc 1,34)",
+      "tema": "«Huerto cerrado, fuente sellada»: la virginidad de María",
+      "fuerza": "COMPLEMENTARIO (tipología)",
+      "nivel": "complementario",
+      "objecion": "Casi todos los protestantes actuales rechazan la virginidad perpetua de María (aunque Lutero, Calvino y Zuinglio la aceptaban; verificar las citas), y sostienen que tuvo otros hijos con José, los «hermanos de Jesús» (Mc 6,3).",
+      "respuesta": "«Eres huerto cerrado, hermana mía, esposa; huerto cerrado, fuente sellada» (4,12). San Ambrosio y san Jerónimo aplicaron estas imágenes a la virginidad perpetua de María (Ambrosio, De institutione virginis 9,62; Jerónimo, Contra Joviniano I,31; verificar), junto con la puerta cerrada del Templo por la que solo pasa el Señor (Ez 44,1-2). Es una lectura tipológica que expresa la fe de la Iglesia, no su fundamento. Los fundamentos son: la pregunta de María, «¿cómo será esto, pues no conozco varón?» (Lc 1,34), que no tiene sentido si pensaba tener relaciones con José; que Jesús confíe su madre a Juan desde la cruz (Jn 19,26-27), lo que no se explicaría si tuviera otros hijos; y que los «hermanos» son parientes, como muestra que Santiago y José son hijos de otra María (Mc 15,40; Mt 27,56).",
+      "apoyo": "Ez 44,1-2; Mt 1,25; Mc 6,3; 15,40; Lc 1,34; Jn 19,25-27; Gál 1,19; Ambrosio, De institutione virginis 9,62 (verificar); Concilio de Letrán (649), can. 3; CIC 499-501 y 510.",
+      "replica": "«Mt 1,25: no la conoció \"hasta que\" dio a luz». Respuesta: «hasta que» (heos) indica lo que ocurrió antes, sin implicar lo que pasó después (cf. 2 Sam 6,23; Mt 28,20). Ver la ficha de Éx 13 («primogénito») en el estudio del Éxodo."
+    },
+    {
+      "n": 3,
+      "pasaje": "Cant 6,10 (con Ap 12,1)",
+      "tema": "«¿Quién es esta que surge como la aurora, bella como la luna, brillante como el sol?»",
+      "fuerza": "COMPLEMENTARIO (tipología)",
+      "nivel": "complementario",
+      "objecion": "Los protestantes rechazan la Asunción y la realeza de María, y no aceptan que la mujer de Ap 12 sea María (la interpretan como Israel o la Iglesia).",
+      "respuesta": "«¿Quién es esta que surge como la aurora, bella como la luna, refulgente como el sol, terrible como escuadrones en orden?» (6,10). La imagen de la mujer revestida de los astros reaparece en el Apocalipsis: «una mujer vestida del sol, con la luna bajo sus pies y una corona de doce estrellas en la cabeza» (Ap 12,1), que da a luz al Mesías (12,5). La liturgia de la Asunción usa este versículo del Cantar. La mujer de Ap 12 tiene un sentido colectivo (Israel y la Iglesia) y otro personal (la madre del Mesías); la tradición católica sostiene ambos. El Cantar ilustra; la base está en Ap 12 y en la Tradición.",
+      "apoyo": "Gén 3,15; Ap 11,19-12,17; Lumen gentium 59 y 68; CIC 966 y 972; Pío XII, Munificentissimus Deus (1950).",
+      "replica": "«La mujer de Ap 12 sufre dolores de parto (12,2), y vosotros decís que María dio a luz sin dolor». Respuesta: los dolores de Ap 12,2 pueden leerse como los dolores del pueblo de Dios que engendra al Mesías y, en María, como los del Calvario (Jn 19,25; Lc 2,35), donde se convierte en madre de los discípulos (Jn 19,26-27; Ap 12,17: «el resto de su descendencia»)."
+    }
+  ],
+  "descartados": [
+    {
+      "pasaje": "Cant 1,2-4 («¡que me bese con los besos de su boca!»)",
+      "motivo": "Lectura mística (san Bernardo, Sermones sobre el Cantar); sin valor de controversia."
+    },
+    {
+      "pasaje": "Cant 2,1-2 («lirio entre espinas»)",
+      "motivo": "Aplicado a María en la liturgia y en la piedad; puramente devocional."
+    },
+    {
+      "pasaje": "Cant 8,6 («fuerte como la muerte es el amor»)",
+      "motivo": "Sin disputa."
+    }
+  ],
+  "solidos": [
+    {
+      "pasaje": "Cant 4,7 con Ef 5,27",
+      "porque": "La esposa sin mancha: el lenguaje que la Iglesia aplica a María.",
+      "ficha": 1
+    },
+    {
+      "pasaje": "Cant 6,10 con Ap 12,1",
+      "porque": "La mujer revestida de luz.",
+      "ficha": 3
+    }
+  ],
+  "solidosTitulo": "Los pasajes más útiles"
+}

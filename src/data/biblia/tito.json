@@ -1,0 +1,56 @@
+{
+  "slug": "tito",
+  "libro": "Tito",
+  "abreviatura": "Tit",
+  "seccion": "Cartas y Apocalipsis",
+  "titulo": "Estudio Apologético de la Carta a Tito",
+  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
+  "autor": "Samuel Clavijo",
+  "fichas": [
+    {
+      "n": 1,
+      "pasaje": "Tit 3,4-7 (con Jn 3,5; Ef 5,26)",
+      "tema": "«Nos salvó… por el baño de regeneración y de renovación del Espíritu Santo»",
+      "fuerza": "SÓLIDO",
+      "nivel": "solido",
+      "objecion": "Bautistas y la mayoría de evangélicos sostienen que la regeneración es una obra interior del Espíritu por la fe, y que el bautismo de agua solo la simboliza. Algunos citan Tit 3,5 («no por obras de justicia que hubiéramos hecho nosotros») para excluir el bautismo, considerado una «obra».",
+      "respuesta": "Pablo escribe: «cuando se manifestó la bondad de Dios, nuestro Salvador, y su amor a los hombres, no por obras de justicia que hubiéramos hecho nosotros, sino según su misericordia, nos salvó por medio del baño (loutroû) de regeneración y de renovación del Espíritu Santo, que derramó abundantemente sobre nosotros por medio de Jesucristo, nuestro Salvador, para que, justificados por su gracia, seamos herederos de la vida eterna» (3,4-7). El texto contrapone las obras humanas con la misericordia de Dios, y dice que Dios salva por medio de un «baño». El «baño» es el bautismo (cf. Ef 5,26: «purificándola por el baño del agua con la palabra»). El bautismo no es una obra humana con la que el hombre se gana la salvación: es obra de Dios, que salva por medio de él. Todos los Padres lo leyeron así (CIC 1215).",
+      "apoyo": "Ez 36,25-27; Jn 3,5; Hch 22,16; Rom 6,3-4; 1 Cor 6,11; Ef 5,26; Tit 3,4-7; 1 Pe 3,21; CIC 1213-1216 y 1262-1266.",
+      "replica": "«El \"baño\" es una imagen de la purificación espiritual». Respuesta: el baño ritual con agua era la forma de entrar en la comunidad cristiana. Para un lector del siglo I, «el baño de la regeneración» solo podía ser el bautismo, como para Justino (I Apología 61: «son regenerados del mismo modo que nosotros fuimos regenerados… se lavan con agua»)."
+    },
+    {
+      "n": 2,
+      "pasaje": "Tit 1,5-9 (con Hch 14,23; 2 Tim 2,2)",
+      "tema": "«Te dejé en Creta para que establecieras presbíteros en cada ciudad»",
+      "fuerza": "SÓLIDO",
+      "nivel": "solido",
+      "objecion": "Muchas iglesias evangélicas y congregacionalistas sostienen que cada comunidad local elige a sus pastores y que no hay una autoridad superior a la comunidad que los establezca.",
+      "respuesta": "Pablo escribe a Tito: «te dejé en Creta para que acabaras de organizar lo que faltaba y establecieras presbíteros en cada ciudad, según te ordené» (1,5). Tito, delegado del apóstol, nombra a los presbíteros de varias ciudades, con criterios que Pablo le da (1,6-9), entre ellos que el obispo sea «fiel a la palabra auténtica, conforme a la enseñanza», capaz de exhortar y refutar (1,9). La autoridad para establecer pastores viene del apóstol, a través de su delegado, no de la comunidad sola. Es el esquema de la sucesión apostólica (CIC 861-862; 1576).",
+      "apoyo": "Hch 6,6; 14,23; 20,28; 1 Tim 3,1-7; 5,22; 2 Tim 2,2; Tit 1,5-9; 1 Clemente 44; CIC 861-862 y 1576.",
+      "replica": "«Tito era un caso especial: un delegado de un apóstol vivo». Respuesta: precisamente: un delegado que no era apóstol y que establece ministros. 1 Clemente 44 muestra que esa función se transmitió a otros «hombres eminentes» con el consentimiento de la Iglesia."
+    }
+  ],
+  "descartados": [
+    {
+      "pasaje": "Tit 1,7 (epískopos intercambiable con presbítero)",
+      "motivo": "Ver la ficha de 1 Tim 3."
+    },
+    {
+      "pasaje": "Tit 2,13 («nuestro gran Dios y Salvador Jesucristo»)",
+      "motivo": "Divinidad de Cristo; útil frente a testigos de Jehová, no aquí."
+    }
+  ],
+  "solidos": [
+    {
+      "pasaje": "Tit 3,5",
+      "porque": "El baño de la regeneración: el bautismo, obra de Dios.",
+      "ficha": 1
+    },
+    {
+      "pasaje": "Tit 1,5",
+      "porque": "Presbíteros establecidos por el delegado del apóstol.",
+      "ficha": 2
+    }
+  ],
+  "solidosTitulo": "Los pasajes más útiles"
+}

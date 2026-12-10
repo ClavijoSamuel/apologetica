@@ -24,7 +24,7 @@ const disponible = new Map(LIBROS.map((l) => [l.libro, l]));
   </section>
 
   <section class="contenedor seccion">
-    <div class="seccion-titulo"><span class="etiqueta">Libros</span><h2>Antiguo y Nuevo Testamento</h2><p>Los libros se irán publicando poco a poco.</p></div>
+    <div class="seccion-titulo"><span class="etiqueta">Libros</span><h2>Antiguo y Nuevo Testamento</h2><p>Los 73 libros del canon católico, del Génesis al Apocalipsis.</p></div>
     <div class="canon">
       {CANON.map(([grupo, libros]) => (
         <div class="grupo">
@@ -33,7 +33,7 @@ const disponible = new Map(LIBROS.map((l) => [l.libro, l]));
             {libros.map((nombre) => {
               const l = disponible.get(nombre);
               return l ? (
-                <li class="si"><a href={url(`/biblioteca/biblia-apologetica/${l.slug}`)}>{nombre} <span>{l.fichas.length} fichas</span></a></li>
+                <li class="si"><a href={url(`/biblioteca/biblia-apologetica/${l.slug}`)}>{nombre} <span>{l.fichas.length} {l.fichas.length === 1 ? "ficha" : "fichas"}</span></a></li>
               ) : <li class="no">{nombre}</li>;
             })}
           </ul>

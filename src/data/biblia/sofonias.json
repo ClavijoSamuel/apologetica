@@ -1,0 +1,40 @@
+{
+  "slug": "sofonias",
+  "libro": "Sofonías",
+  "abreviatura": "Sof",
+  "seccion": "Proféticos",
+  "titulo": "Estudio Apologético de Sofonías",
+  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
+  "autor": "Samuel Clavijo",
+  "fichas": [
+    {
+      "n": 1,
+      "pasaje": "Sof 3,14-17 (con Lc 1,28-33; Zac 9,9)",
+      "tema": "«Alégrate, hija de Sión… el Señor está en medio de ti»: María, hija de Sión",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Muchos protestantes leen la Anunciación (Lc 1,26-38) como una simple escena de anuncio a una joven piadosa, sin el trasfondo que la tradición católica le atribuye (María como figura de Israel y de la Iglesia, morada de Dios).",
+      "respuesta": "Sofonías dice: «¡Alégrate, hija de Sión; grita de júbilo, Israel!… El Señor, tu Dios, está en medio de ti, como poderoso salvador… No temas, Sión» (3,14-17). Varios exegetas han señalado que el saludo del ángel a María reproduce este esquema: «Alégrate» (chaîre, la misma invitación de Sof 3,14 y Zac 9,9 en griego), «el Señor está contigo» (Lc 1,28), «no temas, María» (1,30), y «concebirás en tu seno» (1,31), que recuerda el «en medio de ti» de Sofonías (en hebreo beqirbek, que puede significar «en tu interior»; verificar en un comentario a Lucas, por ejemplo S. Lyonnet o R. Laurentin). María aparece así como la «hija de Sión» en la que Dios viene a habitar entre su pueblo. Es la base de la enseñanza conciliar sobre María como «excelsa Hija de Sión» en la que se cumplen las promesas (Lumen gentium 55) y como figura de la Iglesia (CIC 721-722).",
+      "apoyo": "Sof 3,14-17; Zac 2,14; 9,9; Lc 1,26-38; Jn 1,14; Lumen gentium 55 y 63-65; CIC 484-489 y 721-722.",
+      "replica": "«Chaîre era el saludo griego normal (\"hola\"), no una alusión a Sofonías». Respuesta: es una objeción seria y conocida, y hay exegetas en los dos sentidos; por eso la ficha es complementaria. A favor de la alusión: Lucas no usa chaîre como saludo en ningún otro lugar, y el resto de la escena («no temas», «el Señor está contigo», el Rey que reinará en la casa de Jacob) sigue el esquema de Sofonías."
+    }
+  ],
+  "descartados": [
+    {
+      "pasaje": "Sof 1,14-18 («día de ira aquel día»; Dies irae)",
+      "motivo": "Juicio final; origen de la secuencia Dies irae. Sin disputa."
+    },
+    {
+      "pasaje": "Sof 3,9 («daré a los pueblos labios puros para invocar el nombre del Señor»)",
+      "motivo": "Universalidad de la salvación; sin disputa."
+    }
+  ],
+  "solidos": [
+    {
+      "pasaje": "Sof 3,14-17 con Lc 1,28-31",
+      "porque": "El saludo del ángel y la «hija de Sión».",
+      "ficha": 1
+    }
+  ],
+  "solidosTitulo": "El pasaje más útil"
+}

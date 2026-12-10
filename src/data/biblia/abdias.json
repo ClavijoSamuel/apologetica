@@ -1,0 +1,40 @@
+{
+  "slug": "abdias",
+  "libro": "Abdías",
+  "abreviatura": "Abd",
+  "seccion": "Proféticos",
+  "titulo": "Estudio Apologético de Abdías",
+  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
+  "autor": "Samuel Clavijo",
+  "fichas": [
+    {
+      "n": 1,
+      "pasaje": "Abd 21 (con 1 Tim 4,16; Sant 5,19-20; 1 Cor 9,22)",
+      "tema": "«Subirán salvadores al monte Sión»: la cooperación humana en la salvación",
+      "fuerza": "FRÁGIL (como prueba) · COMPLEMENTARIO",
+      "nivel": "fragil",
+      "objecion": "Los protestantes rechazan que se atribuya a criaturas un papel en la salvación de otros (y, en particular, títulos marianos como «corredentora» o «mediadora»): solo Cristo salva, y llamar «salvador» a un hombre es usurpar su lugar.",
+      "respuesta": "El libro termina: «Subirán salvadores al monte Sión para juzgar la montaña de Esaú, y el reino será del Señor» (21). El texto hebreo (moshi'im) y la Septuaginta hablan de «salvadores» en plural (la Septuaginta: «hombres salvados», verificar), como los jueces de Israel, a los que la Biblia llama así (Jue 3,9.15; Neh 9,27). La Escritura no tiene problema en llamar «salvadores» a instrumentos humanos de Dios. El Nuevo Testamento usa el mismo lenguaje para los cristianos: «vigila tu conducta y la enseñanza… así te salvarás a ti mismo y a los que te escuchan» (1 Tim 4,16); «quien convierte a un pecador… salvará su alma de la muerte» (Sant 5,20); «me he hecho todo a todos para salvar a algunos» (1 Cor 9,22). Cristo es el único Salvador en sentido propio; los demás cooperan con él, dependiendo de él (CIC 970; Lumen gentium 62). La Iglesia no ha definido el título de «corredentora» y el Dicasterio para la Doctrina de la Fe ha desaconsejado su uso en la nota Mater populi fidelis (2025; verificar), pero sí enseña la cooperación singular de María.",
+      "apoyo": "Jue 3,9.15; Neh 9,27; Abd 21; Rom 11,14; 1 Cor 7,16; 9,22; 1 Tim 4,16; Sant 5,19-20; Lumen gentium 60-62; CIC 970.",
+      "replica": "«En Abdías son jueces de un juicio contra Edom, no salvadores de almas». Respuesta: cierto, por eso el texto es frágil como prueba. El argumento real está en 1 Tim 4,16 y Sant 5,20, donde la salvación de las almas se atribuye a la acción de un cristiano."
+    }
+  ],
+  "descartados": [
+    {
+      "pasaje": "Abd 15 («como hiciste, se te hará; tu merecido recaerá sobre tu cabeza»)",
+      "motivo": "Retribución según las obras; ver la ficha de Sal 62,13."
+    },
+    {
+      "pasaje": "Abd 3-4 (el orgullo de Edom)",
+      "motivo": "Sin valor apologético."
+    }
+  ],
+  "solidos": [
+    {
+      "pasaje": "Abd 21 con 1 Tim 4,16 y Sant 5,20",
+      "porque": "La Biblia llama «salvadores» a instrumentos humanos de Dios.",
+      "ficha": 1
+    }
+  ],
+  "solidosTitulo": "El pasaje más útil"
+}

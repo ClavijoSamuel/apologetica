@@ -1,0 +1,95 @@
+{
+  "slug": "1-juan",
+  "libro": "1 Juan",
+  "abreviatura": "1 Jn",
+  "seccion": "Cartas y Apocalipsis",
+  "titulo": "Estudio Apologético de la Primera Carta de san Juan",
+  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
+  "autor": "Samuel Clavijo",
+  "fichas": [
+    {
+      "n": 1,
+      "pasaje": "1 Jn 5,16-17 (con Sant 1,15; 1 Cor 6,9-10)",
+      "tema": "«Hay un pecado que es de muerte… y hay pecado que no es de muerte»",
+      "fuerza": "SÓLIDO",
+      "nivel": "solido",
+      "objecion": "La mayoría de los protestantes rechaza la distinción entre pecado mortal y venial: todo pecado merece la muerte (Rom 6,23) y todo pecado es igualmente grave ante Dios (Sant 2,10).",
+      "respuesta": "Juan escribe: «Si alguno ve que su hermano comete un pecado que no es de muerte, pida y Dios le dará la vida… Hay un pecado que es de muerte; no digo que se pida por ese… Toda injusticia es pecado, pero hay pecado que no es de muerte» (5,16-17). La distinción no puede ser más explícita: hay pecados «de muerte» (pròs thánaton) y pecados «no de muerte». Y se dan en un «hermano», es decir, en un cristiano. Es la base bíblica de la distinción entre pecado mortal, que destruye la caridad y la vida de la gracia, y pecado venial, que la hiere sin destruirla (CIC 1854-1864). El texto confirma también la intercesión de unos cristianos por otros: «pida, y Dios le dará la vida».",
+      "apoyo": "Mt 5,19-22; 12,31-32; Lc 12,47-48; Jn 19,11 («mayor pecado»); 1 Cor 6,9-10; Gál 5,19-21; Sant 1,14-15; 1 Jn 5,16-17; Trento, Ses. VI, cap. 11 y Ses. XIV, cap. 5; CIC 1854-1864.",
+      "replica": "«El pecado de muerte es la apostasía o el pecado contra el Espíritu Santo, no una categoría de pecados graves». Respuesta: aunque así fuera, el texto establece que hay pecados de distinta gravedad y que no todo pecado causa la muerte espiritual, que es lo que niega la objeción. Y hay listas de pecados que excluyen del Reino (1 Cor 6,9-10; Gál 5,21), no solo la apostasía."
+    },
+    {
+      "n": 2,
+      "pasaje": "1 Jn 1,8-2,2 (con Jn 20,23; Sant 5,16)",
+      "tema": "«Si confesamos nuestros pecados, fiel y justo es él para perdonarnos»",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Los protestantes citan 1 Jn 1,9 para decir que los pecados se confiesan directamente a Dios; y 2,1 («tenemos un abogado ante el Padre, Jesucristo») contra la intercesión de los santos y la mediación de los sacerdotes.",
+      "respuesta": "Juan escribe a cristianos: «Si decimos que no tenemos pecado, nos engañamos… Si confesamos (homologômen) nuestros pecados, fiel y justo es él para perdonarnos» (1,8-9). Tres datos a favor de la doctrina católica: (1) los cristianos siguen pecando después de su conversión y necesitan perdón continuo; no basta con un perdón inicial de todos los pecados pasados, presentes y futuros; (2) el perdón está ligado a «confesar», verbo que significa reconocer públicamente, en voz alta (cf. Sant 5,16; Hch 19,18); (3) el texto no dice ante quién se confiesa, y la Iglesia lo lee junto con Jn 20,23, donde Cristo da a los apóstoles el poder de perdonar. En cuanto a 2,1, Cristo es el «abogado» (paráklētos) por su sacrificio, «víctima de propiciación por nuestros pecados, y no solo por los nuestros, sino por los del mundo entero» (2,2), lo que además excluye la expiación limitada calvinista. Su intercesión única no excluye la de los cristianos (5,16).",
+      "apoyo": "Lv 5,5; Núm 5,6-7; Prov 28,13; Jn 20,22-23; Hch 19,18; Sant 5,16; 1 Jn 1,7-2,2; 5,16; Trento, Ses. XIV, caps. 5-6; CIC 1424, 1455-1458.",
+      "replica": "«\"Confesar\" aquí es confesar a Dios, en oración privada». Respuesta: puede leerse así, y por eso la ficha es complementaria; pero el verbo y la práctica de la Iglesia apostólica (Sant 5,16; Didaché 4,14) apuntan a una confesión expresada ante la comunidad."
+    },
+    {
+      "n": 3,
+      "pasaje": "1 Jn 5,13 (con 2,3-6; 3,24)",
+      "tema": "«Os escribo esto para que sepáis que tenéis vida eterna»",
+      "fuerza": "SÓLIDO (respuesta)",
+      "nivel": "solido",
+      "objecion": "Es el texto preferido de los evangélicos sobre la seguridad de la salvación: el cristiano puede «saber» que tiene vida eterna; luego la doctrina católica, que niega la certeza absoluta de la perseverancia, deja al creyente en la angustia.",
+      "respuesta": "Juan escribe: «Os escribo esto a vosotros, que creéis en el nombre del Hijo de Dios, para que sepáis que tenéis vida eterna» (5,13). El católico puede decir lo mismo: quien está en gracia de Dios tiene ya vida eterna, y puede tener una confianza firme, una «certeza moral», en ella. Pero toda la carta explica cómo se sabe: «en esto sabemos que lo conocemos: si guardamos sus mandamientos; quien dice \"yo lo conozco\" y no guarda sus mandamientos es un mentiroso» (2,3-4); «quien guarda sus mandamientos permanece en Dios» (3,24); «quien no ama permanece en la muerte» (3,14). La seguridad está condicionada a permanecer en la fe que obra por el amor. Juan habla de «tener» vida eterna ahora, no de que sea imposible perderla. La Iglesia enseña una esperanza firme, no la presunción (CIC 1821; 2091-2092).",
+      "apoyo": "Jn 15,6.10; Rom 8,16; 1 Cor 10,12; Flp 2,12; 1 Jn 2,3-6.24; 3,14.24; 5,13; Trento, Ses. VI, caps. 9 y 12-13; CIC 1817-1821, 2005 y 2091-2092.",
+      "replica": "«Si la seguridad depende de guardar los mandamientos, nadie puede estar seguro, porque todos pecamos». Respuesta: Juan mismo responde: si pecamos, confesamos y somos perdonados (1,9; 2,1), y hay pecados que no son de muerte (5,17). La seguridad católica no se apoya en la propia perfección, sino en la misericordia de Dios y los sacramentos."
+    },
+    {
+      "n": 4,
+      "pasaje": "1 Jn 2,18-19.22; 4,1-3 (con 2 Jn 7)",
+      "tema": "«Salieron de entre nosotros, pero no eran de los nuestros»",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "En debates sobre la unidad de la Iglesia, se afirma que la verdadera Iglesia es invisible, formada por los creyentes verdaderos de todas las denominaciones; la separación visible no tiene importancia.",
+      "respuesta": "Juan habla de los que se separaron de la comunidad apostólica: «Salieron de entre nosotros, pero no eran de los nuestros; si hubieran sido de los nuestros, habrían permanecido con nosotros» (2,19). Para Juan, la separación visible de la comunidad apostólica no es indiferente: es el signo de que algo va mal. Y da un criterio de discernimiento de la verdad ligado a la comunión con los apóstoles: «Nosotros somos de Dios; quien conoce a Dios nos escucha a nosotros; quien no es de Dios no nos escucha. En esto conocemos el espíritu de la verdad y el espíritu del error» (4,6). La verdadera Iglesia es la comunión visible con los apóstoles (1,3: «para que estéis en comunión con nosotros»). Ver la ficha de Jn 17,20-23.",
+      "apoyo": "Jn 17,20-23; Hch 2,42; 1 Cor 1,10; 11,19; 1 Jn 1,1-4; 2,18-27; 4,1-6; 2 Jn 7-10; Unitatis redintegratio 3; Lumen gentium 8; CIC 815-822.",
+      "replica": "«Juan habla de herejes que negaban la encarnación, no de cristianos que creen en Cristo». Respuesta: es cierto, y la ficha no equipara a los protestantes con aquellos herejes (la Iglesia los reconoce como hermanos, Unitatis redintegratio 3). Pero el principio vale: el criterio de la verdad es la comunión con los apóstoles (4,6), no el juicio individual."
+    }
+  ],
+  "descartados": [
+    {
+      "pasaje": "1 Jn 2,27 («no necesitáis que nadie os enseñe»)",
+      "motivo": "Se usa contra el magisterio. Juan les está enseñando en ese mismo momento; habla de la unción del Espíritu que los mantiene en lo que oyeron «desde el principio» (2,24): la Tradición apostólica."
+    },
+    {
+      "pasaje": "1 Jn 2,20 («tenéis la unción del Santo»)",
+      "motivo": "Ver arriba; base del sensus fidei (Lumen gentium 12)."
+    },
+    {
+      "pasaje": "1 Jn 4,8 («Dios es amor»)",
+      "motivo": "Doctrina común."
+    },
+    {
+      "pasaje": "1 Jn 3,9 («todo el que ha nacido de Dios no peca»)",
+      "motivo": "Se usa en debates sobre la santidad; Juan mismo dice en 1,8 que quien dice que no peca se engaña. Habla de no vivir habitualmente en pecado."
+    },
+    {
+      "pasaje": "1 Jn 5,7 (Comma Johanneum)",
+      "motivo": "Añadido tardío de la Vulgata; no usarlo como prueba de la Trinidad."
+    }
+  ],
+  "solidos": [
+    {
+      "pasaje": "1 Jn 5,16-17",
+      "porque": "Hay pecado de muerte y pecado que no es de muerte.",
+      "ficha": 1
+    },
+    {
+      "pasaje": "1 Jn 2,2",
+      "porque": "Cristo murió por los pecados del mundo entero.",
+      "ficha": 2
+    },
+    {
+      "pasaje": "1 Jn 5,13 con 2,3-4",
+      "porque": "Saber que tenemos vida eterna, si guardamos sus mandamientos.",
+      "ficha": 3
+    }
+  ],
+  "solidosTitulo": "Los pasajes más sólidos"
+}

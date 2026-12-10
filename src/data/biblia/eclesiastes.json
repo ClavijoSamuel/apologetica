@@ -1,0 +1,71 @@
+{
+  "slug": "eclesiastes",
+  "libro": "Eclesiastés",
+  "abreviatura": "Ecl",
+  "seccion": "Sapienciales",
+  "titulo": "Estudio Apologético del Eclesiastés (Qohélet)",
+  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
+  "autor": "Samuel Clavijo",
+  "fichas": [
+    {
+      "n": 1,
+      "pasaje": "Ecl 9,5-6.10; 12,7 (con Lc 16,19-31; Ap 6,9-10)",
+      "tema": "«Los muertos no saben nada»: ¿no pueden interceder los santos?",
+      "fuerza": "SÓLIDO (respuesta)",
+      "nivel": "solido",
+      "objecion": "Muchos evangélicos citan Ecl 9,5 («los muertos no saben nada») e Is 63,16 para negar que los santos difuntos conozcan nuestras peticiones o intercedan por nosotros. Adventistas y testigos de Jehová van más lejos y lo usan para el «sueño del alma» o la inexistencia del alma tras la muerte.",
+      "respuesta": "Qohélet habla desde la perspectiva de lo que se ve «bajo el sol» (expresión que repite unas treinta veces): para quien mira solo esta vida, los muertos ya no tienen parte en lo que sucede aquí, ni salario, ni recuerdo (9,5-6). El mismo libro afirma que, a la muerte, «el polvo vuelve a la tierra de donde salió, y el espíritu vuelve a Dios, que lo dio» (12,7): no enseña la aniquilación. Y la revelación posterior completa esta visión limitada: Jesús presenta a Abrahán y al rico conscientes después de la muerte (Lc 16,19-31), a Moisés y Elías hablando con él (Lc 9,30-31), y el Apocalipsis muestra a los mártires que saben lo que ocurre en la tierra y claman (Ap 6,9-10). Usar Ecl 9,5 contra la intercesión de los santos prueba demasiado: también negaría que los difuntos en Cristo estén con él (Flp 1,23), algo que los evangélicos afirman.",
+      "apoyo": "Ecl 1,3; 9,5-6; 12,7; Sab 3,1-9; Mt 22,31-32; Lc 9,30-31; 16,19-31; 23,43; Flp 1,21-23; Heb 12,1.22-23; Ap 5,8; 6,9-11; CIC 362-366 y 954-958.",
+      "replica": "«Lc 16 es una parábola». Respuesta: aunque lo sea, Jesús no construye parábolas sobre falsedades doctrinales; y el resto de textos (Lc 9,30-31; 23,43; Ap 6,9-10) no son parábolas. Además, Ecl 9,5 dice también que los muertos «ya no tienen recompensa», lo que ningún cristiano acepta en sentido absoluto: hay que leerlo en su perspectiva «bajo el sol»."
+    },
+    {
+      "n": 2,
+      "pasaje": "Ecl 7,20 (con 1 Re 8,46; Rom 3,23; Lc 1,28)",
+      "tema": "«No hay hombre justo en la tierra que haga el bien sin pecar»",
+      "fuerza": "COMPLEMENTARIO (respuesta)",
+      "nivel": "complementario",
+      "objecion": "Luteranos y reformados usan Ecl 7,20 (con Rom 3,10-23) para sostener que incluso el creyente justificado peca en todas sus obras y que nadie puede vivir sin pecado grave. Muchos evangélicos lo usan también contra la Inmaculada Concepción y la impecabilidad de María: «no hay ningún justo que no peque».",
+      "respuesta": "El texto enuncia una verdad general de experiencia: todos los hombres pecan (1 Re 8,46; 1 Jn 1,8). La Iglesia lo enseña así: nadie, sin un privilegio especial, puede evitar durante toda su vida todos los pecados veniales (Trento, Ses. VI, can. 23). Pero «pecar» no significa que todas las obras del justo sean pecado ni que no pueda evitar los pecados graves con la gracia (Trento, Ses. VI, can. 25: condena que el justo peque en toda obra buena). En cuanto a María, el «privilegio especial» que Trento menciona expresamente en ese canon se refiere a ella: las afirmaciones generales admiten excepciones queridas por Dios. Jesús mismo es «verdadero hombre» y no pecó (Heb 4,15): la regla general de Ecl 7,20 no lo incluye. Del mismo modo, «todos murieron en Adán» (1 Cor 15,22) no impide que Henoc y Elías no vieran la muerte (Gén 5,24; 2 Re 2,11).",
+      "apoyo": "1 Re 8,46; 1 Jn 1,8-10; 3,9; Lc 1,28; Heb 4,15; Trento, Ses. VI, cáns. 23 y 25; Pío IX, Ineffabilis Deus (1854); CIC 491-493 y 1863.",
+      "replica": "«Pero Rom 3,23 dice \"todos pecaron\", sin excepciones». Respuesta: tampoco las enuncia para Cristo, y nadie lo incluye. Además, Pablo habla de la condición universal de judíos y gentiles, no de cada individuo sin excepción (los niños pequeños, por ejemplo, no han cometido pecados personales). La excepción de María se fundamenta en Lc 1,28 (kecharitoméne) y en la Tradición."
+    },
+    {
+      "n": 3,
+      "pasaje": "Ecl 5,3-5 (con Núm 30,3; Dt 23,22-24; Hch 18,18)",
+      "tema": "«Cumple lo que prometes»: los votos",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Lutero, en Sobre los votos monásticos (1521), sostuvo que los votos religiosos perpetuos son contrarios a la libertad cristiana y a la fe, porque buscan la salvación por las obras. Muchos protestantes rechazan hoy los votos de castidad, pobreza y obediencia como algo no bíblico, aunque existen comunidades religiosas luteranas y anglicanas.",
+      "respuesta": "«Cuando hagas un voto a Dios, no tardes en cumplirlo, porque a él no le agradan los necios: lo que prometas, cúmplelo. Más vale no hacer votos que hacerlos y no cumplirlos» (5,3-4). La Escritura no exige hacer votos, pero los da por buenos y obliga a cumplirlos (Núm 30,3; Dt 23,22-24). Hay votos de consagración a Dios, como el del nazireato (Núm 6), y Pablo, ya cristiano, hizo un voto (Hch 18,18; 21,23-26). Un voto no compra la salvación: es una promesa hecha a Dios por amor, con su gracia, de algo mejor que no está mandado (CIC 2102-2103). Jesús alaba a quienes renuncian al matrimonio «por el Reino de los cielos» (Mt 19,12) y a quienes dejan todo por él (Mt 19,21.29), y Pablo menciona a viudas que se comprometen a no volver a casarse (1 Tim 5,11-12, que habla de «quebrantar la primera fe»).",
+      "apoyo": "Núm 6,1-21; 30,3; Dt 23,22-24; Sal 76,12; Mt 19,12.21.29; Hch 18,18; 21,23-26; 1 Cor 7,32-35; 1 Tim 5,9-12; Lumen gentium 43-44; CIC 914-916 y 2102-2103.",
+      "replica": "«Mt 5,33-37 prohíbe jurar». Respuesta: Jesús critica el abuso de los juramentos para garantizar la palabra en la vida corriente, no los votos a Dios; Pablo mismo jura (Rom 1,9; 2 Cor 1,23) y hace un voto (Hch 18,18). La Iglesia admite el juramento por causa grave (CIC 2154)."
+    }
+  ],
+  "descartados": [
+    {
+      "pasaje": "Ecl 3,19-21 («la suerte del hombre y la del animal es la misma»)",
+      "motivo": "Lo usan testigos de Jehová y adventistas contra la inmortalidad del alma; no es un debate con el protestantismo clásico. Responder con 12,7 y con la perspectiva «bajo el sol»."
+    },
+    {
+      "pasaje": "Ecl 1,9 («no hay nada nuevo bajo el sol»)",
+      "motivo": "Sin valor apologético."
+    },
+    {
+      "pasaje": "Ecl 12,13-14 («Dios juzgará todas las obras»)",
+      "motivo": "Ver la ficha de Sal 62,13."
+    }
+  ],
+  "solidos": [
+    {
+      "pasaje": "Ecl 9,5 con 12,7",
+      "porque": "El mismo libro corrige la lectura materialista de 9,5: el espíritu vuelve a Dios.",
+      "ficha": 1
+    },
+    {
+      "pasaje": "Ecl 5,3-4 con Hch 18,18",
+      "porque": "Los votos son bíblicos; Pablo hizo uno.",
+      "ficha": 3
+    }
+  ],
+  "solidosTitulo": "Los pasajes más útiles"
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "nahum",
+  "libro": "Nahúm",
+  "abreviatura": "Nah",
+  "seccion": "Proféticos",
+  "titulo": "Estudio Apologético de Nahúm",
+  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
+  "autor": "Samuel Clavijo",
+  "fichas": [
+    {
+      "n": 1,
+      "pasaje": "Nah 2,1 (en algunas Biblias 1,15; con Is 52,7; Rom 10,14-15)",
+      "tema": "«Los pies del mensajero que anuncia la paz»: predicadores enviados",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Muchas iglesias evangélicas y pentecostales sostienen que cualquier creyente que se sienta llamado por Dios puede fundar una iglesia y predicar con autoridad, sin necesidad de un envío por parte de una Iglesia con sucesión apostólica.",
+      "respuesta": "Nahúm anuncia la caída de Nínive con una imagen que también usa Isaías: «Mirad sobre los montes los pies del mensajero que anuncia la paz» (Nah 2,1; Is 52,7). Pablo cita la imagen en un argumento sobre la misión: «¿cómo creerán en aquel de quien no han oído? ¿Cómo oirán sin alguien que predique? ¿Y cómo predicarán si no son enviados? Como está escrito: ¡qué hermosos los pies de los que anuncian buenas noticias!» (Rom 10,14-15). El mensajero no se envía a sí mismo: es enviado. En el Nuevo Testamento, el envío viene de Cristo y pasa por los apóstoles y por la Iglesia: «como el Padre me envió, así os envío yo» (Jn 20,21); la Iglesia de Antioquía, por mandato del Espíritu, impone las manos a Bernabé y Saulo y los envía (Hch 13,1-3). La predicación con autoridad en nombre de la Iglesia requiere misión (CIC 875; 1536).",
+      "apoyo": "Is 52,7; Nah 2,1; Jn 20,21; Hch 13,1-3; Rom 10,14-15; Gál 1,1; 2,2.9; Heb 5,4; Lumen gentium 20 y 24; CIC 858-860 y 875.",
+      "replica": "«Pablo dice que fue enviado por Cristo, no por hombres (Gál 1,1)». Respuesta: es cierto en su caso, como apóstol llamado directamente por el Resucitado; aun así, subió a Jerusalén para exponer su Evangelio a los que eran considerados columnas, «no fuera que corriera en vano» (Gál 2,2), y recibió de ellos «la mano derecha en señal de comunión» (2,9). Y es la Iglesia de Antioquía la que lo envía en misión (Hch 13,3)."
+    }
+  ],
+  "descartados": [
+    {
+      "pasaje": "Nah 1,2-3 («Dios celoso y vengador… lento a la ira»)",
+      "motivo": "Justicia y misericordia de Dios; sin disputa."
+    },
+    {
+      "pasaje": "Nah 3 (la caída de Nínive)",
+      "motivo": "Profecía histórica; sin valor apologético. Contrasta con Jonás: Nínive, que se convirtió, volvió a pecar."
+    }
+  ],
+  "solidos": [
+    {
+      "pasaje": "Nah 2,1 con Rom 10,15",
+      "porque": "El mensajero es enviado: la misión no se la da uno mismo.",
+      "ficha": 1
+    }
+  ],
+  "solidosTitulo": "El pasaje más útil"
+}

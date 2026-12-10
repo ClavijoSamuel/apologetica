@@ -1,0 +1,36 @@
+{
+  "slug": "filemon",
+  "libro": "Filemón",
+  "abreviatura": "Flm",
+  "seccion": "Cartas y Apocalipsis",
+  "titulo": "Estudio Apologético de la Carta a Filemón",
+  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
+  "autor": "Samuel Clavijo",
+  "fichas": [
+    {
+      "n": 1,
+      "pasaje": "Flm 8-10.19 (con 1 Cor 4,15; Mt 23,9)",
+      "tema": "«Te ruego por mi hijo Onésimo, a quien engendré entre cadenas»",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Algunos evangélicos, apoyándose en Mt 23,9, objetan que se llame «padre» a los sacerdotes; otros rechazan que los ministros tengan una autoridad apostólica que puedan ejercer sobre los fieles.",
+      "respuesta": "Pablo escribe a Filemón: «aunque tengo en Cristo plena libertad para mandarte lo que conviene, prefiero rogártelo en nombre del amor… Te ruego por mi hijo, a quien engendré entre cadenas, Onésimo» (8-10), y le recuerda: «tú mismo te me debes» (19). Pablo se considera padre espiritual de Onésimo, al que ha engendrado en la fe (probablemente bautizado), y de Filemón, al que también llevó a la fe. Es el mismo lenguaje de 1 Cor 4,15 («yo os engendré en Cristo Jesús por el Evangelio») y 1 Tim 1,2 («a Timoteo, verdadero hijo en la fe»). La paternidad espiritual no contradice Mt 23,9 (ver estudio de Mateo): es una participación en la paternidad de Dios. Además, Pablo afirma tener una autoridad real para «mandar» (8), aunque prefiera rogar: el modelo de la autoridad pastoral ejercida con caridad (CIC 1548-1551).",
+      "apoyo": "Mt 23,8-10; 1 Cor 4,14-15; Gál 4,19; 1 Tes 2,11; 1 Tim 1,2; Flm 8-21; 1 Pe 5,13 (Pedro llama a Marcos «mi hijo»); CIC 1548-1551 y 2214.",
+      "replica": "«Es una metáfora afectuosa, no un título». Respuesta: es una metáfora con contenido: Pablo engendró en la fe a Onésimo. Llamar «padre» a un sacerdote expresa lo mismo. Si la metáfora es lícita para Pablo, no puede estar prohibida por Mt 23,9."
+    }
+  ],
+  "descartados": [
+    {
+      "pasaje": "Flm 16 (Onésimo, «más que esclavo, hermano querido»)",
+      "motivo": "Dignidad humana y esclavitud; sin disputa confesional."
+    }
+  ],
+  "solidos": [
+    {
+      "pasaje": "Flm 10 con 1 Cor 4,15",
+      "porque": "Pablo, padre que engendra en la fe.",
+      "ficha": 1
+    }
+  ],
+  "solidosTitulo": "El pasaje más útil"
+}

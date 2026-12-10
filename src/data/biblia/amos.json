@@ -1,0 +1,51 @@
+{
+  "slug": "amos",
+  "libro": "Amós",
+  "abreviatura": "Am",
+  "seccion": "Proféticos",
+  "titulo": "Estudio Apologético de Amós",
+  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
+  "autor": "Samuel Clavijo",
+  "fichas": [
+    {
+      "n": 1,
+      "pasaje": "Am 9,11-12 (con Hch 15,13-21)",
+      "tema": "El Concilio de Jerusalén lee a Amós: autoridad para interpretar",
+      "fuerza": "SÓLIDO",
+      "nivel": "solido",
+      "objecion": "Los protestantes sostienen que la Escritura es la única autoridad infalible y que cada creyente, guiado por el Espíritu, puede interpretarla; los concilios pueden errar (Westminster XXXI,4; Treinta y Nueve Artículos, art. 21).",
+      "respuesta": "En el Concilio de Jerusalén, ante la cuestión de si los gentiles deben circuncidarse, Santiago resuelve citando a Amós: «Después de esto volveré y reconstruiré la tienda caída de David… para que el resto de los hombres busque al Señor, y todas las naciones sobre las que se ha invocado mi nombre» (Hch 15,16-17, citando Am 9,11-12). Dos datos: (1) la cita sigue la Septuaginta griega («para que busque el resto de los hombres»), y no el texto hebreo, que dice «para que posean el resto de Edom»: los apóstoles usan la Biblia griega como Escritura; (2) la interpretación auténtica la da una asamblea de apóstoles y presbíteros, que zanja la cuestión con autoridad: «ha parecido al Espíritu Santo y a nosotros…» (15,28), y su decisión se transmite a las Iglesias como algo que hay que observar (16,4). Es el modelo de los concilios: la Iglesia, reunida con sus pastores, interpreta la Escritura con autoridad asistida por el Espíritu (CIC 884; 891; Dei Verbum 10).",
+      "apoyo": "Am 9,11-12 (texto griego); Hch 15,1-31; 16,4; Mt 18,17-18; Lc 10,16; 1 Tim 3,15; Dei Verbum 10; CIC 85-87, 884 y 891.",
+      "replica": "«Los apóstoles eran infalibles; los concilios posteriores, no». Respuesta: Hch 15 no muestra a un apóstol solo, sino a «los apóstoles y los presbíteros» reunidos (15,6.22-23), es decir, un modelo de gobierno de la Iglesia que incluye a no apóstoles. Jesús promete su asistencia a la Iglesia «hasta el fin del mundo» (Mt 28,20) y el Espíritu que guía «hasta la verdad completa» (Jn 16,13)."
+    },
+    {
+      "n": 2,
+      "pasaje": "Am 5,21-25 (con Is 1,11-17; Mal 1,11)",
+      "tema": "«Detesto vuestras fiestas»: ¿contra la liturgia?",
+      "fuerza": "SÓLIDO (respuesta)",
+      "nivel": "solido",
+      "objecion": "Algunos evangélicos usan Am 5,21-24 («detesto, desprecio vuestras fiestas… aparta de mí el ruido de tus cantos… que fluya el derecho como agua») contra la liturgia católica, el año litúrgico y las fiestas: Dios quiere justicia, no ceremonias.",
+      "respuesta": "Amós denuncia un culto que convive con la injusticia: se celebran fiestas mientras «venden al justo por dinero y al pobre por un par de sandalias» (2,6) y «oprimen al pobre» (5,11-12). Lo que Dios rechaza son las fiestas de un pueblo infiel, no las fiestas que él mismo mandó (Lv 23). Los mismos profetas que critican el culto anuncian un culto renovado (Mal 1,11; Is 56,6-7; 66,20-23). La Iglesia hace suya esta crítica: la liturgia sin caridad es vacía, y la Eucaristía compromete con los pobres (CIC 1397; 2447). Pero la consecuencia no es suprimir la liturgia, sino celebrarla con un corazón convertido.",
+      "apoyo": "Lv 23; Is 1,11-17; 56,6-7; 66,23; Jr 7,1-11; Os 6,6; Am 2,6-8; 5,21-24; Mal 1,11; Mt 5,23-24; 1 Cor 11,20-22; CIC 1397 y 2447.",
+      "replica": "«Am 5,25 (\"¿me ofrecisteis sacrificios en el desierto durante cuarenta años?\") sugiere que Dios nunca quiso sacrificios». Respuesta: Esteban cita el texto (Hch 7,42-43) para denunciar la idolatría de Israel en el desierto, no para negar que Dios instituyera el culto. El Pentateuco, que el protestante acepta, describe el culto mandado por Dios."
+    }
+  ],
+  "descartados": [
+    {
+      "pasaje": "Am 3,7 («no hace nada sin revelar su secreto a sus siervos los profetas»)",
+      "motivo": "Lo usan mormones y otros grupos para justificar nuevos profetas; no es un debate católico-protestante."
+    },
+    {
+      "pasaje": "Am 8,11 («hambre de oír la palabra del Señor»)",
+      "motivo": "Se aplica a veces a la «ausencia de Biblia» en la Edad Media; tópico histórico discutible. Sin valor."
+    }
+  ],
+  "solidos": [
+    {
+      "pasaje": "Am 9,11-12 con Hch 15,16-17",
+      "porque": "Un concilio interpreta la Escritura con autoridad, y cita la Septuaginta.",
+      "ficha": 1
+    }
+  ],
+  "solidosTitulo": "Los pasajes más útiles"
+}
