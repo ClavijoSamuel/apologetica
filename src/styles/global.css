@@ -17,6 +17,10 @@
   --oro: #a8872f;
   --oro-claro: #cdb267;
   --linea: #cbb98f;
+  --papel: #fffaec;
+  --velo: rgba(255, 252, 243, 0.65);
+  --menu: #f1e4bf;
+  --brillo: rgba(255, 255, 255, 0.55);
 
   --serif: 'EB Garamond', 'Garamond', 'Times New Roman', serif;
   --capitales: 'Cinzel', 'Trajan Pro', 'EB Garamond', serif;
@@ -40,7 +44,7 @@ body {
   color: var(--tinta);
   background-color: var(--pergamino);
   background-image:
-    radial-gradient(ellipse at top, rgba(255, 255, 255, 0.55), transparent 60%),
+    radial-gradient(ellipse at top, var(--brillo), transparent 60%),
     radial-gradient(ellipse at bottom, rgba(168, 135, 47, 0.08), transparent 70%);
   background-attachment: fixed;
   font-feature-settings: 'liga', 'dlig', 'onum';
@@ -134,7 +138,7 @@ p { margin: 0 0 1em; }
 
 /* Recuadro con doble filete, como una lámina */
 .lamina {
-  background: rgba(255, 252, 243, 0.65);
+  background: var(--velo);
   border: 1px solid var(--linea);
   outline: 1px solid var(--linea);
   outline-offset: -6px;
@@ -164,7 +168,7 @@ input, select, textarea {
   font: inherit;
   font-size: 1.05rem;
   color: var(--tinta);
-  background: #fffdf6;
+  background: var(--papel);
   border: 1px solid var(--linea);
   border-radius: var(--radio);
   padding: 0.6rem 0.8rem;

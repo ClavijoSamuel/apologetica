@@ -1,50 +1,40 @@
 ---
 /**
- * Formulario de contacto. Si en src/config.ts hay un formAction (Formspree u
- * otro servicio), se envía allí. Si no, abre el correo del visitante con el
- * mensaje ya redactado.
+ * Contacto por correo: sin formulario, solo un enlace que abre el correo del
+ * visitante con la dirección (y el asunto) ya puestos.
  */
 import { SITE } from '../config';
-interface Props { asunto?: string; id?: string; vocacional?: boolean }
-const { asunto = 'Consulta desde la web', id = 'contacto', vocacional = false } = Astro.props;
-const action = SITE.contacto.formAction;
+interface Props { asunto?: string; id?: string }
+const { asunto = 'Consulta desde la web', id = 'contacto' } = Astro.props;
+const email = SITE.contacto.email;
+const mailto = `mailto:${email}?subject=${encodeURIComponent(asunto)}`;
 ---
-<form class="contacto lamina" id={id} method="post" action={action || undefined} data-email={SITE.contacto.email} data-mailto={action ? undefined : 'true'}>
-  <input type="hidden" name="_subject" value={asunto} />
-  <div class="fila">
-    <div><label for={`${id}-nombre`}>Nombre</label><input id={`${id}-nombre`} name="nombre" required autocomplete="name" /></div>
-    <div><label for={`${id}-email`}>Correo electrónico</label><input id={`${id}-email`} name="email" type="email" required autocomplete="email" /></div>
+<div class="contacto lamina" id={id}>
+  <p class="intro">Escríbeme directamente a mi correo:</p>
+  <p class="correo"><a href={mailto}>{email}</a></p>
+  <div class="acciones">
+    <a class="boton" href={mailto}>✉ Escribir un correo</a>
+    <button class="boton secundario copiar" type="button" data-email={email}>Copiar dirección</button>
   </div>
-  {vocacional && (
-    <div class="fila">
-      <div><label for={`${id}-edad`}>Edad (opcional)</label><input id={`${id}-edad`} name="edad" inputmode="numeric" /></div>
-      <div><label for={`${id}-diocesis`}>Diócesis o ciudad (opcional)</label><input id={`${id}-diocesis`} name="diocesis" /></div>
-    </div>
-  )}
-  <div><label for={`${id}-mensaje`}>Mensaje</label><textarea id={`${id}-mensaje`} name="mensaje" rows="6" required></textarea></div>
-  <p class="nota">Tus datos solo se usarán para responderte.</p>
-  <button class="boton" type="submit">Enviar mensaje</button>
-</form>
+</div>
 
 <style>
-  .contacto { display: grid; gap: 1.1rem; max-width: 44rem; margin: 0 auto; }
-  .fila { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-  .nota { font-size: 0.95rem; font-style: italic; color: var(--tinta-suave); margin: 0; }
-  button { justify-self: start; }
-  @media (max-width: 600px) { .fila { grid-template-columns: 1fr; } }
+  .contacto { max-width: 36rem; margin: 0 auto; text-align: center; }
+  .intro { margin: 0.4rem 0 0.2rem; color: var(--tinta-suave); font-style: italic; }
+  .correo { font-family: var(--titulares); font-size: clamp(1.15rem, 3.6vw, 1.6rem); margin: 0 0 1.2rem; overflow-wrap: anywhere; }
+  .correo a { text-decoration: none; }
+  .acciones { display: flex; gap: 0.8rem; justify-content: center; flex-wrap: wrap; margin-bottom: 0.4rem; }
 </style>
 
 <script>
-  document.querySelectorAll<HTMLFormElement>('form[data-mailto]').forEach((f) => {
-    f.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const d = new FormData(f);
-      const cuerpo = [...d.entries()]
-        .filter(([k, v]) => k !== '_subject' && k !== 'mensaje' && String(v).trim())
-        .map(([k, v]) => `${k}: ${v}`)
-        .concat(['', String(d.get('mensaje') ?? '')])
-        .join('\n');
-      location.href = `mailto:${f.dataset.email}?subject=${encodeURIComponent(String(d.get('_subject')))}&body=${encodeURIComponent(cuerpo)}`;
+  document.querySelectorAll<HTMLButtonElement>('.contacto .copiar').forEach((b) => {
+    b.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(b.dataset.email ?? '');
+        const t = b.textContent;
+        b.textContent = '¡Copiada!';
+        setTimeout(() => (b.textContent = t), 1800);
+      } catch {}
     });
   });
 </script>

@@ -2,7 +2,7 @@
 import { getCollection, render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Filete from '../components/Filete.astro';
-import Videos from '../components/Videos.astro';
+import VideosInicio from '../components/VideosInicio.astro';
 import Tarjeta from '../components/Tarjeta.astro';
 import { SITE } from '../config';
 import { url, fechaLarga } from '../lib/url';
@@ -64,9 +64,9 @@ const secciones = [
     <div class="ultimos">
       <div class="seccion-titulo izq">
         <span class="etiqueta">Desde el canal</span>
-        <h2>Últimos vídeos</h2>
+        <h2>En el canal</h2>
       </div>
-      <Videos max={6} />
+      <VideosInicio />
       <p class="mas"><a href={url('/canal')}>Todo sobre el canal →</a></p>
     </div>
   </section>
@@ -98,7 +98,7 @@ const secciones = [
 
 <style>
   .portico {
-    background: url('../assets/resplandor.svg') center -15rem / 52rem no-repeat, var(--damasco), radial-gradient(ellipse at center, #6e1423, var(--noche) 85%);
+    background: url('../assets/resplandor.svg') center -15rem / 52rem no-repeat, radial-gradient(ellipse at center, #6e1423, var(--noche) 85%);
     border-bottom: 6px double #c9a447;
     padding: 2rem 0 3rem;
     text-align: center;
@@ -116,7 +116,7 @@ const secciones = [
   .izq { text-align: left; margin-bottom: 1.2rem; }
   .anuncios { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
   .anuncios li {
-    background: #fffaec border-box;
+    background: var(--papel) border-box;
     border: 20px solid transparent;
     border-image: var(--marco);
     border-image-width: 20px;
@@ -137,7 +137,7 @@ const secciones = [
   .secciones { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
   .seccion-tarjeta {
     display: block; text-align: center; text-decoration: none; color: inherit;
-    padding: 1.2rem 0.4rem; border: 22px solid transparent; border-image: var(--marco); background: #fbf3dc border-box;
+    padding: 1.2rem 0.4rem; border: 22px solid transparent; border-image: var(--marco); background: var(--papel) border-box;
     transition: transform 0.25s, box-shadow 0.25s;
   }
   .seccion-tarjeta:hover { transform: translateY(-3px); box-shadow: 0 10px 22px -12px rgba(43, 33, 27, 0.5); }

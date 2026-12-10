@@ -64,8 +64,21 @@ const NUNC = `Ahora, Señor, según tu promesa,\npuedes dejar a tu siervo irse e
 const PADRENUESTRO = '<p>Padre nuestro, que estás en el cielo, santificado sea tu Nombre; venga a nosotros tu reino; hágase tu voluntad en la tierra como en el cielo. Danos hoy nuestro pan de cada día; perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden; no nos dejes caer en la tentación, y líbranos del mal.</p>';
 const CONCLUSION = '<p>El Señor nos bendiga, nos guarde de todo mal y nos lleve a la vida eterna.<br/><span class="r">℟.</span> Amén.</p>';
 
-const canticoEv = (titulo, cita, antifona, texto) =>
-  sec(`${titulo} <span class="cita-t">${cita}</span>`, `${ant(antifona)}${parrafos(texto)}${GLORIA}${ant(antifona)}`);
+// Textos latinos de los cánticos evangélicos (Liturgia Horarum, Nova Vulgata)
+const BENEDICTUS_LA = `Benedíctus Dóminus, Deus Ísrael, *\nquia visitávit et fecit redemptiónem plebi suæ,\net eréxit cornu salútis nobis *\nin domo David púeri sui,\nsicut locútus est per os sanctórum, *\nqui a sǽculo sunt, prophetárum eius,\nsalútem ex inimícis nostris *\net de manu ómnium, qui odérunt nos;\n\nad faciéndam misericórdiam cum pátribus nostris *\net memorári testaménti sui sancti,\niusiurándum, quod iurávit ad Ábraham patrem nostrum, *\ndatúrum se nobis,\nut sine timóre, de manu inimicórum liberáti, *\nserviámus illi\nin sanctitáte et iustítia coram ipso *\nómnibus diébus nostris.\n\nEt tu, puer, prophéta Altíssimi vocáberis: *\npræíbis enim ante fáciem Dómini paráre vias eius,\nad dandam sciéntiam salútis plebi eius *\nin remissiónem peccatórum eórum,\nper víscera misericórdiæ Dei nostri, *\nin quibus visitábit nos óriens ex alto,\nillumináre his, qui in ténebris et in umbra mortis sedent, *\nad dirigéndos pedes nostros in viam pacis.`;
+const MAGNIFICAT_LA = `Magníficat *\nánima mea Dóminum,\net exsultávit spíritus meus *\nin Deo salvatóre meo,\nquia respéxit humilitátem ancíllæ suæ. *\nEcce enim ex hoc beátam me dicent omnes generatiónes,\nquia fecit mihi magna, qui potens est, *\net sanctum nomen eius,\net misericórdia eius in progénies et progénies *\ntiméntibus eum.\n\nFecit poténtiam in bráchio suo, *\ndispérsit supérbos mente cordis sui;\ndepósuit poténtes de sede *\net exaltávit húmiles.\nEsuriéntes implévit bonis *\net dívites dimísit inánes.\nSuscépit Ísrael púerum suum, *\nrecordátus misericórdiæ,\nsicut locútus est ad patres nostros, *\nÁbraham et sémini eius in sǽcula.`;
+const NUNC_LA = `Nunc dimíttis servum tuum, Dómine, *\nsecúndum verbum tuum in pace,\nquia vidérunt óculi mei *\nsalutáre tuum,\nquod parásti *\nante fáciem ómnium populórum,\nlumen ad revelatiónem géntium *\net glóriam plebis tuæ Ísrael.`;
+const GLORIA_LA = '<p class="gloria">Glória Patri, et Fílio, <span class="r">*</span> et Spirítui Sancto.<br/>Sicut erat in princípio, et nunc et semper, <span class="r">*</span> et in sǽcula sæculórum. Amen.</p>';
+const estrofasLa = (s) => parrafos(s).replace(/ \*/g, ' <span class="r">*</span>');
+
+// Cántico con las dos lenguas; el visitante elige con los botones (la
+// página guarda la elección y la aplica con html[data-cantico]).
+const canticoEv = (titulo, cita, antifona, texto, latin) =>
+  sec(
+    `${titulo} <span class="cita-t">${cita}</span>`,
+    `<p class="lengua-cantico" role="group" aria-label="Lengua del cántico"><button type="button" data-cantico="es">Castellano</button><button type="button" data-cantico="la">Latín</button></p>` +
+      `${ant(antifona)}<div class="ce-es">${parrafos(texto)}${GLORIA}</div><div class="ce-la">${estrofasLa(latin)}${GLORIA_LA}</div>${ant(antifona)}`,
+  );
 
 function laudesVisperas(o, esLaudes, aleluya) {
   return [
@@ -74,7 +87,7 @@ function laudesVisperas(o, esLaudes, aleluya) {
     salmodia(o),
     sec(`Lectura breve${ok(o.lectura_biblica_cita) ? ` <span class="cita-t">${inline(o.lectura_biblica_cita)}</span>` : ''}`, parrafos(o.lectura_biblica)),
     sec('Responsorio breve', lista(o.responsorios)),
-    esLaudes ? canticoEv('Cántico evangélico', 'Benedictus · Lc 1, 68-79', o.cantico_evangelico_antifona, BENEDICTUS) : canticoEv('Cántico evangélico', 'Magníficat · Lc 1, 46-55', o.cantico_evangelico_antifona, MAGNIFICAT),
+    esLaudes ? canticoEv('Cántico evangélico', 'Benedictus · Lc 1, 68-79', o.cantico_evangelico_antifona, BENEDICTUS, BENEDICTUS_LA) : canticoEv('Cántico evangélico', 'Magníficat · Lc 1, 46-55', o.cantico_evangelico_antifona, MAGNIFICAT, MAGNIFICAT_LA),
     sec('Preces', `${parrafos(o.preces_intro)}${ok(o.preces_respuesta) ? `<p class="resp"><em>${inline(o.preces_respuesta)}</em></p>` : ''}${(o.preces_contenido ?? []).filter(ok).map((p) => `<p class="prez">${inline(p).replace(/\n/g, '<br/>')}</p>`).join('')}`),
     sec('Padre nuestro', `${parrafos(o.invitacion_padrenuestro)}${PADRENUESTRO}`),
     sec('Oración', parrafos(o.oracion_final)),
@@ -125,7 +138,7 @@ function completorium(o, aleluya, pascua) {
     salmodia(o),
     sec(`Lectura breve${ok(o.lectura_biblica_cita) ? ` <span class="cita-t">${inline(o.lectura_biblica_cita)}</span>` : ''}`, parrafos(o.lectura_biblica_texto)),
     sec('Responsorio breve', lista(pascua ? o.responsorio_pascua : o.responsorio)),
-    canticoEv('Cántico evangélico', 'Nunc dimittis · Lc 2, 29-32', o.cantico_evangelico_antifona, NUNC),
+    canticoEv('Cántico evangélico', 'Nunc dimittis · Lc 2, 29-32', o.cantico_evangelico_antifona, NUNC, NUNC_LA),
     sec('Oración', parrafos(o.final)),
     sec('Bendición', '<p>El Señor todopoderoso nos conceda una noche tranquila y una santa muerte.<br/><span class="r">℟.</span> Amén.</p>'),
     sec('Antífona final a la Virgen', '<p>Dios te salve, Reina y Madre de misericordia, vida, dulzura y esperanza nuestra; Dios te salve. A ti llamamos los desterrados hijos de Eva; a ti suspiramos, gimiendo y llorando en este valle de lágrimas. Ea, pues, Señora, abogada nuestra, vuelve a nosotros esos tus ojos misericordiosos; y después de este destierro muéstranos a Jesús, fruto bendito de tu vientre. ¡Oh clementísima, oh piadosa, oh dulce Virgen María!</p>'),

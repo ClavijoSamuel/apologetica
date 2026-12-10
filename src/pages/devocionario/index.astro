@@ -44,9 +44,9 @@ const categorias = [...new Set(oraciones.map((o) => o.data.categoria))];
   .oraciones { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 1rem; }
   .oraciones a {
     display: flex; flex-direction: column; height: 100%; padding: 1.2rem 1.4rem; text-decoration: none; color: inherit;
-    border: 1px solid var(--linea); border-left: 3px solid var(--rubrica); background: rgba(255, 252, 243, 0.6); transition: background 0.2s;
+    border: 1px solid var(--linea); border-left: 3px solid var(--rubrica); background: var(--velo); transition: background 0.2s;
   }
-  .oraciones a:hover { background: #fffcf2; }
+  .oraciones a:hover { background: var(--papel); }
   .titulo { font-weight: 600; font-size: 1.2rem; color: var(--burdeos-osc); }
   .latin { font-style: italic; color: var(--rubrica); }
   .resumen { font-size: 1rem; color: var(--tinta-suave); margin-top: 0.3rem; }

@@ -22,7 +22,7 @@ h2 { font-size: clamp(1.9rem, 3.6vw, 2.6rem); }
   outline: 0;
   border: 22px solid transparent;
   border-image: var(--marco);
-  background: #fffaec border-box;
+  background: var(--papel) border-box;
   padding: 1rem 1.2rem;
 }
 

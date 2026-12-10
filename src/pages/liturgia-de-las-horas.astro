@@ -113,7 +113,7 @@ const pos = (h: number, r = R) => {
 <style>
   .reloj-zona { display: grid; grid-template-columns: minmax(0, 26rem) minmax(0, 1fr); gap: 3rem; align-items: center; }
   .reloj { width: 100%; height: auto; }
-  .aro { fill: #fffcf2; stroke: var(--oro); stroke-width: 2; }
+  .aro { fill: var(--papel); stroke: var(--oro); stroke-width: 2; }
   .aro.fino { fill: none; stroke-width: 0.6; }
   .dia { fill: rgba(205, 178, 103, 0.14); }
   .marca { stroke: var(--oro); stroke-width: 1; }
@@ -133,7 +133,7 @@ const pos = (h: number, r = R) => {
   .ritos { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; max-width: 46rem; margin: 0 auto 1.8rem; }
   .ritos button {
     cursor: pointer; font: inherit; color: var(--tinta); text-align: center; padding: 1rem;
-    background: rgba(255, 252, 243, 0.6); border: 1px solid var(--linea); outline: 1px solid var(--linea); outline-offset: -5px;
+    background: var(--velo); border: 1px solid var(--linea); outline: 1px solid var(--linea); outline-offset: -5px;
     display: flex; flex-direction: column; gap: 0.2rem; transition: background 0.2s;
   }
   .ritos button[aria-selected='true'] { background: var(--burdeos); color: var(--pergamino); outline-color: var(--oro); border-color: var(--burdeos); }
@@ -176,7 +176,16 @@ const pos = (h: number, r = R) => {
   .novus :global(.gloria) { color: var(--tinta-suave); }
   .novus :global(.salmo + .salmo) { margin-top: 1.2rem; padding-top: 1rem; border-top: 1px dotted var(--linea); }
   .novus :global(.prez) { padding-left: 1rem; border-left: 2px solid var(--oro); }
-  .novus :global(details) { border: 1px solid var(--linea); padding: 0.6rem 1rem; margin: 0.8rem 0; background: rgba(255, 252, 243, 0.6); }
+  .novus :global(.lengua-cantico) { display: flex; gap: 0.4rem; margin: 0 0 0.8rem; }
+  .novus :global(.lengua-cantico button) {
+    font-family: var(--capitales); font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer;
+    background: transparent; color: var(--burdeos); border: 1px solid var(--linea); border-radius: 2px; padding: 0.3rem 0.8rem;
+  }
+  :global(html:not([data-cantico='la'])) .novus :global(.lengua-cantico button[data-cantico='es']),
+  :global(html[data-cantico='la']) .novus :global(.lengua-cantico button[data-cantico='la']) { background: var(--burdeos); color: var(--pergamino); border-color: var(--burdeos); }
+  :global(html[data-cantico='la']) .novus :global(.ce-es),
+  :global(html:not([data-cantico='la'])) .novus :global(.ce-la) { display: none; }
+  .novus :global(details) { border: 1px solid var(--linea); padding: 0.6rem 1rem; margin: 0.8rem 0; background: var(--velo); }
   .novus :global(summary) { cursor: pointer; font-family: var(--capitales); color: var(--rubrica); letter-spacing: 0.08em; }
   .titulo-dia :global(.celebracion) { color: var(--color-lit, var(--burdeos)); filter: brightness(0.75); font-weight: 600; }
   .cargando, .fallo { text-align: center; font-style: italic; color: var(--tinta-suave); padding: 2rem 0; }
@@ -191,6 +200,16 @@ const pos = (h: number, r = R) => {
 </style>
 
 <script>
+  // Lengua de los cánticos evangélicos del Novus Ordo (castellano / latín)
+  try { if (localStorage.getItem('cantico') === 'la') document.documentElement.dataset.cantico = 'la'; } catch (e) {}
+  document.addEventListener('click', (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLButtonElement>('.lengua-cantico button');
+    if (!b) return;
+    const lengua = b.dataset.cantico === 'la' ? 'la' : 'es';
+    document.documentElement.dataset.cantico = lengua;
+    try { localStorage.setItem('cantico', lengua); } catch (e) {}
+  });
+
   const ahora = new Date();
   const h = ahora.getHours() + ahora.getMinutes() / 60;
   document.getElementById('aguja')!.style.transform = `rotate(${((h - 12) / 24) * 360}deg)`;

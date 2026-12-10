@@ -10,7 +10,7 @@ base de datos, que se publica gratis en GitHub Pages.
 
 | Sección | Ruta | Qué contiene |
 | --- | --- | --- |
-| Inicio | `/` | Tablón de anuncios, últimos vídeos del canal y recursos destacados |
+| Inicio | `/` | Tablón de anuncios, último vídeo y vídeo destacado del canal, y recursos destacados |
 | Biblioteca | `/biblioteca` | Documentos, libros, infografías y artículos con buscador y filtros |
 | El Canal | `/canal` | Últimos vídeos y temas del canal |
 | Devocionario | `/devocionario` | Oraciones en latín y castellano y el Santo Rosario |
@@ -79,12 +79,22 @@ del formato a dos columnas latín/castellano).
 ### Últimos vídeos
 
 No hay que hacer nada: se leen automáticamente del canal cada vez que se
-publica la web, y la web se reconstruye sola cada día.
+publica la web, y la web se reconstruye sola cada día. El **vídeo destacado**
+de la portada se elige a mano en `src/config.ts` (`youtube.destacado`).
+
+### Biblia Apologética
+
+Un archivo JSON por libro en `src/data/biblia/` (mira `genesis.json`): cada
+ficha lleva pasaje, tema, fuerza (`solido`, `complementario` o `fragil`),
+objeción, respuesta, apoyo y réplica. Después se añade el libro a la lista
+`LIBROS` de `src/data/biblia/index.ts` y aparece solo en
+`/biblioteca/biblia-apologetica`.
 
 ## Ajustes generales
 
-En `src/config.ts`: nombre, lema, canal de YouTube, correo de contacto y
-dirección del formulario.
+En `src/config.ts`: nombre, lema, canal de YouTube, vídeo destacado y correo
+de contacto (los botones «Escríbeme» abren el correo del visitante; no hay
+formulario).
 
 ## Publicación
 
