@@ -1,0 +1,31 @@
+---
+/** Nodo recursivo del árbol de «Cismas y Reformas». */
+import type { Nodo } from '../data/cismas';
+import { normalizar } from '../lib/url';
+
+interface Props { nodo: Nodo | string; color: string; nivel?: number }
+const { nodo, color, nivel = 1 } = Astro.props;
+const n: Nodo = typeof nodo === 'string' ? { nombre: nodo } : nodo;
+const c = n.color ?? color;
+const texto = normalizar([n.nombre, n.nota ?? '', n.fecha ?? ''].join(' '));
+---
+{n.hijos?.length ? (
+  <li class="rama" style={`--c:${c}`} data-texto={texto}>
+    <details open={nivel > 1 ? undefined : undefined}>
+      <summary>
+        <span class="nombre">{n.nombre}</span>
+        {n.fecha && <span class="fecha">{n.fecha}</span>}
+        <span class="cuenta">{n.hijos.length}</span>
+      </summary>
+      {n.desc && <p class="desc">{n.desc}</p>}
+      <ul>{n.hijos.map((h) => <Astro.self nodo={h} color={c} nivel={nivel + 1} />)}</ul>
+    </details>
+  </li>
+) : (
+  <li class="hoja" style={`--c:${c}`} data-texto={texto}>
+    <span class="nombre">{n.nombre}</span>
+    {n.fecha && <span class="fecha">{n.fecha}</span>}
+    {n.nota && <span class="nota">{n.nota}</span>}
+    {n.desc && <span class="nota">{n.desc}</span>}
+  </li>
+)}
