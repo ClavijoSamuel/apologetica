@@ -14,6 +14,14 @@ export const SITE = {
     channelId: 'UCmk4k96FgEviy5r1J-NPntw',
     // Vídeo destacado de la portada (de momento, el más visto del canal).
     // Para cambiarlo, pegar aquí el id (lo que va tras «watch?v=») y el título.
+    // Series del canal. Para que salga su estante de vídeos, pegar el id de la lista
+    // de reproducción (lo que va tras «list=» en su enlace de YouTube).
+    series: [
+      { titulo: 'Respuestas a objeciones', texto: 'Las preguntas más frecuentes contra la fe católica, respondidas con la Escritura, la Tradición y la razón.', playlistId: '' },
+      { titulo: 'Los Padres de la Iglesia', texto: 'Qué creían los primeros cristianos, en sus propias palabras.', playlistId: '' },
+      { titulo: 'Doctrina y Magisterio', texto: 'Encíclicas, concilios y catecismos explicados con sencillez.', playlistId: '' },
+      { titulo: 'Directos y preguntas', texto: 'Encuentros en directo para resolver vuestras dudas.', playlistId: '' },
+    ],
     destacado: { id: 'gbdJslmm_yM', titulo: 'PROTESTANTES 🇪🇸 OLEADA DE CONVERSIONES' },
   },
 

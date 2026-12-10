@@ -1,17 +1,18 @@
 ---
 import Base from '../layouts/Base.astro';
 import Encabezado from '../components/Encabezado.astro';
-import Videos from '../components/Videos.astro';
-import Filete from '../components/Filete.astro';
 import { SITE } from '../config';
+import { ultimosVideos, videosDeLista } from '../lib/youtube';
+import { fechaLarga } from '../lib/url';
 
-// PENDIENTE: sustituir por las series y listas de reproducción reales del canal.
-const series = [
-  { titulo: 'Respuestas a objeciones', texto: 'Las preguntas más frecuentes contra la fe católica, respondidas con la Escritura, la Tradición y la razón.' },
-  { titulo: 'Los Padres de la Iglesia', texto: 'Qué creían los primeros cristianos, en sus propias palabras.' },
-  { titulo: 'Doctrina y Magisterio', texto: 'Encíclicas, concilios y catecismos explicados con sencillez.' },
-  { titulo: 'Directos y preguntas', texto: 'Encuentros en directo para resolver vuestras dudas.' },
-];
+const videos = await ultimosVideos(5);
+const [protagonista, ...anteriores] = videos;
+const series = await Promise.all(
+  SITE.youtube.series.map(async (s) => ({ ...s, videos: s.playlistId ? await videosDeLista(s.playlistId, 4) : [] })),
+);
+const conVideos = series.filter((s) => s.videos.length);
+const sinVideos = series.filter((s) => !s.videos.length);
+const listaUrl = (id: string) => `https://www.youtube.com/playlist?list=${id}`;
 ---
 <Base titulo="El Canal" descripcion="El canal de YouTube de Samuel Clavijo: apologética católica, doctrina y vida de fe.">
   <Encabezado titulo="El Canal" antetitulo="YouTube" latin="Euntes in mundum universum, praedicate Evangelium">
@@ -19,34 +20,118 @@ const series = [
     <p class="cta"><a class="boton" href={`${SITE.youtube.url}?sub_confirmation=1`} target="_blank" rel="noopener">Suscribirse al canal</a></p>
   </Encabezado>
 
-  <section class="contenedor seccion">
-    <div class="seccion-titulo"><span class="etiqueta">Novedades</span><h2>Últimos vídeos</h2></div>
-    <Videos max={9} />
-    <p class="centrado mas"><a class="boton secundario" href={`${SITE.youtube.url}/videos`} target="_blank" rel="noopener">Ver todos los vídeos ↗</a></p>
-  </section>
+  {protagonista ? (
+    <section class="contenedor seccion">
+      <div class="protagonista">
+        <a class="mini grande" href={protagonista.url} target="_blank" rel="noopener" aria-label={`Ver «${protagonista.titulo}»`}>
+          <img src={protagonista.miniatura} alt="" width="480" height="360" />
+          <span class="play" aria-hidden="true">▶</span>
+        </a>
+        <div class="info">
+          <span class="etiqueta">Último vídeo · {fechaLarga(protagonista.fecha)}</span>
+          <h2>{protagonista.titulo}</h2>
+          {protagonista.descripcion && <p class="desc">{protagonista.descripcion}</p>}
+          <p class="acciones">
+            <a class="boton" href={protagonista.url} target="_blank" rel="noopener">▶ Ver ahora</a>
+            <a class="boton secundario" href={`${SITE.youtube.url}/videos`} target="_blank" rel="noopener">Todos los vídeos</a>
+          </p>
+        </div>
+      </div>
 
-  <Filete />
+      {anteriores.length > 0 && (
+        <>
+          <p class="etiqueta anteriores-t">Anteriores</p>
+          <ul class="fila">
+            {anteriores.map((v) => (
+              <li>
+                <a href={v.url} target="_blank" rel="noopener">
+                  <span class="mini"><img src={v.miniatura} alt="" loading="lazy" width="480" height="360" /><span class="play" aria-hidden="true">▶</span></span>
+                  <span class="fecha">{fechaLarga(v.fecha)}</span>
+                  <span class="titulo">{v.titulo}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+    </section>
+  ) : (
+    <section class="contenedor seccion centrado">
+      <p>Los últimos vídeos se cargarán aquí automáticamente.</p>
+      <a class="boton" href={SITE.youtube.url} target="_blank" rel="noopener">Ver el canal en YouTube</a>
+    </section>
+  )}
 
-  <section class="contenedor seccion">
-    <div class="seccion-titulo"><span class="etiqueta">Contenidos</span><h2>De qué hablamos</h2></div>
-    <ul class="series">
-      {series.map((s, i) => (
-        <li class="lamina">
-          <span class="num">{['I', 'II', 'III', 'IV', 'V', 'VI'][i]}</span>
-          <h3>{s.titulo}</h3>
-          <p>{s.texto}</p>
-        </li>
-      ))}
-    </ul>
-  </section>
+  {conVideos.map((s) => (
+    <section class="contenedor estante">
+      <div class="estante-cab">
+        <div><span class="etiqueta">Serie</span><h3>{s.titulo}</h3><p>{s.texto}</p></div>
+        <a href={listaUrl(s.playlistId)} target="_blank" rel="noopener">Ver la lista →</a>
+      </div>
+      <ul class="fila">
+        {s.videos.map((v) => (
+          <li>
+            <a href={v.url} target="_blank" rel="noopener">
+              <span class="mini"><img src={v.miniatura} alt="" loading="lazy" width="480" height="360" /><span class="play" aria-hidden="true">▶</span></span>
+              <span class="titulo">{v.titulo}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+
+  {sinVideos.length > 0 && (
+    <section class="contenedor seccion">
+      <div class="seccion-titulo"><span class="etiqueta">Contenidos</span><h2>De qué hablamos</h2></div>
+      <ul class="series">
+        {sinVideos.map((s) => (
+          <li>
+            <h3><a href={`${SITE.youtube.url}/playlists`} target="_blank" rel="noopener">{s.titulo}</a></h3>
+            <p>{s.texto}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
 </Base>
 
 <style>
-  .cta { margin-top: 1.5rem; }
-  .mas { margin-top: 2rem; }
-  .series { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1.5rem; }
-  .series li { text-align: center; }
-  .num { font-family: var(--capitales); color: var(--rubrica); font-size: 1.3rem; }
-  .series h3 { margin: 0.3rem 0 0.6rem; }
-  .series p { margin: 0; color: var(--tinta-suave); font-size: 1.05rem; }
+  .cta { margin-top: 0.8rem; }
+  .protagonista { display: grid; grid-template-columns: 1.7fr 1fr; gap: 2.4rem; align-items: center; }
+  .mini { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; background: var(--papel); border: 1px solid var(--oro-claro); }
+  .mini.grande { box-shadow: 0 0 0 6px var(--pergamino), 0 0 0 7px var(--oro-claro); margin: 7px; }
+  .mini img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease; }
+  a:hover .mini img { transform: scale(1.03); }
+  .play {
+    position: absolute; inset: 50% auto auto 50%; transform: translate(-50%, -50%);
+    width: 3.2rem; height: 3.2rem; border-radius: 50%; display: grid; place-items: center;
+    background: rgba(122, 28, 46, 0.9); color: #f3e3b4; font-size: 1rem; border: 1px solid var(--oro-claro);
+  }
+  .grande .play { width: 4rem; height: 4rem; font-size: 1.2rem; }
+  .info h2 { margin: 0.3em 0 0.4em; font-size: clamp(1.6rem, 3vw, 2.2rem); line-height: 1.15; }
+  .desc { color: var(--tinta-suave); font-size: 1.05rem; }
+  .acciones { display: flex; gap: 0.7rem; flex-wrap: wrap; margin-top: 1.2rem; }
+  .anteriores-t { display: block; margin: 2.6rem 0 0.8rem; }
+  .fila { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.4rem; }
+  .fila a { display: flex; flex-direction: column; text-decoration: none; color: inherit; }
+  .fecha { font-family: var(--capitales); font-size: 0.62rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--burdeos); margin-top: 0.6rem; }
+  .titulo { font-weight: 500; line-height: 1.3; margin-top: 0.3rem; font-size: 1.1rem; }
+  .fila a:hover .titulo { color: var(--burdeos); }
+  .estante { padding-top: 2.4rem; }
+  .estante-cab { display: flex; justify-content: space-between; align-items: end; gap: 1rem; border-bottom: 1px solid var(--linea); padding-bottom: 0.6rem; margin-bottom: 1rem; }
+  .estante-cab h3 { margin: 0.1em 0; font-size: 1.5rem; letter-spacing: 0; font-weight: 500; }
+  .estante-cab p { margin: 0; color: var(--tinta-suave); font-size: 1rem; }
+  .estante-cab > a { font-family: var(--capitales); font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; white-space: nowrap; text-decoration: none; }
+  .series { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1.6rem; }
+  .series li { border-left: 1px solid var(--oro-claro); padding-left: 1.1rem; }
+  .series h3 { margin: 0 0 0.3rem; font-size: 1.3rem; letter-spacing: 0; font-weight: 500; }
+  .series h3 a { text-decoration: none; color: var(--tinta); }
+  .series h3 a:hover { color: var(--burdeos); }
+  .series p { margin: 0; color: var(--tinta-suave); font-size: 1.02rem; }
+  @media (max-width: 860px) {
+    .protagonista { grid-template-columns: 1fr; gap: 1.2rem; }
+    .fila { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 520px) { .fila { grid-template-columns: 1fr; } .estante-cab { flex-direction: column; align-items: start; } }
 </style>
