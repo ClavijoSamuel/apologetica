@@ -63,3 +63,28 @@ h2 { font-size: clamp(1.7rem, 3.2vw, 2.2rem); }
 
 /* Capitular roja, al estilo de los misales */
 .capitular::first-letter { font-family: var(--capitales); color: var(--rubrica); }
+
+/* ── Prueba G2: cabecera y franja en un solo bloque ── */
+html .cabecera.cabecera { background: linear-gradient(180deg, #4d1121, #5a1424); border-bottom: 1px solid rgba(201, 169, 90, 0.35); }
+html .cabecera.cabecera::after { content: ''; position: absolute; inset: 0; background: var(--damasco) 0 0 / 90px; opacity: 0.12; mix-blend-mode: screen; pointer-events: none; }
+html .cabecera.cabecera .barra { position: relative; z-index: 1; }
+html .cabecera.cabecera .nombre, html .cabecera.cabecera .nav a, html .cabecera.cabecera .grupo-boton { color: #f4e8cc; }
+html .cabecera.cabecera .apellido { color: var(--oro-claro); }
+html .cabecera.cabecera .nav a:hover, html .cabecera.cabecera .grupo:hover .grupo-boton, html .cabecera.cabecera .grupo-boton.activo { color: #fff; }
+html .cabecera.cabecera .nav a[aria-current='page'] { color: #fff; border-bottom-color: var(--oro-claro); }
+html .cabecera.cabecera .tema { color: var(--oro-claro); border-color: rgba(201, 169, 90, 0.5); }
+html .cabecera.cabecera .menu-movil summary { color: var(--oro-claro); }
+html .cabecera.cabecera .sub, html .cabecera.cabecera .menu-movil ul { background: #4d1121; border-color: rgba(201, 169, 90, 0.4); border-top-color: var(--oro-claro); }
+html .cabecera.cabecera .sub a, html .cabecera.cabecera .menu-movil a { color: #f4e8cc; }
+.franja { border-top: 0; }
+
+/* Remate inferior: doble filete dorado con flor de lis centrada (como una cornisa) */
+.portico, .encabezado { overflow: visible; border-bottom: 0; margin-bottom: 2.2rem; }
+.portico::before, .encabezado::before {
+  content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 6px; z-index: 3;
+  border-top: 1px solid var(--oro-claro); border-bottom: 1px solid var(--oro-claro); background: #3a0c17;
+}
+.remate {
+  position: absolute; left: 50%; bottom: -1.9rem; transform: translateX(-50%); z-index: 4;
+  color: var(--oro); font-size: 1.4rem; line-height: 1;
+}
