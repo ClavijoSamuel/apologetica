@@ -1,0 +1,151 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Encabezado from '../../../components/Encabezado.astro';
+import Filete from '../../../components/Filete.astro';
+import Fuerza from '../../../components/Fuerza.astro';
+import { LIBROS, NIVELES, type Libro, type Nivel } from '../../../data/biblia';
+import { url } from '../../../lib/url';
+
+export function getStaticPaths() {
+  return LIBROS.map((libro) => ({ params: { libro: libro.slug }, props: { libro } }));
+}
+const { libro } = Astro.props as { libro: Libro };
+const cuenta = (n: Nivel) => libro.fichas.filter((f) => f.nivel === n).length;
+const PARTES = [
+  ['objecion', 'Objeción protestante'],
+  ['respuesta', 'Respuesta católica'],
+  ['apoyo', 'Apoyo (Escritura, Padres, Magisterio)'],
+  ['replica', 'Réplica previsible y respuesta'],
+] as const;
+---
+<Base titulo={`${libro.libro} · Biblia Apologética`} descripcion={`${libro.titulo}. ${libro.subtitulo}.`}>
+  <Encabezado titulo={libro.libro} antetitulo="Biblia Apologética" latin={libro.subtitulo}>
+    <p><a href={url('/biblioteca/biblia-apologetica')}>← Todos los libros</a> · {libro.fichas.length} fichas · {libro.autor}</p>
+  </Encabezado>
+
+  <section class="contenedor">
+    <nav class="indice lamina" id="indice" aria-label="Índice de fichas">
+      <div class="indice-cab">
+        <h2>Índice de fichas</h2>
+        <div class="filtros" role="group" aria-label="Filtrar por fuerza del argumento">
+          <button type="button" data-nivel="" aria-pressed="true">Todas <span>{libro.fichas.length}</span></button>
+          {(Object.keys(NIVELES) as Nivel[]).map((k) => (
+            <button type="button" data-nivel={k} aria-pressed="false" title={NIVELES[k].explicacion}>{NIVELES[k].nombre} <span>{cuenta(k)}</span></button>
+          ))}
+        </div>
+      </div>
+      <ol>
+        {libro.fichas.map((f) => (
+          <li data-nivel={f.nivel}>
+            <a href={`#ficha-${f.n}`}><span class="num">{f.n}</span><span class="pas">{f.pasaje}</span><span class="tem">{f.tema}</span></a>
+            <Fuerza nivel={f.nivel} />
+          </li>
+        ))}
+      </ol>
+      <p class="nota">Las citas bíblicas se dan por referencia: búsquelas en su Biblia (Biblia de Jerusalén, Nácar-Colunga, Torres Amat…). Las marcadas con «verificar» están pendientes de cotejar con la edición citada.</p>
+    </nav>
+  </section>
+
+  <section class="contenedor fichas">
+    {libro.fichas.map((f) => (
+      <article class="ficha" id={`ficha-${f.n}`} data-nivel={f.nivel}>
+        <header>
+          <span class="n">{f.n}</span>
+          <div>
+            <p class="pasaje">{f.pasaje}</p>
+            <h2>{f.tema}</h2>
+            <Fuerza nivel={f.nivel} texto={f.fuerza} />
+          </div>
+        </header>
+        <div class="partes">
+          {PARTES.map(([k, titulo]) => (
+            <section class:list={['parte', k]}>
+              <h3>{titulo}</h3>
+              <p>{f[k]}</p>
+            </section>
+          ))}
+        </div>
+        <a class="arriba" href="#indice">↑ Índice</a>
+      </article>
+    ))}
+  </section>
+
+  {libro.solidos?.length && (
+    <>
+      <Filete />
+      <section class="contenedor">
+        <div class="seccion-titulo"><span class="etiqueta">En resumen</span><h2>Los pasajes más sólidos</h2></div>
+        <ul class="tabla">
+          {libro.solidos.map((s) => (
+            <li><strong>{s.ficha ? <a href={`#ficha-${s.ficha}`}>{s.pasaje}</a> : s.pasaje}</strong><span>{s.porque}</span></li>
+          ))}
+        </ul>
+      </section>
+    </>
+  )}
+
+  {libro.descartados?.length && (
+    <section class="contenedor seccion">
+      <div class="seccion-titulo"><span class="etiqueta">Con cautela</span><h2>Pasajes descartados o reubicados</h2><p>Se usan con frecuencia en apologética, pero no sostienen bien la tesis que se les atribuye o no responden a una objeción protestante real.</p></div>
+      <ul class="tabla">
+        {libro.descartados.map((d) => <li><strong>{d.pasaje}</strong><span>{d.motivo}</span></li>)}
+      </ul>
+    </section>
+  )}
+</Base>
+
+<style>
+  .indice { max-width: 56rem; margin: 0 auto; }
+  .indice-cab { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.8rem; margin-bottom: 0.8rem; }
+  .indice h2 { margin: 0; font-size: 1.7rem; }
+  .filtros { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .filtros button {
+    font-family: var(--capitales); font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer;
+    background: transparent; color: var(--burdeos); border: 1px solid var(--linea); border-radius: 2px; padding: 0.35rem 0.7rem;
+  }
+  .filtros button span { opacity: 0.7; margin-left: 0.2rem; }
+  .filtros button[aria-pressed='true'] { background: var(--burdeos); color: var(--pergamino); border-color: var(--burdeos); }
+  .indice ol { list-style: none; margin: 0; padding: 0; }
+  .indice li { display: flex; align-items: center; justify-content: space-between; gap: 0.8rem; padding: 0.4rem 0; border-bottom: 1px dotted var(--linea); }
+  .indice li a { display: grid; grid-template-columns: 2rem 12rem 1fr; gap: 0.6rem; text-decoration: none; color: var(--tinta); flex: 1; align-items: baseline; }
+  .indice li a:hover .tem { color: var(--burdeos); }
+  .num { font-family: var(--capitales); color: var(--rubrica); }
+  .pas { font-style: italic; color: var(--tinta-suave); font-size: 1rem; }
+  .nota { font-size: 0.95rem; font-style: italic; color: var(--tinta-suave); margin: 1rem 0 0; }
+
+  .fichas { max-width: 56rem; display: grid; gap: 2.2rem; margin-top: 2.5rem; }
+  .ficha { background: var(--papel) border-box; border: 22px solid transparent; border-image: var(--marco); padding: 0.4rem 0.8rem 0.8rem; scroll-margin-top: 1rem; }
+  .ficha header { display: flex; gap: 1rem; align-items: flex-start; border-bottom: 1px solid var(--linea); padding-bottom: 0.9rem; margin-bottom: 0.6rem; }
+  .ficha .n { font-family: var(--titulares); font-size: 3rem; line-height: 1; color: var(--rubrica); min-width: 2.6rem; text-align: center; }
+  .pasaje { font-family: var(--capitales); letter-spacing: 0.08em; color: var(--burdeos); margin: 0; font-size: 0.95rem; }
+  .ficha h2 { margin: 0.1rem 0 0.5rem; font-size: clamp(1.5rem, 3vw, 2rem); }
+  .parte h3 { font-family: var(--capitales); font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--burdeos); margin: 1rem 0 0.3rem; }
+  .parte p { margin: 0; line-height: 1.6; }
+  .parte.objecion p { padding-left: 0.9rem; border-left: 2px solid var(--linea); color: var(--tinta-suave); }
+  .parte.respuesta p { padding-left: 0.9rem; border-left: 2px solid var(--oro); }
+  .parte.apoyo p { font-size: 1.02rem; font-style: italic; }
+  .arriba { display: inline-block; margin-top: 0.8rem; font-size: 0.9rem; }
+
+  .tabla { list-style: none; margin: 0 auto; padding: 0; max-width: 56rem; }
+  .tabla li { display: grid; grid-template-columns: 16rem 1fr; gap: 1.2rem; padding: 0.7rem 0; border-bottom: 1px solid var(--linea); }
+  .tabla strong { font-weight: 600; color: var(--burdeos-osc); }
+  @media (max-width: 700px) {
+    .indice li a { grid-template-columns: 1.6rem 1fr; }
+    .indice li a .tem { grid-column: 2; }
+    .indice li { align-items: flex-start; flex-direction: column; gap: 0.2rem; }
+    .tabla li { grid-template-columns: 1fr; gap: 0.2rem; }
+  }
+</style>
+
+<script>
+  const botones = [...document.querySelectorAll<HTMLButtonElement>('.filtros button')];
+  botones.forEach((b) =>
+    b.addEventListener('click', () => {
+      const nivel = b.dataset.nivel;
+      botones.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      document.querySelectorAll<HTMLElement>('.indice li, .ficha').forEach((el) => {
+        el.hidden = !!nivel && el.dataset.nivel !== nivel;
+      });
+    }),
+  );
+</script>

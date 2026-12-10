@@ -1,0 +1,60 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Encabezado from '../../../components/Encabezado.astro';
+import Fuerza from '../../../components/Fuerza.astro';
+import { LIBROS, CANON, NIVELES, type Nivel } from '../../../data/biblia';
+import { url } from '../../../lib/url';
+
+const disponible = new Map(LIBROS.map((l) => [l.libro, l]));
+---
+<Base titulo="Biblia Apologética" descripcion="La Sagrada Escritura explicada apologéticamente, libro a libro: objeciones protestantes, respuesta católica y fuerza de cada argumento.">
+  <Encabezado titulo="Biblia Apologética" antetitulo="Biblioteca" latin="Scrutamini Scripturas">
+    <p>La Sagrada Escritura leída en la Iglesia, libro a libro y pasaje a pasaje: la objeción protestante tal como la sostienen sus defensores, la respuesta católica, el apoyo en la Escritura, los Padres y el Magisterio, y la fuerza real de cada argumento.</p>
+  </Encabezado>
+
+  <section class="contenedor">
+    <div class="como lamina">
+      <h2>Cómo leer las fichas</h2>
+      <p>Cada pasaje sigue la misma estructura: <strong>objeción protestante</strong> (indicando qué corriente la defiende), <strong>respuesta católica</strong>, <strong>apoyo</strong> en la Escritura, los Padres y el Magisterio, y <strong>réplica previsible</strong> con su respuesta. Cada ficha indica además la fuerza del argumento:</p>
+      <ul class="niveles">
+        {(Object.keys(NIVELES) as Nivel[]).map((k) => <li><Fuerza nivel={k} /> {NIVELES[k].explicacion}</li>)}
+      </ul>
+      <p class="reglas">Dos reglas guían todo el estudio: distinguir entre corrientes protestantes (luteranos, anglicanos, reformados, bautistas y evangélicos no piensan igual) y no presentar la doctrina católica de la justificación como «salvación por obras»: Trento enseña que la justificación es gratuita y que ninguna obra previa la merece (Ses. VI, cap. 8 y cánones 1-3).</p>
+    </div>
+  </section>
+
+  <section class="contenedor seccion">
+    <div class="seccion-titulo"><span class="etiqueta">Libros</span><h2>Antiguo y Nuevo Testamento</h2><p>Los libros se irán publicando poco a poco.</p></div>
+    <div class="canon">
+      {CANON.map(([grupo, libros]) => (
+        <div class="grupo">
+          <h3>{grupo}</h3>
+          <ul>
+            {libros.map((nombre) => {
+              const l = disponible.get(nombre);
+              return l ? (
+                <li class="si"><a href={url(`/biblioteca/biblia-apologetica/${l.slug}`)}>{nombre} <span>{l.fichas.length} fichas</span></a></li>
+              ) : <li class="no">{nombre}</li>;
+            })}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </section>
+</Base>
+
+<style>
+  .como { max-width: 50rem; margin: 0 auto; }
+  .como h2 { margin-top: 0.4rem; font-size: 1.8rem; }
+  .niveles { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; gap: 0.5rem; }
+  .niveles li { display: grid; grid-template-columns: 9.5rem 1fr; gap: 0.8rem; align-items: baseline; font-size: 1.05rem; }
+  .reglas { font-size: 1.02rem; color: var(--tinta-suave); font-style: italic; margin: 0; }
+  .canon { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem 2.5rem; }
+  .grupo h3 { font-family: var(--titulares); font-size: 1.4rem; letter-spacing: 0; border-bottom: 1px solid var(--linea); padding-bottom: 0.3rem; margin: 0 0 0.6rem; }
+  .grupo ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem; }
+  .no { color: var(--tinta-suave); opacity: 0.55; font-size: 1rem; }
+  .si a { font-weight: 600; font-size: 1.1rem; }
+  .si span { font-family: var(--capitales); font-size: 0.62rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--oro); margin-left: 0.2rem; }
+  @media (max-width: 860px) { .canon { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 560px) { .canon { grid-template-columns: 1fr; } .niveles li { grid-template-columns: 1fr; gap: 0.2rem; } }
+</style>

@@ -4,6 +4,7 @@ import Base from '../../layouts/Base.astro';
 import Encabezado from '../../components/Encabezado.astro';
 import Tarjeta from '../../components/Tarjeta.astro';
 import { TIPOS, TEMAS } from '../../content.config';
+import { url } from '../../lib/url';
 
 const recursos = (await getCollection('biblioteca')).sort((a, b) => b.data.fecha.valueOf() - a.data.fecha.valueOf());
 const cuenta = (tipo: string) => recursos.filter((r) => r.data.tipo === tipo).length;
@@ -16,6 +17,12 @@ const autores = [...new Set(recursos.map((r) => r.data.autor))].sort((a, b) => a
   </Encabezado>
 
   <section class="contenedor">
+    <a class="biblia lamina" href={url('/biblioteca/biblia-apologetica')}>
+      <span class="etiqueta">Nueva sección</span>
+      <strong>Biblia Apologética</strong>
+      <span>La Escritura explicada apologéticamente, libro a libro. Ya disponible: Génesis.</span>
+    </a>
+
     <form class="buscador lamina" id="buscador" role="search" onsubmit="return false">
       <div class="campo-busqueda">
         <label for="q">Buscar</label>
@@ -70,6 +77,11 @@ const autores = [...new Set(recursos.map((r) => r.data.autor))].sort((a, b) => a
 </Base>
 
 <style>
+  .biblia { display: grid; gap: 0.2rem; text-align: center; text-decoration: none; color: inherit; max-width: 40rem; margin: 0 auto 2.2rem; transition: transform 0.25s; }
+  .biblia:hover { transform: translateY(-2px); }
+  .biblia strong { font-family: var(--titulares); font-weight: 400; font-size: 2rem; color: var(--burdeos-osc); line-height: 1.1; }
+  .biblia span:last-child { color: var(--tinta-suave); font-style: italic; }
+
   .buscador { display: grid; gap: 1.3rem; margin-bottom: 1.5rem; }
   .campo-busqueda input { font-size: 1.2rem; padding: 0.75rem 1rem; }
   .tipos { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.6rem; }

@@ -1,0 +1,86 @@
+---
+/**
+ * Tetragrama gregoriano de un modo: escala de su ámbito en notación cuadrada,
+ * con la nota final (en rojo) y la de recitación o tenor (en oro).
+ * Las notas se numeran diatónicamente: Do=0, Re=1, Mi=2, Fa=3, Sol=4, La=5, Si=6, Do'=7…
+ */
+interface Props { final: number; tenor: number; desde: number; hasta: number; titulo: string }
+const { final, tenor, desde, hasta, titulo } = Astro.props;
+
+const NOMBRES = ['Do', 'Re', 'Mi', 'Fa', 'Sol', 'La', 'Si'];
+const nombre = (n: number) => NOMBRES[((n % 7) + 7) % 7];
+
+// Claves posibles: [tipo, nota de la clave, posición en el pentagrama (0 = 1.ª línea), penalización]
+const CLAVES: [string, number, number, number][] = [
+  ['do', 7, 4, 0], ['do', 7, 6, 0], ['fa', 3, 4, 0], ['fa', 10, 4, 0], ['do', 0, 4, 0], ['do', 0, 6, 0],
+  ['fa', 3, 6, 0.5], ['do', 7, 2, 1.5],
+];
+const coste = ([, ref, pc, pen]: (typeof CLAVES)[number]) => {
+  const lo = pc + desde - ref, hi = pc + hasta - ref;
+  return Math.max(0, -1 - lo) + Math.max(0, hi - 7) + pen;
+};
+const clave = [...CLAVES].sort((a, b) => coste(a) - coste(b))[0];
+const [tipo, ref, pc] = clave;
+const pos = (n: number) => pc + n - ref;
+
+const PASO = 7; // media interlínea
+const base = 82; // y de la 1.ª línea
+const y = (p: number) => base - p * PASO;
+const X0 = 62, DX = 28, LADO = 12;
+const notas = Array.from({ length: hasta - desde + 1 }, (_, i) => desde + i);
+const ancho = X0 + notas.length * DX + 6;
+const adicionales = (p: number) => {
+  const out: number[] = [];
+  for (let l = -2; l >= p; l -= 2) out.push(l);
+  for (let l = 8; l <= p; l += 2) out.push(l);
+  return out;
+};
+---
+<svg class="tetragrama" viewBox={`0 0 ${ancho} 118`} role="img" aria-label={titulo}>
+  <title>{titulo}</title>
+  {[0, 2, 4, 6].map((l) => <line class="linea" x1="6" x2={ancho - 4} y1={y(l)} y2={y(l)} />)}
+  {tipo === 'do' ? (
+    <g class="clave">
+      <rect x="16" y={y(pc) - 11} width="9" height="8" />
+      <rect x="16" y={y(pc) + 3} width="9" height="8" />
+      <rect x="13.5" y={y(pc) - 11} width="2.6" height="22" />
+    </g>
+  ) : (
+    <g class="clave">
+      <rect x="10" y={y(pc) - 11} width="9" height="8" />
+      <rect x="10" y={y(pc) + 3} width="9" height="8" />
+      <rect x="7.5" y={y(pc) - 11} width="2.6" height="22" />
+      <rect x="24" y={y(pc) - 4} width="9" height="8" />
+      <rect x="31" y={y(pc) - 4} width="2" height="18" />
+    </g>
+  )}
+  <text class="nclave" x={tipo === 'do' ? 20 : 20} y="114">{tipo === 'do' ? 'Do' : 'Fa'}</text>
+  {notas.map((n, i) => {
+    const p = pos(n);
+    const cx = X0 + i * DX;
+    const clase = n === final ? 'nota final' : n === tenor ? 'nota tenor' : 'nota';
+    return (
+      <g class={clase}>
+        {adicionales(p).map((l) => <line class="linea" x1={cx - 10} x2={cx + 10} y1={y(l)} y2={y(l)} />)}
+        <rect x={cx - LADO / 2} y={y(p) - LADO / 2} width={LADO} height={LADO} rx="1" />
+        <text x={cx} y="114">{nombre(n)}</text>
+        {n === final && <text class="marca" x={cx} y="12">final</text>}
+        {n === tenor && <text class="marca" x={cx} y="12">tenor</text>}
+      </g>
+    );
+  })}
+</svg>
+
+<style>
+  .tetragrama { width: 100%; height: auto; display: block; margin: 0.2rem 0 0.6rem; }
+  .linea { stroke: var(--rubrica); stroke-width: 1.1; }
+  .clave rect { fill: var(--tinta); }
+  .nota rect { fill: var(--tinta-suave); opacity: 0.7; }
+  .nota.final rect { fill: var(--rubrica); opacity: 1; }
+  .nota.tenor rect { fill: var(--oro); opacity: 1; stroke: var(--tinta); stroke-width: 0.6; }
+  text { font-family: var(--serif); font-size: 11px; fill: var(--tinta-suave); text-anchor: middle; }
+  .nclave { font-style: italic; }
+  .final text { fill: var(--rubrica); font-weight: 600; }
+  .tenor text { fill: var(--oro); font-weight: 600; }
+  .marca { font-family: var(--capitales); font-size: 9px; letter-spacing: 0.08em; text-transform: uppercase; }
+</style>

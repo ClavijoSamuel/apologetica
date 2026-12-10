@@ -16,7 +16,13 @@ const activo = (href: string) =>
         <span class="sub">{SITE.subtitulo}</span>
       </span>
     </a>
-    <span class="lema" lang="la">Ad maiorem Dei gloriam</span>
+    <div class="lado">
+      <span class="lema" lang="la">Ad maiorem Dei gloriam</span>
+      <button type="button" class="tema" id="boton-tema" aria-label="Cambiar a modo oscuro" title="Modo oscuro">
+        <svg class="luna" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" /></svg>
+        <svg class="sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" /><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1" /></svg>
+      </button>
+    </div>
   </div>
   <nav class="nav" aria-label="Principal">
     <details class="menu-movil">
@@ -31,8 +37,25 @@ const activo = (href: string) =>
   </nav>
 </header>
 
+<script>
+  const boton = document.getElementById('boton-tema');
+  const pintar = () => {
+    const oscuro = document.documentElement.dataset.tema === 'oscuro';
+    boton?.setAttribute('aria-label', oscuro ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro');
+    boton?.setAttribute('title', oscuro ? 'Modo claro' : 'Modo oscuro');
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', oscuro ? '#1a1012' : '#4a0d17');
+  };
+  boton?.addEventListener('click', () => {
+    const nuevo = document.documentElement.dataset.tema === 'oscuro' ? 'claro' : 'oscuro';
+    document.documentElement.dataset.tema = nuevo;
+    try { localStorage.setItem('tema', nuevo); } catch (e) {}
+    pintar();
+  });
+  pintar();
+</script>
+
 <style>
-  .cabecera { background: var(--carmesi) var(--damasco); }
+  .cabecera { background: var(--carmesi); }
   .marca { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.3rem 0; }
   .logo { display: inline-flex; align-items: center; gap: 0.85rem; text-decoration: none; }
   .crucifijo { height: 5.6rem; width: auto; }
@@ -58,9 +81,20 @@ const activo = (href: string) =>
     margin-top: 0.25rem;
     white-space: nowrap;
   }
+  .lado { display: flex; align-items: center; gap: 1.2rem; }
+  .tema {
+    display: grid; place-items: center; width: 2.4rem; height: 2.4rem; flex: none;
+    background: transparent; border: 1px solid #a8872f; border-radius: 50%; color: #e9d08a; cursor: pointer;
+  }
+  .tema:hover { background: rgba(233, 208, 138, 0.12); }
+  .tema svg { width: 1.2rem; height: 1.2rem; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
+  .tema .luna { fill: currentColor; stroke: none; }
+  .tema .sol { display: none; }
+  :global([data-tema='oscuro']) .tema .sol { display: block; }
+  :global([data-tema='oscuro']) .tema .luna { display: none; }
   .lema { font-family: var(--titulares); font-style: italic; font-size: 1.15rem; color: #e9d08a; }
-  @media (max-width: 700px) { .lema { display: none; } .marca { justify-content: center; } .crucifijo { height: 4.4rem; } }
-  .nav { background: linear-gradient(180deg, #f6e7b8, #e2c77f); border-top: 3px double #8a6a1f; border-bottom: 3px double #8a6a1f; }
+  @media (max-width: 700px) { .lema { display: none; } .crucifijo { height: 4.4rem; } }
+  .nav { background: var(--menu); border-top: 1px solid var(--oro); border-bottom: 1px solid var(--oro); }
   ul { list-style: none; margin: 0; padding: 0; }
   .menu { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.2rem 1.6rem; padding: 0.45rem 0; margin-inline: auto; }
   .nav a {

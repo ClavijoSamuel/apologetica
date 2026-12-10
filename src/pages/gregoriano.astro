@@ -3,16 +3,26 @@ import Base from '../layouts/Base.astro';
 import Encabezado from '../components/Encabezado.astro';
 import Filete from '../components/Filete.astro';
 import { SITE } from '../config';
+import Tetragrama from '../components/Tetragrama.astro';
 
+// Notas numeradas diatónicamente: Do=0, Re=1, Mi=2, Fa=3, Sol=4, La=5, Si=6, Do agudo=7…
 const modos = [
-  { n: 'I', nombre: 'Protus auténtico', final: 'Re', tenor: 'La', caracter: 'grave' },
-  { n: 'II', nombre: 'Protus plagal', final: 'Re', tenor: 'Fa', caracter: 'triste' },
-  { n: 'III', nombre: 'Deuterus auténtico', final: 'Mi', tenor: 'Do', caracter: 'místico' },
-  { n: 'IV', nombre: 'Deuterus plagal', final: 'Mi', tenor: 'La', caracter: 'armonioso' },
-  { n: 'V', nombre: 'Tritus auténtico', final: 'Fa', tenor: 'Do', caracter: 'alegre' },
-  { n: 'VI', nombre: 'Tritus plagal', final: 'Fa', tenor: 'La', caracter: 'devoto' },
-  { n: 'VII', nombre: 'Tetrardus auténtico', final: 'Sol', tenor: 'Re', caracter: 'angélico' },
-  { n: 'VIII', nombre: 'Tetrardus plagal', final: 'Sol', tenor: 'Do', caracter: 'perfecto' },
+  { n: 'I', nombre: 'Protus auténtico', final: 'Re', tenor: 'La', caracter: 'grave', f: 1, t: 5, desde: 0, hasta: 8,
+    rasgo: 'Se mueve por encima de su final, de Re a Re, y recita en la quinta (La). Sereno y solemne, como el Salve Regina en tono solemne.' },
+  { n: 'II', nombre: 'Protus plagal', final: 'Re', tenor: 'Fa', caracter: 'triste', f: 1, t: 3, desde: -2, hasta: 5,
+    rasgo: 'Comparte final con el I, pero su ámbito baja una cuarta (de La grave a La) y recita en Fa, a una tercera de la final: recogido y penitente.' },
+  { n: 'III', nombre: 'Deuterus auténtico', final: 'Mi', tenor: 'Do', caracter: 'místico', f: 2, t: 7, desde: 2, hasta: 9,
+    rasgo: 'Final en Mi y tenor en Do agudo (el antiguo Si se desplazó a Do por ser nota inestable). El semitono Mi–Fa sobre la final le da su color arrebatado; en él está el himno Pange lingua.' },
+  { n: 'IV', nombre: 'Deuterus plagal', final: 'Mi', tenor: 'La', caracter: 'armonioso', f: 2, t: 5, desde: -1, hasta: 6,
+    rasgo: 'Gira alrededor de la final, de Si grave a Si, y recita en La. Melodías contenidas, de pocos saltos, que parecen no querer terminar.' },
+  { n: 'V', nombre: 'Tritus auténtico', final: 'Fa', tenor: 'Do', caracter: 'alegre', f: 3, t: 7, desde: 3, hasta: 10,
+    rasgo: 'Final en Fa y tenor en Do: la quinta justa y el Si bemol frecuente lo acercan a nuestra escala mayor. Luminoso y jubiloso, como el Kyrie de la Misa de Angelis.' },
+  { n: 'VI', nombre: 'Tritus plagal', final: 'Fa', tenor: 'La', caracter: 'devoto', f: 3, t: 5, desde: 0, hasta: 7,
+    rasgo: 'Ámbito de Do a Do con final en Fa y tenor en La. Dulce y piadoso; con Si bemol suena casi como un mayor tranquilo; así el Regina caeli sencillo.' },
+  { n: 'VII', nombre: 'Tetrardus auténtico', final: 'Sol', tenor: 'Re', caracter: 'angélico', f: 4, t: 8, desde: 4, hasta: 11,
+    rasgo: 'El más agudo: sube de Sol a Sol agudo y recita en Re. Grandes saltos y arranques brillantes, propios de la alabanza, como el introito Puer natus est de Navidad.' },
+  { n: 'VIII', nombre: 'Tetrardus plagal', final: 'Sol', tenor: 'Do', caracter: 'perfecto', f: 4, t: 7, desde: 1, hasta: 8,
+    rasgo: 'Final en Sol, ámbito de Re a Re y tenor en Do. Equilibrado y firme: en él está el himno Veni Creator Spiritus.' },
 ];
 ---
 <Base titulo="Aprender Gregoriano" descripcion="Introducción al canto gregoriano y enlace al curso de Breviarium Gregorianum.">
@@ -45,17 +55,21 @@ const modos = [
   <Filete />
 
   <section class="contenedor">
-    <div class="seccion-titulo"><span class="etiqueta">Octo toni</span><h2>Los ocho modos</h2><p>Pulsa cada modo para ver su nota final, su nota de recitación y el carácter que le atribuía la tradición medieval.</p></div>
+    <div class="seccion-titulo"><span class="etiqueta">Octo toni</span><h2>Los ocho modos</h2><p>Pulsa cada modo para ver en el tetragrama su ámbito, su nota final <span class="leyenda-final">■</span> y su nota de recitación o tenor <span class="leyenda-tenor">■</span>, con el carácter que le atribuía la tradición medieval.</p></div>
     <ul class="modos">
       {modos.map((m) => (
         <li>
           <details>
             <summary><span class="n">{m.n}</span><span class="nom">{m.nombre}</span></summary>
+            <div class="cuerpo-modo">
+            <Tetragrama final={m.f} tenor={m.t} desde={m.desde} hasta={m.hasta} titulo={`Modo ${m.n}: final ${m.final}, tenor ${m.tenor}`} />
+            <p class="rasgo">{m.rasgo}</p>
             <dl>
               <dt>Final</dt><dd>{m.final}</dd>
               <dt>Tenor</dt><dd>{m.tenor}</dd>
               <dt>Carácter</dt><dd><em>{m.caracter}</em></dd>
             </dl>
+            </div>
           </details>
         </li>
       ))}
@@ -68,13 +82,18 @@ const modos = [
   .curso { text-align: center; position: sticky; top: 1.5rem; }
   .curso h2 { margin: 0.3rem 0 0.8rem; font-size: 1.5rem; }
   .modos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
-  details { border: 1px solid var(--linea); background: rgba(255, 252, 243, 0.6); }
+  details { border: 1px solid var(--linea); background: var(--velo); }
   summary { list-style: none; cursor: pointer; padding: 1rem; text-align: center; display: flex; flex-direction: column; }
   summary::-webkit-details-marker { display: none; }
   .n { font-family: var(--capitales); font-size: 1.8rem; color: var(--rubrica); line-height: 1.1; }
   .nom { font-size: 1rem; color: var(--tinta-suave); }
-  details[open] { background: #fffcf2; border-color: var(--oro); }
-  dl { display: grid; grid-template-columns: auto 1fr; gap: 0.2rem 0.8rem; margin: 0; padding: 0 1.2rem 1rem; font-size: 1.05rem; }
+  details[open] { background: var(--papel); border-color: var(--oro); }
+  .cuerpo-modo { padding: 0 0.9rem 0.2rem; }
+  .rasgo { font-size: 1rem; line-height: 1.45; margin: 0 0 0.7rem; }
+  .leyenda-final { color: var(--rubrica); }
+  .leyenda-tenor { color: var(--oro); }
+  .modos { align-items: start; }
+  dl { display: grid; grid-template-columns: auto 1fr; gap: 0.2rem 0.8rem; margin: 0; padding: 0 0.3rem 1rem; font-size: 1.05rem; }
   dt { font-family: var(--capitales); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--burdeos); align-self: center; }
   dd { margin: 0; }
   @media (max-width: 860px) { .dos { grid-template-columns: 1fr; } .modos { grid-template-columns: repeat(2, 1fr); } .curso { position: static; } }

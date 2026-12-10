@@ -1,0 +1,274 @@
+{
+  "slug": "genesis",
+  "libro": "Génesis",
+  "abreviatura": "Gén",
+  "seccion": "Pentateuco",
+  "titulo": "Estudio Apologético del Génesis",
+  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
+  "autor": "Samuel Clavijo",
+  "fichas": [
+    {
+      "n": 1,
+      "pasaje": "Gén 1,26-27; 2,16-17",
+      "tema": "Imagen de Dios y libertad humana",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Calvinistas y reformados hablan de «depravación total»: el pecado alcanzó todas las facultades y la voluntad caída es esclava del pecado (Lutero, De servo arbitrio; Calvino, Institución II,2-3). Ojo: no niegan la imagen de Dios, la consideran «desfigurada», y citan Gén 9,6.",
+      "respuesta": "Génesis muestra el punto de partida: el hombre es creado a imagen de Dios, racional y libre, y recibe un mandato que solo tiene sentido si puede obedecer o desobedecer (2,16-17). La imagen herida no queda destruida: Trento enseña que el libre albedrío quedó «atenuado en sus fuerzas e inclinado», pero no extinguido (Ses. VI, cap. 1 y can. 5).",
+      "apoyo": "Dt 30,15-19; Eclo 15,14-17; Gál 5,13; san Ireneo, Contra los herejes IV,37; CIC 1700-1706 y 1730-1733.",
+      "replica": "Ef 2,1-5 («muertos por vuestros delitos») y Rom 3,10-12. Respuesta: la muerte espiritual es la privación de la gracia santificante, no la aniquilación de la inteligencia y la voluntad; y la gracia siempre precede (Trento, Ses. VI, cap. 5). El desacuerdo real no es «gracia sí o no», sino cómo coopera la libertad con la gracia."
+    },
+    {
+      "n": 2,
+      "pasaje": "Gén 2,18-24",
+      "tema": "Matrimonio: unidad, indisolubilidad y sacramento",
+      "fuerza": "SÓLIDO (indisolubilidad) · COMPLEMENTARIO (sacramentalidad)",
+      "nivel": "solido",
+      "objecion": "Luteranos y reformados consideran el matrimonio una institución divina, pero no un sacramento (Lutero lo llamaba «asunto mundano»; Calvino, Institución IV,19,34-37), y admiten el divorcio por adulterio (Mt 5,32; 19,9) o por abandono (1 Cor 7,15). Precisión: la objeción «mero contrato civil» no la sostiene el protestantismo clásico.",
+      "respuesta": "Gén 2,24 funda la unidad («una sola carne») y Cristo lo cita para rechazar el divorcio: «lo que Dios unió, que no lo separe el hombre» (Mt 19,4-6), apelando al «principio» (19,8). San Pablo vuelve a Gén 2,24 en Ef 5,31-32 y lo llama «gran misterio» (mysterion, en la Vulgata sacramentum) referido a Cristo y la Iglesia: de ahí la lectura sacramental.",
+      "apoyo": "Mc 10,6-9; Mal 2,14-16; 1 Cor 7,10-11; san Agustín, De bono coniugali 18 y 24; Trento, Ses. XXIV; CIC 1601, 1612-1617 y 1638-1640.",
+      "replica": "La «cláusula de excepción» de Mt 19,9 (porneia). Respuesta: muchos exegetas católicos la entienden como uniones ilegítimas o inválidas (por ejemplo, incestuosas), no como causa para disolver un matrimonio válido; Marcos, Lucas y Pablo la omiten y prohíben el nuevo matrimonio (Mc 10,11-12; Lc 16,18; 1 Cor 7,10-11)."
+    },
+    {
+      "n": 3,
+      "pasaje": "Gén 3,15",
+      "tema": "Protoevangelio, la Mujer y la Nueva Eva",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Los protestantes aceptan el sentido mesiánico (el «linaje» de la mujer es Cristo) y niegan que el texto hable de María. Subrayan que el hebreo dice «él» (hû’) y no «ella», como la Vulgata (ipsa). Algunos añaden que la Mujer es Eva y el «linaje» la humanidad.",
+      "respuesta": "El sentido primario es el Redentor, linaje de la mujer (CIC 410). Conviene reconocer que el hebreo apunta a una persona masculina y que los LXX usan autós («él»), aunque «descendencia» es neutro en griego, lo que sugiere un individuo. Aun así, la Mujer queda unida a su linaje y a su victoria: la Tradición la lee como María, Nueva Eva, a la luz de Jn 2,4 y 19,26 (Jesús la llama «Mujer») y de Ap 12 (la Mujer frente a la «serpiente antigua», 12,9).",
+      "apoyo": "san Justino, Diálogo con Trifón 100; san Ireneo, Contra los herejes III,22,4 y V,19,1; Lc 1,28.38; Pío IX, Ineffabilis Deus (1854); CIC 410-411, 489 y 494.",
+      "replica": "«En el texto no hay nada de María». Respuesta: es cierto en la letra; la lectura mariana es canónica y patrística, y se ve a la luz de Lc 1 y Ap 12. El argumento de la «enemistad total» (’êbāh) como prueba directa de la Inmaculada Concepción es una inferencia de congruencia teológica, no exégesis directa: preséntalo como tal."
+    },
+    {
+      "n": 4,
+      "pasaje": "Gén 3,6-19",
+      "tema": "Pecado original y su transmisión",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Luteranos y reformados afirman el pecado original, así que el desacuerdo es sobre su efecto: para ellos la culpa se imputa y la naturaleza queda corrompida incluso en el bautizado; para los católicos el bautismo borra la culpa y la concupiscencia que permanece no es pecado en sentido propio. Muchos bautistas y evangélicos rechazan la culpa heredada (relevante para el bautismo de niños).",
+      "respuesta": "Gén 3 narra la caída y sus consecuencias (muerte, trabajo, dolor, expulsión), pero la transmisión a toda la humanidad se formula en Rom 5,12-19 («por un solo hombre entró el pecado en el mundo»). Gén 3,19 solo anuncia la muerte, así que conviene no usarlo en solitario como prueba.",
+      "apoyo": "Sal 51,7 (51,5 en otras numeraciones); Job 14,4 (LXX); Ef 2,3; Rom 5,12-19; san Agustín contra los pelagianos; Concilio de Cartago (418); Trento, Ses. V; CIC 396-409.",
+      "replica": "«El catolicismo niega la corrupción de la naturaleza». Respuesta: Trento (Ses. V, can. 5) afirma que la concupiscencia permanece tras el bautismo para el combate, procede del pecado e inclina al pecado, pero no es pecado propiamente. Hay mucho terreno común con luteranos y reformados."
+    },
+    {
+      "n": 5,
+      "pasaje": "Gén 4,1-10",
+      "tema": "Abel y Caín: fe y obras",
+      "fuerza": "FRÁGIL (como prueba contra la Sola Fide)",
+      "nivel": "fragil",
+      "objecion": "El texto dice que Dios miró con agrado a Abel y su ofrenda, y Heb 11,4 explica que Abel ofreció «por la fe». Los protestantes concluyen que Dios mira el corazón, es decir, la fe, y no la obra exterior.",
+      "respuesta": "El pasaje enseña que la fe se manifiesta en un acto concreto: Abel ofrece lo mejor de su rebaño y a Caín se le advierte «si obras bien…» (4,7; el hebreo de este versículo es oscuro y las traducciones varían). 1 Jn 3,12 dice que las obras de Caín eran malas y las de su hermano justas. Además, Heb 11,4 afirma que Abel, ya muerto, «habla todavía», y Gén 4,10 presenta su sangre clamando desde la tierra.",
+      "apoyo": "Heb 11,4; 1 Jn 3,12; Mt 23,35; Trento, Ses. VI, cap. 10 y cánones 24 y 32.",
+      "replica": "Los reformados no niegan que la fe se exprese en obras: dicen que son el fruto de una fe que ya justificó. Por eso este pasaje no decide el debate. Los textos decisivos son Stg 2,14-26; Rom 2,6-7; Gál 5,6 y Mt 25,31-46."
+    },
+    {
+      "n": 6,
+      "pasaje": "Gén 6,13 – 8,22",
+      "tema": "El Arca de Noé y el Bautismo",
+      "fuerza": "SÓLIDO",
+      "nivel": "solido",
+      "objecion": "Bautistas y muchos evangélicos entienden el bautismo como símbolo y testimonio («ordenanza»), no como medio de gracia. Leen 1 Pe 3,21 recalcando que Pedro aclara que no se trata de limpiar suciedad corporal, sino de «la petición a Dios de una buena conciencia».",
+      "respuesta": "Pedro establece la tipología: el agua que salvó a Noé es figura del bautismo, «que ahora os salva» por la resurrección de Cristo (1 Pe 3,20-21). Pedro no dice «simboliza», dice «salva». Que no sea un simple baño significa que actúa por el poder de Dios y no por el agua en sí. Pasajes paralelos: Jn 3,5; Hch 2,38; 22,16; Rom 6,3-4; Tit 3,5. El Arca se interpreta además como figura de la Iglesia.",
+      "apoyo": "1 Pe 3,20-21; Mc 16,16; Ef 5,26; san Cipriano, De la unidad de la Iglesia 6 (verificar); CIC 1219-1222 y 1257.",
+      "replica": "«Pedro habla de una petición de buena conciencia, es decir, de una decisión personal». Respuesta: la frase explica el efecto del bautismo, no lo sustituye; Hch 22,16 («bautízate y lava tus pecados») sigue hablando de eficacia."
+    },
+    {
+      "n": 7,
+      "pasaje": "Gén 9,5-6",
+      "tema": "Santidad de la vida humana",
+      "fuerza": "COMPLEMENTARIO (no es un pasaje de controversia con el protestantismo)",
+      "nivel": "complementario",
+      "objecion": "No hay una objeción protestante específica: en la defensa de la vida humana, católicos y la mayoría de los evangélicos coinciden. El debate real es con el secularismo (aborto, eutanasia). Atención: Gén 9,6 es también el texto principal de quienes defienden la pena de muerte.",
+      "respuesta": "El fundamento de la prohibición del homicidio es la dignidad del hombre «a imagen de Dios» (9,6), la misma de 1,26-27. Se aplica a toda vida humana inocente: Éx 20,13; 23,7; Sal 139,13-16; Jer 1,5; Lc 1,41-44.",
+      "apoyo": "CIC 2258 y 2270-2275; san Juan Pablo II, Evangelium vitae (1995). Sobre la pena de muerte, CIC 2267 (redacción de 2018: «inadmisible»).",
+      "replica": "«Gén 9,6 autoriza la pena de muerte». Respuesta: la Iglesia no niega el derecho histórico del Estado, pero enseña hoy que la pena de muerte es inadmisible (CIC 2267, revisado en 2018). Conviene conocer este punto antes de usar el pasaje."
+    },
+    {
+      "n": 8,
+      "pasaje": "Gén 12,1-3 (y 15; 17)",
+      "tema": "Alianza, elección y pueblo visible",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Los reformados distinguen entre Iglesia invisible (los elegidos) y visible, y entienden el «linaje de Abraham» como los creyentes (Gál 3,7.29). Muchos evangélicos niegan una autoridad visible con sucesión. Precisión: Calvino y los reformados sí aceptan una Iglesia visible; el desacuerdo es sobre su autoridad y su unidad, no sobre su existencia.",
+      "respuesta": "Dios no elige individuos aislados: forma un pueblo concreto con signo visible (la circuncisión, cap. 17), territorio, culto y una estructura que se desarrolla (patriarcas, sacerdocio, reyes, profetas). La bendición llega a «todas las familias de la tierra» a través de ese pueblo (Gál 3,8). En el Nuevo Testamento, Cristo funda su Iglesia sobre Pedro (Mt 16,18-19), con autoridad de atar y desatar (Mt 18,17-18), y Pablo la llama «columna y fundamento de la verdad» (1 Tim 3,15).",
+      "apoyo": "Mt 16,18; Ef 4,4-16; 1 Tim 3,15; san Ireneo, Contra los herejes III,3,1-2 (sucesión apostólica); CIC 760-762 y 781.",
+      "replica": "Gál 3,29: «si sois de Cristo, sois descendencia de Abraham». Respuesta: la Iglesia católica lo afirma; la universalidad no suprime la forma visible (1 Cor 12; Ef 4,11-16, el Cuerpo con miembros y ministerios)."
+    },
+    {
+      "n": 9,
+      "pasaje": "Gén 14,18-20",
+      "tema": "Melquisedec, el pan y el vino",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Los protestantes ven en Melquisedec una figura del sacerdocio único de Cristo (Sal 110,4; Heb 7), entienden el pan y el vino como hospitalidad y no como sacrificio, y oponen Heb 7,24-27 y 10,10-14 («una vez para siempre») a la Misa.",
+      "respuesta": "El texto dice que Melquisedec «sacó pan y vino», que era «sacerdote del Dios Altísimo» y que bendijo a Abraham. Hebreos 7 argumenta desde el sacerdocio, la bendición, el diezmo y la ausencia de genealogía; no menciona el pan y el vino. La lectura eucarística procede de la Tradición: ya san Cipriano la aplica en el siglo III (Carta 63,4) y Trento la recoge (Ses. XXII, cap. 1). Cristo instituye la Eucaristía con pan y vino (Lc 22,19-20), y el Canon Romano evoca «el sacrificio de Melquisedec, tu sumo sacerdote».",
+      "apoyo": "Sal 110,4; Heb 5,6-10; 6,20; 7; Mal 1,11; 1 Cor 10,16-21; Clemente de Alejandría, Stromata IV,25 (verificar); san Cipriano, Carta 63,4; CIC 1333, 1544 y 1366-1367.",
+      "replica": "Heb 10,10-14: «una vez para siempre». Respuesta: la Misa no repite el sacrificio del Calvario, lo hace presente de modo sacramental (CIC 1362-1367; cf. Lc 22,19 y 1 Cor 11,26, anamnesis)."
+    },
+    {
+      "n": 10,
+      "pasaje": "Gén 15,6",
+      "tema": "Justificación y fe de Abraham",
+      "fuerza": "SÓLIDO (si se presenta junto con Rom 4 y Stg 2)",
+      "nivel": "solido",
+      "objecion": "Para luteranos y reformados, Gén 15,6 muestra la justificación por la sola fe: Abraham «creyó» y Dios se lo «contó» (imputó) como justicia, antes de las obras y antes de la circuncisión (Rom 4,1-12; Gál 3,6). La justificación es un acto declarativo y único; la santificación crece después.",
+      "respuesta": "La Iglesia acepta que la justificación es gratuita, que la fe es «principio, fundamento y raíz de toda justificación» (Trento, Ses. VI, cap. 8) y que ninguna obra previa la merece (cánones 1-3). Lo que niega es que sea solo una declaración externa: Dios hace justo (Rom 5,5; 2 Cor 5,17; 2 Pe 1,4), y la fe que justifica es «la fe que actúa por la caridad» (Gál 5,6). Santiago cita Gén 15,6 como «cumplido» en Gén 22 (Stg 2,21-23), y Heb 11,8 muestra que Abraham ya obedecía por fe antes de Gén 15 (cf. Gén 12,1-4).",
+      "apoyo": "Rom 2,6-7; Gál 5,6; Stg 2,14-26; Sal 106,30-31; Trento, Ses. VI, caps. 7-10; Declaración conjunta católico-luterana sobre la justificación (1999).",
+      "replica": "Rom 4,4-5 («al que no trabaja, sino que cree…»). Respuesta: Pablo se opone a las «obras de la Ley» como título para reclamar un salario ante Dios (4,4) y a la circuncisión como condición (4,9-12), no a la obediencia de la fe (Rom 1,5; 16,26). La misma fórmula «contado como justicia» se aplica en Sal 106,30-31 a una acción de Pinjás, una obra."
+    },
+    {
+      "n": 11,
+      "pasaje": "Gén 17,9-14",
+      "tema": "Circuncisión y bautismo de niños",
+      "fuerza": "SÓLIDO (en la conexión) · prueba acumulativa",
+      "nivel": "solido",
+      "objecion": "Los bautistas y muchos evangélicos sostienen que el bautismo requiere fe personal previa (credobautismo) y que el Nuevo Testamento no registra bautismos de niños. Nota: luteranos, anglicanos, presbiterianos y reformados practican el bautismo de niños, con argumentos parecidos; el desacuerdo es con una parte del protestantismo, no con todo.",
+      "respuesta": "La circuncisión se aplicaba a niños de ocho días, sin decisión personal, e incluía a los esclavos de la casa (17,12-13). Pablo llama al bautismo «la circuncisión de Cristo» (Col 2,11-12). En Pentecostés, Pedro dice: «la promesa es para vosotros y para vuestros hijos» (Hch 2,38-39), y el Nuevo Testamento registra bautismos de «casas» enteras (Hch 16,15.33; 1 Cor 1,16).",
+      "apoyo": "Mc 10,13-16; Hch 2,39; 16,33; Col 2,11-12; Orígenes, Comentario a Romanos V,9 (verificar); san Cipriano, Carta 64 (Concilio de Cartago, 253); CIC 1250-1252 y 1282.",
+      "replica": "Jer 31,31-34 (nueva alianza con quienes conocen a Dios) y el silencio explícito del Nuevo Testamento. Respuesta honesta: no hay un texto que nombre a un bebé bautizado; la prueba es acumulativa (tipología, «casas», Hch 2,39 y una práctica ya atestiguada en el siglo III que Orígenes considera apostólica). La circuncisión era solo masculina; el bautismo incluye a todos (Gál 3,27-28), señal de que cumple la figura y no la repite."
+    },
+    {
+      "n": 12,
+      "pasaje": "Gén 18,1-8 (con 19,1; 23,7; 33,3)",
+      "tema": "Postración, veneración y adoración",
+      "fuerza": "FRÁGIL (Gén 18 solo) · mejor con textos paralelos",
+      "nivel": "fragil",
+      "objecion": "Algunos evangélicos sostienen que inclinarse ante santos, imágenes o ángeles es idolatría (Éx 20,4-5; Ap 19,10; 22,8-9).",
+      "respuesta": "En Gén 18 los visitantes se identifican con Yahvé (18,1.13.22), así que el pasaje demuestra poco por sí solo. Mejor usar textos con sujetos claramente creaturales: Lot se postra ante dos ángeles (19,1); Abraham ante los hititas (23,7.12); Jacob siete veces ante Esaú (33,3); Josué ante el ángel (Jos 5,14); en 1 Cr 29,20 el pueblo se postra ante Yahvé «y ante el rey». El verbo hebreo (shachah) designa un gesto que puede ser de homenaje civil o de adoración según el objeto. La Iglesia distingue latría (solo a Dios), dulía (a los santos) e hiperdulía (a María): Nicea II (787); santo Tomás, STh II-II, q. 103.",
+      "apoyo": "Nicea II (787); CIC 971, 2132 y 2141; santo Tomás de Aquino, STh II-II, q. 103.",
+      "replica": "Ap 19,10 y 22,8-9: Juan se postra ante el ángel y es corregido. Respuesta: Juan cae «a sus pies para adorarlo»; el ángel rechaza la latría. Eso confirma la distinción, no prohíbe todo gesto de honra."
+    },
+    {
+      "n": 13,
+      "pasaje": "Gén 18,22-33 (con 20,7.17)",
+      "tema": "Intercesión de los justos",
+      "fuerza": "SÓLIDO (contra «nadie intercede») · COMPLEMENTARIO (santos del cielo)",
+      "nivel": "solido",
+      "objecion": "Los protestantes aceptan orar unos por otros, pero rechazan pedir la intercesión de los santos difuntos: invocan 1 Tim 2,5 («un solo mediador») y Dt 18,11 (consultar a los muertos).",
+      "respuesta": "Abraham intercede por Sodoma (18,23-32) y Dios accede por consideración a los justos. En Gén 20,7.17, Dios dice a Abimelec que Abraham «intercederá por ti y vivirás», y lo sana tras su oración. La intercesión humana existe y es eficaz sin restar nada a Dios; por eso 1 Tim 2,5 no puede excluirla (Pablo mismo pide oraciones: Rom 15,30; 1 Tim 2,1). Que los santos del cielo intercedan es una conclusión que se apoya en otros textos.",
+      "apoyo": "Stg 5,16; Ap 5,8; 6,9-10; Lc 16,27-28; Mt 17,3; Heb 12,1; 2 Mac 15,12-14; CIC 956 y 2634-2636.",
+      "replica": "«Los muertos no oyen; Dt 18,11 lo prohíbe; 2 Mac no es canónico». Respuesta: Dt 18,11 prohíbe la nigromancia (buscar información o poder en los muertos), no pedir oraciones a quienes viven en Dios (Lc 20,38). Ap 5,8 y 6,9-10 son canónicos para todos los cristianos."
+    },
+    {
+      "n": 14,
+      "pasaje": "Gén 22,1-18",
+      "tema": "Fe y obras: el sacrificio de Isaac",
+      "fuerza": "SÓLIDO",
+      "nivel": "solido",
+      "objecion": "Para los reformados, la obra de Gén 22 es el fruto y la prueba de una fe que ya había justificado a Abraham en Gén 15,6; el «justificado» de Stg 2,21 significa «declarado justo ante los hombres» (Calvino, comentario a Santiago).",
+      "respuesta": "Gén 22,16-18: Dios jura y renueva sus promesas «porque has hecho esto». Heb 11,17: «por la fe ofreció Abraham a Isaac». Santiago pregunta si Abraham no fue justificado por las obras al ofrecer a Isaac (2,21) y concluye que el hombre es justificado «por las obras y no solo por la fe» (2,24). Cita Gén 15,6 como «cumplido» en Gén 22 (2,23): ambos momentos forman un solo proceso. Trento lo llama «aumento de la justificación» (Ses. VI, cap. 10).",
+      "apoyo": "Stg 2,14-26; Heb 11,17-19; Gál 5,6; san Clemente Romano, 1 Corintios 10 y 31 (verificar); CIC 144-146 y 2570-2572.",
+      "replica": "«Santiago usa “justificar” en el sentido de “mostrar”». Respuesta: es una lectura posible, pero Santiago habla de una fe muerta sin obras (2,17.26), y Pablo, en Gál 5,6 y 1 Cor 13,2, dice que la fe sin caridad no basta. Gran parte de la discusión es también de lenguaje: compara Stg 2,24 con Rom 3,28 sin caricaturas."
+    },
+    {
+      "n": 15,
+      "pasaje": "Gén 26,5",
+      "tema": "Tradición oral antes de Moisés",
+      "fuerza": "FRÁGIL",
+      "nivel": "fragil",
+      "objecion": "Sola Scriptura: la Escritura es la norma suprema de fe y las tradiciones humanas pueden errar (Mt 15,3-9; Mc 7,8).",
+      "respuesta": "Gén 26,5 afirma que Abraham guardó los preceptos, mandamientos, normas y leyes de Dios mucho antes de Moisés: había revelación sin Escritura (cf. Gén 2,16-17; 9,4-6). Pero este hecho también lo admiten los defensores de la Sola Scriptura: no niegan que existiera revelación oral, sino que, una vez puesta por escrito, la Escritura sea la norma suprema. Por eso Gén 26,5 no demuestra por sí solo el valor actual de la Tradición.",
+      "apoyo": "Mejores textos: 2 Tes 2,15; 1 Cor 11,2; 2 Tim 2,2; Jn 21,25; Mt 23,2-3; 1 Tim 3,15; Judas 9.14-15 (cita tradiciones no escritas). Además, el canon de los libros inspirados no está en la Biblia (Hipona, 393, y Cartago, 397; verificar). Dei Verbum 7-10.",
+      "replica": "Mt 15,3-9. Respuesta: Jesús condena las tradiciones humanas que anulan la Ley (el «corbán»), no toda tradición; Pablo manda guardar las recibidas «de palabra o por carta» (2 Tes 2,15)."
+    },
+    {
+      "n": 16,
+      "pasaje": "Gén 28,10-22 (con 31,13; 35,14-15)",
+      "tema": "Lugares sagrados, unciones y signos materiales",
+      "fuerza": "SÓLIDO (en lo que muestra)",
+      "nivel": "solido",
+      "objecion": "Algunos evangélicos sostienen que el culto cristiano no conoce lugares ni objetos sagrados: Jn 4,21-24 («ni en este monte ni en Jerusalén») y Hch 7,48-50 (Dios no habita en templos hechos por manos). Ven superstición en los sacramentales (agua bendita, aceites, imágenes).",
+      "respuesta": "Jacob llama al lugar «casa de Dios y puerta del cielo» (28,17), unge la piedra (28,18) y derrama libación y aceite (35,14). No es una ocurrencia suya: Dios mismo se presenta después como «el Dios de Betel, donde ungiste una piedra» (31,13). Dios santifica espacios (Éx 3,5; Jos 5,15; 1 Re 8,10-13) y usa materia como signo de su acción: Núm 21,8-9; 2 Re 5,10-14; Jn 9,6; Mc 6,13; Hch 19,11-12. Jesús llama al Templo «la casa de mi Padre» (Jn 2,16) y se identifica con la escalera de Betel (Jn 1,51).",
+      "apoyo": "Jn 1,51; Mt 23,16-22; Stg 5,14; CIC 1179-1186 (lugares sagrados) y 1667-1673 (sacramentales).",
+      "replica": "Jn 4,21-24 y Hch 7,48. Respuesta: Jesús anuncia un culto «en espíritu y verdad», no la abolición de toda mediación material: Él mismo usa saliva y barro y toca a los enfermos. Salomón ya había dicho que los cielos no pueden contener a Dios (1 Re 8,27) y aun así consagró el templo."
+    },
+    {
+      "n": 17,
+      "pasaje": "Gén 32,23-33 y 48,15-16",
+      "tema": "Jacob, la lucha y el Ángel",
+      "fuerza": "FRÁGIL (para la intercesión angélica)",
+      "nivel": "fragil",
+      "objecion": "Los protestantes sostienen que no se debe pedir a los ángeles (Col 2,18; Ap 22,8-9).",
+      "respuesta": "En ambos pasajes el «ángel» se identifica con Dios mismo: Jacob dice «he visto a Dios cara a cara» (32,31), y en 48,15-16 el «ángel que me ha librado» está en paralelo con «el Dios ante quien caminaron mis padres». Muchos Padres, como san Justino (Diálogo con Trifón), leen estas apariciones como teofanías del Verbo. Por eso no demuestran que se pueda pedir la intercesión de ángeles creados. Usos válidos: (a) Gén 32 como la lucha de la oración perseverante (cf. Os 12,4-5; Lc 18,1-8; CIC 2573); (b) los ángeles custodios se apoyan en Mt 18,10; Sal 91,11-12; Hch 12,15; Heb 1,14; Éx 23,20.",
+      "apoyo": "CIC 328-336.",
+      "replica": "Col 2,18 condena el «culto a los ángeles». Respuesta: la Iglesia no rinde latría a los ángeles, los honra y pide su ayuda como a creaturas (CIC 336); Col 2,18 apunta a un culto sincretista."
+    },
+    {
+      "n": 18,
+      "pasaje": "Gén 38,6-10",
+      "tema": "Onán y la anticoncepción",
+      "fuerza": "FRÁGIL (como prueba exegética aislada)",
+      "nivel": "fragil",
+      "objecion": "La mayoría de los exegetas, incluidos protestantes y judíos, lee el pecado de Onán como negarse a cumplir el levirato (Dt 25,5-10) para no dar descendencia a su hermano, no como condena genérica de la anticoncepción. Además, casi todas las confesiones protestantes aceptan hoy la anticoncepción (la Conferencia de Lambeth, en 1930, marcó el primer gran cambio).",
+      "respuesta": "El texto dice que Onán «derramaba en tierra» para no dar descendencia (38,9) y que «lo que hacía era malo a los ojos de Yahvé» (38,10). La Tradición católica ha entendido que se condena el acto, no solo el incumplimiento del levirato (san Agustín, De coniugiis adulterinis II,12, verificar; Pío XI, Casti connubii 55). Es notable que Lutero y Calvino también lo leyeron como condena del acto: Calvino, en su comentario a Gén 38,10, lo califica de «monstruoso» (verificar el texto exacto antes de citarlo). Hasta 1930, la condena de la anticoncepción fue común a todos los cristianos.",
+      "apoyo": "Pablo VI, Humanae vitae 11-14; Pío XI, Casti connubii (1930); Gén 1,28; Sal 127,3; CIC 2366-2370.",
+      "replica": "«Dios lo mató por desobedecer el levirato». Respuesta: ambos motivos aparecen entrelazados en el texto; conviene reconocerlo con honestidad. Gén 38 no basta por sí solo y el argumento descansa en la Tradición y en la teología del cuerpo."
+    },
+    {
+      "n": 19,
+      "pasaje": "Gén 50,24-26",
+      "tema": "Los huesos de José y las reliquias",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "La veneración de reliquias es culto a objetos muertos, idolatría o superstición. Se alega que Dios ocultó el cuerpo de Moisés (Dt 34,6) para evitar su culto, y se invoca la impureza por contacto con cadáveres (Núm 19,11).",
+      "respuesta": "José manda llevar sus huesos a la Tierra Prometida (50,25) y los israelitas lo cumplen (Éx 13,19; Jos 24,32). Heb 11,22 recuerda la orden sobre sus huesos como un acto de fe. Textos más fuertes: 2 Re 13,20-21 (un muerto revive al tocar los huesos de Eliseo); Eclo 48,13-14; Mt 9,20-22; Hch 5,15 y 19,11-12 (objetos y sombra de los apóstoles que sanan). Muestran que Dios puede obrar por medio de restos y objetos ligados a los santos. Gén 50 establece sobre todo el honor debido a los restos.",
+      "apoyo": "Heb 11,22; 2 Re 13,21; Hch 19,11-12; Nicea II (787); Trento, Ses. XXV; CIC 1674.",
+      "replica": "«Dios ocultó el cuerpo de Moisés para evitar el culto» (Dt 34,6). Respuesta: el texto no da esa razón; es una interpretación posterior. La Iglesia distingue entre veneración y adoración (CIC 1674 y 2132)."
+    }
+  ],
+  "descartados": [
+    {
+      "pasaje": "Gén 47,29-31 (juramento bajo el muslo)",
+      "motivo": "No hay objeción protestante relevante; solo anabaptistas y cuáqueros rechazan los juramentos (Mt 5,33-37; Stg 5,12). Mejor usar Gén 22,16 con Heb 6,13-17 (Dios mismo jura) y Dt 6,13."
+    },
+    {
+      "pasaje": "Gén 3,19 como prueba del pecado original",
+      "motivo": "Solo anuncia la muerte. Usar Rom 5,12-19 y Sal 51,7."
+    },
+    {
+      "pasaje": "Gén 2,2-3 (sábado)",
+      "motivo": "Relevante únicamente frente a adventistas y otros sabatistas. Apoyos: Col 2,16-17; Hch 20,7; Ap 1,10; CIC 2174-2176."
+    },
+    {
+      "pasaje": "Gén 41,55 («Id a José… haced lo que él os diga»)",
+      "motivo": "Es un eco literario de Jn 2,5 que algunos apologistas usan como paralelo mariano; sugerente, pero no es un argumento."
+    },
+    {
+      "pasaje": "Gén 9,5-6 como «objeción protestante»",
+      "motivo": "No existe tal objeción; ver la ficha correspondiente (útil en la defensa de la vida, no frente al protestantismo)."
+    }
+  ],
+  "solidos": [
+    {
+      "pasaje": "Gén 6–8 con 1 Pe 3,20-21",
+      "porque": "El Nuevo Testamento hace la tipología por ti: «el bautismo… ahora os salva».",
+      "ficha": 6
+    },
+    {
+      "pasaje": "Gén 17 con Col 2,11-12",
+      "porque": "Circuncisión → bautismo; además, argumento común con luteranos, anglicanos y presbiterianos.",
+      "ficha": 11
+    },
+    {
+      "pasaje": "Gén 22 con Stg 2,21-24",
+      "porque": "Texto directo sobre la fe y las obras, con el matiz de Gén 15,6 y Rom 4.",
+      "ficha": 14
+    },
+    {
+      "pasaje": "Gén 28,10-22 con 31,13",
+      "porque": "Dios mismo reconoce el lugar y la unción: desactiva la acusación de superstición.",
+      "ficha": 16
+    },
+    {
+      "pasaje": "Gén 18,22-33 y 20,7.17",
+      "porque": "La intercesión humana es real y eficaz; punto de partida común para llegar a Ap 5,8.",
+      "ficha": 13
+    },
+    {
+      "pasaje": "Gén 3,15 (paralelo Eva–María)",
+      "porque": "Complementario como texto, pero muy valioso por el testimonio de Justino e Ireneo.",
+      "ficha": 3
+    }
+  ]
+}

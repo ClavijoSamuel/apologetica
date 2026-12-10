@@ -12,16 +12,14 @@ export const SITE = {
   youtube: {
     url: 'https://www.youtube.com/@samuelclavijoapologetica',
     channelId: 'UCmk4k96FgEviy5r1J-NPntw',
+    // Vídeo destacado de la portada (de momento, el más visto del canal).
+    // Para cambiarlo, pegar aquí el id (lo que va tras «watch?v=») y el título.
+    destacado: { id: 'gbdJslmm_yM', titulo: 'PROTESTANTES 🇪🇸 OLEADA DE CONVERSIONES' },
   },
 
   contacto: {
-    // PENDIENTE: correo de contacto real.
-    email: 'contacto@ejemplo.com',
-    // PENDIENTE: si se quiere un formulario que envíe correos sin abrir el
-    // programa de correo, crear un formulario gratis en https://formspree.io
-    // y pegar aquí su dirección (p. ej. 'https://formspree.io/f/abcdwxyz').
-    // Si se deja vacío, el formulario abre el correo del visitante.
-    formAction: '',
+    // Sin formulario: los botones de «Escríbeme» abren el correo del visitante.
+    email: 'samuelclavijo.apologetica@gmail.com',
   },
 
   gregoriano: 'https://breviariumgregorianum.com/?lang=es',
