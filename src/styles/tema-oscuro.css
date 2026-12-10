@@ -4,30 +4,39 @@
    del sistema (ver el guion en src/layouts/Base.astro). */
 [data-tema='oscuro'] {
   color-scheme: dark;
-  --pergamino: #1a1012;
+  --pergamino: #161012;
   --pergamino-2: #23171a;
   --pergamino-3: #2e2022;
-  --tinta: #ece0c8;
-  --tinta-suave: #bba98c;
-  --burdeos: #e29a92;
-  --burdeos-osc: #ecc977;
-  --rubrica: #ec7b6f;
+  --tinta: #ebe3d3;
+  --tinta-suave: #b9ab95;
+  --burdeos: #dcb463;
+  --burdeos-osc: #efd591;
+  --rubrica: #e2705f;
   --oro: #c9a447;
   --oro-claro: #e0c57e;
-  --linea: #4f3c2c;
-  --papel: #261a1c;
-  --velo: rgba(46, 30, 32, 0.7);
-  --menu: #2a1a1d;
+  --linea: #4a3a2c;
+  --papel: #211819;
+  --velo: rgba(40, 29, 30, 0.85);
+  --menu: #1d1416;
   --brillo: rgba(201, 164, 71, 0.06);
 }
-[data-tema='oscuro'] a { text-decoration-color: rgba(226, 154, 146, 0.4); }
+[data-tema='oscuro'] a { text-decoration-color: rgba(220, 180, 99, 0.4); }
+[data-tema='oscuro'] .boton.secundario { background: transparent; color: #efd591; border-color: #c9a447; box-shadow: none; }
+[data-tema='oscuro'] .boton.secundario:hover { background: #6e1423; color: #fff8ea; }
 [data-tema='oscuro'] .nav a { color: var(--tinta); }
 [data-tema='oscuro'] .nav a:hover,
 [data-tema='oscuro'] .nav a[aria-current='page'] { color: var(--oro-claro); }
-[data-tema='oscuro'] .portada:not(.imagen),
+html[data-tema='oscuro'] .portada:not(.imagen):not(.tipo-documento):not(.tipo-libro):not(.tipo-infografia):not(.tipo-articulo),
 [data-tema='oscuro'] .retrato { background: linear-gradient(135deg, #6e1423, #4a0d17); }
-[data-tema='oscuro'] .tipo-documento { color: #6e1423 !important; }
+html[data-tema='oscuro'] .portada.tipo-documento { background: linear-gradient(135deg, #3b2f24, #2a211a) !important; color: #e0c57e !important; }
+/* Colores litúrgicos legibles sobre fondo oscuro */
+[data-tema='oscuro'] .c-purple { color: #c39be0 !important; }
+[data-tema='oscuro'] .c-blue { color: #9dbcf0 !important; }
+[data-tema='oscuro'] .c-green { color: #96d491 !important; }
+[data-tema='oscuro'] .celebracion { filter: none !important; }
 [data-tema='oscuro'] img:not([src$='.svg']) { filter: none; }
 [data-tema='oscuro'] input,
 [data-tema='oscuro'] select,
 [data-tema='oscuro'] textarea { color: var(--tinta); }
+html[data-tema='oscuro'] .portada.tipo-documento .tipo,
+html[data-tema='oscuro'] .portada.tipo-documento .autor { color: #d8cbb2; }

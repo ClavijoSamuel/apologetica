@@ -28,6 +28,7 @@ export const SITE = {
 export const NAV = [
   { href: '/', label: 'Inicio' },
   { href: '/biblioteca', label: 'Biblioteca' },
+  { href: '/biblioteca/biblia-apologetica', label: 'Biblia Apologética' },
   { href: '/canal', label: 'El Canal' },
   { href: '/devocionario', label: 'Devocionario' },
   { href: '/liturgia-de-las-horas', label: 'Liturgia de las Horas' },

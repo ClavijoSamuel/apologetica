@@ -73,6 +73,15 @@ const secciones = [
 
   <Filete />
 
+  <section class="contenedor">
+    <a class="biblia lamina" href={url('/biblioteca/biblia-apologetica')}>
+      <span class="etiqueta">Nueva sección</span>
+      <strong>Biblia Apologética</strong>
+      <span class="sub">La Sagrada Escritura explicada apologéticamente, pasaje a pasaje: objeción, respuesta católica y fuerza del argumento. Ya disponible: Génesis.</span>
+      <span class="ir">Abrir la Biblia Apologética →</span>
+    </a>
+  </section>
+
   <section class="seccion contenedor">
     <div class="seccion-titulo">
       <span class="etiqueta">Biblioteca</span>
@@ -98,17 +107,17 @@ const secciones = [
 
 <style>
   .portico {
-    background: url('../assets/resplandor.svg') center -15rem / 52rem no-repeat, radial-gradient(ellipse at center, #6e1423, var(--noche) 85%);
+    background: url('../assets/resplandor.svg') center -11rem / 36rem no-repeat, var(--damasco), radial-gradient(ellipse at center, #6e1423, var(--noche) 85%);
     border-bottom: 6px double #c9a447;
-    padding: 2rem 0 3rem;
+    padding: 1.2rem 0 1.8rem;
     text-align: center;
     color: #f8edcc;
   }
-  .corazones { width: min(18rem, 70%); height: auto; margin: 0 auto 0.5rem; filter: drop-shadow(0 0 28px rgba(255, 214, 110, 0.45)); }
-  .hornacina { text-shadow: 0 2px 14px #23060c, 0 0 4px #23060c; background: radial-gradient(closest-side, rgba(35, 6, 12, 0.7), rgba(35, 6, 12, 0.45) 60%, transparent); padding: 1.5rem 0; }
+  .corazones { width: min(10.5rem, 45%); height: auto; margin: 0 auto 0.2rem; filter: drop-shadow(0 0 28px rgba(255, 214, 110, 0.45)); }
+  .hornacina { text-shadow: 0 2px 14px #23060c, 0 0 4px #23060c; background: radial-gradient(closest-side, rgba(35, 6, 12, 0.7), rgba(35, 6, 12, 0.45) 60%, transparent); padding: 0.6rem 0 0.4rem; }
   .hornacina .etiqueta { color: #f1d98f; font-size: 0.85rem; }
-  .portico h1 { color: #fbe8ac; margin: 0.2em 0 0.4em; font-size: clamp(2.5rem, 6vw, 4.6rem); text-wrap: balance; }
-  .cita { font-size: 1.35rem; font-style: italic; max-width: 34rem; margin: 0 auto 2rem; text-wrap: balance; }
+  .portico h1 { color: #fbe8ac; margin: 0.1em 0 0.3em; font-size: clamp(2.1rem, 4.6vw, 3.4rem); text-wrap: balance; }
+  .cita { font-size: 1.2rem; font-style: italic; max-width: 38rem; margin: 0 auto 1.3rem; text-wrap: balance; }
   .cita .versalitas { font-style: normal; color: #f1d98f; font-size: 1.05rem; }
   .acciones { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; text-shadow: none; }
 
@@ -131,6 +140,11 @@ const secciones = [
   .cuerpo :global(p) { margin-bottom: 0.5em; }
   .mas { margin-top: 1.5rem; }
 
+  .biblia { display: grid; gap: 0.3rem; text-align: center; text-decoration: none; color: inherit; max-width: 46rem; margin: 0 auto; transition: transform 0.25s; }
+  .biblia:hover { transform: translateY(-2px); }
+  .biblia strong { font-family: var(--titulares); font-weight: 400; font-size: clamp(2rem, 4vw, 2.6rem); color: var(--burdeos-osc); line-height: 1.1; }
+  .biblia .sub { color: var(--tinta-suave); font-style: italic; }
+  .biblia .ir { color: var(--burdeos); margin-top: 0.3rem; }
   .rejilla { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem 1.6rem; }
 
   .bandas { background: var(--carmesi) var(--damasco); border-top: 6px double #c9a447; border-bottom: 6px double #c9a447; margin-top: 2rem; }

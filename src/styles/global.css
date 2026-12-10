@@ -6,9 +6,9 @@
 @import '@fontsource/cinzel/600.css';
 
 :root {
-  --pergamino: #f5eedc;
-  --pergamino-2: #ede3cb;
-  --pergamino-3: #e2d4b2;
+  --pergamino: #fdfbf7;
+  --pergamino-2: #f6f1e7;
+  --pergamino-3: #ece3d0;
   --tinta: #2b211b;
   --tinta-suave: #5a4a3e;
   --burdeos: #6e1423;
@@ -16,11 +16,11 @@
   --rubrica: #a3201c;
   --oro: #a8872f;
   --oro-claro: #cdb267;
-  --linea: #cbb98f;
-  --papel: #fffaec;
-  --velo: rgba(255, 252, 243, 0.65);
-  --menu: #f1e4bf;
-  --brillo: rgba(255, 255, 255, 0.55);
+  --linea: #e0d2b2;
+  --papel: #ffffff;
+  --velo: rgba(255, 255, 255, 0.85);
+  --menu: #ffffff;
+  --brillo: rgba(255, 255, 255, 0.6);
 
   --serif: 'EB Garamond', 'Garamond', 'Times New Roman', serif;
   --capitales: 'Cinzel', 'Trajan Pro', 'EB Garamond', serif;
@@ -45,7 +45,7 @@ body {
   background-color: var(--pergamino);
   background-image:
     radial-gradient(ellipse at top, var(--brillo), transparent 60%),
-    radial-gradient(ellipse at bottom, rgba(168, 135, 47, 0.08), transparent 70%);
+    radial-gradient(ellipse at bottom, rgba(168, 135, 47, 0.04), transparent 70%);
   background-attachment: fixed;
   font-feature-settings: 'liga', 'dlig', 'onum';
   -webkit-font-smoothing: antialiased;
