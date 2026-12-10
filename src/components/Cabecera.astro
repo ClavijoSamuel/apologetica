@@ -13,8 +13,11 @@ const grupoActivo = (g: { href: string }[]) => g.some((x) => activo(x.href));
 <header class="cabecera">
   <div class="contenedor barra">
     <a href={url('/')} class="logo">
-      <span class="flor" aria-hidden="true">⚜</span>
-      <span class="nombre">{SITE.nombre}</span>
+      <img class="crucifijo" src={url('/img/crucifijo.png')} alt="" width="40" height="51" />
+      <span class="rotulo">
+        <span class="nombre">{SITE.nombre}</span>
+        <span class="apellido">Apologética</span>
+      </span>
     </a>
     <nav class="nav" aria-label="Principal">
       <ul class="menu">
@@ -70,10 +73,13 @@ const grupoActivo = (g: { href: string }[]) => g.some((x) => activo(x.href));
 <style>
   .cabecera { background: var(--papel); position: relative; z-index: 5; }
   .barra { display: flex; align-items: center; gap: 1.5rem; padding: 0.9rem 0; width: min(100% - 2.5rem, 78rem); }
-  .logo { display: inline-flex; align-items: center; gap: 0.6rem; text-decoration: none; color: var(--tinta); white-space: nowrap; }
+  .logo { display: inline-flex; align-items: center; gap: 0.9rem; text-decoration: none; white-space: nowrap; color: var(--tinta); }
   .flor { color: var(--burdeos); font-size: 1.3rem; line-height: 1; }
-  .nombre { font-family: var(--capitales); font-weight: 600; font-size: 1.05rem; letter-spacing: 0.22em; text-transform: uppercase; }
+  .nombre { color: var(--tinta); font-family: var(--capitales); font-weight: 600; font-size: 1.05rem; letter-spacing: 0.22em; text-transform: uppercase; }
   .nav { margin-left: auto; }
+  .crucifijo { height: 2.7rem; width: auto; display: block; flex: none; padding-right: 0.9rem; border-right: 1px solid var(--oro); box-sizing: content-box; }
+  .rotulo { display: flex; flex-direction: column; gap: 0.2rem; }
+  .apellido { font-family: var(--capitales); font-size: 0.6rem; letter-spacing: 0.42em; text-transform: uppercase; color: var(--oro); line-height: 1; }
   ul { list-style: none; margin: 0; padding: 0; }
   .menu { display: flex; gap: 2rem; align-items: center; }
   .grupo { position: relative; }
@@ -118,6 +124,9 @@ const grupoActivo = (g: { href: string }[]) => g.some((x) => activo(x.href));
     .nav { display: none; }
     .menu-movil { display: block; margin-left: auto; }
     .tema { order: 3; }
+    .crucifijo { height: 2.1rem; }
+    .apellido { display: none; }
+    .nombre { font-size: 0.8rem; letter-spacing: 0.12em; }
     .menu-movil { order: 2; }
   }
 </style>
