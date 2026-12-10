@@ -1,0 +1,39 @@
+---
+import { NAV, SITE } from '../config';
+import { url } from '../lib/url';
+import Cruz from './Cruz.astro';
+const anio = new Date().getFullYear();
+---
+<footer class="pie">
+  <div class="contenedor rejilla">
+    <div>
+      <Cruz size={26} class="cruz" />
+      <p class="nombre">{SITE.nombre}</p>
+      <p class="lema">{SITE.lema}</p>
+    </div>
+    <nav aria-label="Pie">
+      <ul>{NAV.map((n) => <li><a href={url(n.href)}>{n.label}</a></li>)}</ul>
+    </nav>
+    <div>
+      <p class="capitales titulo">Sígueme</p>
+      <p><a href={SITE.youtube.url} rel="noopener" target="_blank">Canal de YouTube</a></p>
+      <p><a href={url('/acerca-de-mi#contacto')}>Escríbeme</a></p>
+    </div>
+  </div>
+  <p class="cierre">© {anio} {SITE.nombre} · Omnia in laudem Dei · <span class="versalitas">Laus Deo Virginique Matri</span></p>
+</footer>
+
+<style>
+  .pie { margin-top: 5rem; background: var(--burdeos-osc); color: #e9dcc0; font-size: 1.05rem; }
+  .rejilla { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 2.5rem; padding: 3rem 0 2rem; }
+  .pie :global(.cruz) { color: var(--oro); }
+  .nombre { font-family: var(--capitales); letter-spacing: 0.14em; font-size: 1.3rem; margin: 0.5rem 0 0.3rem; color: #fff8e6; }
+  .lema { font-style: italic; opacity: 0.85; }
+  .titulo { font-size: 0.8rem; color: var(--oro-claro); }
+  ul { list-style: none; margin: 0; padding: 0; columns: 2; }
+  li { margin-bottom: 0.25rem; }
+  a { color: #f1e5c9; text-decoration-color: rgba(205, 178, 103, 0.4); }
+  a:hover { color: var(--oro-claro); }
+  .cierre { text-align: center; font-size: 0.9rem; padding: 1rem; margin: 0; border-top: 1px solid rgba(205, 178, 103, 0.25); opacity: 0.8; }
+  @media (max-width: 760px) { .rejilla { grid-template-columns: 1fr; text-align: center; } }
+</style>

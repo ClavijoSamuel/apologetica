@@ -1,0 +1,81 @@
+---
+import Base from '../layouts/Base.astro';
+import Encabezado from '../components/Encabezado.astro';
+import Filete from '../components/Filete.astro';
+import Contacto from '../components/Contacto.astro';
+
+const caminos = [
+  { titulo: 'Sacerdocio', texto: 'Configurarse con Cristo Sacerdote para ofrecer el Santo Sacrificio, perdonar los pecados y apacentar las almas.' },
+  { titulo: 'Vida religiosa', texto: 'Seguir a Cristo pobre, casto y obediente en una orden o congregación, en la vida activa o contemplativa.' },
+  { titulo: 'Matrimonio', texto: 'Santificarse en la entrega mutua de los esposos y en la educación cristiana de los hijos.' },
+  { titulo: 'Consagración en el mundo', texto: 'Entregarse por entero a Dios permaneciendo en medio de las realidades ordinarias.' },
+];
+const pasos = [
+  { t: 'Oración', d: 'Nadie puede conocer la voluntad de Dios sin tratarle. La oración diaria, sobre todo ante el Santísimo, es el primer paso.' },
+  { t: 'Vida sacramental', d: 'Confesión frecuente y, si es posible, Misa también entre semana. La gracia aclara la mirada.' },
+  { t: 'Dirección espiritual', d: 'Busca un sacerdote prudente que te acompañe. Nadie es buen juez en causa propia.' },
+  { t: 'Conocer', d: 'Visita seminarios, monasterios y comunidades. Habla con sacerdotes, religiosos y matrimonios santos.' },
+  { t: 'Confiar', d: 'Dios no se deja ganar en generosidad. La paz interior es una buena señal de que se va por el buen camino.' },
+];
+const preguntas = [
+  { p: '¿Cómo sé si tengo vocación?', r: 'No suele ser una certeza repentina, sino una inquietud que persiste, acompañada de recta intención y de las cualidades necesarias. El discernimiento con un director espiritual y, al final, la llamada de la Iglesia confirman la vocación.' },
+  { p: 'Tengo miedo de equivocarme.', r: 'Es normal. El discernimiento existe precisamente para eso: hay etapas de formación previas a cualquier compromiso definitivo. Dar un paso para conocer no es comprometerse para siempre.' },
+  { p: '¿Y si mis padres no lo entienden?', r: 'Hay que tratarles con cariño y paciencia, y explicarles el proceso. Muchas familias que al principio se resisten terminan siendo las más agradecidas.' },
+  { p: '¿Soy demasiado mayor o tengo pasado?', r: 'Cada seminario y comunidad tiene sus criterios de edad y de admisión. La historia de la Iglesia está llena de vocaciones tardías y de grandes conversos. Pregunta sin miedo.' },
+];
+---
+<Base titulo="¿Tienes dudas vocacionales?" descripcion="Orientación para discernir la vocación: sacerdocio, vida religiosa, matrimonio.">
+  <Encabezado titulo="¿Tienes dudas vocacionales?" antetitulo="Vocatio" latin="Veni, sequere me (Mt 19, 21)">
+    <p>Si sientes que Dios te pide algo más, no estás solo. Aquí tienes algunas pistas para empezar a discernir y la posibilidad de escribirme con total confidencialidad.</p>
+  </Encabezado>
+
+  <section class="contenedor">
+    <blockquote class="cita">«No me elegisteis vosotros a mí, sino que yo os elegí a vosotros»<cite>Jn 15, 16</cite></blockquote>
+
+    <h2 class="centrado-h">Caminos de santidad</h2>
+    <ul class="caminos">
+      {caminos.map((c) => <li class="lamina"><h3>{c.titulo}</h3><p>{c.texto}</p></li>)}
+    </ul>
+  </section>
+
+  <Filete />
+
+  <section class="contenedor texto centrado">
+    <h2 class="centrado-h">Cinco pasos para discernir</h2>
+    <ol class="pasos">{pasos.map((p) => <li><strong>{p.t}.</strong> {p.d}</li>)}</ol>
+  </section>
+
+  <Filete />
+
+  <section class="contenedor texto centrado">
+    <h2 class="centrado-h">Preguntas frecuentes</h2>
+    {preguntas.map((q) => (
+      <details class="faq"><summary>{q.p}</summary><p>{q.r}</p></details>
+    ))}
+  </section>
+
+  <Filete />
+
+  <section class="contenedor" id="escribeme">
+    <div class="seccion-titulo"><span class="etiqueta">Confidencial</span><h2>Escríbeme</h2><p>Cuéntame tu situación. Te responderé personalmente o te orientaré hacia quien pueda ayudarte.</p></div>
+    <Contacto id="vocacional" asunto="Consulta vocacional" vocacional />
+  </section>
+</Base>
+
+<style>
+  .cita { text-align: center; font-size: 1.6rem; font-style: italic; max-width: 40rem; margin: 0 auto 2rem; color: var(--burdeos-osc); }
+  .cita cite { display: block; font-style: normal; font-size: 1rem; color: var(--rubrica); font-variant: small-caps; margin-top: 0.4rem; }
+  .centrado-h { text-align: center; }
+  .caminos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; }
+  .caminos li { text-align: center; padding: 1.6rem 1.2rem; }
+  .caminos h3 { margin: 0 0 0.6rem; }
+  .caminos p { margin: 0; font-size: 1.02rem; color: var(--tinta-suave); }
+  .pasos { text-align: left; padding-left: 1.3em; }
+  .pasos li { margin-bottom: 0.8rem; }
+  .pasos li::marker { color: var(--rubrica); font-family: var(--capitales); }
+  .faq { text-align: left; border-bottom: 1px solid var(--linea); padding: 0.9rem 0; }
+  .faq summary { cursor: pointer; font-weight: 600; color: var(--burdeos-osc); }
+  .faq p { margin: 0.6rem 0 0; }
+  @media (max-width: 860px) { .caminos { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 520px) { .caminos { grid-template-columns: 1fr; } }
+</style>

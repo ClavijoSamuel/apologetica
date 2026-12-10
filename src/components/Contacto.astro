@@ -1,0 +1,50 @@
+---
+/**
+ * Formulario de contacto. Si en src/config.ts hay un formAction (Formspree u
+ * otro servicio), se envía allí. Si no, abre el correo del visitante con el
+ * mensaje ya redactado.
+ */
+import { SITE } from '../config';
+interface Props { asunto?: string; id?: string; vocacional?: boolean }
+const { asunto = 'Consulta desde la web', id = 'contacto', vocacional = false } = Astro.props;
+const action = SITE.contacto.formAction;
+---
+<form class="contacto lamina" id={id} method="post" action={action || undefined} data-email={SITE.contacto.email} data-mailto={action ? undefined : 'true'}>
+  <input type="hidden" name="_subject" value={asunto} />
+  <div class="fila">
+    <div><label for={`${id}-nombre`}>Nombre</label><input id={`${id}-nombre`} name="nombre" required autocomplete="name" /></div>
+    <div><label for={`${id}-email`}>Correo electrónico</label><input id={`${id}-email`} name="email" type="email" required autocomplete="email" /></div>
+  </div>
+  {vocacional && (
+    <div class="fila">
+      <div><label for={`${id}-edad`}>Edad (opcional)</label><input id={`${id}-edad`} name="edad" inputmode="numeric" /></div>
+      <div><label for={`${id}-diocesis`}>Diócesis o ciudad (opcional)</label><input id={`${id}-diocesis`} name="diocesis" /></div>
+    </div>
+  )}
+  <div><label for={`${id}-mensaje`}>Mensaje</label><textarea id={`${id}-mensaje`} name="mensaje" rows="6" required></textarea></div>
+  <p class="nota">Tus datos solo se usarán para responderte.</p>
+  <button class="boton" type="submit">Enviar mensaje</button>
+</form>
+
+<style>
+  .contacto { display: grid; gap: 1.1rem; max-width: 44rem; margin: 0 auto; }
+  .fila { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .nota { font-size: 0.95rem; font-style: italic; color: var(--tinta-suave); margin: 0; }
+  button { justify-self: start; }
+  @media (max-width: 600px) { .fila { grid-template-columns: 1fr; } }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLFormElement>('form[data-mailto]').forEach((f) => {
+    f.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const d = new FormData(f);
+      const cuerpo = [...d.entries()]
+        .filter(([k, v]) => k !== '_subject' && k !== 'mensaje' && String(v).trim())
+        .map(([k, v]) => `${k}: ${v}`)
+        .concat(['', String(d.get('mensaje') ?? '')])
+        .join('\n');
+      location.href = `mailto:${f.dataset.email}?subject=${encodeURIComponent(String(d.get('_subject')))}&body=${encodeURIComponent(cuerpo)}`;
+    });
+  });
+</script>

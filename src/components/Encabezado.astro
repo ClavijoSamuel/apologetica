@@ -1,0 +1,21 @@
+---
+/** Encabezado solemne para cada página interior. */
+import Filete from './Filete.astro';
+interface Props { titulo: string; antetitulo?: string; latin?: string }
+const { titulo, antetitulo, latin } = Astro.props;
+---
+<section class="encabezado contenedor">
+  {antetitulo && <span class="etiqueta">{antetitulo}</span>}
+  <h1>{titulo}</h1>
+  {latin && <p class="latin">{latin}</p>}
+  <div class="intro"><slot /></div>
+  <Filete />
+</section>
+
+<style>
+  .encabezado { text-align: center; padding-top: 2.5rem; }
+  h1 { margin: 0.3em 0 0.2em; }
+  .latin { font-style: italic; color: var(--rubrica); margin: 0 0 1rem; }
+  .intro { max-width: 42rem; margin: 0 auto; color: var(--tinta-suave); font-size: 1.25rem; }
+  .intro :global(p:last-child) { margin-bottom: 0; }
+</style>

@@ -1,0 +1,8 @@
+---
+/** Cruz patada sobria, usada como ornamento. */
+interface Props { size?: number; class?: string }
+const { size = 28, class: cls } = Astro.props;
+---
+<svg class={cls} width={size} height={size} viewBox="0 0 40 40" aria-hidden="true" fill="currentColor">
+  <path d="M17 2h6l-1 11 11-1v6l-11-1 1 21h-6l1-21-11 1v-6l11 1z" />
+</svg>

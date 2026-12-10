@@ -1,0 +1,205 @@
+@import '@fontsource/eb-garamond/400.css';
+@import '@fontsource/eb-garamond/400-italic.css';
+@import '@fontsource/eb-garamond/500.css';
+@import '@fontsource/eb-garamond/600.css';
+@import '@fontsource/cinzel/400.css';
+@import '@fontsource/cinzel/600.css';
+
+:root {
+  --pergamino: #f5eedc;
+  --pergamino-2: #ede3cb;
+  --pergamino-3: #e2d4b2;
+  --tinta: #2b211b;
+  --tinta-suave: #5a4a3e;
+  --burdeos: #6e1423;
+  --burdeos-osc: #4a0d17;
+  --rubrica: #a3201c;
+  --oro: #a8872f;
+  --oro-claro: #cdb267;
+  --linea: #cbb98f;
+
+  --serif: 'EB Garamond', 'Garamond', 'Times New Roman', serif;
+  --capitales: 'Cinzel', 'Trajan Pro', 'EB Garamond', serif;
+
+  --ancho: 72rem;
+  --ancho-texto: 40rem;
+  --radio: 2px;
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  line-height: 1.65;
+  color: var(--tinta);
+  background-color: var(--pergamino);
+  background-image:
+    radial-gradient(ellipse at top, rgba(255, 255, 255, 0.55), transparent 60%),
+    radial-gradient(ellipse at bottom, rgba(168, 135, 47, 0.08), transparent 70%);
+  background-attachment: fixed;
+  font-feature-settings: 'liga', 'dlig', 'onum';
+  -webkit-font-smoothing: antialiased;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+
+a {
+  color: var(--burdeos);
+  text-decoration-color: rgba(110, 20, 35, 0.35);
+  text-underline-offset: 0.18em;
+  transition: color 0.2s, text-decoration-color 0.2s;
+}
+a:hover { color: var(--rubrica); text-decoration-color: currentColor; }
+
+:focus-visible { outline: 2px solid var(--oro); outline-offset: 3px; }
+
+h1, h2, h3, h4 {
+  font-family: var(--capitales);
+  font-weight: 400;
+  color: var(--burdeos-osc);
+  line-height: 1.2;
+  letter-spacing: 0.04em;
+  margin: 1.6em 0 0.6em;
+}
+h1 { font-size: clamp(2rem, 4.5vw, 3.1rem); }
+h2 { font-size: clamp(1.45rem, 3vw, 2rem); }
+h3 { font-size: 1.25rem; }
+
+p { margin: 0 0 1em; }
+
+.contenedor { width: min(100% - 2.5rem, var(--ancho)); margin-inline: auto; }
+.texto { max-width: var(--ancho-texto); }
+.centrado { text-align: center; margin-inline: auto; }
+
+.rubrica { color: var(--rubrica); }
+.versalitas { font-variant: small-caps; letter-spacing: 0.05em; }
+.capitales { font-family: var(--capitales); letter-spacing: 0.12em; text-transform: uppercase; }
+
+/* Capitular al estilo de los misales */
+.capitular::first-letter {
+  float: left;
+  font-family: var(--capitales);
+  font-size: 3.6em;
+  line-height: 0.82;
+  padding: 0.06em 0.12em 0 0;
+  color: var(--rubrica);
+}
+
+/* Separador ornamental */
+.filete {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: var(--oro);
+  margin: 2.5rem auto;
+  max-width: 28rem;
+}
+.filete::before,
+.filete::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--oro) 40%, var(--oro) 60%, transparent);
+}
+
+/* Botones */
+.boton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  font-family: var(--capitales);
+  font-size: 0.85rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 0.75em 1.5em;
+  border: 1px solid var(--burdeos);
+  background: var(--burdeos);
+  color: var(--pergamino);
+  border-radius: var(--radio);
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+.boton:hover { background: var(--burdeos-osc); color: #fff; }
+.boton.secundario { background: transparent; color: var(--burdeos); }
+.boton.secundario:hover { background: var(--burdeos); color: var(--pergamino); }
+.boton.oro { background: var(--oro); border-color: var(--oro); color: #1d150f; }
+.boton.oro:hover { background: var(--oro-claro); }
+
+/* Recuadro con doble filete, como una lámina */
+.lamina {
+  background: rgba(255, 252, 243, 0.65);
+  border: 1px solid var(--linea);
+  outline: 1px solid var(--linea);
+  outline-offset: -6px;
+  padding: 2rem;
+  border-radius: var(--radio);
+}
+
+.etiqueta {
+  display: inline-block;
+  font-family: var(--capitales);
+  font-size: 0.68rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--burdeos);
+}
+
+/* Secciones */
+.seccion { padding: 3.5rem 0; }
+.seccion-titulo { text-align: center; margin-bottom: 2rem; }
+.seccion-titulo h2 { margin: 0.2em 0 0.3em; }
+.seccion-titulo p { color: var(--tinta-suave); font-style: italic; margin: 0; }
+
+/* Formularios */
+label { display: block; font-family: var(--capitales); font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--burdeos-osc); margin-bottom: 0.35rem; }
+input, select, textarea {
+  width: 100%;
+  font: inherit;
+  font-size: 1.05rem;
+  color: var(--tinta);
+  background: #fffdf6;
+  border: 1px solid var(--linea);
+  border-radius: var(--radio);
+  padding: 0.6rem 0.8rem;
+}
+input:focus, select:focus, textarea:focus { outline: none; border-color: var(--oro); box-shadow: 0 0 0 3px rgba(168, 135, 47, 0.2); }
+
+/* Texto en prosa (artículos, oraciones) */
+.prosa { max-width: var(--ancho-texto); }
+.prosa h2 { font-size: 1.5rem; }
+.prosa h3 { font-size: 1.2rem; }
+.prosa blockquote {
+  margin: 1.5em 0;
+  padding: 0.4em 1.4em;
+  border-left: 2px solid var(--oro);
+  font-style: italic;
+  color: var(--tinta-suave);
+}
+.prosa ul, .prosa ol { padding-left: 1.3em; }
+.prosa li::marker { color: var(--rubrica); }
+.prosa hr { border: 0; text-align: center; margin: 2.5em 0; }
+.prosa hr::after { content: '✠'; color: var(--oro); }
+.prosa em { color: inherit; }
+.prosa strong { font-weight: 600; color: var(--burdeos-osc); }
+
+/* Oración a dos columnas: latín / castellano */
+.bilingue { display: grid; grid-template-columns: 1fr 1fr; gap: 0 2.5rem; max-width: 56rem; }
+.bilingue > div > :first-child { margin-top: 0; }
+.bilingue .lat { font-style: italic; color: var(--tinta-suave); }
+@media (max-width: 720px) { .bilingue { grid-template-columns: 1fr; } .bilingue .lat { margin-bottom: 1.5rem; } }
+
+.oculto {
+  position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+}
+[hidden] { display: none !important; }

@@ -1,0 +1,44 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { TIPOS } from '../content.config';
+import { url, normalizar } from '../lib/url';
+import Portada from './Portada.astro';
+
+interface Props { recurso: CollectionEntry<'biblioteca'> }
+const { recurso } = Astro.props;
+const d = recurso.data;
+const texto = normalizar([d.titulo, d.autor, d.descripcion, d.tema, TIPOS[d.tipo].nombre, ...d.etiquetas].join(' '));
+---
+<li
+  class="tarjeta"
+  data-tipo={d.tipo}
+  data-tema={d.tema}
+  data-autor={d.autor}
+  data-texto={texto}
+  data-fecha={d.fecha.toISOString()}
+  data-titulo={normalizar(d.titulo)}
+>
+  <a href={url(`/biblioteca/${recurso.id}`)}>
+    <Portada titulo={d.titulo} autor={d.autor} tipo={d.tipo} portada={d.portada} epoca={d.epoca} />
+    <div class="datos">
+      <span class="etiqueta">{TIPOS[d.tipo].nombre} · {d.tema}</span>
+      <h3>{d.titulo}</h3>
+      <p class="autor">{d.autor}</p>
+      <p class="desc">{d.descripcion}</p>
+      {d.descarga && <span class="descargable">⤓ Descargable</span>}
+    </div>
+  </a>
+</li>
+
+<style>
+  .tarjeta { list-style: none; }
+  a { display: block; text-decoration: none; color: inherit; height: 100%; }
+  a :global(.portada) { transition: transform 0.35s ease, box-shadow 0.35s ease; }
+  a:hover :global(.portada) { transform: translateY(-4px) rotate(-0.6deg); box-shadow: inset 4px 0 0 rgba(0,0,0,.18), 0 14px 28px -10px rgba(43, 33, 27, 0.55); }
+  .datos { padding: 0.9rem 0.15rem 0; }
+  h3 { font-family: var(--serif); font-size: 1.15rem; font-weight: 600; letter-spacing: 0; color: var(--tinta); margin: 0.25rem 0 0.1rem; line-height: 1.25; }
+  a:hover h3 { color: var(--burdeos); }
+  .autor { font-style: italic; color: var(--tinta-suave); margin: 0 0 0.4rem; font-size: 1rem; }
+  .desc { font-size: 0.95rem; line-height: 1.45; color: var(--tinta-suave); margin: 0; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .descargable { display: inline-block; margin-top: 0.4rem; font-size: 0.85rem; color: var(--oro); font-weight: 600; }
+</style>

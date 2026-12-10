@@ -1,0 +1,52 @@
+---
+import Base from '../layouts/Base.astro';
+import Encabezado from '../components/Encabezado.astro';
+import Videos from '../components/Videos.astro';
+import Filete from '../components/Filete.astro';
+import { SITE } from '../config';
+
+// PENDIENTE: sustituir por las series y listas de reproducción reales del canal.
+const series = [
+  { titulo: 'Respuestas a objeciones', texto: 'Las preguntas más frecuentes contra la fe católica, respondidas con la Escritura, la Tradición y la razón.' },
+  { titulo: 'Los Padres de la Iglesia', texto: 'Qué creían los primeros cristianos, en sus propias palabras.' },
+  { titulo: 'Doctrina y Magisterio', texto: 'Encíclicas, concilios y catecismos explicados con sencillez.' },
+  { titulo: 'Directos y preguntas', texto: 'Encuentros en directo para resolver vuestras dudas.' },
+];
+---
+<Base titulo="El Canal" descripcion="El canal de YouTube de Samuel Clavijo: apologética católica, doctrina y vida de fe.">
+  <Encabezado titulo="El Canal" antetitulo="YouTube" latin="Euntes in mundum universum, praedicate Evangelium">
+    <p>{SITE.lema}</p>
+    <p class="cta"><a class="boton" href={`${SITE.youtube.url}?sub_confirmation=1`} target="_blank" rel="noopener">Suscribirse al canal</a></p>
+  </Encabezado>
+
+  <section class="contenedor seccion">
+    <div class="seccion-titulo"><span class="etiqueta">Novedades</span><h2>Últimos vídeos</h2></div>
+    <Videos max={9} />
+    <p class="centrado mas"><a class="boton secundario" href={`${SITE.youtube.url}/videos`} target="_blank" rel="noopener">Ver todos los vídeos ↗</a></p>
+  </section>
+
+  <Filete />
+
+  <section class="contenedor seccion">
+    <div class="seccion-titulo"><span class="etiqueta">Contenidos</span><h2>De qué hablamos</h2></div>
+    <ul class="series">
+      {series.map((s, i) => (
+        <li class="lamina">
+          <span class="num">{['I', 'II', 'III', 'IV', 'V', 'VI'][i]}</span>
+          <h3>{s.titulo}</h3>
+          <p>{s.texto}</p>
+        </li>
+      ))}
+    </ul>
+  </section>
+</Base>
+
+<style>
+  .cta { margin-top: 1.5rem; }
+  .mas { margin-top: 2rem; }
+  .series { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1.5rem; }
+  .series li { text-align: center; }
+  .num { font-family: var(--capitales); color: var(--rubrica); font-size: 1.3rem; }
+  .series h3 { margin: 0.3rem 0 0.6rem; }
+  .series p { margin: 0; color: var(--tinta-suave); font-size: 1.05rem; }
+</style>

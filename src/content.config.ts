@@ -1,0 +1,73 @@
+import { defineCollection } from 'astro:content';
+import { glob } from 'astro/loaders';
+import { z } from 'astro/zod';
+
+/** Tipos de recurso de la biblioteca. */
+export const TIPOS = {
+  documento: { nombre: 'Documento', plural: 'Documentos', signo: '✠' },
+  libro: { nombre: 'Libro', plural: 'Libros', signo: '❦' },
+  infografia: { nombre: 'Infografía', plural: 'Infografías', signo: '✦' },
+  articulo: { nombre: 'Artículo', plural: 'Artículos', signo: '✒' },
+} as const;
+
+/** Temas disponibles. Para añadir uno nuevo, basta con escribirlo aquí. */
+export const TEMAS = [
+  'Magisterio',
+  'Sagrada Escritura',
+  'Patrística',
+  'Apologética',
+  'Liturgia',
+  'Espiritualidad',
+  'Historia de la Iglesia',
+  'Moral',
+  'Mariología',
+] as const;
+
+const biblioteca = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/biblioteca' }),
+  schema: z.object({
+    titulo: z.string(),
+    tipo: z.enum(Object.keys(TIPOS) as [keyof typeof TIPOS, ...(keyof typeof TIPOS)[]]),
+    tema: z.enum(TEMAS),
+    autor: z.string(),
+    /** Año o fecha de la obra (texto libre: «1907», «s. IV»…). */
+    epoca: z.string().optional(),
+    /** Fecha en que se añadió a la web (para ordenar por novedad). */
+    fecha: z.coerce.date(),
+    descripcion: z.string(),
+    /** Imagen de portada en /public/img (opcional; si no hay, se dibuja una). */
+    portada: z.string().optional(),
+    /** PDF o EPUB descargable, en /public/descargas o en una web externa. */
+    descarga: z.string().optional(),
+    /** Enlace para leer en línea (Vaticano, Wikisource…) o página interna. */
+    enlace: z.string().optional(),
+    etiquetas: z.array(z.string()).default([]),
+    destacado: z.boolean().default(false),
+  }),
+});
+
+const anuncios = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/anuncios' }),
+  schema: z.object({
+    titulo: z.string(),
+    fecha: z.coerce.date(),
+    /** Si se indica, el anuncio deja de mostrarse después de esa fecha. */
+    caduca: z.coerce.date().optional(),
+    enlace: z.string().optional(),
+    textoEnlace: z.string().optional(),
+    fijado: z.boolean().default(false),
+  }),
+});
+
+const devocionario = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/devocionario' }),
+  schema: z.object({
+    titulo: z.string(),
+    latin: z.string().optional(),
+    categoria: z.enum(['Oraciones fundamentales', 'Oraciones a la Virgen', 'Santo Rosario', 'Oraciones diversas']),
+    orden: z.number().default(100),
+    resumen: z.string(),
+  }),
+});
+
+export const collections = { biblioteca, anuncios, devocionario };
