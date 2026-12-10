@@ -1,11 +1,14 @@
 ---
 import { NAV, SITE } from '../config';
 import { url } from '../lib/url';
-import crucifijo from '../assets/crucifijo.webp';
+import crucifijo from '../assets/cristo.webp';
 
 const actual = Astro.url.pathname.replace(import.meta.env.BASE_URL.replace(/\/$/, ''), '') || '/';
-const activo = (href: string) =>
+const casa = (href: string) =>
   href === '/' ? actual === '/' : actual === href || actual.startsWith(href + '/');
+// La entrada más concreta que coincida (p. ej. Biblia Apologética antes que Biblioteca)
+const elegida = NAV.filter((n) => casa(n.href)).sort((a, b) => b.href.length - a.href.length)[0]?.href;
+const activo = (href: string) => href === elegida;
 ---
 <header class="cabecera">
   <div class="contenedor marca">
@@ -55,10 +58,10 @@ const activo = (href: string) =>
 </script>
 
 <style>
-  .cabecera { background: var(--carmesi); }
+  .cabecera { background: var(--carmesi) var(--damasco); }
   .marca { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.3rem 0; }
   .logo { display: inline-flex; align-items: center; gap: 0.85rem; text-decoration: none; }
-  .crucifijo { height: 5.6rem; width: auto; }
+  .crucifijo { height: 5rem; width: auto; filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.45)); }
   .rotulo { display: flex; flex-direction: column; border-left: 1px solid #a8872f; padding-left: 0.9rem; }
   .nombre {
     font-family: var(--capitales);
@@ -94,13 +97,14 @@ const activo = (href: string) =>
   :global([data-tema='oscuro']) .tema .luna { display: none; }
   .lema { font-family: var(--titulares); font-style: italic; font-size: 1.15rem; color: #e9d08a; }
   @media (max-width: 700px) { .lema { display: none; } .crucifijo { height: 4.4rem; } }
-  .nav { background: var(--menu); border-top: 1px solid var(--oro); border-bottom: 1px solid var(--oro); }
+  .nav { background: var(--menu); border-top: 2px solid var(--oro); border-bottom: 1px solid var(--linea); box-shadow: 0 2px 10px -6px rgba(43, 33, 27, 0.25); }
   ul { list-style: none; margin: 0; padding: 0; }
-  .menu { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.2rem 1.6rem; padding: 0.45rem 0; margin-inline: auto; }
+  .menu { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.2rem 1.15rem; padding: 0.55rem 0; flex-wrap: nowrap; width: min(100% - 1.5rem, 80rem); margin-inline: auto; }
   .nav a {
     font-family: var(--capitales);
-    font-size: 0.78rem;
-    letter-spacing: 0.14em;
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
+    white-space: nowrap;
     text-transform: uppercase;
     text-decoration: none;
     color: var(--tinta);
@@ -110,7 +114,7 @@ const activo = (href: string) =>
   .nav a:hover { color: var(--burdeos); }
   .nav a[aria-current='page'] { color: var(--burdeos); border-bottom-color: var(--oro); }
   .menu-movil { display: none; }
-  @media (max-width: 860px) {
+  @media (max-width: 1180px) {
     .menu { display: none; }
     .menu-movil { display: block; text-align: center; }
     .menu-movil summary {
