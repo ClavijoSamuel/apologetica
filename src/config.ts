@@ -36,3 +36,19 @@ export const NAV = [
   { href: '/vocacion', label: '¿Dudas vocacionales?' },
   { href: '/acerca-de-mi', label: 'Acerca de mí' },
 ];
+
+/** Menú superior agrupado. Un elemento con `grupo` se despliega. */
+export const MENU: ({ label: string; href: string } | { label: string; grupo: { label: string; href: string }[] })[] = [
+  { label: 'Doctrina Católica', grupo: [
+    { href: '/biblioteca', label: 'Biblioteca' },
+    { href: '/biblioteca/biblia-apologetica', label: 'Biblia Apologética' },
+  ] },
+  { href: '/canal', label: 'El canal' },
+  { label: 'Orar', grupo: [
+    { href: '/devocionario', label: 'Devocionario' },
+    { href: '/liturgia-de-las-horas', label: 'Liturgia de las Horas' },
+    { href: '/gregoriano', label: 'Canto gregoriano' },
+  ] },
+  { href: '/vocacion', label: '¿Dudas vocacionales?' },
+  { href: '/acerca-de-mi', label: 'Acerca de mí' },
+];

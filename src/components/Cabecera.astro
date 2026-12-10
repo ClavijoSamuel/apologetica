@@ -1,5 +1,5 @@
 ---
-import { NAV, SITE } from '../config';
+import { NAV, MENU, SITE } from '../config';
 import { url } from '../lib/url';
 
 const actual = Astro.url.pathname.replace(import.meta.env.BASE_URL.replace(/\/$/, ''), '') || '/';
@@ -8,6 +8,7 @@ const casa = (href: string) =>
 // La entrada más concreta que coincida (p. ej. Biblia Apologética antes que Biblioteca)
 const elegida = NAV.filter((n) => casa(n.href)).sort((a, b) => b.href.length - a.href.length)[0]?.href;
 const activo = (href: string) => href === elegida;
+const grupoActivo = (g: { href: string }[]) => g.some((x) => activo(x.href));
 ---
 <header class="cabecera">
   <div class="contenedor barra">
@@ -17,7 +18,16 @@ const activo = (href: string) => href === elegida;
     </a>
     <nav class="nav" aria-label="Principal">
       <ul class="menu">
-        {NAV.map((n) => <li><a href={url(n.href)} aria-current={activo(n.href) ? 'page' : undefined}>{n.label}</a></li>)}
+        {MENU.map((m) => 'grupo' in m ? (
+          <li class="grupo">
+            <button type="button" class:list={['grupo-boton', { activo: grupoActivo(m.grupo) }]} aria-haspopup="true">{m.label} <span aria-hidden="true">▾</span></button>
+            <ul class="sub">
+              {m.grupo.map((n) => <li><a href={url(n.href)} aria-current={activo(n.href) ? 'page' : undefined}>{n.label}</a></li>)}
+            </ul>
+          </li>
+        ) : (
+          <li><a href={url(m.href)} aria-current={activo(m.href) ? 'page' : undefined}>{m.label}</a></li>
+        ))}
       </ul>
     </nav>
     <button type="button" class="tema" id="boton-tema" aria-label="Cambiar a modo oscuro" title="Modo oscuro">
@@ -27,7 +37,14 @@ const activo = (href: string) => href === elegida;
     <details class="menu-movil">
       <summary aria-label="Menú"><span>Menú</span></summary>
       <ul>
-        {NAV.map((n) => <li><a href={url(n.href)} aria-current={activo(n.href) ? 'page' : undefined}>{n.label}</a></li>)}
+        {MENU.map((m) => 'grupo' in m ? (
+          <li class="titulo-grupo">
+            <span>{m.label}</span>
+            <ul>{m.grupo.map((n) => <li><a href={url(n.href)} aria-current={activo(n.href) ? 'page' : undefined}>{n.label}</a></li>)}</ul>
+          </li>
+        ) : (
+          <li><a href={url(m.href)} aria-current={activo(m.href) ? 'page' : undefined}>{m.label}</a></li>
+        ))}
       </ul>
     </details>
   </div>
@@ -58,7 +75,19 @@ const activo = (href: string) => href === elegida;
   .nombre { font-family: var(--capitales); font-weight: 600; font-size: 1.05rem; letter-spacing: 0.22em; text-transform: uppercase; }
   .nav { margin-left: auto; }
   ul { list-style: none; margin: 0; padding: 0; }
-  .menu { display: flex; gap: 1.3rem; }
+  .menu { display: flex; gap: 2rem; align-items: center; }
+  .grupo { position: relative; }
+  .grupo-boton {
+    font-family: var(--capitales); font-size: 0.68rem; letter-spacing: 0.15em; text-transform: uppercase; white-space: nowrap;
+    background: none; border: 0; border-bottom: 1px solid transparent; padding: 0.25rem 0; color: var(--tinta); cursor: pointer;
+  }
+  .grupo-boton span { font-size: 0.6rem; color: var(--oro); }
+  .grupo:hover .grupo-boton, .grupo:focus-within .grupo-boton { color: var(--burdeos); }
+  .grupo-boton.activo { color: var(--burdeos); border-bottom-color: var(--burdeos); }
+  .sub { display: none; position: absolute; left: -1rem; top: 100%; min-width: 14rem; background: var(--papel); border: 1px solid var(--linea); border-top: 2px solid var(--burdeos); padding: 0.5rem 1rem; box-shadow: 0 12px 24px -14px rgba(0,0,0,0.5); }
+  .sub::before { content: ''; position: absolute; left: 0; right: 0; top: -0.8rem; height: 0.8rem; }
+  .grupo:hover .sub, .grupo:focus-within .sub { display: block; }
+  .sub li { padding: 0.35rem 0; }
   .nav a {
     font-family: var(--capitales); font-size: 0.68rem; letter-spacing: 0.15em; white-space: nowrap; text-transform: uppercase;
     text-decoration: none; color: var(--tinta); padding: 0.25rem 0; border-bottom: 1px solid transparent;
@@ -76,14 +105,16 @@ const activo = (href: string) => href === elegida;
   :global([data-tema='oscuro']) .tema .sol { display: block; }
   :global([data-tema='oscuro']) .tema .luna { display: none; }
   .menu-movil { display: none; position: relative; }
-  .menu-movil summary { list-style: none; cursor: pointer; padding: 0.4rem 0.2rem; font-family: var(--capitales); letter-spacing: 0.2em; text-transform: uppercase; font-size: 0.75rem; color: var(--burdeos); }
+  .menu-movil summary { white-space: nowrap; list-style: none; cursor: pointer; padding: 0.4rem 0.2rem; font-family: var(--capitales); letter-spacing: 0.2em; text-transform: uppercase; font-size: 0.75rem; color: var(--burdeos); }
   .menu-movil summary::-webkit-details-marker { display: none; }
   .menu-movil summary::before { content: '☰  '; }
   .menu-movil[open] summary::before { content: '✕  '; }
   .menu-movil ul { position: absolute; right: 0; top: 100%; min-width: 15rem; background: var(--papel); border: 1px solid var(--linea); padding: 0.6rem 1.1rem; box-shadow: 0 10px 24px -12px rgba(0,0,0,0.5); }
   .menu-movil li { padding: 0.35rem 0; }
+  .menu-movil .titulo-grupo > span { font-family: var(--capitales); font-size: 0.6rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--rubrica); }
+  .menu-movil .titulo-grupo ul { position: static; min-width: 0; border: 0; box-shadow: none; padding: 0.2rem 0 0.2rem 0.8rem; background: none; }
   .menu-movil a { font-family: var(--capitales); font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; text-decoration: none; color: var(--tinta); border-bottom: 1px solid transparent; }
-  @media (max-width: 1420px) {
+  @media (max-width: 860px) {
     .nav { display: none; }
     .menu-movil { display: block; margin-left: auto; }
     .tema { order: 3; }
