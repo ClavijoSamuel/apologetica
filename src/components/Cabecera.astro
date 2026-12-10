@@ -1,22 +1,22 @@
 ---
 import { NAV, SITE } from '../config';
 import { url } from '../lib/url';
-import Cruz from './Cruz.astro';
+import crucifijo from '../assets/crucifijo.svg';
 
 const actual = Astro.url.pathname.replace(import.meta.env.BASE_URL.replace(/\/$/, ''), '') || '/';
 const activo = (href: string) =>
   href === '/' ? actual === '/' : actual === href || actual.startsWith(href + '/');
 ---
 <header class="cabecera">
-  <div class="franja">
-    <span>Ad maiorem Dei gloriam</span>
-  </div>
   <div class="contenedor marca">
     <a href={url('/')} class="logo">
-      <Cruz size={30} class="logo-cruz" />
-      <span class="nombre">{SITE.nombre}</span>
-      <span class="sub">{SITE.subtitulo}</span>
+      <img class="crucifijo" src={crucifijo.src} alt="" width="100" height="140" />
+      <span class="rotulo">
+        <span class="nombre">{SITE.nombre}</span>
+        <span class="sub">{SITE.subtitulo}</span>
+      </span>
     </a>
+    <span class="lema" lang="la">Ad maiorem Dei gloriam</span>
   </div>
   <nav class="nav" aria-label="Principal">
     <details class="menu-movil">
@@ -32,33 +32,37 @@ const activo = (href: string) =>
 </header>
 
 <style>
-  .franja {
-    background: var(--noche);
-    border-bottom: 3px double #a8872f;
-    color: var(--oro-claro);
-    text-align: center;
-    font-family: var(--capitales);
-    font-size: 0.68rem;
-    letter-spacing: 0.35em;
-    text-transform: uppercase;
-    padding: 0.4rem 0;
-  }
   .cabecera { background: var(--carmesi) var(--damasco); }
-  .marca { text-align: center; padding: 1.6rem 0 1.3rem; width: 100%; }
-  .logo { display: inline-flex; flex-direction: column; align-items: center; text-decoration: none; }
-  .logo :global(.logo-cruz) { color: #e9c766; margin-bottom: 0.4rem; }
+  .marca { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.55rem 0; }
+  .logo { display: inline-flex; align-items: center; gap: 0.85rem; text-decoration: none; }
+  .crucifijo { height: 4.2rem; width: auto; }
+  .rotulo { display: flex; flex-direction: column; border-left: 1px solid #a8872f; padding-left: 0.9rem; }
   .nombre {
     font-family: var(--capitales);
-    font-size: clamp(1.9rem, 5vw, 2.9rem);
-    letter-spacing: 0.16em;
-    color: #f1d98f;
-    text-shadow: 0 1px 0 #6b4a10, 0 3px 8px rgba(0, 0, 0, 0.6);
+    font-weight: 600;
+    font-size: clamp(1.25rem, 4.6vw, 1.85rem);
+    letter-spacing: 0.09em;
     line-height: 1.1;
+    background: linear-gradient(180deg, #fff3c4 20%, #e3bd5c 60%, #b98c2c);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    white-space: nowrap;
   }
-  .sub { font-style: italic; color: #f3e6c4; font-size: 1.15rem; margin-top: 0.15rem; }
+  .sub {
+    font-family: var(--capitales);
+    font-size: clamp(0.58rem, 2.1vw, 0.74rem);
+    letter-spacing: 0.34em;
+    text-transform: uppercase;
+    color: #f3e6c4;
+    margin-top: 0.25rem;
+    white-space: nowrap;
+  }
+  .lema { font-family: var(--titulares); font-style: italic; font-size: 1.15rem; color: #e9d08a; }
+  @media (max-width: 700px) { .lema { display: none; } .marca { justify-content: center; } .crucifijo { height: 3.4rem; } }
   .nav { background: linear-gradient(180deg, #f6e7b8, #e2c77f); border-top: 3px double #8a6a1f; border-bottom: 3px double #8a6a1f; }
   ul { list-style: none; margin: 0; padding: 0; }
-  .menu { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.2rem 1.6rem; padding: 0.7rem 0; margin-inline: auto; }
+  .menu { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.2rem 1.6rem; padding: 0.45rem 0; margin-inline: auto; }
   .nav a {
     font-family: var(--capitales);
     font-size: 0.78rem;
