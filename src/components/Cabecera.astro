@@ -132,6 +132,11 @@ const grupoActivo = (g: { href: string }[]) => g.some((x) => activo(x.href));
   .menu-movil .titulo-grupo > span { font-family: var(--capitales); font-size: 0.6rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--rubrica); }
   .menu-movil .titulo-grupo ul { position: static; min-width: 0; border: 0; box-shadow: none; padding: 0.2rem 0 0.2rem 0.8rem; background: none; }
   .menu-movil a { font-family: var(--capitales); font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; text-decoration: none; color: var(--tinta); border-bottom: 1px solid transparent; }
+  /* En pantallas anchas, el cambio de tema se pega al borde derecho */
+  @media (min-width: 1500px) {
+    .tema { margin-right: calc(41rem - 50vw); }
+    .nav { margin-right: calc(50vw - 41rem); }
+  }
   @media (max-width: 860px) {
     .nav { display: none; }
     .menu-movil { display: block; margin-left: auto; }
