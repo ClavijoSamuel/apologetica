@@ -1,0 +1,56 @@
+{
+  "slug": "3-juan",
+  "libro": "3 Juan",
+  "abreviatura": "3 Jn",
+  "seccion": "Cartas y Apocalipsis",
+  "titulo": "Estudio Apologético de la Tercera Carta de san Juan",
+  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
+  "autor": "Samuel Clavijo",
+  "fichas": [
+    {
+      "n": 1,
+      "pasaje": "3 Jn 13-14 (con 2 Jn 12)",
+      "tema": "«Tenía muchas cosas que escribirte, pero no quiero hacerlo con tinta y pluma»",
+      "fuerza": "SÓLIDO",
+      "nivel": "solido",
+      "objecion": "La sola Scriptura: lo necesario de la enseñanza apostólica quedó por escrito.",
+      "respuesta": "Igual que en 2 Jn 12, Juan termina: «Tenía muchas cosas que escribirte, pero no quiero hacerlo con tinta y pluma. Espero verte pronto y hablaremos cara a cara» (vv. 13-14). Dos cartas seguidas del mismo apóstol terminan diciendo que la mayor parte de lo que tenía que comunicar lo transmitiría de palabra. La palabra viva de los apóstoles es el origen de la Tradición, que la Iglesia conserva junto con la Escritura (Dei Verbum 9). Ver la ficha de 2 Jn 12.",
+      "apoyo": "Jn 21,25; 2 Tes 2,15; 2 Jn 12; 3 Jn 13-14; Dei Verbum 7-10; CIC 76-83.",
+      "replica": "«Eran asuntos personales con Gayo». Respuesta: ver la ficha de 2 Jn 12. El argumento no depende del contenido concreto, sino del modelo de transmisión: oral y escrita."
+    },
+    {
+      "n": 2,
+      "pasaje": "3 Jn 9-10 (con Heb 13,17; Mt 18,17)",
+      "tema": "«Diótrefes, que ambiciona el primer puesto, no nos recibe»",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Algunos protestantes citan a Diótrefes contra la jerarquía: el problema de la Iglesia empieza cuando alguien busca «el primer puesto», como, según ellos, el obispo de Roma.",
+      "respuesta": "Juan escribe: «Escribí algo a la iglesia, pero Diótrefes, que ambiciona el primer puesto entre ellos, no nos recibe. Por eso, si voy, le recordaré lo que hace… no recibe a los hermanos e impide a los que quieren recibirlos y los expulsa de la iglesia» (vv. 9-10). El texto muestra justo lo contrario de lo que pretende la objeción: el pecado de Diótrefes es no reconocer la autoridad del apóstol («no nos recibe»), y Juan anuncia que, al llegar, ejercerá esa autoridad sobre él. Hay, pues, una autoridad apostólica por encima del dirigente local. El problema no es la autoridad en la Iglesia, sino la ambición y la rebeldía contra la autoridad legítima.",
+      "apoyo": "Mt 18,17; 20,25-28; 1 Cor 4,18-21; 2 Cor 13,10; Heb 13,17; 3 Jn 9-10; 1 Pe 5,3; Lumen gentium 20-21.",
+      "replica": "«Juan es apóstol; el Papa no». Respuesta: es la cuestión de la sucesión apostólica (ver 2 Tim 2,2 y Hch 1,20). El texto establece al menos que en la Iglesia apostólica había una autoridad superior a las comunidades locales y a sus dirigentes."
+    }
+  ],
+  "descartados": [
+    {
+      "pasaje": "3 Jn 2 («deseo que prosperes en todo y que goces de buena salud»)",
+      "motivo": "Usado por la teología de la prosperidad; es una fórmula de saludo epistolar habitual."
+    },
+    {
+      "pasaje": "3 Jn 11 («no imites lo malo, sino lo bueno»)",
+      "motivo": "Moral; sin disputa."
+    }
+  ],
+  "solidos": [
+    {
+      "pasaje": "3 Jn 13-14",
+      "porque": "Tradición oral, de nuevo.",
+      "ficha": 1
+    },
+    {
+      "pasaje": "3 Jn 9-10",
+      "porque": "La autoridad del apóstol sobre el dirigente local.",
+      "ficha": 2
+    }
+  ],
+  "solidosTitulo": "Los pasajes más útiles"
+}

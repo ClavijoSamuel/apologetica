@@ -1,0 +1,99 @@
+{
+  "slug": "marcos",
+  "libro": "Marcos",
+  "abreviatura": "Mc",
+  "seccion": "Evangelios y Hechos",
+  "titulo": "Estudio Apologético del Evangelio según san Marcos",
+  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
+  "autor": "Samuel Clavijo",
+  "fichas": [
+    {
+      "n": 1,
+      "pasaje": "Mc 6,12-13 (con Sant 5,14-15)",
+      "tema": "«Ungían con aceite a muchos enfermos y los curaban»",
+      "fuerza": "COMPLEMENTARIO (con Sant 5 · SÓLIDO)",
+      "nivel": "complementario",
+      "objecion": "Los protestantes no reconocen la unción de los enfermos como sacramento. Muchos evangélicos y pentecostales practican la oración por los enfermos y a veces la unción con aceite, pero como gesto de fe, sin eficacia sacramental; luteranos y reformados la consideraron un rito de la Iglesia antigua ligado al don extraordinario de curación, ya extinguido.",
+      "respuesta": "Jesús envía a los Doce de dos en dos, y ellos «predicaban que se convirtieran, expulsaban muchos demonios, ungían con aceite a muchos enfermos y los curaban» (6,12-13). La unción con aceite forma parte de la misión que Jesús confía a los apóstoles. Santiago muestra que la práctica continúa en la Iglesia como un rito ordinario confiado a los presbíteros: «¿Está enfermo alguno de vosotros? Llame a los presbíteros de la Iglesia, que oren sobre él y lo unjan con óleo en el nombre del Señor; la oración de la fe salvará al enfermo, el Señor lo levantará, y si ha cometido pecados, le serán perdonados» (Sant 5,14-15). El rito tiene un ministro (los presbíteros, no cualquier fiel), una materia (el aceite), una palabra (la oración) y un efecto espiritual (perdón de los pecados), además del alivio corporal. Trento enseña que este sacramento fue «insinuado» por Cristo en Mc 6,13 y «promulgado» por Santiago (Ses. XIV, doctrina sobre la extremaunción, cap. 1; CIC 1510-1513).",
+      "apoyo": "Mc 6,7-13; 16,18; Lc 10,34; Sant 5,14-15; Hipólito, Tradición apostólica 5 (bendición del óleo; verificar); Inocencio I, Carta a Decencio (416), 8; Trento, Ses. XIV, caps. 1-3 sobre la extremaunción y cáns. 1-4; CIC 1499 y 1510-1523.",
+      "replica": "«La unción era una práctica médica (el aceite como medicina, Lc 10,34) o vinculada a los carismas de curación del principio». Respuesta: en Sant 5 la unción se hace «en el nombre del Señor», la hacen los presbíteros (no los que tienen el carisma de curación) y obtiene el perdón de los pecados, cosa que ninguna medicina logra. Es un rito, no una terapia."
+    },
+    {
+      "n": 2,
+      "pasaje": "Mc 16,15-16 (con Jn 3,5; 1 Pe 3,21)",
+      "tema": "«El que crea y sea bautizado se salvará»",
+      "fuerza": "SÓLIDO",
+      "nivel": "solido",
+      "objecion": "Bautistas, pentecostales y la mayoría de evangélicos sostienen que el bautismo es un acto de obediencia y testimonio, sin efecto salvífico: se es salvo solo por la fe, y el bautismo lo manifiesta. Algunos señalan, además, que Mc 16,9-20 no está en los manuscritos más antiguos.",
+      "respuesta": "Jesús resucitado envía a los Once: «Id al mundo entero y proclamad el Evangelio a toda la creación. El que crea y sea bautizado se salvará; el que no crea será condenado» (16,15-16). La salvación se une a la fe y al bautismo juntos; la condena, a la falta de fe (no a la falta de bautismo, porque quien no cree no se bautiza, y porque Dios no está atado a sus sacramentos, CIC 1257). El mismo vínculo aparece en Jn 3,5 («el que no nazca del agua y del Espíritu no puede entrar en el Reino de Dios») y en 1 Pe 3,21 («el bautismo os salva ahora»). En cuanto al final largo de Marcos: falta en los códices Vaticano y Sinaítico, pero está en la gran mayoría de manuscritos y lo conocen Ireneo (Contra las herejías III,10,5, cita Mc 16,19) y Taciano en el siglo II. La Iglesia lo recibe como canónico, inspirado, sea quien sea su autor humano (Trento, Ses. IV, «con todas sus partes»).",
+      "apoyo": "Mc 16,15-16; Jn 3,5; Hch 2,38; 22,16; Rom 6,3-4; Tit 3,5; 1 Pe 3,20-21; Ireneo, Contra las herejías III,10,5; Trento, Ses. IV; Ses. VII, can. 5 sobre el bautismo; CIC 1213, 1257 y 1263.",
+      "replica": "«La segunda parte del versículo no dice \"el que no se bautice será condenado\"; luego el bautismo no es necesario». Respuesta: la Iglesia lo reconoce: la necesidad del bautismo es para quien conoce el Evangelio y puede recibirlo (CIC 1257); existe el bautismo de deseo y de sangre (CIC 1258-1260). Pero el texto une fe y bautismo en la promesa de salvación: no presenta el bautismo como un simple testimonio posterior."
+    },
+    {
+      "n": 3,
+      "pasaje": "Mc 2,18-20 (con Hch 13,2-3; 14,23)",
+      "tema": "«Cuando les sea quitado el novio, entonces ayunarán»",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Muchos evangélicos sostienen que el cristiano es libre de ayunar o no, y que la Iglesia no puede imponer ayunos o abstinencias en días determinados (Col 2,16; 1 Tim 4,3).",
+      "respuesta": "Preguntan a Jesús por qué sus discípulos no ayunan, como los de Juan y los fariseos. Responde: «¿Pueden ayunar los invitados a la boda mientras el novio está con ellos?… Llegarán días en que les será quitado el novio, y entonces, en aquel día, ayunarán» (2,19-20). Jesús no suprime el ayuno: lo sitúa en el tiempo de la Iglesia, tras su partida, y lo vincula a un «día» concreto. La tradición lo leyó como fundamento del ayuno del Viernes Santo y de los viernes (la Didaché 8,1 manda ayunar los miércoles y viernes). Los apóstoles ayunan en comunidad antes de enviar misioneros o de ordenar presbíteros (Hch 13,2-3; 14,23). La Iglesia fija días de ayuno y abstinencia como expresión común de penitencia (CIC 1438; 2043).",
+      "apoyo": "Mt 6,16-18; 9,14-15; Mc 2,18-20; Lc 5,33-35; Hch 13,2-3; 14,23; 2 Cor 11,27; Didaché 8,1; CIC 1434, 1438 y 2043.",
+      "replica": "«1 Tim 4,3 condena a los que mandan abstenerse de alimentos». Respuesta: Pablo condena a quienes prohíben alimentos porque los consideran malos (4,4: «todo lo que Dios ha creado es bueno»), es decir, un dualismo herético. La Iglesia no considera mala la carne: se abstiene de algo bueno como penitencia. Ver el estudio de 1 Timoteo."
+    },
+    {
+      "n": 4,
+      "pasaje": "Mc 5,25-34; 6,56 (con Hch 5,15; 19,11-12)",
+      "tema": "«Si logro tocar aunque solo sea su manto, quedaré curada»",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Reformados y evangélicos ven en las reliquias, los sacramentales (agua bendita, medallas, escapularios) y en tocar imágenes una superstición: Dios actúa directamente por la fe, no a través de objetos.",
+      "respuesta": "La mujer con flujos de sangre piensa: «si logro tocar aunque solo sea su manto, quedaré curada», y al tocarlo, se cura; Jesús siente que «había salido de él una fuerza» (5,28-30). Y la gente le traía enfermos para que «les dejara tocar al menos la orla de su manto, y todos los que lo tocaban quedaban curados» (6,56). Dios obra a través de lo material, también de objetos que han estado en contacto con Cristo; y Jesús alaba la fe de la mujer (5,34), no le reprocha la superstición. Lo mismo ocurre con los apóstoles: la sombra de Pedro (Hch 5,15) y los pañuelos y delantales de Pablo, con los que se curaban los enfermos (Hch 19,11-12). Es el fundamento de los sacramentales y de la veneración de reliquias: no tienen poder propio, sino que disponen a recibir la gracia por la oración de la Iglesia y la fe de quien los usa (CIC 1667-1670; 1674).",
+      "apoyo": "2 Re 13,20-21; Mc 5,25-34; 6,56; Hch 5,15; 19,11-12; Martirio de Policarpo 18; Trento, Ses. XXV; CIC 1667-1676.",
+      "replica": "«La curación vino de su fe, no del manto (\"tu fe te ha salvado\", 5,34)». Respuesta: la Iglesia no separa la fe del objeto: el objeto es la ocasión querida por Dios para ejercer la fe y recibir la gracia. El poder salió de Jesús, no del manto; pero Jesús quiso actuar al contacto del manto. Lo mismo enseña la Iglesia de las reliquias."
+    }
+  ],
+  "descartados": [
+    {
+      "pasaje": "Mc 3,21.31-35 (los parientes que dicen «está fuera de sí»; «¿quién es mi madre?»)",
+      "motivo": "Se usa contra María. Ver la ficha de Lc 11,27-28 (estudio de Lucas). Marcos no dice que María pensara así."
+    },
+    {
+      "pasaje": "Mc 6,3 («el hijo de María, hermano de Santiago, José…»)",
+      "motivo": "Ver la ficha de Mt 13,55 en el estudio de Mateo."
+    },
+    {
+      "pasaje": "Mc 7,1-13 (tradiciones de hombres)",
+      "motivo": "Ver la ficha de Mt 15 y 23 en el estudio de Mateo."
+    },
+    {
+      "pasaje": "Mc 10,2-12 (divorcio)",
+      "motivo": "Versión sin excepciones; ver Mt 19 y Mal 2."
+    },
+    {
+      "pasaje": "Mc 14,22-24 (institución de la Eucaristía)",
+      "motivo": "Ver la ficha de Mt 26,26-28."
+    },
+    {
+      "pasaje": "Mc 9,38-40 («el que no está contra nosotros está a favor nuestro»)",
+      "motivo": "Se usa para un ecumenismo sin Iglesia visible. La Iglesia reconoce elementos de verdad fuera de sus límites visibles (Lumen gentium 8; Unitatis redintegratio 3); sin disputa directa."
+    }
+  ],
+  "solidos": [
+    {
+      "pasaje": "Mc 6,13 con Sant 5,14-15",
+      "porque": "La unción de los enfermos: de la misión de los Doce al rito de los presbíteros.",
+      "ficha": 1
+    },
+    {
+      "pasaje": "Mc 16,16",
+      "porque": "Fe y bautismo, juntos en la promesa de salvación.",
+      "ficha": 2
+    },
+    {
+      "pasaje": "Mc 5,28-30 con Hch 19,12",
+      "porque": "Dios obra a través de lo material.",
+      "ficha": 4
+    }
+  ],
+  "solidosTitulo": "Los pasajes más útiles"
+}

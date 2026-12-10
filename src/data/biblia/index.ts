@@ -1,25 +1,8 @@
 /**
- * Biblia Apologética: un archivo JSON por libro en esta carpeta.
- * Para añadir un libro nuevo, crear p. ej. exodo.json con la misma forma que
- * genesis.json e importarlo abajo en LIBROS.
+ * Biblia Apologética: un archivo JSON por libro en esta carpeta (misma forma
+ * que genesis.json). Se cargan todos solos y se ordenan según CANON.
  */
-import genesis from './genesis.json';
-import exodo from './exodo.json';
-import levitico from './levitico.json';
-import numeros from './numeros.json';
-import deuteronomio from './deuteronomio.json';
-import josue from './josue.json';
-import jueces from './jueces.json';
-import rut from './rut.json';
-import samuel1 from './1-samuel.json';
-import samuel2 from './2-samuel.json';
-import reyes1 from './1-reyes.json';
-import reyes2 from './2-reyes.json';
-import cronicas1 from './1-cronicas.json';
-import cronicas2 from './2-cronicas.json';
-import esdras from './esdras.json';
-import nehemias from './nehemias.json';
-import tobias from './tobias.json';
+const ARCHIVOS = import.meta.glob<{ default: unknown }>('./*.json', { eager: true });
 
 export type Nivel = 'solido' | 'complementario' | 'fragil';
 export interface Ficha {
@@ -36,9 +19,6 @@ export interface Libro {
   solidosTitulo?: string;
 }
 
-export const LIBROS = [
-  genesis, exodo, levitico, numeros, deuteronomio, josue, jueces, rut, samuel1, samuel2, reyes1, reyes2, cronicas1, cronicas2, esdras, nehemias, tobias,
-] as Libro[];
 
 export const NIVELES: Record<Nivel, { nombre: string; explicacion: string }> = {
   solido: { nombre: 'Sólido', explicacion: 'El texto afirma directamente lo que se sostiene.' },
@@ -51,7 +31,12 @@ export const CANON = [
   ['Pentateuco', ['Génesis', 'Éxodo', 'Levítico', 'Números', 'Deuteronomio']],
   ['Históricos', ['Josué', 'Jueces', 'Rut', '1 Samuel', '2 Samuel', '1 Reyes', '2 Reyes', '1 Crónicas', '2 Crónicas', 'Esdras', 'Nehemías', 'Tobías', 'Judit', 'Ester', '1 Macabeos', '2 Macabeos']],
   ['Sapienciales', ['Job', 'Salmos', 'Proverbios', 'Eclesiastés', 'Cantar de los Cantares', 'Sabiduría', 'Eclesiástico']],
-  ['Proféticos', ['Isaías', 'Jeremías', 'Lamentaciones', 'Baruc', 'Ezequiel', 'Daniel', 'Oseas', 'Joel', 'Amós', 'Abdías', 'Jonás', 'Miqueas', 'Nahún', 'Habacuc', 'Sofonías', 'Ageo', 'Zacarías', 'Malaquías']],
+  ['Proféticos', ['Isaías', 'Jeremías', 'Lamentaciones', 'Baruc', 'Ezequiel', 'Daniel', 'Oseas', 'Joel', 'Amós', 'Abdías', 'Jonás', 'Miqueas', 'Nahúm', 'Habacuc', 'Sofonías', 'Ageo', 'Zacarías', 'Malaquías']],
   ['Evangelios y Hechos', ['Mateo', 'Marcos', 'Lucas', 'Juan', 'Hechos']],
   ['Cartas y Apocalipsis', ['Romanos', '1 Corintios', '2 Corintios', 'Gálatas', 'Efesios', 'Filipenses', 'Colosenses', '1 Tesalonicenses', '2 Tesalonicenses', '1 Timoteo', '2 Timoteo', 'Tito', 'Filemón', 'Hebreos', 'Santiago', '1 Pedro', '2 Pedro', '1 Juan', '2 Juan', '3 Juan', 'Judas', 'Apocalipsis']],
 ] as const;
+
+const ORDEN: string[] = CANON.flatMap(([, libros]) => [...libros]);
+export const LIBROS: Libro[] = Object.values(ARCHIVOS)
+  .map((m) => m.default as Libro)
+  .sort((a, b) => ORDEN.indexOf(a.libro) - ORDEN.indexOf(b.libro));

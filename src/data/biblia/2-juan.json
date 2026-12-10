@@ -1,0 +1,56 @@
+{
+  "slug": "2-juan",
+  "libro": "2 Juan",
+  "abreviatura": "2 Jn",
+  "seccion": "Cartas y Apocalipsis",
+  "titulo": "Estudio Apologético de la Segunda Carta de san Juan",
+  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
+  "autor": "Samuel Clavijo",
+  "fichas": [
+    {
+      "n": 1,
+      "pasaje": "2 Jn 12 (con 3 Jn 13-14; 2 Tes 2,15)",
+      "tema": "«No he querido hacerlo con papel y tinta, sino que espero ir a vosotros y hablar cara a cara»",
+      "fuerza": "SÓLIDO",
+      "nivel": "solido",
+      "objecion": "La sola Scriptura supone que todo lo que los apóstoles enseñaron como necesario para la fe quedó por escrito; fuera de la Escritura no hay revelación transmitida con autoridad.",
+      "respuesta": "Juan termina su carta: «Aunque tengo muchas cosas que escribiros, no he querido hacerlo con papel y tinta, sino que espero ir a vosotros y hablar cara a cara, para que nuestro gozo sea completo» (v. 12). Y repite casi lo mismo en 3 Jn 13-14. El apóstol mismo dice que lo que escribió es solo una parte de lo que tenía que comunicar, y que lo demás lo transmite de palabra. Es la misma idea de Jn 21,25 y de 2 Tes 2,15 («mantened las tradiciones que os enseñamos, sea de palabra, sea por carta»). Esa enseñanza oral no se perdió: se transmitió en la vida, el culto y la doctrina de las iglesias apostólicas, es decir, en la Tradición (Dei Verbum 8-9; CIC 76-83).",
+      "apoyo": "Jn 20,30-31; 21,25; 1 Cor 11,2.34; 2 Tes 2,15; 3,6; 2 Tim 1,13; 2,2; 2 Jn 12; 3 Jn 13-14; Basilio, Sobre el Espíritu Santo 27,66; Dei Verbum 7-10; CIC 76-83.",
+      "replica": "«Lo que Juan dijo de palabra eran asuntos personales, no doctrina». Respuesta: no lo sabemos; Juan tenía «muchas cosas que escribir», y la carta trata de doctrina (la encarnación, v. 7). El argumento no es que esa enseñanza contenga dogmas nuevos, sino que el modelo apostólico no es «solo lo escrito»."
+    },
+    {
+      "n": 2,
+      "pasaje": "2 Jn 9-10 (con Gál 1,8-9; 1 Jn 4,6)",
+      "tema": "«Todo el que se excede y no permanece en la doctrina de Cristo no tiene a Dios»",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "En el diálogo con algunos evangélicos se oye que la doctrina importa poco: basta una relación personal con Jesús; las diferencias doctrinales entre iglesias son secundarias.",
+      "respuesta": "Juan escribe: «Todo el que se excede (proágon, el que «va más allá») y no permanece en la doctrina (didaché) de Cristo no tiene a Dios; el que permanece en la doctrina, ese tiene al Padre y al Hijo. Si alguno viene a vosotros y no trae esta doctrina, no lo recibáis en casa» (vv. 9-10). La doctrina recibida es criterio de comunión con Dios. Hay que «permanecer» en lo recibido, no «ir más allá» con novedades. Es el principio de la fidelidad a la Tradición apostólica, que la Iglesia aplica también a sí misma: el Magisterio no está por encima de la Palabra de Dios, sino a su servicio (Dei Verbum 10).",
+      "apoyo": "Hch 2,42; Gál 1,8-9; 1 Tim 6,3-4.20; 2 Tim 1,13-14; 2 Jn 7-11; Jds 3; Vicente de Lerins, Commonitorium 2; Dei Verbum 10.",
+      "replica": "«Los católicos son los que han ido \"más allá\" añadiendo dogmas (la Inmaculada, la Asunción…)». Respuesta: es la objeción de fondo, y la ficha es complementaria por eso. La Iglesia responde que no añade, sino que explicita lo recibido (desarrollo homogéneo del dogma, Vicente de Lerins, Newman). La pregunta decisiva es quién juzga lo que es «la doctrina de Cristo»: Juan responde «quien nos escucha a nosotros» (1 Jn 4,6)."
+    }
+  ],
+  "descartados": [
+    {
+      "pasaje": "2 Jn 1 («a la Señora elegida y a sus hijos»)",
+      "motivo": "Probablemente una iglesia local personificada; algunos lo han aplicado a María, lectura sin base."
+    },
+    {
+      "pasaje": "2 Jn 7 (los que no confiesan a Jesucristo venido en la carne)",
+      "motivo": "Cristología común; ver 1 Jn 4,2-3."
+    }
+  ],
+  "solidos": [
+    {
+      "pasaje": "2 Jn 12",
+      "porque": "El apóstol prefirió hablar «cara a cara»: la Tradición oral.",
+      "ficha": 1
+    },
+    {
+      "pasaje": "2 Jn 9",
+      "porque": "Permanecer en la doctrina recibida.",
+      "ficha": 2
+    }
+  ],
+  "solidosTitulo": "Los pasajes más útiles"
+}

@@ -20,7 +20,7 @@ const PARTES = [
 ---
 <Base titulo={`${libro.libro} · Biblia Apologética`} descripcion={`${libro.titulo}. ${libro.subtitulo}.`}>
   <Encabezado titulo={libro.libro} antetitulo="Biblia Apologética" latin={libro.subtitulo}>
-    <p><a href={url('/biblioteca/biblia-apologetica')}>← Todos los libros</a> · {libro.fichas.length} fichas · {libro.autor}</p>
+    <p><a href={url('/biblioteca/biblia-apologetica')}>← Todos los libros</a> · {libro.fichas.length} {libro.fichas.length === 1 ? "ficha" : "fichas"} · {libro.autor}</p>
   </Encabezado>
 
   <section class="contenedor">

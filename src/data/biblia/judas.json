@@ -1,0 +1,71 @@
+{
+  "slug": "judas",
+  "libro": "Judas",
+  "abreviatura": "Jds",
+  "seccion": "Cartas y Apocalipsis",
+  "titulo": "Estudio Apologético de la Carta de san Judas",
+  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
+  "autor": "Samuel Clavijo",
+  "fichas": [
+    {
+      "n": 1,
+      "pasaje": "Jds 3 (con 2 Tes 2,15; 1 Tim 6,20)",
+      "tema": "«La fe transmitida a los santos de una vez para siempre»",
+      "fuerza": "SÓLIDO",
+      "nivel": "solido",
+      "objecion": "Los protestantes acusan a la Iglesia católica de añadir doctrinas nuevas a lo largo de los siglos; Jds 3 probaría que la fe se dio completa desde el principio y que la Iglesia no puede definir dogmas nuevos.",
+      "respuesta": "Judas exhorta a «combatir por la fe transmitida (paradotheíse) a los santos de una vez para siempre (hápax)» (v. 3). La Iglesia está completamente de acuerdo: la revelación pública terminó con la muerte del último apóstol (Dei Verbum 4; CIC 66), y la Iglesia no puede crear dogmas nuevos, sino solo custodiar, explicar y definir lo recibido. El verbo usado, paradídomi, es el de la Tradición (parádosis): la fe fue «entregada», transmitida, no solo escrita. Judas escribe antes de que existiera el Nuevo Testamento como colección: la fe «transmitida» que defiende es la que la Iglesia recibió de los apóstoles, por escrito y de palabra. Los dogmas definidos más tarde (por ejemplo, la Trinidad en Nicea o la Asunción) no añaden, sino que formulan con más precisión esa fe única.",
+      "apoyo": "1 Cor 11,2.23; 15,3; 2 Tes 2,15; 1 Tim 6,20; 2 Tim 1,13-14; Jds 3; Vicente de Lerins, Commonitorium 2 y 23; Dei Verbum 4, 8 y 10; CIC 66-67 y 84-88.",
+      "replica": "«La Asunción no estaba en la fe transmitida: no aparece hasta siglos después». Respuesta: es la objeción seria. La Iglesia responde que no todo lo transmitido se explicita desde el principio, como la Trinidad (fórmula del siglo IV) o el canon del NT (fijado en los siglos IV-V), que los protestantes también aceptan. Si el canon puede ser «fe transmitida» definida tarde, también otros dogmas."
+    },
+    {
+      "n": 2,
+      "pasaje": "Jds 9.14-15 (con 1 Henoc 1,9; Asunción de Moisés)",
+      "tema": "Judas cita a Henoc y la disputa por el cuerpo de Moisés",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Los protestantes sostienen que los apóstoles solo usaban como autoridad el canon hebreo (el AT protestante); por eso los deuterocanónicos no serían Escritura.",
+      "respuesta": "Judas cita como profecía un texto que no está en ningún canon, salvo el de la Iglesia etíope: «Profetizó Henoc, el séptimo después de Adán: \"Mira, el Señor viene con sus santas miríadas…\"» (vv. 14-15), que es 1 Henoc 1,9. Y relata la disputa del arcángel Miguel con el diablo por el cuerpo de Moisés (v. 9), que según los Padres (Orígenes, De principiis III,2,1) procedía de la Asunción de Moisés. El dato prueba que los autores del NT no limitaban sus fuentes al canon hebreo, y que el canon no puede establecerse por el criterio «lo que el NT cita»: el NT cita 1 Henoc y no cita, por ejemplo, Ester, Eclesiastés o Cantar. Solo la Iglesia, por la Tradición, puede discernir qué libros son inspirados. Por otra parte, el uso de 1 Henoc hizo que Jerónimo y otros dudaran de la canonicidad de Judas, que la Iglesia acabó reconociendo.",
+      "apoyo": "2 Pe 2,4.11; Jds 6.9.14-15; Orígenes, De principiis III,2,1; Jerónimo, De viris illustribus 4; Concilio de Roma (382, verificar) y Cartago (397); Trento, Ses. IV; CIC 120.",
+      "replica": "«Citar un libro no significa considerarlo inspirado; Pablo cita a poetas paganos (Hch 17,28; Tit 1,12)». Respuesta: exactamente; por eso el criterio «el NT los cita» no sirve para decidir el canon, ni a favor ni en contra. Si no sirve para incluir 1 Henoc, tampoco para excluir a los deuterocanónicos."
+    },
+    {
+      "n": 3,
+      "pasaje": "Jds 5-7 (con Heb 6,4-6)",
+      "tema": "«El Señor, después de salvar al pueblo de Egipto, destruyó a los que no creyeron»",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "La perseverancia infalible de los salvados (una vez salvo, siempre salvo).",
+      "respuesta": "Judas recuerda: «el Señor, después de salvar al pueblo de la tierra de Egipto, destruyó luego a los que no creyeron» (v. 5), y menciona a los ángeles que «no conservaron su dignidad» (v. 6). La salvación inicial no garantizó la salvación final. Por eso exhorta: «conservaos en el amor de Dios» (v. 21), y la doxología final pide a Dios que «os guarde sin caída» (v. 24): la perseverancia es don de Dios y tarea del creyente (Trento, Ses. VI, cap. 13).",
+      "apoyo": "Núm 14; 1 Cor 10,1-12; Heb 3,16-4,2; 6,4-6; Jds 5-6.20-24; Trento, Ses. VI, cap. 13; CIC 2016.",
+      "replica": "«Los que perecieron no eran verdaderos creyentes». Respuesta: fueron «salvados» de Egipto, como dice el texto. Ver Heb 6 y 1 Cor 10, que usan el mismo ejemplo."
+    }
+  ],
+  "descartados": [
+    {
+      "pasaje": "Jds 9 (Miguel no se atrevió a maldecir)",
+      "motivo": "Ver la ficha 2; también usable sobre el respeto a la autoridad."
+    },
+    {
+      "pasaje": "Jds 22-23 (salvar a otros arrancándolos del fuego)",
+      "motivo": "Ver Sant 5,19-20."
+    },
+    {
+      "pasaje": "Jds 24-25 (doxología: «al único Dios, nuestro Salvador»)",
+      "motivo": "Doctrina común."
+    }
+  ],
+  "solidos": [
+    {
+      "pasaje": "Jds 3",
+      "porque": "La fe «transmitida» (parádosis) una vez para siempre.",
+      "ficha": 1
+    },
+    {
+      "pasaje": "Jds 14-15",
+      "porque": "Una cita de 1 Henoc: el canon no se decide por las citas del NT.",
+      "ficha": 2
+    }
+  ],
+  "solidosTitulo": "Los pasajes más útiles"
+}

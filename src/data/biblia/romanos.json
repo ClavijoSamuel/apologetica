@@ -1,0 +1,160 @@
+{
+  "slug": "romanos",
+  "libro": "Romanos",
+  "abreviatura": "Rom",
+  "seccion": "Cartas y Apocalipsis",
+  "titulo": "Estudio Apologético de la Carta a los Romanos",
+  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
+  "autor": "Samuel Clavijo",
+  "fichas": [
+    {
+      "n": 1,
+      "pasaje": "Rom 3,20-28 (con 1,5; 16,26; Gál 5,6)",
+      "tema": "«El hombre es justificado por la fe, sin las obras de la ley»",
+      "fuerza": "SÓLIDO (respuesta)",
+      "nivel": "solido",
+      "objecion": "Luteranos, reformados y evangélicos leen Rom 3,28 como la afirmación central de la justificación por la sola fe: ninguna obra humana interviene en la justificación, que se recibe solo por la fe. Lutero tradujo «solo por la fe» (allein durch den Glauben), y defendió la añadidura en su Carta sobre la traducción (1530) como exigida por el sentido.",
+      "respuesta": "La Iglesia enseña que la justificación es gratuita: «somos justificados gratuitamente porque nada de lo que precede a la justificación, ni la fe ni las obras, merece la gracia misma de la justificación» (Trento, Ses. VI, cap. 8). En eso coincide con Rom 3,24 («justificados gratuitamente por su gracia»). La diferencia está en dos puntos. (1) «Obras de la ley» (3,20.28): en el contexto, Pablo discute con quienes exigían a los gentiles la circuncisión y las obras de la ley de Moisés como condición para pertenecer al pueblo de Dios: «¿Acaso Dios lo es solo de los judíos? ¿No lo es también de los gentiles?» (3,29-30). No habla de las obras de caridad hechas en gracia, que él mismo exige (2,6-7; 13,8-10). (2) «Fe»: para Pablo, la fe es «obediencia de la fe» (1,5; 16,26) y «fe que actúa por la caridad» (Gál 5,6). La palabra «sola» no está en el texto griego; la única vez que la Escritura une «fe» y «sola» es para negarlo: «no solo por la fe» (Sant 2,24). Trento rechaza la «sola fe» entendida como fe sin caridad ni conversión (Ses. VI, can. 9), no la primacía de la fe.",
+      "apoyo": "Rom 1,5.17; 2,6-13; 3,20-31; 13,8-10; 16,26; 1 Cor 13,2; Gál 5,6; Ef 2,8-10; Sant 2,14-26; Trento, Ses. VI, caps. 7-8 y cáns. 9, 11-12 y 24; Declaración conjunta (1999), nn. 15-27; CIC 1987-1995.",
+      "replica": "«\"Obras de la ley\" incluye todas las obras morales, no solo los ritos judíos: Pablo cita en 3,20 que \"por la ley viene el conocimiento del pecado\"». Respuesta: la ley mosaica incluía mandamientos morales, y Pablo afirma que nadie se justifica cumpliéndolos por sus propias fuerzas, cosa que la Iglesia también enseña (Trento, Ses. VI, can. 1). Pero eso no excluye que, una vez justificado por la gracia, el cristiano haga obras buenas que agradan a Dios (Ef 2,10) y que crezca en la justicia (Trento, Ses. VI, cap. 10)."
+    },
+    {
+      "n": 2,
+      "pasaje": "Rom 4,1-8 (con Gén 15,6; Sant 2,21-23)",
+      "tema": "Abrahán: «creyó a Dios y le fue contado como justicia»",
+      "fuerza": "COMPLEMENTARIO (respuesta)",
+      "nivel": "complementario",
+      "objecion": "Luteranos y reformados ven en Rom 4 la prueba de la justicia imputada: Dios «cuenta» (logízomai) como justo al que cree, sin que sea justo en sí mismo; «al que no trabaja, sino que cree en el que justifica al impío, su fe se le cuenta como justicia» (4,5). La justicia es un veredicto legal externo, no una transformación.",
+      "respuesta": "Pablo cita Gén 15,6 para mostrar que Abrahán fue justificado antes de la circuncisión (4,9-12) y por la fe, no por cumplir la ley de Moisés, que aún no existía. La Iglesia acepta plenamente que la justificación comienza por la fe y es gratuita. Pero «contar como justicia» no significa necesariamente «declarar justo a quien no lo es»: cuando Dios declara algo, lo hace ser (Gén 1,3; Is 55,10-11). En Sal 106,31, el gesto de Pinjás «le fue contado como justicia» con la misma expresión, y era un acto realmente justo. Pablo dice en el mismo capítulo que Dios «da vida a los muertos y llama a la existencia lo que no existe» (4,17): su palabra justificante crea lo que dice. En 5,19 Pablo afirma que, por la obediencia de Cristo, los muchos «serán constituidos (katastathésontai) justos», y en 5,5 que el amor de Dios «ha sido derramado en nuestros corazones por el Espíritu Santo» (ver ficha 4). Santiago, citando el mismo Gén 15,6, añade que la fe de Abrahán se perfeccionó por las obras (Sant 2,21-23; ver 1 Mac 2,52).",
+      "apoyo": "Gén 15,6; 22; Sal 106,31; Rom 4,1-25; 5,5.19; 1 Cor 6,11; 2 Cor 5,17; Sant 2,21-24; Trento, Ses. VI, cap. 7 y cáns. 10-11; CIC 1987-1992.",
+      "replica": "«4,5 dice que Dios \"justifica al impío\": luego lo declara justo mientras sigue siendo impío». Respuesta: Dios justifica al que era impío, y al justificarlo lo cambia; no lo deja impío. Pablo dice a los corintios que algunos eran ladrones y borrachos, «pero habéis sido lavados, habéis sido santificados, habéis sido justificados» (1 Cor 6,11): la justificación va unida a la santificación y al lavado."
+    },
+    {
+      "n": 3,
+      "pasaje": "Rom 2,5-16 (con Sal 62,13; Mt 16,27)",
+      "tema": "«Dios dará a cada uno según sus obras… serán justificados los que cumplen la ley»",
+      "fuerza": "SÓLIDO",
+      "nivel": "solido",
+      "objecion": "Luteranos y reformados entienden Rom 2,6-13 como hipotético: Pablo describe cómo juzgaría Dios a quien pretendiera justificarse por la ley, algo imposible (3,20). El cristiano no será juzgado según sus obras para su salvación.",
+      "respuesta": "Pablo escribe: «Dios dará a cada uno según sus obras: a los que, perseverando en el bien obrar, buscan gloria, honor e incorrupción, vida eterna; a los rebeldes… ira y cólera» (2,6-8); «no son justos ante Dios los que oyen la ley, sino que serán justificados los que la cumplen» (2,13). Pablo cita Sal 62,13 (ver estudio de Salmos), principio repetido en toda la Escritura (Mt 16,27; 2 Cor 5,10; Ap 22,12). Y en 2,14-16 y 2,26-29 habla de gentiles que cumplen la ley porque la tienen «escrita en el corazón», con una «circuncisión del corazón, según el Espíritu»: es la descripción del cristiano, en quien el Espíritu cumple la ley (8,4: «para que la justa exigencia de la ley se cumpla en nosotros, que caminamos según el Espíritu»). La Iglesia enseña que la vida eterna es a la vez gracia y recompensa de las obras hechas en gracia (Trento, Ses. VI, cap. 16; CIC 2006-2011).",
+      "apoyo": "Sal 62,13; Mt 16,27; 25,31-46; Rom 2,5-16.26-29; 8,4; 2 Cor 5,10; Gál 6,7-9; Ap 20,12; 22,12; Trento, Ses. VI, cap. 16 y can. 32; CIC 1021 y 2006-2011.",
+      "replica": "«Nadie cumple la ley (3,10-20); por tanto 2,13 es una hipótesis imposible». Respuesta: nadie la cumple por sus propias fuerzas, pero Pablo dice que el Espíritu hace que se cumpla en nosotros (8,4) y que la caridad es el cumplimiento de la ley (13,10). Si 2,6-7 fuera hipotético, no lo repetiría en 2 Cor 5,10 a los cristianos: «todos tenemos que comparecer ante el tribunal de Cristo para que cada uno reciba conforme a lo que hizo»."
+    },
+    {
+      "n": 4,
+      "pasaje": "Rom 5,1-5.17-19 (con 1 Cor 6,11; Tit 3,5-7)",
+      "tema": "«Serán constituidos justos»: una justicia real, no solo declarada",
+      "fuerza": "SÓLIDO",
+      "nivel": "solido",
+      "objecion": "Para la teología luterana y reformada, la justificación es un acto forense: Dios declara justo al pecador por la justicia de Cristo imputada, sin cambio interior (la santificación es un proceso distinto que sigue a la justificación). Lutero: el cristiano es «a la vez justo y pecador».",
+      "respuesta": "Pablo dice que «el amor de Dios ha sido derramado en nuestros corazones por el Espíritu Santo que nos ha sido dado» (5,5): la justificación trae un don interior. Y compara a Adán con Cristo: «como por la desobediencia de un solo hombre los muchos fueron constituidos pecadores, así también por la obediencia de uno solo los muchos serán constituidos justos» (5,19). El verbo es el mismo en ambos casos (kathístemi, «constituir»): si por Adán fuimos realmente hechos pecadores (no solo declarados), por Cristo somos realmente hechos justos. En 5,17 habla de los que «reciben la abundancia de la gracia y del don de la justicia». La Iglesia enseña que la justificación «no es solo la remisión de los pecados, sino también la santificación y renovación del hombre interior» y que la causa formal es «la justicia de Dios, no aquella por la que él es justo, sino aquella por la que nos hace justos» (Trento, Ses. VI, cap. 7; CIC 1989-1992).",
+      "apoyo": "Ez 36,26-27; Rom 5,1-5.12-21; 6,4; 8,1-4; 1 Cor 6,11; 2 Cor 5,17; Tit 3,5-7; 2 Pe 1,4; Trento, Ses. VI, cap. 7 y cáns. 10-11; Declaración conjunta (1999), nn. 22-24; CIC 1987-1995.",
+      "replica": "«\"Constituir\" es un término legal: \"establecer en una categoría\"». Respuesta: aun así, el paralelo con Adán lo decide: nuestra condición de pecadores por Adán no es una ficción legal, sino una realidad (concupiscencia, muerte). Si la justicia de Cristo fuera solo legal, Cristo restauraría menos de lo que Adán destruyó, y Pablo dice exactamente lo contrario: «donde abundó el pecado, sobreabundó la gracia» (5,20)."
+    },
+    {
+      "n": 5,
+      "pasaje": "Rom 6,1-11 (con Col 2,11-12; Tit 3,5)",
+      "tema": "«Por el bautismo fuimos sepultados con él en la muerte»",
+      "fuerza": "SÓLIDO",
+      "nivel": "solido",
+      "objecion": "Bautistas y la mayoría de evangélicos sostienen que el bautismo simboliza (no causa) la muerte al pecado y la nueva vida que el creyente ya ha recibido por la fe.",
+      "respuesta": "«¿No sabéis que cuantos fuimos bautizados en Cristo Jesús, fuimos bautizados en su muerte? Por el bautismo fuimos sepultados con él en la muerte, para que, así como Cristo resucitó de entre los muertos por la gloria del Padre, así también nosotros andemos en una vida nueva» (6,3-4). Pablo no dice que el bautismo represente algo que ya ocurrió, sino que es el medio («por el bautismo») por el que el cristiano es unido a la muerte y resurrección de Cristo. Lo mismo en Col 2,12: «sepultados con él en el bautismo, en el que también habéis resucitado con él por la fe en la fuerza de Dios». La fe y el bautismo actúan juntos. Por eso la Iglesia enseña que el bautismo realiza lo que significa: muerte al pecado y nueva vida (CIC 1213-1214; 1227).",
+      "apoyo": "Mc 16,16; Jn 3,5; Hch 2,38; 22,16; Rom 6,1-11; 1 Cor 12,13; Gál 3,27; Col 2,11-13; Tit 3,5; 1 Pe 3,21; CIC 1213-1214, 1227 y 1262-1266.",
+      "replica": "«Pablo habla del bautismo del Espíritu, no del bautismo de agua». Respuesta: para los destinatarios de la carta, «ser bautizados en Cristo» (6,3) significaba el rito que todos habían recibido. El Nuevo Testamento nunca separa un bautismo de agua simbólico de un bautismo del Espíritu real: «en un solo Espíritu fuimos todos bautizados» (1 Cor 12,13), y hay «un solo bautismo» (Ef 4,5)."
+    },
+    {
+      "n": 6,
+      "pasaje": "Rom 8,12-17 (con Col 1,24; Flp 3,10-11)",
+      "tema": "«Coherederos de Cristo, si sufrimos con él»",
+      "fuerza": "COMPLEMENTARIO",
+      "nivel": "complementario",
+      "objecion": "Para la teología protestante clásica, la herencia de la vida eterna es incondicional para el justificado; añadir condiciones (sufrir, perseverar, hacer el bien) sería introducir obras en la salvación.",
+      "respuesta": "Pablo escribe: «si vivís según la carne, moriréis; pero si con el Espíritu dais muerte a las obras del cuerpo, viviréis» (8,13), y: «si somos hijos, también herederos: herederos de Dios y coherederos de Cristo, con tal que (eíper) suframos con él, para ser también glorificados con él» (8,17). La herencia es don de la filiación, pero tiene una condición: vivir según el Espíritu y participar en los sufrimientos de Cristo. Es la misma lógica de Flp 3,10-11 («participar en sus sufrimientos… a ver si alcanzo la resurrección») y Col 1,24. La Iglesia enseña que la gracia de la filiación es gratuita, y que la vida cristiana es cooperación con ella hasta la perseverancia final, que también es don (Trento, Ses. VI, cap. 13; CIC 1821; 2016).",
+      "apoyo": "Mt 10,22; 24,13; Rom 8,12-17; 11,22; 2 Cor 4,17; Flp 3,10-14; Col 1,24; 2 Tim 2,11-12; Heb 3,14; Trento, Ses. VI, caps. 11 y 13; CIC 1821 y 2016.",
+      "replica": "«Eíper puede traducirse \"puesto que\": no es una condición, sino una descripción». Respuesta: puede tener ese sentido, y por eso la ficha es complementaria; pero 8,13 («si vivís según la carne, moriréis») es una condición clara, dirigida a cristianos («hermanos», 8,12). Y 2 Tim 2,12 («si sufrimos con él, reinaremos con él; si lo negamos, también él nos negará») tiene la misma estructura condicional."
+    },
+    {
+      "n": 7,
+      "pasaje": "Rom 8,28-30 (con 2 Pe 1,10; 1 Cor 9,27)",
+      "tema": "«A los que predestinó, los llamó… los justificó… los glorificó»",
+      "fuerza": "COMPLEMENTARIO (respuesta)",
+      "nivel": "complementario",
+      "objecion": "Reformados y calvinistas ven en la «cadena de oro» de Rom 8,29-30 la prueba de la predestinación incondicional y de la perseverancia infalible: todo el que es justificado será glorificado, sin posibilidad de perderse. Arminianos, metodistas y luteranos no lo leen así.",
+      "respuesta": "El texto enseña que la salvación es obra de Dios de principio a fin, y la Iglesia lo afirma: Dios predestina a la gloria a sus elegidos (CIC 600; 2012). Pero tres observaciones: (1) la cadena empieza por «los que de antemano conoció» (proégno, 8,29), lo que la tradición católica entendió como un conocimiento en el que Dios abarca también la respuesta libre del hombre, sin que esa respuesta sea causa de la elección (las escuelas tomista y molinista lo explican de modo distinto); (2) Pablo describe el plan de Dios para los que efectivamente llegan a la gloria, no garantiza a cada creyente que no pueda caer: en la misma carta advierte «tú te mantienes por la fe; no te engrías, antes bien teme… de lo contrario, también tú serás cortado» (11,20-22); (3) Pablo mismo teme ser «descalificado» (1 Cor 9,27), y Pedro exhorta a «afianzar vuestra vocación y elección» (2 Pe 1,10). Nadie, sin una revelación especial, puede saber con certeza absoluta que está entre los predestinados (Trento, Ses. VI, cap. 12 y can. 16).",
+      "apoyo": "Rom 8,28-39; 11,20-22; 1 Cor 9,27; 10,12; Flp 2,12-13; 2 Pe 1,10; Orange II (529), conclusión; Trento, Ses. VI, caps. 12-13 y cáns. 15-17; CIC 600, 1037 y 2012.",
+      "replica": "«Si alguien puede caer, la cadena se rompe y Dios fracasa». Respuesta: la cadena describe a los que Dios conoció como suyos hasta el final; no dice que todo el que ha sido justificado en algún momento pertenezca a ese número. Si Rom 8,30 excluyera la posibilidad de caer, Rom 11,22 sería absurdo."
+    },
+    {
+      "n": 8,
+      "pasaje": "Rom 10,9-13 (con Mt 7,21; Hch 2,38)",
+      "tema": "«Si confiesas con tu boca que Jesús es el Señor… serás salvo»",
+      "fuerza": "COMPLEMENTARIO (respuesta)",
+      "nivel": "complementario",
+      "objecion": "Muchas iglesias evangélicas usan este texto como base de la «oración del pecador»: basta una confesión sincera de fe en un momento dado para ser salvo para siempre, sin necesidad de bautismo ni de sacramentos.",
+      "respuesta": "Pablo escribe: «si confiesas con tu boca que Jesús es Señor y crees en tu corazón que Dios lo resucitó de entre los muertos, serás salvo» (10,9). La Iglesia acepta plenamente que la fe en Cristo resucitado y su confesión son necesarias para la salvación. Pero el texto no presenta un rito aislado que garantice la salvación definitiva. En el Nuevo Testamento, la confesión de fe se hacía en el bautismo (Hch 8,37 en algunos manuscritos; 22,16: «bautízate y lava tus pecados invocando su nombre», el mismo «invocar el nombre» de Rom 10,13). Y Jesús advierte: «No todo el que me dice \"Señor, Señor\" entrará en el Reino de los cielos, sino el que hace la voluntad de mi Padre» (Mt 7,21). La confesión de 10,9 resume la fe que se vive y se persevera; no la sustituye.",
+      "apoyo": "Mt 7,21-23; 10,32-33; Hch 2,21.38; 22,16; Rom 10,9-17; 1 Cor 12,3; 15,1-2 («si lo mantenéis»); CIC 14, 161 y 1253.",
+      "replica": "«Pablo no menciona el bautismo en Rom 10». Respuesta: tampoco menciona el arrepentimiento, que los evangélicos consideran necesario. Pablo resume; no enumera. En Rom 6,3-4 ha hablado ya del bautismo a los mismos lectores."
+    }
+  ],
+  "descartados": [
+    {
+      "pasaje": "Rom 3,23 («todos pecaron»)",
+      "motivo": "Se usa contra la Inmaculada. Ver la ficha de Ecl 7,20."
+    },
+    {
+      "pasaje": "Rom 1,17 («el justo vivirá por la fe»)",
+      "motivo": "Ver la ficha de Hab 2,4."
+    },
+    {
+      "pasaje": "Rom 1,18-23 (conocimiento natural de Dios)",
+      "motivo": "Ver la ficha de Sab 13."
+    },
+    {
+      "pasaje": "Rom 9,10-24 (Jacob y Esaú, el Faraón, el alfarero)",
+      "motivo": "Ver la ficha de Éx 4,21 en el estudio del Éxodo."
+    },
+    {
+      "pasaje": "Rom 11,20-22 («también tú serás cortado»)",
+      "motivo": "Ver las fichas de Ez 18 y Jn 15."
+    },
+    {
+      "pasaje": "Rom 14,5-6 («uno distingue entre días, otro los considera todos iguales»)",
+      "motivo": "Se usa contra las fiestas y los días de precepto. Pablo trata las costumbres judías que algunos querían imponer; no contra el año litúrgico. Ver Est 9."
+    },
+    {
+      "pasaje": "Rom 15,16 (Pablo, leitourgós que ejerce un oficio sagrado)",
+      "motivo": "Ver la ficha de Is 66,21."
+    },
+    {
+      "pasaje": "Rom 16,1 (Febe, diákonos)",
+      "motivo": "Se usa para la ordenación de mujeres; debate intraprotestante y con la Iglesia (CIC 1577). Sin relación con los temas de este estudio."
+    }
+  ],
+  "solidos": [
+    {
+      "pasaje": "Rom 5,19",
+      "porque": "Constituidos justos como fuimos constituidos pecadores: justicia real.",
+      "ficha": 4
+    },
+    {
+      "pasaje": "Rom 2,6-7 con 2 Cor 5,10",
+      "porque": "Juicio según las obras, también para cristianos.",
+      "ficha": 3
+    },
+    {
+      "pasaje": "Rom 1,5; 16,26",
+      "porque": "La «obediencia de la fe» abre y cierra la carta.",
+      "ficha": 1
+    },
+    {
+      "pasaje": "Rom 6,3-4",
+      "porque": "Sepultados con Cristo «por» el bautismo.",
+      "ficha": 5
+    },
+    {
+      "pasaje": "Rom 11,22",
+      "porque": "El que está en pie puede ser cortado."
+    }
+  ],
+  "solidosTitulo": "Los pasajes más sólidos"
+}
