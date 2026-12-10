@@ -6,6 +6,7 @@ import Videos from '../components/Videos.astro';
 import Tarjeta from '../components/Tarjeta.astro';
 import { SITE } from '../config';
 import { url, fechaLarga } from '../lib/url';
+import columna from '../assets/columna.svg';
 
 const hoy = new Date();
 const anuncios = (await getCollection('anuncios', (a) => !a.data.caduca || a.data.caduca >= hoy))
@@ -26,14 +27,18 @@ const secciones = [
 ---
 <Base>
   <section class="portico">
-    <div class="contenedor">
-      <p class="etiqueta">Sursum corda</p>
-      <h1>Dar razón de la esperanza</h1>
-      <p class="cita">«Estad siempre dispuestos a dar respuesta a todo el que os pida razón de vuestra esperanza»<br /><span class="versalitas">1 Pe 3, 15</span></p>
-      <div class="acciones">
-        <a class="boton" href={url('/biblioteca')}>Entrar en la biblioteca</a>
-        <a class="boton secundario" href={SITE.youtube.url} target="_blank" rel="noopener">Ver el canal</a>
+    <div class="retablo contenedor">
+      <img class="columna" src={columna.src} alt="" />
+      <div class="hornacina">
+        <p class="etiqueta">Sursum corda</p>
+        <h1>Dar razón de la esperanza</h1>
+        <p class="cita">«Estad siempre dispuestos a dar respuesta a todo el que os pida razón de vuestra esperanza»<br /><span class="versalitas">1 Pe 3, 15</span></p>
+        <div class="acciones">
+          <a class="boton secundario" href={url('/biblioteca')}>Entrar en la biblioteca</a>
+          <a class="boton" href={SITE.youtube.url} target="_blank" rel="noopener">Ver el canal</a>
+        </div>
       </div>
+      <img class="columna derecha" src={columna.src} alt="" />
     </div>
   </section>
 
@@ -94,52 +99,59 @@ const secciones = [
 
 <style>
   .portico {
+    background: url('../assets/resplandor.svg') center 42% / 58rem no-repeat, var(--damasco), radial-gradient(ellipse at center, #6e1423, var(--noche) 85%);
+    border-bottom: 6px double #c9a447;
+    padding: 3rem 0;
     text-align: center;
-    padding: 4.5rem 0 4rem;
-    border-bottom: 1px solid var(--linea);
-    background:
-      radial-gradient(circle at 50% 120%, rgba(110, 20, 35, 0.08), transparent 60%);
+    color: #f8edcc;
   }
-  .portico h1 { margin: 0.3em 0 0.5em; font-size: clamp(2.2rem, 5.5vw, 3.8rem); }
-  .cita { font-size: 1.35rem; font-style: italic; max-width: 36rem; margin: 0 auto 2rem; color: var(--tinta-suave); }
-  .cita .versalitas { font-style: normal; color: var(--rubrica); font-size: 1rem; }
-  .acciones { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+  .retablo { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 1rem; }
+  .columna { width: clamp(3rem, 9vw, 7rem); filter: drop-shadow(0 10px 12px rgba(0, 0, 0, 0.55)); }
+  .columna.derecha { transform: scaleX(-1); }
+  .hornacina { text-shadow: 0 2px 14px #23060c, 0 0 4px #23060c; background: radial-gradient(closest-side, rgba(35, 6, 12, 0.7), rgba(35, 6, 12, 0.45) 60%, transparent); padding: 1.5rem 0; }
+  .hornacina .etiqueta { color: #f1d98f; font-size: 0.85rem; }
+  .portico h1 { color: #fbe8ac; margin: 0.2em 0 0.4em; font-size: clamp(2.5rem, 6vw, 4.6rem); text-wrap: balance; }
+  .cita { font-size: 1.35rem; font-style: italic; max-width: 34rem; margin: 0 auto 2rem; text-wrap: balance; }
+  .cita .versalitas { font-style: normal; color: #f1d98f; font-size: 1.05rem; }
+  .acciones { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; text-shadow: none; }
 
   .tablon-y-videos { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr); gap: 3.5rem; }
   .izq { text-align: left; margin-bottom: 1.2rem; }
   .anuncios { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
   .anuncios li {
-    background: #fffcf2;
-    border: 1px solid var(--linea);
-    border-top: 3px solid var(--burdeos);
-    padding: 1.1rem 1.3rem;
+    background: #fffaec border-box;
+    border: 20px solid transparent;
+    border-image: var(--marco);
+    border-image-width: 20px;
+    padding: 0.2rem 0.5rem;
     box-shadow: 0 6px 14px -10px rgba(43, 33, 27, 0.5);
   }
-  .anuncios li.fijado { border-top-color: var(--oro); position: relative; }
-  .anuncios li.fijado::before { content: '✠'; position: absolute; top: 0.6rem; right: 0.9rem; color: var(--oro); }
+  .anuncios li.fijado { position: relative; }
+  .anuncios li.fijado::before { content: '✠'; position: absolute; top: 0; right: 0.3rem; color: var(--oro); }
   .anuncios time { font-family: var(--capitales); font-size: 0.66rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--burdeos); }
-  .anuncios h3 { font-family: var(--serif); font-weight: 600; font-size: 1.2rem; letter-spacing: 0; margin: 0.2rem 0 0.4rem; color: var(--tinta); }
+  .anuncios h3 { font-family: var(--titulares); font-size: 1.4rem; letter-spacing: 0; margin: 0.2rem 0 0.4rem; color: var(--tinta); }
   .cuerpo { font-size: 1.02rem; line-height: 1.5; }
   .cuerpo :global(p) { margin-bottom: 0.5em; }
   .mas { margin-top: 1.5rem; }
 
   .rejilla { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem 1.6rem; }
 
-  .bandas { background: var(--pergamino-2); border-top: 1px solid var(--linea); border-bottom: 1px solid var(--linea); margin-top: 2rem; }
+  .bandas { background: var(--carmesi) var(--damasco); border-top: 6px double #c9a447; border-bottom: 6px double #c9a447; margin-top: 2rem; }
   .secciones { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
   .seccion-tarjeta {
     display: block; text-align: center; text-decoration: none; color: inherit;
-    padding: 2rem 1.3rem; border: 1px solid var(--linea); outline: 1px solid var(--linea); outline-offset: -6px; background: var(--pergamino);
+    padding: 1.2rem 0.4rem; border: 22px solid transparent; border-image: var(--marco); background: #fbf3dc border-box;
     transition: transform 0.25s, box-shadow 0.25s;
   }
   .seccion-tarjeta:hover { transform: translateY(-3px); box-shadow: 0 10px 22px -12px rgba(43, 33, 27, 0.5); }
   .latin { font-style: italic; color: var(--rubrica); }
-  .seccion-tarjeta h3 { margin: 0.3rem 0 0.6rem; font-size: 1.1rem; }
+  .seccion-tarjeta h3 { font-family: var(--titulares); margin: 0.3rem 0 0.6rem; font-size: 1.5rem; line-height: 1.15; }
   .seccion-tarjeta p { font-size: 1rem; color: var(--tinta-suave); margin: 0; }
 
   @media (max-width: 960px) {
     .tablon-y-videos { grid-template-columns: 1fr; }
     .rejilla, .secciones { grid-template-columns: repeat(2, 1fr); }
   }
+  @media (max-width: 640px) { .retablo { grid-template-columns: minmax(0, 1fr); } .columna { display: none; } }
   @media (max-width: 520px) { .secciones { grid-template-columns: 1fr; } .rejilla { gap: 1.5rem 1rem; } }
 </style>

@@ -81,4 +81,9 @@ const t = TIPOS[tipo];
   .grande .titulo { font-size: 1.35rem; -webkit-line-clamp: 7; }
   .grande .autor { font-size: 1.1rem; }
   .grande .marco { gap: 0.8rem; padding: 1.5rem; }
+  /* Hierros dorados de encuadernación */
+  .portada:not(.imagen) { padding: 0.45rem; }
+  .marco { border: 14px solid transparent; outline: 0; border-image: url('../assets/marco.svg') 36 / 14px round; padding: 0.35rem; }
+  .titulo { font-family: var(--titulares); font-size: 1.12rem; letter-spacing: 0; }
+  .grande .titulo { font-size: 1.8rem; }
 </style>

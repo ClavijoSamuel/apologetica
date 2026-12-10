@@ -33,7 +33,8 @@ const activo = (href: string) =>
 
 <style>
   .franja {
-    background: var(--burdeos-osc);
+    background: var(--noche);
+    border-bottom: 3px double #a8872f;
     color: var(--oro-claro);
     text-align: center;
     font-family: var(--capitales);
@@ -42,20 +43,22 @@ const activo = (href: string) =>
     text-transform: uppercase;
     padding: 0.4rem 0;
   }
-  .marca { text-align: center; padding: 1.8rem 0 1.2rem; }
+  .cabecera { background: var(--carmesi) var(--damasco); }
+  .marca { text-align: center; padding: 1.6rem 0 1.3rem; width: 100%; }
   .logo { display: inline-flex; flex-direction: column; align-items: center; text-decoration: none; }
-  .logo :global(.logo-cruz) { color: var(--rubrica); margin-bottom: 0.4rem; }
+  .logo :global(.logo-cruz) { color: #e9c766; margin-bottom: 0.4rem; }
   .nombre {
     font-family: var(--capitales);
     font-size: clamp(1.9rem, 5vw, 2.9rem);
     letter-spacing: 0.16em;
-    color: var(--burdeos-osc);
+    color: #f1d98f;
+    text-shadow: 0 1px 0 #6b4a10, 0 3px 8px rgba(0, 0, 0, 0.6);
     line-height: 1.1;
   }
-  .sub { font-style: italic; color: var(--tinta-suave); font-size: 1.15rem; margin-top: 0.15rem; }
-  .nav { border-top: 1px solid var(--linea); border-bottom: 1px solid var(--linea); box-shadow: 0 3px 0 -2px var(--linea); margin-bottom: 3px; }
+  .sub { font-style: italic; color: #f3e6c4; font-size: 1.15rem; margin-top: 0.15rem; }
+  .nav { background: linear-gradient(180deg, #f6e7b8, #e2c77f); border-top: 3px double #8a6a1f; border-bottom: 3px double #8a6a1f; }
   ul { list-style: none; margin: 0; padding: 0; }
-  .menu { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.2rem 1.6rem; padding: 0.7rem 0; }
+  .menu { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.2rem 1.6rem; padding: 0.7rem 0; margin-inline: auto; }
   .nav a {
     font-family: var(--capitales);
     font-size: 0.78rem;
