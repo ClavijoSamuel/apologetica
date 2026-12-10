@@ -1,7 +1,7 @@
 ---
 import { NAV, SITE } from '../config';
 import { url } from '../lib/url';
-import crucifijo from '../assets/crucifijo.svg';
+import crucifijo from '../assets/crucifijo.webp';
 
 const actual = Astro.url.pathname.replace(import.meta.env.BASE_URL.replace(/\/$/, ''), '') || '/';
 const activo = (href: string) =>
@@ -10,7 +10,7 @@ const activo = (href: string) =>
 <header class="cabecera">
   <div class="contenedor marca">
     <a href={url('/')} class="logo">
-      <img class="crucifijo" src={crucifijo.src} alt="" width="100" height="140" />
+      <img class="crucifijo" src={crucifijo.src} alt="" width={crucifijo.width} height={crucifijo.height} />
       <span class="rotulo">
         <span class="nombre">{SITE.nombre}</span>
         <span class="sub">{SITE.subtitulo}</span>
@@ -33,9 +33,9 @@ const activo = (href: string) =>
 
 <style>
   .cabecera { background: var(--carmesi) var(--damasco); }
-  .marca { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.55rem 0; }
+  .marca { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.3rem 0; }
   .logo { display: inline-flex; align-items: center; gap: 0.85rem; text-decoration: none; }
-  .crucifijo { height: 4.2rem; width: auto; }
+  .crucifijo { height: 5.6rem; width: auto; }
   .rotulo { display: flex; flex-direction: column; border-left: 1px solid #a8872f; padding-left: 0.9rem; }
   .nombre {
     font-family: var(--capitales);
@@ -59,7 +59,7 @@ const activo = (href: string) =>
     white-space: nowrap;
   }
   .lema { font-family: var(--titulares); font-style: italic; font-size: 1.15rem; color: #e9d08a; }
-  @media (max-width: 700px) { .lema { display: none; } .marca { justify-content: center; } .crucifijo { height: 3.4rem; } }
+  @media (max-width: 700px) { .lema { display: none; } .marca { justify-content: center; } .crucifijo { height: 4.4rem; } }
   .nav { background: linear-gradient(180deg, #f6e7b8, #e2c77f); border-top: 3px double #8a6a1f; border-bottom: 3px double #8a6a1f; }
   ul { list-style: none; margin: 0; padding: 0; }
   .menu { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.2rem 1.6rem; padding: 0.45rem 0; margin-inline: auto; }
