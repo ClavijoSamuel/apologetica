@@ -1,0 +1,58 @@
+/* ───────── Animaciones sutiles ─────────
+   Todas se anulan con «reducir movimiento» (ver al final). */
+
+/* 1. Latido lento del resplandor de los corazones */
+@keyframes latido {
+  0%, 100% { filter: drop-shadow(0 0 22px rgba(201, 169, 90, 0.35)); }
+  50% { filter: drop-shadow(0 0 40px rgba(232, 196, 110, 0.7)); }
+}
+.corazones { animation: latido 6s ease-in-out infinite; }
+
+/* 3. Deriva muy lenta de la flor de lis de fondo */
+@keyframes deriva { to { background-position: 90px 90px; } }
+.franja::after { animation: deriva 90s linear infinite; }
+
+/* 2. Aparición al desplazarse (la activa un guion en Base.astro) */
+.js .revelar {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+  transition-delay: calc(var(--n, 0) * 90ms);
+}
+.js .revelar.visible { opacity: 1; transform: none; }
+
+/* Entrada del texto de la franja */
+@keyframes entrar { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+.hornacina > *, .encabezado .contenedor > :not(.corazones) { animation: entrar 0.8s ease both; }
+.hornacina > :nth-child(2), .encabezado h1 { animation-delay: 0.1s; }
+.hornacina > :nth-child(3), .encabezado .latin { animation-delay: 0.2s; }
+.hornacina > :nth-child(4), .encabezado .intro { animation-delay: 0.3s; }
+
+/* 4. Subrayado dorado del menú que se dibuja y desplegable con fundido */
+.nav a, .grupo-boton { background: linear-gradient(var(--burdeos), var(--burdeos)) 0 100% / 0 1px no-repeat; transition: background-size 0.35s ease, color 0.2s; }
+.nav a:hover, .grupo:hover .grupo-boton { background-size: 100% 1px; }
+@keyframes desplegar { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+.grupo:hover .sub, .grupo:focus-within .sub { animation: desplegar 0.25s ease both; }
+
+/* 5. Brillo dorado que cruza las portadas al pasar el ratón */
+.tarjeta .portada { position: relative; }
+.tarjeta .portada::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(105deg, transparent 35%, rgba(255, 236, 170, 0.35) 50%, transparent 65%);
+  transform: translateX(-120%);
+}
+.tarjeta a:hover .portada::after { transform: translateX(120%); transition: transform 0.9s ease; }
+
+/* 6. Botones: ligero levantamiento */
+.boton { transition: background 0.2s, color 0.2s, border-color 0.2s, transform 0.2s, box-shadow 0.2s; }
+.boton:hover { transform: translateY(-2px); box-shadow: 0 8px 16px -10px rgba(0, 0, 0, 0.5); }
+
+/* 7. Cambio de tema con fundido */
+html.cambiando-tema, html.cambiando-tema *, html.cambiando-tema *::before, html.cambiando-tema *::after {
+  transition: background-color 0.35s ease, color 0.35s ease, border-color 0.35s ease !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .revelar { opacity: 1; transform: none; }
+  .corazones, .franja::after, .hornacina > *, .encabezado .contenedor > * { animation: none !important; }
+}

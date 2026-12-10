@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import '../styles/barroco.css';
 import '../styles/tema-oscuro.css';
+import '../styles/animaciones.css';
 import { SITE } from '../config';
 import Cabecera from '../components/Cabecera.astro';
 import Pie from '../components/Pie.astro';
@@ -33,6 +34,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
         try { t = localStorage.getItem('tema'); } catch (e) {}
         if (t !== 'oscuro' && t !== 'claro') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'oscuro' : 'claro';
         document.documentElement.dataset.tema = t;
+        document.documentElement.classList.add('js');
       })();
     </script>
   </head>
@@ -43,5 +45,24 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
       <slot />
     </main>
     <Pie />
+    <script>
+      const sel = '.seccion-titulo, .anuncios li, .ultimos, .biblia, .rejilla > li, .secciones > a, .lamina, .prosa > *, .pie';
+      const items = [...document.querySelectorAll<HTMLElement>(sel)];
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((es) => es.forEach((e) => {
+          if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
+        }), { threshold: 0.12, rootMargin: '0px 0px -5% 0px' });
+        items.forEach((el, i) => {
+          el.classList.add('revelar');
+          el.style.setProperty('--n', String(i % 4));
+          io.observe(el);
+        });
+      } else items.forEach((el) => el.classList.add('visible'));
+      document.getElementById('boton-tema')?.addEventListener('click', () => {
+        const h = document.documentElement;
+        h.classList.add('cambiando-tema');
+        setTimeout(() => h.classList.remove('cambiando-tema'), 450);
+      });
+    </script>
   </body>
 </html>
