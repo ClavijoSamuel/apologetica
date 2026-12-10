@@ -2,7 +2,6 @@
 import Base from '../layouts/Base.astro';
 import Encabezado from '../components/Encabezado.astro';
 import Filete from '../components/Filete.astro';
-import { SITE } from '../config';
 
 // Horas aproximadas según la costumbre tradicional (hora solar).
 const horas = [
@@ -73,7 +72,7 @@ const pos = (h: number, r = R) => {
       </button>
       <button type="button" role="tab" aria-selected="false" data-rito="novus">
         <span class="rito-nombre">Novus Ordo</span>
-        <span class="rito-sub">Liturgia Horarum · Breviarium Gregorianum</span>
+        <span class="rito-sub">Liturgia de las Horas · en castellano</span>
       </button>
     </div>
 
@@ -94,10 +93,18 @@ const pos = (h: number, r = R) => {
     </div>
 
     <div class="rito-panel" data-panel="novus" hidden>
-      <div class="marco-novus">
-        <iframe id="novus-frame" title="Liturgia de las Horas en Breviarium Gregorianum" data-src={SITE.gregoriano} loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <div class="barra lamina">
+        <div class="campo">
+          <label for="novus-fecha">Día</label>
+          <select id="novus-fecha"><option>Cargando…</option></select>
+        </div>
+        <div class="horas-botones" id="novus-horas" role="group" aria-label="Hora"></div>
       </div>
-      <p class="fuente">Contenido de <a href={SITE.gregoriano} target="_blank" rel="noopener">Breviarium Gregorianum</a>, con el oficio del día y sus partituras. Si no se ve bien aquí, <a href={SITE.gregoriano} target="_blank" rel="noopener">ábrelo en una pestaña nueva ↗</a>.</p>
+      <p class="titulo-dia" id="novus-dia"></p>
+      <article class="oficio novus" id="novus-texto" aria-live="polite">
+        <p class="cargando">Cargando la Liturgia de las Horas…</p>
+      </article>
+      <p class="fuente">Textos: <a href="https://breviarium.es/" target="_blank" rel="noopener">Breviarium</a>, proyecto libre de la Liturgia de las Horas. También puedes rezarla en su <a href="https://app.breviarium.es/" target="_blank" rel="noopener">aplicación ↗</a>.</p>
     </div>
   </section>
 
@@ -158,10 +165,22 @@ const pos = (h: number, r = R) => {
   .titulo-dia :global(.c-purple), .oficio :global(.c-purple) { color: #5b2a74; }
   .titulo-dia :global(.c-blue), .oficio :global(.c-blue) { color: #1e4b8f; }
   .titulo-dia :global(.c-green), .oficio :global(.c-green) { color: #2c6e2f; }
+  .novus { max-width: 44rem; margin: 0 auto; }
+  .novus :global(.bloque-hora) { padding: 0.8rem 0 1rem; border-bottom: 1px solid rgba(203, 185, 143, 0.45); }
+  .novus :global(.bloque-hora p) { margin: 0 0 0.6rem; }
+  .novus :global(.himno p), .novus :global(.salmo p) { margin-bottom: 0.9rem; }
+  .novus :global(.ant) { font-style: italic; }
+  .novus :global(.cita) { font-style: italic; color: var(--rubrica); font-size: 0.95em; }
+  .novus :global(.tit) { font-weight: 600; }
+  .novus :global(.cita-t) { font-family: var(--serif); font-style: italic; letter-spacing: 0; text-transform: none; color: var(--tinta-suave); font-size: 0.95rem; margin-left: 0.4rem; }
+  .novus :global(.gloria) { color: var(--tinta-suave); }
+  .novus :global(.salmo + .salmo) { margin-top: 1.2rem; padding-top: 1rem; border-top: 1px dotted var(--linea); }
+  .novus :global(.prez) { padding-left: 1rem; border-left: 2px solid var(--oro); }
+  .novus :global(details) { border: 1px solid var(--linea); padding: 0.6rem 1rem; margin: 0.8rem 0; background: rgba(255, 252, 243, 0.6); }
+  .novus :global(summary) { cursor: pointer; font-family: var(--capitales); color: var(--rubrica); letter-spacing: 0.08em; }
+  .titulo-dia :global(.celebracion) { color: var(--color-lit, var(--burdeos)); filter: brightness(0.75); font-weight: 600; }
   .cargando, .fallo { text-align: center; font-style: italic; color: var(--tinta-suave); padding: 2rem 0; }
   .fuente { text-align: center; font-size: 0.95rem; font-style: italic; color: var(--tinta-suave); margin-top: 1.5rem; }
-  .marco-novus { border: 1px solid var(--linea); outline: 1px solid var(--linea); outline-offset: 4px; background: #fff; }
-  .marco-novus iframe { display: block; width: 100%; height: 85vh; min-height: 36rem; border: 0; }
   @media (max-width: 720px) {
     .ritos { grid-template-columns: 1fr; }
     .cols-oficio { display: none; }
@@ -193,62 +212,70 @@ const pos = (h: number, r = R) => {
 
   // ---------- Rezar el Oficio ----------
   const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
-  const relojAOficio: Record<string, string> = { maitines: 'matutinum', laudes: 'laudes', prima: 'prima', tercia: 'tertia', sexta: 'sexta', nona: 'nona', visperas: 'vesperae', completas: 'completorium' };
-  const selFecha = document.getElementById('oficio-fecha') as HTMLSelectElement;
-  const cajaHoras = document.getElementById('oficio-horas')!;
-  const texto = document.getElementById('oficio-texto')!;
-  const tituloDia = document.getElementById('oficio-dia')!;
-  let horaOficio = relojAOficio[actual.dataset.id!];
-  let indice: { horas: { id: string; nombre: string }[]; dias: Record<string, string> } | null = null;
-
   const local = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
   const fechaBonita = (iso: string) => new Date(iso + 'T12:00:00').toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long' });
 
-  async function cargarHora() {
-    if (!indice) return;
-    cajaHoras.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.hora === horaOficio)));
-    texto.innerHTML = '<p class="cargando">Cargando el Oficio…</p>';
-    try {
-      const r = await fetch(`${BASE}/oficio/${selFecha.value}/${horaOficio}.html`);
-      if (!r.ok) throw new Error();
-      const html = await r.text();
-      const m = html.match(/<header class="dia">([\s\S]*?)<\/header>/);
-      tituloDia.innerHTML = m ? m[1] : '';
-      texto.innerHTML = html.replace(/<header class="dia">[\s\S]*?<\/header>/, '');
-    } catch {
-      texto.innerHTML = '<p class="fallo">No se ha podido cargar esta hora. Puedes rezarla en <a href="https://www.divinumofficium.com/" target="_blank" rel="noopener">divinumofficium.com</a>.</p>';
+  /** Visor de un oficio generado (tradicional o actual). */
+  function visor(pref: string, carpeta: string, reloj: Record<string, string>, enlaceFallo: string) {
+    const selFecha = document.getElementById(`${pref}-fecha`) as HTMLSelectElement;
+    const cajaHoras = document.getElementById(`${pref}-horas`)!;
+    const texto = document.getElementById(`${pref}-texto`)!;
+    const tituloDia = document.getElementById(`${pref}-dia`)!;
+    const fallo = (m: string) => `<p class="fallo">${m} Puedes rezarlo en <a href="${enlaceFallo}" target="_blank" rel="noopener">${enlaceFallo.replace(/^https:\/\/(www\.)?|\/$/g, '')}</a>.</p>`;
+    let hora = reloj[actual.dataset.id!];
+    let listo = false;
+
+    async function cargar() {
+      if (!listo) return;
+      cajaHoras.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.hora === hora)));
+      texto.innerHTML = '<p class="cargando">Cargando…</p>';
+      try {
+        const r = await fetch(`${BASE}/${carpeta}/${selFecha.value}/${hora}.html`);
+        if (!r.ok) throw new Error();
+        const html = await r.text();
+        const m = html.match(/<header class="dia">([\s\S]*?)<\/header>/);
+        tituloDia.innerHTML = m ? m[1] : '';
+        texto.innerHTML = html.replace(/<header class="dia">[\s\S]*?<\/header>/, '');
+      } catch {
+        texto.innerHTML = fallo('No se ha podido cargar esta hora.');
+      }
     }
+
+    (async () => {
+      let indice: { horas: { id: string; nombre: string }[]; dias: Record<string, string> };
+      try {
+        const r = await fetch(`${BASE}/${carpeta}/indice.json`);
+        if (!r.ok) throw new Error();
+        indice = await r.json();
+      } catch {
+        selFecha.innerHTML = '<option>—</option>';
+        texto.innerHTML = fallo('El Oficio de hoy aún no está disponible aquí.');
+        return;
+      }
+      const hoy = local(new Date());
+      const fechas = Object.keys(indice.dias).filter((f) => f >= hoy);
+      selFecha.innerHTML = fechas.map((f) => `<option value="${f}">${f === hoy ? 'Hoy, ' : ''}${fechaBonita(f)}</option>`).join('');
+      cajaHoras.innerHTML = indice.horas.map((h) => `<button type="button" data-hora="${h.id}" aria-pressed="false">${h.nombre}</button>`).join('');
+      cajaHoras.querySelectorAll<HTMLButtonElement>('button').forEach((b) => b.addEventListener('click', () => { hora = b.dataset.hora!; cargar(); }));
+      selFecha.addEventListener('change', cargar);
+      if (!indice.horas.some((h) => h.id === hora)) hora = indice.horas[0].id;
+      listo = true;
+      cargar();
+    })();
+
+    return { desdeReloj: (id: string) => { hora = reloj[id]; cargar(); } };
   }
 
-  async function iniciarOficio() {
-    try {
-      const r = await fetch(`${BASE}/oficio/indice.json`);
-      if (!r.ok) throw new Error();
-      indice = await r.json();
-    } catch {
-      selFecha.innerHTML = '<option>—</option>';
-      texto.innerHTML = '<p class="fallo">El Oficio de hoy aún no está disponible aquí. Puedes rezarlo en <a href="https://www.divinumofficium.com/" target="_blank" rel="noopener">divinumofficium.com</a>.</p>';
-      return;
-    }
-    const hoy = local(new Date());
-    const fechas = Object.keys(indice!.dias).filter((f) => f >= hoy);
-    selFecha.innerHTML = fechas.map((f) => `<option value="${f}">${f === hoy ? 'Hoy, ' : ''}${fechaBonita(f)}</option>`).join('');
-    cajaHoras.innerHTML = indice!.horas.map((h) => `<button type="button" data-hora="${h.id}" aria-pressed="false">${h.nombre}</button>`).join('');
-    cajaHoras.querySelectorAll<HTMLButtonElement>('button').forEach((b) => b.addEventListener('click', () => { horaOficio = b.dataset.hora!; cargarHora(); }));
-    selFecha.addEventListener('change', cargarHora);
-    cargarHora();
-  }
-  iniciarOficio();
+  const vetus = visor('oficio', 'oficio', { maitines: 'matutinum', laudes: 'laudes', prima: 'prima', tercia: 'tertia', sexta: 'sexta', nona: 'nona', visperas: 'vesperae', completas: 'completorium' }, 'https://www.divinumofficium.com/');
+  const novus = visor('novus', 'oficio-novus', { maitines: 'officium', laudes: 'laudes', prima: 'laudes', tercia: 'tertia', sexta: 'sexta', nona: 'nona', visperas: 'vesperae', completas: 'completorium' }, 'https://app.breviarium.es/');
 
-  // Al pulsar una hora en el reloj, se abre también en el Oficio tradicional
-  botones.forEach((b) => b.addEventListener('click', () => { horaOficio = relojAOficio[b.dataset.id!]; cargarHora(); }));
+  // Al pulsar una hora en el reloj, se abre también en los dos oficios
+  botones.forEach((b) => b.addEventListener('click', () => { vetus.desdeReloj(b.dataset.id!); novus.desdeReloj(b.dataset.id!); }));
 
   // Pestañas de rito; el marco de Breviarium solo se carga al abrirlo
   const ritos = [...document.querySelectorAll<HTMLButtonElement>('[data-rito]')];
   ritos.forEach((t) => t.addEventListener('click', () => {
     ritos.forEach((x) => x.setAttribute('aria-selected', String(x === t)));
     document.querySelectorAll<HTMLElement>('.rito-panel').forEach((p) => (p.hidden = p.dataset.panel !== t.dataset.rito));
-    const f = document.getElementById('novus-frame') as HTMLIFrameElement;
-    if (t.dataset.rito === 'novus' && !f.src) f.src = f.dataset.src!;
   }));
 </script>

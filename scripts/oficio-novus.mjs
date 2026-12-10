@@ -1,0 +1,193 @@
+#!/usr/bin/env node
+/**
+ * Genera la Liturgia de las Horas (forma ordinaria, en castellano) de los
+ * próximos días con la librería libre de Breviarium (https://breviarium.es,
+ * paquete npm «breviarium», licencia MIT).
+ *
+ * Uso: node scripts/oficio-novus.mjs [días]
+ * Escribe public/oficio-novus/AAAA-MM-DD/<hora>.html y public/oficio-novus/indice.json.
+ */
+import Breviarium from 'breviarium';
+import { mkdirSync, writeFileSync, rmSync } from 'node:fs';
+import { join, resolve } from 'node:path';
+
+const dias = Number(process.argv[2] ?? 10);
+const salida = resolve('public/oficio-novus');
+
+const HORAS = [
+  { id: 'officium', nombre: 'Oficio de lectura' },
+  { id: 'laudes', nombre: 'Laudes' },
+  { id: 'tertia', nombre: 'Tercia' },
+  { id: 'sexta', nombre: 'Sexta' },
+  { id: 'nona', nombre: 'Nona' },
+  { id: 'vesperae', nombre: 'Vísperas' },
+  { id: 'completorium', nombre: 'Completas' },
+];
+
+// ---------- Formato de los textos de Breviarium ----------
+const ok = (v) => typeof v === 'string' && v.trim() !== '';
+const inline = (s) =>
+  String(s)
+    .replace(/\$([^$]*)\$/g, '<span class="r">$1</span>')
+    .replace(/(^|[\s(«"¡¿—-])_([^_\n]+?)_(?=$|[\s.,;:!?)»"—-])/gm, '$1<em>$2</em>')
+    .replace(/<span class='title-color'>/g, '<span class="r">');
+const parrafos = (s) =>
+  ok(s) ? String(s).trim().split(/\n\s*\n/).map((p) => `<p>${inline(p).replace(/\n/g, '<br/>')}</p>`).join('') : '';
+const lista = (a) => (Array.isArray(a) ? a : [a]).filter(ok).map((x) => `<p>${inline(x)}</p>`).join('');
+const sec = (titulo, cuerpo, cls = '') => (cuerpo ? `<section class="bloque-hora ${cls}"><h4>${titulo}</h4>${cuerpo}</section>` : '');
+const ant = (a) => (ok(a) ? `<p class="ant"><span class="r">Ant.</span> ${inline(a)}</p>` : '');
+
+const GLORIA = '<p class="gloria">Gloria al Padre, y al Hijo, y al Espíritu Santo.<br/>Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.</p>';
+const inicio = (aleluya, invitatorio = false) =>
+  invitatorio
+    ? ''
+    : `<section class="bloque-hora"><p><span class="r">℣.</span> Dios mío, ven en mi auxilio.<br/><span class="r">℟.</span> Señor, date prisa en socorrerme.</p>${GLORIA}${aleluya ? '<p>Aleluya.</p>' : ''}</section>`;
+
+function salmodia(o) {
+  const ps = ['primer', 'segundo', 'tercer']
+    .map((n) => ({ cita: o[`${n}_salmo_cita`], texto: o[`${n}_salmo_texto`], ant: ok(o[`${n}_salmo_antifona`]) ? o[`${n}_salmo_antifona`] : '' }))
+    .filter((p) => ok(p.texto));
+  let vigente = '';
+  const out = ps.map((p, i) => {
+    if (p.ant) vigente = p.ant;
+    const siguiente = ps[i + 1];
+    // La antífona se repite al final si el siguiente salmo tiene la suya o si es el último
+    const cierre = !siguiente || siguiente.ant ? vigente : '';
+    return `<div class="salmo">${ant(p.ant)}${ok(p.cita) ? `<p class="cita">${inline(p.cita)}</p>` : ''}${parrafos(p.texto)}${GLORIA}${ant(cierre)}</div>`;
+  }).join('');
+  return sec('Salmodia', out);
+}
+
+const BENEDICTUS = `Bendito sea el Señor, Dios de Israel,\nporque ha visitado y redimido a su pueblo,\nsuscitándonos una fuerza de salvación\nen la casa de David, su siervo,\nsegún lo había predicho desde antiguo\npor boca de sus santos profetas.\n\nEs la salvación que nos libra de nuestros enemigos\ny de la mano de todos los que nos odian;\nrealizando la misericordia\nque tuvo con nuestros padres,\nrecordando su santa alianza\ny el juramento que juró a nuestro padre Abrahán.\n\nPara concedernos que, libres de temor,\narrancados de la mano de los enemigos,\nle sirvamos con santidad y justicia,\nen su presencia, todos nuestros días.\n\nY a ti, niño, te llamarán profeta del Altísimo,\nporque irás delante del Señor\na preparar sus caminos,\nanunciando a su pueblo la salvación,\nel perdón de sus pecados.\n\nPor la entrañable misericordia de nuestro Dios,\nnos visitará el sol que nace de lo alto,\npara iluminar a los que viven en tinieblas\ny en sombra de muerte,\npara guiar nuestros pasos\npor el camino de la paz.`;
+const MAGNIFICAT = `Proclama mi alma la grandeza del Señor,\nse alegra mi espíritu en Dios, mi salvador;\nporque ha mirado la humillación de su esclava.\n\nDesde ahora me felicitarán todas las generaciones,\nporque el Poderoso ha hecho obras grandes por mí:\nsu nombre es santo,\ny su misericordia llega a sus fieles\nde generación en generación.\n\nÉl hace proezas con su brazo:\ndispersa a los soberbios de corazón,\nderriba del trono a los poderosos\ny enaltece a los humildes,\na los hambrientos los colma de bienes\ny a los ricos los despide vacíos.\n\nAuxilia a Israel, su siervo,\nacordándose de la misericordia\n—como lo había prometido a nuestros padres—\nen favor de Abrahán y su descendencia por siempre.`;
+const NUNC = `Ahora, Señor, según tu promesa,\npuedes dejar a tu siervo irse en paz.\nPorque mis ojos han visto a tu Salvador,\na quien has presentado ante todos los pueblos:\nluz para alumbrar a las naciones\ny gloria de tu pueblo Israel.`;
+const PADRENUESTRO = '<p>Padre nuestro, que estás en el cielo, santificado sea tu Nombre; venga a nosotros tu reino; hágase tu voluntad en la tierra como en el cielo. Danos hoy nuestro pan de cada día; perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden; no nos dejes caer en la tentación, y líbranos del mal.</p>';
+const CONCLUSION = '<p>El Señor nos bendiga, nos guarde de todo mal y nos lleve a la vida eterna.<br/><span class="r">℟.</span> Amén.</p>';
+
+const canticoEv = (titulo, cita, antifona, texto) =>
+  sec(`${titulo} <span class="cita-t">${cita}</span>`, `${ant(antifona)}${parrafos(texto)}${GLORIA}${ant(antifona)}`);
+
+function laudesVisperas(o, esLaudes, aleluya) {
+  return [
+    inicio(aleluya),
+    sec('Himno', parrafos(o.himno), 'himno'),
+    salmodia(o),
+    sec(`Lectura breve${ok(o.lectura_biblica_cita) ? ` <span class="cita-t">${inline(o.lectura_biblica_cita)}</span>` : ''}`, parrafos(o.lectura_biblica)),
+    sec('Responsorio breve', lista(o.responsorios)),
+    esLaudes ? canticoEv('Cántico evangélico', 'Benedictus · Lc 1, 68-79', o.cantico_evangelico_antifona, BENEDICTUS) : canticoEv('Cántico evangélico', 'Magníficat · Lc 1, 46-55', o.cantico_evangelico_antifona, MAGNIFICAT),
+    sec('Preces', `${parrafos(o.preces_intro)}${ok(o.preces_respuesta) ? `<p class="resp"><em>${inline(o.preces_respuesta)}</em></p>` : ''}${(o.preces_contenido ?? []).filter(ok).map((p) => `<p class="prez">${inline(p).replace(/\n/g, '<br/>')}</p>`).join('')}`),
+    sec('Padre nuestro', `${parrafos(o.invitacion_padrenuestro)}${PADRENUESTRO}`),
+    sec('Oración', parrafos(o.oracion_final)),
+    sec('Conclusión', CONCLUSION),
+  ].join('');
+}
+
+function intermedia(o, aleluya) {
+  return [
+    inicio(aleluya),
+    sec('Himno', parrafos(o.himno), 'himno'),
+    salmodia(o),
+    sec(`Lectura breve${ok(o.lectura_biblica_cita) ? ` <span class="cita-t">${inline(o.lectura_biblica_cita)}</span>` : ''}`, parrafos(o.lectura_biblica)),
+    sec('Versículo', lista(o.responsorios)),
+    sec('Oración', parrafos(o.oracion_final)),
+    sec('Conclusión', '<p><span class="r">℣.</span> Bendigamos al Señor.<br/><span class="r">℟.</span> Demos gracias a Dios.</p>'),
+  ].join('');
+}
+
+function officium(o, aleluya, invit, salmoInv) {
+  const s = 'a'; // ciclo anual de lecturas
+  return [
+    invitatorio(invit, salmoInv),
+    inicio(aleluya),
+    sec('Himno', parrafos(o.himno), 'himno'),
+    salmodia(o),
+    sec('Versículo', lista(o.responsorio1)),
+    sec('Primera lectura', `${ok(o[`lectura_biblica_cita_${s}`]) ? `<p class="cita">${inline(o[`lectura_biblica_cita_${s}`])}</p>` : ''}${ok(o[`lectura_biblica_titulo_${s}`]) ? `<p class="tit">${inline(o[`lectura_biblica_titulo_${s}`])}</p>` : ''}${parrafos(o[`lectura_biblica_texto_${s}`])}`),
+    sec('Responsorio', lista(o[`responsorio2_${s}`])),
+    sec('Segunda lectura', `${ok(o[`lectura_patristica_cita_${s}`]) ? `<p class="cita">${inline(o[`lectura_patristica_cita_${s}`])}</p>` : ''}${ok(o[`lectura_patristica_titulo_${s}`]) ? `<p class="tit">${inline(o[`lectura_patristica_titulo_${s}`])}</p>` : ''}${parrafos(o[`lectura_patristica_texto_${s}`])}`),
+    sec('Responsorio', lista(o[`responsorio3_${s}`])),
+    sec('Oración', parrafos(o.oracion_final)),
+  ].join('');
+}
+
+function invitatorio(inv, salmo) {
+  if (!inv?.val) return '';
+  return `<details class="invitatorio"><summary>Invitatorio <span class="cita-t">si es la primera oración del día</span></summary>
+<p><span class="r">℣.</span> Señor, ábreme los labios.<br/><span class="r">℟.</span> Y mi boca proclamará tu alabanza.</p>
+${ant(inv.val)}${salmo ? `<p class="cita">${inline(salmo.title)}</p>${salmo.psalm}` : ''}${GLORIA}${ant(inv.val)}</details>`;
+}
+
+function completorium(o, aleluya, pascua) {
+  return [
+    inicio(aleluya),
+    sec('Examen de conciencia', '<p class="nota">Breve pausa en silencio para examinar la conciencia y pedir perdón a Dios.</p>'),
+    sec('Himno', parrafos(o.himno), 'himno'),
+    salmodia(o),
+    sec(`Lectura breve${ok(o.lectura_biblica_cita) ? ` <span class="cita-t">${inline(o.lectura_biblica_cita)}</span>` : ''}`, parrafos(o.lectura_biblica_texto)),
+    sec('Responsorio breve', lista(pascua ? o.responsorio_pascua : o.responsorio)),
+    canticoEv('Cántico evangélico', 'Nunc dimittis · Lc 2, 29-32', o.cantico_evangelico_antifona, NUNC),
+    sec('Oración', parrafos(o.final)),
+    sec('Bendición', '<p>El Señor todopoderoso nos conceda una noche tranquila y una santa muerte.<br/><span class="r">℟.</span> Amén.</p>'),
+    sec('Antífona final a la Virgen', '<p>Dios te salve, Reina y Madre de misericordia, vida, dulzura y esperanza nuestra; Dios te salve. A ti llamamos los desterrados hijos de Eva; a ti suspiramos, gimiendo y llorando en este valle de lágrimas. Ea, pues, Señora, abogada nuestra, vuelve a nosotros esos tus ojos misericordiosos; y después de este destierro muéstranos a Jesús, fruto bendito de tu vientre. ¡Oh clementísima, oh piadosa, oh dulce Virgen María!</p>'),
+  ].join('');
+}
+
+// ---------- Generación ----------
+const b = new Breviarium();
+const salmosInv = await b.getInvitatoriumPsalms().catch(() => []);
+const hoy = new Date();
+rmSync(salida, { recursive: true, force: true });
+const indice = { generado: hoy.toISOString(), fuente: 'Breviarium (breviarium.es)', horas: HORAS, dias: {} };
+
+for (let i = -1; i < dias; i++) {
+  const d = new Date(Date.UTC(hoy.getUTCFullYear(), hoy.getUTCMonth(), hoy.getUTCDate() + i, 12));
+  const fecha = d.toISOString().slice(0, 10);
+  const dl = new Date(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate(), 12);
+  const dir = join(salida, fecha);
+  mkdirSync(dir, { recursive: true });
+  try {
+    const info = await b.getLiturgyInformation(dl);
+    const temporadas = info.seasons ?? [];
+    const cuaresma = temporadas.includes('LENT') || temporadas.includes('PASCHAL_TRIDUUM');
+    const pascua = temporadas.includes('EASTER_TIME') || temporadas.includes('EASTER');
+    const aleluya = !cuaresma;
+    const cabecera = `<span class="celebracion" style="--color-lit:${info.color_hex ?? '#6e1423'}">${info.celebration ?? ''}</span>${info.psaltery_week ? ` <span class="peq">· Semana ${info.psaltery_week} del salterio</span>` : ''}`;
+    indice.dias[fecha] = info.celebration ?? '';
+    const inv = await b.getInvitatorium(dl).catch(() => undefined);
+    const salmoInv = salmosInv[0];
+
+    const generar = {
+      officium: async () => { const o = await b.getOfficium(dl); return o && officium(o, aleluya, inv, salmoInv); },
+      laudes: async () => {
+        const op = (await b.getLaudes(dl)) ?? [];
+        return op.length ? invitatorio(inv, salmoInv) + op.map((o, k) => (op.length > 1 ? `<details class="opcion" ${k ? '' : 'open'}><summary>Opción ${k + 1}</summary>${laudesVisperas(o, true, aleluya)}</details>` : laudesVisperas(o, true, aleluya))).join('') : '';
+      },
+      tertia: async () => { const o = await b.getTertia(dl); return o && intermedia(o, aleluya); },
+      sexta: async () => { const o = await b.getSexta(dl); return o && intermedia(o, aleluya); },
+      nona: async () => { const o = await b.getNona(dl); return o && intermedia(o, aleluya); },
+      vesperae: async () => {
+        const op = (await b.getVesperae(dl)) ?? [];
+        return op.map((o, k) => {
+          const t = o.primeras_visperas ? 'I Vísperas' : `Opción ${k + 1}`;
+          const html = laudesVisperas(o, false, aleluya);
+          return op.length > 1 ? `<details class="opcion" ${k ? '' : 'open'}><summary>${t}</summary>${html}</details>` : html;
+        }).join('');
+      },
+      completorium: async () => { const o = await b.getCompletorium(dl); return o && completorium(o, aleluya, pascua); },
+    };
+
+    for (const h of HORAS) {
+      try {
+        const cuerpo = await generar[h.id]();
+        if (!cuerpo) throw new Error('sin contenido');
+        writeFileSync(join(dir, `${h.id}.html`), `<header class="dia">${cabecera}</header>\n${cuerpo}\n`);
+      } catch (e) {
+        console.warn(`[oficio-novus] ${fecha} ${h.nombre}: ${e.message}`);
+      }
+    }
+  } catch (e) {
+    console.warn(`[oficio-novus] ${fecha}: ${e.message}`);
+  }
+}
+writeFileSync(join(salida, 'indice.json'), JSON.stringify(indice, null, 1));
+console.log(`[oficio-novus] Generados ${Object.keys(indice.dias).length} días en ${salida}`);
