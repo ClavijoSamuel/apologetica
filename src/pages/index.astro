@@ -7,6 +7,7 @@ import Tarjeta from '../components/Tarjeta.astro';
 import { SITE } from '../config';
 import { url, fechaLarga } from '../lib/url';
 import columna from '../assets/columna.svg';
+import fronton from '../assets/fronton.svg';
 
 const hoy = new Date();
 const anuncios = (await getCollection('anuncios', (a) => !a.data.caduca || a.data.caduca >= hoy))
@@ -27,6 +28,7 @@ const secciones = [
 ---
 <Base>
   <section class="portico">
+    <img class="fronton contenedor" src={fronton.src} alt="" />
     <div class="retablo contenedor">
       <img class="columna" src={columna.src} alt="" />
       <div class="hornacina">
@@ -101,10 +103,11 @@ const secciones = [
   .portico {
     background: url('../assets/resplandor.svg') center 42% / 58rem no-repeat, var(--damasco), radial-gradient(ellipse at center, #6e1423, var(--noche) 85%);
     border-bottom: 6px double #c9a447;
-    padding: 3rem 0;
+    padding: 1.5rem 0 3rem;
     text-align: center;
     color: #f8edcc;
   }
+  .fronton { display: block; max-width: 46rem; margin-bottom: -0.5rem; }
   .retablo { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 1rem; }
   .columna { width: clamp(3rem, 9vw, 7rem); filter: drop-shadow(0 10px 12px rgba(0, 0, 0, 0.55)); }
   .columna.derecha { transform: scaleX(-1); }
