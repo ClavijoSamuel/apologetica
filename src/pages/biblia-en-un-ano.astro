@@ -1,0 +1,152 @@
+---
+import Base from '../layouts/Base.astro';
+import Encabezado from '../components/Encabezado.astro';
+import plan from '../data/plan-biblia.json';
+
+// Los 14 libros narrativos van en negrita, como en la plantilla del plan.
+const narrativo = /^(Génesis|Éxodo|Números|Josué|Jueces|[12] Samuel|[12] Reyes|Esdras|Nehemías|1 Macabeos|Lucas|Hechos) /;
+---
+<Base titulo="La Biblia en un año" descripcion="Plan de lectura de toda la Biblia católica en 365 días, con tu progreso guardado en el navegador.">
+  <Encabezado titulo="La Biblia en un año" latin="Tolle, lege">
+    <p>Toda la Biblia católica en 365 días. Marca cada día leído: tu progreso se guarda en este navegador.</p>
+  </Encabezado>
+
+  <section class="contenedor plan">
+    <div class="resumen">
+      <p class="cuenta" aria-live="polite"><strong id="leidos">0</strong> de 365 días <span id="porciento">(0 %)</span></p>
+      <progress id="total" max="365" value="0" aria-label="Progreso del plan"></progress>
+      <div class="acciones">
+        <button type="button" class="boton" id="seguir">Ir al día 1</button>
+        <button type="button" class="boton secundario" id="borrar">Borrar mi progreso</button>
+      </div>
+      <p class="aviso" id="sin-guardar" hidden>Este navegador no permite guardar datos: las marcas se perderán al cerrar la página.</p>
+      <p class="aviso">Si borras los datos del navegador o cambias de dispositivo, el progreso no se conserva.</p>
+    </div>
+
+    {plan.map((p) => (
+      <details class="periodo" style={`--color:${p.color}`}>
+        <summary>
+          <span class="nombre">{p.nombre}</span>
+          <span class="rango">Días {p.dias[0][0]}–{p.dias[p.dias.length - 1][0]}</span>
+          <span class="hechos"><b>0</b>/{p.dias.length}</span>
+        </summary>
+        <ol>
+          {p.dias.map(([dia, ...lecturas]) => (
+            <li id={`dia-${dia}`}>
+              <label>
+                <input type="checkbox" data-dia={dia} />
+                <span class="dia">Día {dia}</span>
+                <span class="lecturas">
+                  {lecturas.map((l) => l && <span class:list={{ narrativo: narrativo.test(String(l)) }}>{l}</span>)}
+                </span>
+              </label>
+            </li>
+          ))}
+        </ol>
+      </details>
+    ))}
+
+    <p class="fuente">
+      Plan de lectura de <a href="https://ascensionpress.com/pages/bibleinayear" target="_blank" rel="noopener">«La Biblia en un año» de Ascension</a>,
+      basado en la Cronología de la Biblia de Jeff Cavins (<span lang="en">The Great Adventure</span>). © 2021, todos los derechos reservados por sus autores.
+      Los salmos siguen la numeración hebrea.
+    </p>
+  </section>
+</Base>
+
+<script>
+  const CLAVE = 'biblia-en-un-ano';
+  const casillas = [...document.querySelectorAll<HTMLInputElement>('.plan input[data-dia]')];
+  const periodos = [...document.querySelectorAll<HTMLDetailsElement>('.periodo')];
+  const $ = (id: string) => document.getElementById(id)!;
+  const sinGuardar = () => ($('sin-guardar').hidden = false);
+
+  const leer = (): Set<number> => {
+    try { return new Set(JSON.parse(localStorage.getItem(CLAVE) || '[]')); }
+    catch { sinGuardar(); return new Set(); }
+  };
+  let hechos = leer();
+  const guardar = () => {
+    try { localStorage.setItem(CLAVE, JSON.stringify([...hechos])); }
+    catch { sinGuardar(); }
+  };
+  const siguiente = () => casillas.find((c) => !c.checked);
+
+  function pintar() {
+    casillas.forEach((c) => (c.checked = hechos.has(Number(c.dataset.dia))));
+    periodos.forEach((p) => {
+      p.querySelector('.hechos b')!.textContent = String(p.querySelectorAll('input:checked').length);
+    });
+    const n = casillas.filter((c) => c.checked).length;
+    $('leidos').textContent = String(n);
+    $('porciento').textContent = `(${Math.floor((n / 365) * 100)} %)`;
+    ($('total') as HTMLProgressElement).value = n;
+    const s = siguiente();
+    $('seguir').textContent = s ? `Ir al día ${s.dataset.dia}` : '¡Plan completado! Deo gratias';
+    ($('seguir') as HTMLButtonElement).disabled = !s;
+    ($('borrar') as HTMLButtonElement).hidden = n === 0;
+  }
+
+  casillas.forEach((c) => c.addEventListener('change', () => {
+    hechos = leer();
+    c.checked ? hechos.add(Number(c.dataset.dia)) : hechos.delete(Number(c.dataset.dia));
+    guardar();
+    pintar();
+  }));
+  $('seguir').addEventListener('click', () => {
+    const s = siguiente();
+    if (!s) return;
+    s.closest('details')!.open = true;
+    s.closest('li')!.scrollIntoView({ block: 'center' });
+    s.focus({ preventScroll: true });
+  });
+  $('borrar').addEventListener('click', () => {
+    if (!confirm('¿Borrar todos los días marcados?')) return;
+    hechos = new Set();
+    guardar();
+    pintar();
+  });
+  // Si hay otra pestaña abierta, mantener las dos al día
+  window.addEventListener('storage', (e) => { if (e.key === CLAVE) { hechos = leer(); pintar(); } });
+
+  pintar();
+  const actual = siguiente()?.closest('details');
+  if (actual) actual.open = true;
+</script>
+
+<style>
+  .plan { max-width: 52rem; }
+  .resumen { text-align: center; margin: 0 0 2rem; }
+  .cuenta { font-size: 1.4rem; margin-bottom: 0.4rem; }
+  progress { width: 100%; height: 0.8rem; appearance: none; border: 1px solid var(--oro); background: var(--papel); }
+  progress::-webkit-progress-bar { background: var(--papel); }
+  progress::-webkit-progress-value { background: #7a1c2e; }
+  progress::-moz-progress-bar { background: #7a1c2e; }
+  .acciones { display: flex; gap: 0.8rem; justify-content: center; flex-wrap: wrap; margin: 1rem 0; }
+  .aviso, .fuente { font-size: 0.95rem; font-style: italic; color: var(--tinta-suave); margin: 0; }
+  .fuente { margin-top: 2rem; text-align: center; }
+  .periodo { border: 1px solid var(--linea); border-left: 0.5rem solid var(--color); background: var(--papel); margin-bottom: 0.7rem; }
+  :global([data-tema='oscuro']) .periodo { border-left-color: color-mix(in srgb, var(--color) 70%, #fff); }
+  summary { cursor: pointer; display: flex; flex-wrap: wrap; gap: 0.2rem 1rem; align-items: baseline; padding: 0.8rem 1rem; }
+  summary::before { content: '▸'; color: var(--oro); }
+  .periodo[open] summary::before { content: '▾'; }
+  summary .nombre { font-size: 1.3rem; }
+  .rango { color: var(--tinta-suave); font-style: italic; font-size: 1rem; }
+  .hechos { margin-left: auto; }
+  .hechos b { font-weight: 600; }
+  ol { list-style: none; margin: 0; padding: 0; }
+  li { border-top: 1px solid var(--linea); }
+  label { display: grid; grid-template-columns: auto 4.5rem 1fr; gap: 0.8rem; align-items: center; padding: 0.55rem 1rem; cursor: pointer; margin: 0; font-family: var(--serif); font-size: 1rem; letter-spacing: normal; text-transform: none; color: var(--tinta); }
+  input { width: 1.25rem; height: 1.25rem; margin: 0; accent-color: #7a1c2e; }
+  .dia { color: var(--tinta-suave); font-size: 1rem; white-space: nowrap; }
+  .lecturas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 0.8rem; font-size: 1.05rem; line-height: 1.4; }
+  .narrativo { font-weight: 600; }
+  /* Sin segunda lectura, el salmo se queda en la tercera columna */
+  .lecturas > span:nth-child(2):last-child { grid-column: 3; }
+  input:checked ~ .lecturas { opacity: 0.55; }
+  @media (max-width: 620px) {
+    .lecturas { grid-template-columns: 1fr; }
+    .lecturas > span:nth-child(2):last-child { grid-column: auto; }
+    label { grid-template-columns: auto 3.8rem 1fr; padding-inline: 0.7rem; }
+  }
+</style>

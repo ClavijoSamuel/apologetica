@@ -37,10 +37,12 @@ export const NAV = [
   { href: '/', label: 'Inicio' },
   { href: '/biblioteca', label: 'Biblioteca' },
   { href: '/biblioteca/biblia-apologetica', label: 'Biblia Apologética' },
+  { href: '/biblioteca/doctrinas-explicadas', label: 'Doctrinas explicadas' },
   { href: '/canal', label: 'El Canal' },
   { href: '/devocionario', label: 'Devocionario' },
   { href: '/liturgia-de-las-horas', label: 'Liturgia de las Horas' },
   { href: '/gregoriano', label: 'Gregoriano' },
+  { href: '/biblia-en-un-ano', label: 'La Biblia en un año' },
   { href: '/vocacion', label: '¿Dudas vocacionales?' },
   { href: '/acerca-de-mi', label: 'Acerca de mí' },
 ];
@@ -50,10 +52,12 @@ export const MENU: ({ label: string; href: string } | { label: string; grupo: { 
   { label: 'Doctrina Católica', grupo: [
     { href: '/biblioteca', label: 'Biblioteca' },
     { href: '/biblioteca/biblia-apologetica', label: 'Biblia Apologética' },
+    { href: '/biblioteca/doctrinas-explicadas', label: 'Doctrinas explicadas' },
   ] },
   { href: '/canal', label: 'El canal' },
   { label: 'Orar', grupo: [
     { href: '/devocionario', label: 'Devocionario' },
+    { href: '/biblia-en-un-ano', label: 'La Biblia en un año' },
     { href: '/liturgia-de-las-horas', label: 'Liturgia de las Horas' },
     { href: '/gregoriano', label: 'Canto gregoriano' },
   ] },

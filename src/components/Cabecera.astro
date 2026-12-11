@@ -150,4 +150,11 @@ const grupoActivo = (g: { href: string }[]) => g.some((x) => activo(x.href));
     .apellido { display: none; }
     .nombre { font-size: 0.8rem; letter-spacing: 0.12em; }
   }
+  /* Móviles muy estrechos: que el botón del tema no se salga */
+  @media (max-width: 400px) {
+    .barra { gap: 0.6rem; width: calc(100% - 1.5rem); }
+    .logo { gap: 0.5rem; }
+    .crucifijo { padding-right: 0.5rem; }
+    .menu-movil summary { letter-spacing: 0.08em; }
+  }
 </style>
