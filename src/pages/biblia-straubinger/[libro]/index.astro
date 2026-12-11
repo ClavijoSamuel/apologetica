@@ -1,0 +1,24 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Encabezado from '../../../components/Encabezado.astro';
+import { libros, CREDITO, type Libro } from '../../../lib/biblia';
+import { url } from '../../../lib/url';
+import '../../../styles/biblia.css';
+
+export function getStaticPaths() {
+  return libros.map((l) => ({ params: { libro: l.slug }, props: { l } }));
+}
+const { l } = Astro.props as { l: Libro };
+---
+<Base titulo={`${l.nombre} (Biblia Straubinger)`} descripcion={`${l.nombre} con los comentarios de Mons. Straubinger.`}>
+  <Encabezado titulo={l.nombre} />
+  <section class="contenedor biblia-pagina">
+    <ul class="lista-biblia">
+      {l.capitulos.map((c) => (
+        <li><a href={url(`/biblia-straubinger/${l.slug}/${c.id}/`)}>{c.id === 'introduccion' ? 'Introducción' : l.slug === 'salmos' ? c.etiqueta : c.id}</a></li>
+      ))}
+    </ul>
+    <p><a href={url('/biblia-straubinger/')}>Todos los libros</a></p>
+    <p class="credito">{CREDITO}</p>
+  </section>
+</Base>

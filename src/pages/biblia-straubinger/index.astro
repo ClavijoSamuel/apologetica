@@ -1,0 +1,93 @@
+---
+import Base from '../../layouts/Base.astro';
+import Encabezado from '../../components/Encabezado.astro';
+import { indice, CREDITO } from '../../lib/biblia';
+import { url } from '../../lib/url';
+import '../../styles/biblia.css';
+
+const grupos = [
+  ['Antiguo Testamento', indice.filter((l) => l.testamento === 'AT')],
+  ['Nuevo Testamento', indice.filter((l) => l.testamento === 'NT')],
+] as const;
+---
+<Base titulo="Biblia Straubinger con comentarios" descripcion="La Sagrada Biblia completa, traducida y comentada por Mons. Juan Straubinger, con buscador.">
+  <Encabezado titulo="Biblia Straubinger con comentarios" latin="Ignoratio Scripturarum, ignoratio Christi est">
+    <p>Los 73 libros con las notas de Mons. Juan Straubinger.</p>
+  </Encabezado>
+  <section class="contenedor biblia-pagina">
+    <form id="buscador" role="search" data-base={url('/biblia-straubinger/')}>
+      <label for="q">Busca una cita (Juan 6, 53) o unas palabras</label>
+      <div><input id="q" type="search" required /><button class="boton">Buscar</button></div>
+    </form>
+    <div id="resultados" aria-live="polite"></div>
+    {grupos.map(([titulo, lista]) => (
+      <>
+        <h2>{titulo}</h2>
+        <ul class="lista-biblia">
+          {lista.map((l) => <li><a href={url(`/biblia-straubinger/${l.slug}/`)} data-slug={l.slug}>{l.nombre}</a></li>)}
+        </ul>
+      </>
+    ))}
+    <p class="credito">{CREDITO} Los salmos se numeran según la Septuaginta y la Vulgata, con la numeración hebrea entre paréntesis cuando difiere.</p>
+  </section>
+</Base>
+
+<script>
+  import { normalizar } from '../../lib/url';
+  const form = document.getElementById('buscador') as HTMLFormElement;
+  const base = form.dataset.base!;
+  const caja = document.getElementById('resultados')!;
+  const q = document.getElementById('q') as HTMLInputElement;
+  const nombres = new Map([...document.querySelectorAll<HTMLElement>('[data-slug]')].map((a) => [a.dataset.slug!, a.textContent!]));
+  // [libro, capítulo, versículo, texto, esNota]
+  type Entrada = [string, string, number, string, 0 | 1];
+  let datos: Promise<Entrada[]> | undefined;
+
+  const destino = (slug: string, cap: string, v?: number | string) =>
+    `${base}${slug}/${cap}/${v ? `#${slug}-c${cap}v${v}` : ''}`;
+
+  function cita(texto: string) {
+    const m = normalizar(texto).match(/^(.+?)\s+(\d+\s?[ab]?)(?:\s*[,:]\s*(\d+))?$/);
+    if (!m) return;
+    const n = m[1].replace(/^iii /, '3 ').replace(/^ii /, '2 ').replace(/^i /, '1 ').replace(/ /g, '-').replace(/^salmo$/, 'salmos');
+    const slug = nombres.has(n) ? n : [...nombres.keys()].find((k) => k.startsWith(n));
+    return slug && destino(slug, m[2].replace(' ', ''), m[3]);
+  }
+
+  async function buscar() {
+    const texto = q.value.trim();
+    if (!texto) return;
+    const directa = cita(texto);
+    if (directa && (await fetch(directa.split('#')[0], { method: 'HEAD' })).ok) return void (location.href = directa);
+    caja.textContent = 'Buscando…';
+    try {
+      datos ??= fetch(`${base}buscar.json`).then((r) => { if (!r.ok) throw new Error(); return r.json(); });
+      const palabra = normalizar(texto);
+      const hallados = (await datos).filter((e) => normalizar(e[3]).includes(palabra));
+      caja.replaceChildren();
+      const resumen = document.createElement('h2');
+      resumen.textContent = `${hallados.length} resultados` + (hallados.length > 200 ? ' (se muestran 200)' : '');
+      caja.append(resumen);
+      for (const [slug, cap, v, t, nota] of hallados.slice(0, 200)) {
+        const a = document.createElement('a');
+        a.href = destino(slug, cap, v);
+        a.textContent = `${nombres.get(slug) ?? 'Introducción'} ${cap === 'introduccion' ? '' : cap.toUpperCase()}${v ? `, ${v}` : ''}${nota ? ' (comentario)' : ''}`;
+        const i = Math.max(0, normalizar(t).indexOf(palabra) - 90);
+        const p = document.createElement('p');
+        p.append(a, ` — ${i ? '…' : ''}${t.slice(i, i + 240)}${t.length > i + 240 ? '…' : ''}`);
+        caja.append(p);
+      }
+    } catch {
+      datos = undefined;
+      caja.textContent = 'No se ha podido cargar el buscador. Comprueba tu conexión y vuelve a intentarlo.';
+    }
+  }
+  form.addEventListener('submit', (e) => { e.preventDefault(); buscar(); });
+</script>
+
+<style>
+  form { text-align: center; margin: 1rem 0 2rem; }
+  form div { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem; }
+  input { flex: 1 1 14rem; max-width: 26rem; font: inherit; padding: 0.5rem 0.7rem; border: 1px solid var(--oro); background: var(--papel); color: var(--tinta); }
+  h2 { text-align: center; }
+</style>

@@ -1,0 +1,33 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Encabezado from '../../../components/Encabezado.astro';
+import Pasaje from '../../../components/Pasaje.astro';
+import { libros, pasaje, CREDITO, type Libro } from '../../../lib/biblia';
+import { url } from '../../../lib/url';
+
+export function getStaticPaths() {
+  const todos = libros.flatMap((l) => l.capitulos.map((c) => ({ l, c })));
+  return todos.map(({ l, c }, i) => ({
+    params: { libro: l.slug, capitulo: c.id },
+    props: { l, c, antes: todos[i - 1], despues: todos[i + 1] },
+  }));
+}
+interface Paso { l: Libro; c: Libro['capitulos'][number] }
+const { l, c, antes, despues } = Astro.props as Paso & { antes?: Paso; despues?: Paso };
+const p = pasaje({ slug: l.slug, cap: c.id });
+const titulo = l.slug === 'salmos' && c.id !== 'introduccion' ? c.etiqueta : `${l.nombre}${c.id === 'introduccion' ? '' : ` ${c.id}`}`;
+const ruta = (x: Paso) => url(`/biblia-straubinger/${x.l.slug}/${x.c.id}/`);
+const nombre = (x: Paso) => `${x.l.nombre} ${x.c.id === 'introduccion' ? '(introducción)' : x.c.id.toUpperCase()}`;
+---
+<Base titulo={`${titulo} (Biblia Straubinger)`} descripcion={`${titulo} con los comentarios de Mons. Straubinger.`}>
+  <Encabezado titulo={titulo} />
+  <section class="contenedor biblia-pagina">
+    <p><a href={url(`/biblia-straubinger/${l.slug}/`)}>Capítulos de {l.nombre}</a> | <a href={url('/biblia-straubinger/')}>Todos los libros y buscador</a></p>
+    <Pasaje html={p.html} notas={p.notas} />
+    <nav class="paso" aria-label="Capítulos">
+      {antes ? <a class="boton secundario" href={ruta(antes)}>← {nombre(antes)}</a> : <span />}
+      {despues && <a class="boton secundario" href={ruta(despues)}>{nombre(despues)} →</a>}
+    </nav>
+    <p class="credito">{CREDITO}</p>
+  </section>
+</Base>

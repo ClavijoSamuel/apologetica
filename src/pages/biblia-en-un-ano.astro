@@ -2,6 +2,8 @@
 import Base from '../layouts/Base.astro';
 import Encabezado from '../components/Encabezado.astro';
 import plan from '../data/plan-biblia.json';
+import { rotuloLectura } from '../lib/biblia';
+import { url } from '../lib/url';
 
 // Los 14 libros narrativos van en negrita, como en la plantilla del plan.
 const narrativo = /^(Génesis|Éxodo|Números|Josué|Jueces|[12] Samuel|[12] Reyes|Esdras|Nehemías|1 Macabeos|Lucas|Hechos) /;
@@ -37,9 +39,10 @@ const narrativo = /^(Génesis|Éxodo|Números|Josué|Jueces|[12] Samuel|[12] Rey
                 <input type="checkbox" data-dia={dia} />
                 <span class="dia">Día {dia}</span>
                 <span class="lecturas">
-                  {lecturas.map((l) => l && <span class:list={{ narrativo: narrativo.test(String(l)) }}>{l}</span>)}
+                  {lecturas.map((l) => l && <span class:list={{ narrativo: narrativo.test(String(l)) }}>{rotuloLectura(String(l))}</span>)}
                 </span>
               </label>
+              <a class="abrir" href={url(`/biblia-en-un-ano/${dia}/`)} aria-label={`Leer el texto del día ${dia}`}>Leer</a>
             </li>
           ))}
         </ol>
@@ -49,7 +52,7 @@ const narrativo = /^(Génesis|Éxodo|Números|Josué|Jueces|[12] Samuel|[12] Rey
     <p class="fuente">
       Plan de lectura de <a href="https://ascensionpress.com/pages/bibleinayear" target="_blank" rel="noopener">«La Biblia en un año» de Ascension</a>,
       basado en la Cronología de la Biblia de Jeff Cavins (<span lang="en">The Great Adventure</span>). © 2021, todos los derechos reservados por sus autores.
-      Los salmos siguen la numeración hebrea.
+      En los salmos se indica la numeración de la Septuaginta y, entre paréntesis, la hebrea. El texto y los comentarios son los de la <a href={url('/biblia-straubinger/')}>Biblia Straubinger</a>.
     </p>
   </section>
 </Base>
@@ -110,8 +113,12 @@ const narrativo = /^(Génesis|Éxodo|Números|Josué|Jueces|[12] Samuel|[12] Rey
   window.addEventListener('storage', (e) => { if (e.key === CLAVE) { hechos = leer(); pintar(); } });
 
   pintar();
-  const actual = siguiente()?.closest('details');
+  const pedido = location.hash.startsWith('#dia-') ? document.getElementById(location.hash.slice(1)) : null;
+  const actual = (pedido ?? siguiente())?.closest('details');
   if (actual) actual.open = true;
+  pedido?.scrollIntoView({ block: 'center' });
+  // Al volver con «atrás» desde un día, recoger lo marcado allí
+  window.addEventListener('pageshow', () => { hechos = leer(); pintar(); });
 </script>
 
 <style>
@@ -135,8 +142,9 @@ const narrativo = /^(Génesis|Éxodo|Números|Josué|Jueces|[12] Samuel|[12] Rey
   .hechos { margin-left: auto; }
   .hechos b { font-weight: 600; }
   ol { list-style: none; margin: 0; padding: 0; }
-  li { border-top: 1px solid var(--linea); }
-  label { display: grid; grid-template-columns: auto 4.5rem 1fr; gap: 0.8rem; align-items: center; padding: 0.55rem 1rem; cursor: pointer; margin: 0; font-family: var(--serif); font-size: 1rem; letter-spacing: normal; text-transform: none; color: var(--tinta); }
+  li { border-top: 1px solid var(--linea); display: flex; align-items: center; scroll-margin-top: 7rem; }
+  .abrir { flex: none; padding: 0.5rem 0.9rem; }
+  label { flex: 1; min-width: 0; display: grid; grid-template-columns: auto 4.5rem 1fr; gap: 0.8rem; align-items: center; padding: 0.55rem 1rem; cursor: pointer; margin: 0; font-family: var(--serif); font-size: 1rem; letter-spacing: normal; text-transform: none; color: var(--tinta); }
   input { width: 1.25rem; height: 1.25rem; margin: 0; accent-color: #7a1c2e; }
   .dia { color: var(--tinta-suave); font-size: 1rem; white-space: nowrap; }
   .lecturas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 0.8rem; font-size: 1.05rem; line-height: 1.4; }

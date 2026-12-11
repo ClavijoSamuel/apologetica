@@ -1,0 +1,67 @@
+---
+import Base from '../../layouts/Base.astro';
+import Encabezado from '../../components/Encabezado.astro';
+import Pasaje from '../../components/Pasaje.astro';
+import plan from '../../data/plan-biblia.json';
+import { trozos, pasaje, rotuloLectura, CREDITO } from '../../lib/biblia';
+import { url } from '../../lib/url';
+
+export function getStaticPaths() {
+  return plan.flatMap((p) => p.dias.map(([dia, ...lecturas]) => ({
+    params: { dia: String(dia) },
+    props: { dia: Number(dia), periodo: p.nombre, lecturas: lecturas.filter(Boolean).map(String) },
+  })));
+}
+const { dia, periodo, lecturas } = Astro.props as { dia: number; periodo: string; lecturas: string[] };
+const textos = lecturas.map((l, i) => ({ id: `lectura-${i + 1}`, rotulo: rotuloLectura(l), pasajes: trozos(l).map(pasaje) }));
+---
+<Base titulo={`Día ${dia} — La Biblia en un año`} descripcion={`Lecturas del día ${dia}: ${textos.map((t) => t.rotulo).join(', ')}.`}>
+  <Encabezado titulo={`Día ${dia}`} latin={periodo} />
+  <section class="contenedor biblia-pagina">
+    <p><a href={url(`/biblia-en-un-ano/#dia-${dia}`)}>Volver al plan completo</a></p>
+    <ul class="lista-biblia">{textos.map((t) => <li><a href={`#${t.id}`}>{t.rotulo}</a></li>)}</ul>
+    {textos.map((t) => (
+      <article id={t.id}>
+        <h2>{t.rotulo}</h2>
+        {t.pasajes.map((p) => (
+          <>
+            {(t.pasajes.length > 1 || p.slug === 'salmos') && <h3 class="cap">{p.nombre}</h3>}
+            <Pasaje html={p.html} notas={p.notas} />
+          </>
+        ))}
+      </article>
+    ))}
+    <p class="marcar"><label><input type="checkbox" id="leido" data-dia={dia} /> He leído el día {dia}</label></p>
+    <p class="aviso" id="sin-guardar" hidden>Este navegador no permite guardar datos: la marca se perderá al cerrar la página.</p>
+    <nav class="paso" aria-label="Días">
+      {dia > 1 ? <a class="boton secundario" href={url(`/biblia-en-un-ano/${dia - 1}/`)}>← Día {dia - 1}</a> : <span />}
+      {dia < 365 && <a class="boton secundario" href={url(`/biblia-en-un-ano/${dia + 1}/`)}>Día {dia + 1} →</a>}
+    </nav>
+    <p class="credito">{CREDITO}</p>
+  </section>
+</Base>
+
+<script>
+  const CLAVE = 'biblia-en-un-ano';
+  const casilla = document.getElementById('leido') as HTMLInputElement;
+  const dia = Number(casilla.dataset.dia);
+  const leer = (): Set<number> => {
+    try { return new Set(JSON.parse(localStorage.getItem(CLAVE) || '[]')); }
+    catch { document.getElementById('sin-guardar')!.hidden = false; return new Set(); }
+  };
+  casilla.checked = leer().has(dia);
+  casilla.addEventListener('change', () => {
+    const hechos = leer();
+    casilla.checked ? hechos.add(dia) : hechos.delete(dia);
+    try { localStorage.setItem(CLAVE, JSON.stringify([...hechos])); }
+    catch { document.getElementById('sin-guardar')!.hidden = false; }
+  });
+</script>
+
+<style>
+  h2 { text-align: center; margin-top: 2.5rem; scroll-margin-top: 7rem; }
+  .cap { text-align: center; color: var(--burdeos); }
+  .marcar { text-align: center; margin-top: 2.5rem; }
+  .marcar label { display: inline-flex; gap: 0.6rem; align-items: center; cursor: pointer; }
+  .marcar input { width: 1.3rem; height: 1.3rem; accent-color: #7a1c2e; }
+</style>

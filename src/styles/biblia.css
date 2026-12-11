@@ -1,0 +1,20 @@
+.biblia-pagina { max-width: 46rem; }
+.escritura .texto { font-size: 1.15rem; line-height: 1.75; }
+.escritura h3 { text-align: center; font-size: 1.15rem; font-style: italic; margin: 1.4rem 0 0.6rem; }
+.escritura h4 { text-align: center; font-size: 1rem; margin: 1rem 0 0.4rem; }
+.escritura .n { color: var(--burdeos); font-size: 0.7em; vertical-align: super; line-height: 0; margin-right: 0.2em; }
+.escritura .nr { font-size: 0.7em; vertical-align: super; line-height: 0; text-decoration: none; padding: 0 0.2em; }
+.escritura .poesia { margin: 0.6rem 0 0.6rem 1.5rem; }
+.escritura .poesia p { margin: 0; padding-left: 1.5rem; text-indent: -1.5rem; }
+.escritura [id] { scroll-margin-top: 7rem; }
+.escritura :target, .escritura li:target { background: color-mix(in srgb, var(--oro) 25%, transparent); }
+.escritura .notas { border-top: 1px solid var(--oro); margin-top: 1.8rem; font-size: 1rem; line-height: 1.6; }
+.escritura .notas ol { list-style: none; padding: 0; margin: 0; }
+.escritura .notas li { display: flex; gap: 0.6rem; margin-bottom: 0.7rem; }
+.escritura .notas li p { margin: 0 0 0.4rem; }
+.escritura .volver { flex: none; text-decoration: none; }
+.paso { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.8rem; margin: 2rem 0; }
+.credito { font-size: 0.95rem; font-style: italic; color: var(--tinta-suave); text-align: center; margin-top: 2.5rem; }
+.lista-biblia { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; list-style: none; padding: 0; margin: 1rem 0 2rem; }
+.lista-biblia a { display: block; min-width: 2.6rem; text-align: center; padding: 0.4rem 0.7rem; border: 1px solid var(--linea); background: var(--papel); text-decoration: none; }
+.lista-biblia a:hover, .lista-biblia a:focus-visible { border-color: var(--oro); }

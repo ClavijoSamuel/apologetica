@@ -1,0 +1,21 @@
+---
+import '../styles/biblia.css';
+interface Props { html: string; notas: { id: string; vuelta: string; n: string; html: string }[] }
+const { html, notas } = Astro.props;
+---
+<div class="escritura">
+  <div class="texto" set:html={html} />
+  {notas.length > 0 && (
+    <aside class="notas" aria-label="Comentarios">
+      <h3>Comentarios</h3>
+      <ol>
+        {notas.map((x) => (
+          <li id={x.id}>
+            <a class="volver" href={`#${x.vuelta}`} aria-label={`Volver a la llamada ${x.n}`}>[{x.n}]</a>
+            <div set:html={x.html} />
+          </li>
+        ))}
+      </ol>
+    </aside>
+  )}
+</div>

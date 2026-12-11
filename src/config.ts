@@ -43,6 +43,7 @@ export const NAV = [
   { href: '/liturgia-de-las-horas', label: 'Liturgia de las Horas' },
   { href: '/gregoriano', label: 'Gregoriano' },
   { href: '/biblia-en-un-ano', label: 'La Biblia en un año' },
+  { href: '/biblia-straubinger', label: 'Biblia Straubinger con comentarios' },
   { href: '/vocacion', label: '¿Dudas vocacionales?' },
   { href: '/acerca-de-mi', label: 'Acerca de mí' },
 ];
@@ -58,6 +59,7 @@ export const MENU: ({ label: string; href: string } | { label: string; grupo: { 
   { label: 'Orar', grupo: [
     { href: '/devocionario', label: 'Devocionario' },
     { href: '/biblia-en-un-ano', label: 'La Biblia en un año' },
+    { href: '/biblia-straubinger', label: 'Biblia Straubinger con comentarios' },
     { href: '/liturgia-de-las-horas', label: 'Liturgia de las Horas' },
     { href: '/gregoriano', label: 'Canto gregoriano' },
   ] },
