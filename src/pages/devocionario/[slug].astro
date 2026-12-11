@@ -10,13 +10,16 @@ export async function getStaticPaths() {
 }
 const { oracion, ant, sig } = Astro.props;
 const { Content } = await render(oracion);
+// La cabecera «Latine / En castellano» solo va arriba si la oración empieza en dos columnas;
+// el Rosario trae las suyas dentro, junto a cada bloque bilingüe.
+const bilingueArriba = (oracion.body ?? '').trimStart().startsWith('<div class="bilingue"');
 ---
 <Base titulo={oracion.data.titulo} descripcion={oracion.data.resumen}>
   <Encabezado titulo={oracion.data.titulo} antetitulo={oracion.data.categoria} latin={oracion.data.latin}>
     <p>{oracion.data.resumen}</p>
   </Encabezado>
   <article class="contenedor oracion">
-    {oracion.data.latin && <div class="cols" aria-hidden="true"><span>Latine</span><span>En castellano</span></div>}
+    {bilingueArriba && <div class="cols" aria-hidden="true"><span>Latine</span><span>En castellano</span></div>}
     <Content />
     <nav class="pasos">
       {ant ? <a href={url(`/devocionario/${ant.id}`)}>← {ant.data.titulo}</a> : <span />}
@@ -29,10 +32,19 @@ const { Content } = await render(oracion);
 <style>
   .oracion { display: flex; flex-direction: column; align-items: center; font-size: 1.3rem; }
   .oracion :global(.bilingue) { width: 100%; }
+  .oracion :global(.rezo) { width: 100%; max-width: 56rem; margin-top: 2.5rem; }
+  .oracion :global(.rezo h2) { font-size: 1.7rem; text-align: center; margin-bottom: 1.2rem; }
+  .oracion :global(.rezo h3) { font-size: 1.2rem; margin: 2rem 0 0.7rem; padding-bottom: 0.3rem; border-bottom: 1px dotted var(--linea); }
+  .oracion :global(.rezo h3 .lt) { font-family: var(--serif); font-style: italic; font-size: 1rem; letter-spacing: 0; text-transform: none; color: var(--rubrica); margin-left: 0.5rem; }
+  .oracion :global(.rezo ol) { padding-left: 1.3em; margin: 0; }
+  .oracion :global(.rezo li::marker) { color: var(--rubrica); }
+  .oracion :global(.nota-rosario) { font-size: 1.05rem; font-style: italic; color: var(--tinta-suave); }
+  .oracion :global(.cols),
   .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; width: 100%; max-width: 56rem; margin-bottom: 0.8rem; }
+  .oracion :global(.cols span),
   .cols span { font-family: var(--capitales); font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--rubrica); border-bottom: 1px solid var(--linea); padding-bottom: 0.3rem; }
   .oracion :global(.prosa) { font-size: 1.2rem; }
   .oracion :global(.dias) { display: block; font-family: var(--serif); font-style: italic; font-size: 1rem; color: var(--rubrica); letter-spacing: 0; text-transform: none; }
   .pasos { display: flex; justify-content: space-between; gap: 1rem; width: 100%; max-width: 56rem; margin-top: 3.5rem; padding-top: 1rem; border-top: 1px solid var(--linea); font-size: 1.05rem; }
-  @media (max-width: 720px) { .cols { display: none; } }
+  @media (max-width: 720px) { .cols, .oracion :global(.cols) { display: none; } .oracion :global(.rezo .bilingue .lat) { border-left: 2px solid var(--oro); padding-left: 0.8rem; } }
 </style>
