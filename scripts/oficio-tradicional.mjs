@@ -62,6 +62,9 @@ function limpiar(html) {
     .replace(/<A (?:ID|HREF)='[^']*'>(?:Top|Next)?<\/A>/gi, '')
     .replace(/<A HREF="#" onclick="[^"]*">([\s\S]*?)<\/A>/gi, '$1')
     .replace(/&nbsp;&nbsp;/g, '')
+    // Capitulares: una sola letra roja grande al principio de una estrofa o párrafo
+    // (en los himnos, cada estrofa trae la suya con SIZE='+1'; no son títulos).
+    .replace(/<FONT SIZE='\+[12]' COLOR="red"><B><I>(\p{Lu})<\/I><\/B><\/FONT>/giu, '<span class="ini">$1</span>')
     .replace(/<FONT SIZE='\+1' COLOR="red"><B><I>([\s\S]*?)<\/I><\/B><\/FONT>\s*(<br\/>)?/gi, '<h4>$1</h4>')
     .replace(/<FONT SIZE='\+2' COLOR="red"><B><I>([\s\S]*?)<\/I><\/B><\/FONT>/gi, '<span class="ini">$1</span>')
     .replace(/<FONT SIZE='1' COLOR="red">([\s\S]*?)<\/FONT>/gi, '<sup class="v">$1</sup>')
