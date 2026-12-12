@@ -37,6 +37,7 @@
     border: 1px solid var(--oro); background: var(--papel); color: var(--tinta);
   }
   button:hover:not(:disabled), button:focus-visible { background: var(--burdeos); color: #fff; }
+  :global(html[data-tema='oscuro']) button:hover:not(:disabled), :global(html[data-tema='oscuro']) button:focus-visible { color: #1a1413; }
   button:disabled { opacity: 0.4; cursor: default; }
   output { min-width: 3.5rem; text-align: center; color: var(--tinta-suave); font-size: 0.95rem; }
 </style>

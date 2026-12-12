@@ -151,7 +151,7 @@ const datos = await b.getDataset();
 const salmosInv = await b.getInvitatoriumPsalms().catch(() => []);
 const hoy = new Date();
 rmSync(salida, { recursive: true, force: true });
-const indice = { generado: hoy.toISOString(), fuente: 'Breviarium (breviarium.es)', horas: HORAS, dias: {}, santoral: [] };
+const indice = { generado: hoy.toISOString(), fuente: 'Breviarium (breviarium.es)', horas: HORAS, dias: {} };
 
 // Instancia que reza la feria en lugar de la memoria: cambia las entradas del propio por las de la feria.
 function instanciaFeria(idPropio, idFeria) {
@@ -205,21 +205,17 @@ async function escribirDia(bx, dl, dir, info, cabecera) {
 const RANGOS = { SOLEMNITY: 'Solemnidad', FEAST: 'Fiesta', MEMORIAL: 'Memoria', OPTIONAL_MEMORIAL: 'Memoria libre', SUNDAY: 'Domingo' };
 const ferial = /^(Lunes|Martes|Miércoles|Jueves|Viernes|Sábado|Feria)\b/;
 
-for (let i = -1; i < 366; i++) {
+for (let i = -1; i < dias; i++) {
   const d = new Date(Date.UTC(hoy.getUTCFullYear(), hoy.getUTCMonth(), hoy.getUTCDate() + i, 12));
   const fecha = d.toISOString().slice(0, 10);
   const dl = new Date(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate(), 12);
-  const enVentana = i < dias;
   try {
     const info = await b.getLiturgyInformation(dl);
     const nombre = info.celebration ?? '';
-    const especial = info.rank && info.rank !== 'WEEKDAY';
-    if (!enVentana && !especial) continue;
     const cabecera = `<span class="celebracion" style="--color-lit:${info.color_hex ?? '#6e1423'}">${nombre}</span>${info.psaltery_week ? ` <span class="peq">· Semana ${info.psaltery_week} del salterio</span>` : ''}`;
     indice.dias[fecha] = { nombre, rango: RANGOS[info.rank] ?? '' };
     await escribirDia(b, dl, join(salida, fecha), info, cabecera);
     if (!existsSync(join(salida, fecha, 'laudes.html'))) { delete indice.dias[fecha]; continue; }
-    if (especial && info.rank !== 'SUNDAY' && !enVentana) indice.santoral.push({ fecha, nombre, rango: RANGOS[info.rank] ?? info.rank });
     // Variante: rezar la feria en un día de memoria (la memoria libre es opcional; la obligatoria, también puede sustituirse por la feria en el rezo privado)
     if (info.rank === 'MEMORIAL' || info.rank === 'OPTIONAL_MEMORIAL') {
       const propio = await b.getOfficium(dl);

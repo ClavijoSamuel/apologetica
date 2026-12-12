@@ -9,9 +9,9 @@
   --pergamino-3: #2e2022;
   --tinta: #ebe3d3;
   --tinta-suave: #b9ab95;
-  --burdeos: #d96a82;
+  --burdeos: #d6b86c;
   --burdeos-osc: #f0e4c8;
-  --rubrica: #e2705f;
+  --rubrica: #d9a95a;
   --oro: #c9a447;
   --oro-claro: #e0c57e;
   --linea: #4a3a2c;
@@ -20,9 +20,14 @@
   --menu: #1d1416;
   --brillo: rgba(201, 164, 71, 0.06);
 }
-[data-tema='oscuro'] a { text-decoration-color: rgba(217, 106, 130, 0.4); }
+[data-tema='oscuro'] a { text-decoration-color: rgba(214, 184, 108, 0.4); }
 [data-tema='oscuro'] .boton.secundario { background: transparent; color: #efd591; border-color: #c9a447; }
-[data-tema='oscuro'] .boton.secundario:hover { background: #7a1c2e; color: #fff8ea; }
+[data-tema='oscuro'] .boton.secundario:hover { background: #d6b86c; color: #1a1413; }
+/* Botones rellenos: fondo dorado con texto oscuro */
+html[data-tema='oscuro'] .boton:not(.secundario),
+html[data-tema='oscuro'] .boton:not(.secundario):hover,
+html[data-tema='oscuro'] .chip[aria-pressed='true'] { color: #1a1413; }
+html[data-tema='oscuro'] .boton:not(.secundario):hover { background: #e0c57e; }
 [data-tema='oscuro'] .nav a { color: var(--tinta); }
 [data-tema='oscuro'] .nav a:hover,
 [data-tema='oscuro'] .nav a[aria-current='page'] { color: var(--oro-claro); }
