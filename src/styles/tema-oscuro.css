@@ -27,7 +27,8 @@
 html[data-tema='oscuro'] .boton:not(.secundario),
 html[data-tema='oscuro'] .boton:not(.secundario):hover,
 html[data-tema='oscuro'] .chip[aria-pressed='true'] { color: #1a1413; }
-html[data-tema='oscuro'] .boton:not(.secundario):hover { background: #e0c57e; }
+html[data-tema='oscuro'] .boton:not(.secundario) { background: #d6b86c; border-color: #e8d28f; }
+html[data-tema='oscuro'] .boton:not(.secundario):hover { background: #f0dfa8; border-color: #f0dfa8; }
 [data-tema='oscuro'] .nav a { color: var(--tinta); }
 [data-tema='oscuro'] .nav a:hover,
 [data-tema='oscuro'] .nav a[aria-current='page'] { color: var(--oro-claro); }
@@ -45,3 +46,7 @@ html[data-tema='oscuro'] .portada.tipo-documento { background: linear-gradient(1
 [data-tema='oscuro'] textarea { color: var(--tinta); }
 html[data-tema='oscuro'] .portada.tipo-documento .tipo,
 html[data-tema='oscuro'] .portada.tipo-documento .autor { color: #d8cbb2; }
+/* Barras de progreso y casillas: dorado en vez de granate, que sobre fondo oscuro no se ve */
+html[data-tema='oscuro'] progress::-webkit-progress-value { background: #d6b86c; }
+html[data-tema='oscuro'] progress::-moz-progress-bar { background: #d6b86c; }
+html[data-tema='oscuro'] input[type='checkbox'], html[data-tema='oscuro'] input[type='radio'] { accent-color: #d6b86c; }

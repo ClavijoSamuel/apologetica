@@ -33,7 +33,7 @@ function leerFeed(feed: string): Promise<Video[]> {
             id,
             titulo: decode(e.match(/<title>([^<]*)<\/title>/)?.[1] ?? ''),
             fecha: new Date(e.match(/<published>([^<]+)<\/published>/)?.[1] ?? Date.now()),
-            miniatura: `https://i.ytimg.com/vi/${id}/hqdefault.jpg`,
+            miniatura: `https://i.ytimg.com/vi/${id}/maxresdefault.jpg`,
             url: `https://www.youtube.com/watch?v=${id}`,
             descripcion: desc.split(/\n\s*\n/)[0].replace(/\s+/g, ' ').slice(0, 220),
           };
