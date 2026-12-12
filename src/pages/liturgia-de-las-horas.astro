@@ -197,7 +197,8 @@ const pos = (h: number, r = R) => {
   :global(html:not([data-cantico='la'])) .novus :global(.ce-la) { display: none; }
   .novus :global(details) { border: 1px solid var(--linea); padding: 0.6rem 1rem; margin: 0.8rem 0; background: var(--velo); }
   .novus :global(summary) { cursor: pointer; font-family: var(--capitales); color: var(--rubrica); letter-spacing: 0.08em; }
-  .titulo-dia :global(.celebracion) { color: var(--color-lit, var(--burdeos)); filter: brightness(0.75); font-weight: 600; }
+  .titulo-dia :global(.celebracion) { color: var(--burdeos); font-weight: 600; }
+  .titulo-dia :global(.celebracion)::before { content: ''; display: inline-block; width: 0.7em; height: 0.7em; margin-right: 0.5em; border-radius: 50%; background: var(--color-lit, var(--burdeos)); border: 1px solid var(--oro); vertical-align: 0.02em; }
   .cargando, .fallo { text-align: center; font-style: italic; color: var(--tinta-suave); padding: 2rem 0; }
   .fuente { text-align: center; font-size: 0.95rem; font-style: italic; color: var(--tinta-suave); margin-top: 1.5rem; }
   @media (max-width: 720px) {
@@ -208,7 +209,7 @@ const pos = (h: number, r = R) => {
   }
   @media (max-width: 800px) { .reloj-zona { grid-template-columns: 1fr; } .reloj { max-width: 22rem; margin: 0 auto; } }
   .selector-dia { display: flex; gap: 0.4rem; align-items: stretch; }
-  .selector-dia select { flex: 1; min-width: 0; }
+  .selector-dia select { flex: 1; min-width: 0; font-size: 1rem; text-overflow: ellipsis; }
   .selector-dia button { min-width: 2.75rem; font-size: 1.4rem; line-height: 1; cursor: pointer; border: 1px solid var(--oro); background: var(--papel); color: var(--tinta); font-family: var(--serif); }
   .selector-dia button:hover { background: var(--burdeos); color: var(--pergamino); }
 </style>
@@ -246,7 +247,7 @@ const pos = (h: number, r = R) => {
   // ---------- Rezar el Oficio ----------
   const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
   const local = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-  const fechaBonita = (iso: string) => new Date(iso + 'T12:00:00').toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long' });
+  const fechaBonita = (iso: string) => new Date(iso + 'T12:00:00').toLocaleDateString('es-ES', { weekday: 'short', day: 'numeric', month: 'short' });
 
   /** Visor de un oficio generado (tradicional o actual). */
   function visor(pref: string, carpeta: string, reloj: Record<string, string>, enlaceFallo: string) {
@@ -294,7 +295,7 @@ const pos = (h: number, r = R) => {
       selFecha.innerHTML = fechas.map((f) => {
         const d = indice.dias[f];
         const n = typeof d === 'object' && d.rango && d.rango !== 'Domingo' ? ` — ${d.rango}` : '';
-        return `<option value="${f}">${f === hoy ? 'Hoy, ' : ''}${fechaBonita(f)}${n}</option>`;
+        return `<option value="${f}">${f === hoy ? 'Hoy · ' : ''}${fechaBonita(f)}${n}</option>`;
       }).join('');
       cajaHoras.innerHTML = indice.horas.map((h) => `<button type="button" data-hora="${h.id}" aria-pressed="false">${h.nombre}</button>`).join('');
       cajaHoras.querySelectorAll<HTMLButtonElement>('button').forEach((b) => b.addEventListener('click', () => { hora = b.dataset.hora!; cargar(); }));
