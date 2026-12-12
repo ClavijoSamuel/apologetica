@@ -2,7 +2,7 @@
 import Base from '../../../layouts/Base.astro';
 import Encabezado from '../../../components/Encabezado.astro';
 import Pasaje from '../../../components/Pasaje.astro';
-import { libros, pasaje, CREDITO, type Libro } from '../../../lib/biblia';
+import { libros, pasaje, type Libro } from '../../../lib/biblia';
 import { url } from '../../../lib/url';
 
 export function getStaticPaths() {
@@ -28,6 +28,22 @@ const nombre = (x: Paso) => `${x.l.nombre} ${x.c.id === 'introduccion' ? '(intro
       {antes ? <a class="boton secundario" href={ruta(antes)}>← {nombre(antes)}</a> : <span />}
       {despues && <a class="boton secundario" href={ruta(despues)}>{nombre(despues)} →</a>}
     </nav>
-    <p class="credito">{CREDITO}</p>
   </section>
 </Base>
+
+<script>
+  const CLAVE = 'biblia-straubinger-posicion';
+  const titulo = document.querySelector('h1')?.textContent ?? '';
+  const guardar = () => {
+    try { localStorage.setItem(CLAVE, JSON.stringify({ u: location.pathname, t: titulo, y: Math.round(scrollY) })); } catch {}
+  };
+  try {
+    const y = Number(sessionStorage.getItem('biblia-restaurar'));
+    sessionStorage.removeItem('biblia-restaurar');
+    if (y && !location.hash) scrollTo(0, y);
+  } catch {}
+  guardar();
+  let t: number;
+  addEventListener('scroll', () => { clearTimeout(t); t = window.setTimeout(guardar, 400); }, { passive: true });
+  addEventListener('pagehide', guardar);
+</script>

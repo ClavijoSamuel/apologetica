@@ -33,6 +33,9 @@ const grupoActivo = (g: { href: string }[]) => g.some((x) => activo(x.href));
         ))}
       </ul>
     </nav>
+    <a class="lupa" href={url('/buscar')} aria-label="Buscar en toda la web" title="Buscar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m15.5 15.5 5 5" /></svg>
+    </a>
     <button type="button" class="tema" id="boton-tema" aria-label="Cambiar a modo oscuro" title="Modo oscuro">
       <span class="op op-lux">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" /><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1" /></svg>
@@ -112,6 +115,9 @@ const grupoActivo = (g: { href: string }[]) => g.some((x) => activo(x.href));
     background: none; border: 0; padding: 0.2rem 0; color: var(--tinta);
     font-family: var(--capitales); font-size: 0.68rem; letter-spacing: 0.15em; text-transform: uppercase;
   }
+  .lupa { flex: none; display: inline-flex; color: var(--tinta); padding: 0.2rem; }
+  .lupa svg { width: 1.15rem; height: 1.15rem; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; }
+  .lupa:hover, .lupa:focus-visible { color: var(--burdeos); }
   .punto { color: var(--oro); }
   .op { display: inline-flex; align-items: center; gap: 0.35rem; opacity: 0.5; border-bottom: 1px solid transparent; padding-bottom: 2px; transition: opacity 0.2s, border-color 0.2s; }
   .op b { font-weight: 400; }
@@ -141,7 +147,8 @@ const grupoActivo = (g: { href: string }[]) => g.some((x) => activo(x.href));
   @media (max-width: 1159px) {
     .nav { display: none; }
     .menu-movil { display: block; margin-left: auto; order: 2; }
-    .tema { order: 3; }
+    .lupa { order: 3; }
+    .tema { order: 4; }
   }
   @media (max-width: 860px) {
     .tema { gap: 0.4rem; }

@@ -5,7 +5,7 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "astro build && pagefind --site dist",
     "preview": "astro preview",
     "astro": "astro"
   },
@@ -15,5 +15,8 @@
     "@fontsource/im-fell-double-pica": "^5.3.1",
     "astro": "^7.4.14",
     "breviarium": "^3.2.1"
+  },
+  "devDependencies": {
+    "pagefind": "^1.6.0"
   }
 }

@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Encabezado from '../../components/Encabezado.astro';
-import { indice, CREDITO } from '../../lib/biblia';
+import { indice } from '../../lib/biblia';
 import { url } from '../../lib/url';
 import '../../styles/biblia.css';
 
@@ -15,6 +15,9 @@ const grupos = [
     <p>Los 73 libros con las notas de Mons. Juan Straubinger.</p>
   </Encabezado>
   <section class="contenedor biblia-pagina">
+    <p id="continuar" class="continuar" hidden>
+      <a class="boton" id="enlace-continuar" href="#">Continuar leyendo</a>
+    </p>
     <form id="buscador" role="search" data-base={url('/biblia-straubinger/')}>
       <label for="q">Busca una cita (Juan 6, 53) o unas palabras</label>
       <div><input id="q" type="search" required /><button class="boton">Buscar</button></div>
@@ -28,7 +31,11 @@ const grupos = [
         </ul>
       </>
     ))}
-    <p class="credito">{CREDITO} Los salmos se numeran según la Septuaginta y la Vulgata, con la numeración hebrea entre paréntesis cuando difiere.</p>
+    <div class="sin-conexion" data-paginas={JSON.stringify(indice.flatMap((l) => l.capitulos.map(([c]) => url(`/biblia-straubinger/${l.slug}/${c}/`))))}>
+      <button type="button" class="boton secundario" id="descargar" hidden>Guardar la Biblia para leer sin conexión</button>
+      <p id="estado-descarga" aria-live="polite"></p>
+    </div>
+    <p class="credito">Traducción y comentarios de Mons. Juan Straubinger. Los salmos se numeran según la Septuaginta y la Vulgata, con la numeración hebrea entre paréntesis cuando difiere.</p>
   </section>
 </Base>
 
@@ -82,6 +89,37 @@ const grupos = [
       caja.textContent = 'No se ha podido cargar el buscador. Comprueba tu conexión y vuelve a intentarlo.';
     }
   }
+  // Continuar donde lo dejé
+  try {
+    const p = JSON.parse(localStorage.getItem('biblia-straubinger-posicion') || 'null');
+    if (p?.u?.startsWith(base)) {
+      const a = document.getElementById('enlace-continuar') as HTMLAnchorElement;
+      a.href = p.u; a.textContent = `Continuar leyendo: ${p.t}`;
+      a.addEventListener('click', () => { try { sessionStorage.setItem('biblia-restaurar', String(p.y || 0)); } catch {} });
+      document.getElementById('continuar')!.hidden = false;
+    }
+  } catch {}
+
+  // Guardar todo para leer sin conexión
+  const boton = document.getElementById('descargar') as HTMLButtonElement;
+  const estado = document.getElementById('estado-descarga')!;
+  if ('serviceWorker' in navigator && isSecureContext) {
+    navigator.serviceWorker.ready.then((reg) => {
+      boton.hidden = false;
+      navigator.serviceWorker.addEventListener('message', (e) => {
+        if (e.data?.tipo === 'progreso') estado.textContent = `Guardando… ${Math.round((e.data.hechas / e.data.total) * 100)} %`;
+        if (e.data?.tipo === 'fin') {
+          estado.textContent = e.data.fallos ? `Guardado, salvo ${e.data.fallos} capítulos que no se pudieron descargar. Vuelve a intentarlo.` : 'Biblia guardada. Ya puedes leerla sin conexión.';
+          boton.disabled = false;
+        }
+      });
+      boton.addEventListener('click', () => {
+        const paginas = JSON.parse((document.querySelector('.sin-conexion') as HTMLElement).dataset.paginas!);
+        boton.disabled = true; estado.textContent = 'Guardando… 0 %';
+        reg.active?.postMessage({ tipo: 'descargar', urls: paginas });
+      });
+    });
+  }
   form.addEventListener('submit', (e) => { e.preventDefault(); buscar(); });
 </script>
 
@@ -90,4 +128,5 @@ const grupos = [
   form div { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem; }
   input { flex: 1 1 14rem; max-width: 26rem; font: inherit; padding: 0.5rem 0.7rem; border: 1px solid var(--oro); background: var(--papel); color: var(--tinta); }
   h2 { text-align: center; }
+  .continuar, .sin-conexion { text-align: center; margin: 1rem 0; }
 </style>

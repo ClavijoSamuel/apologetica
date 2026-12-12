@@ -3,7 +3,7 @@ import Base from '../../layouts/Base.astro';
 import Encabezado from '../../components/Encabezado.astro';
 import Pasaje from '../../components/Pasaje.astro';
 import plan from '../../data/plan-biblia.json';
-import { trozos, pasaje, rotuloLectura, CREDITO } from '../../lib/biblia';
+import { trozos, pasaje, rotuloLectura } from '../../lib/biblia';
 import { url } from '../../lib/url';
 
 export function getStaticPaths() {
@@ -37,7 +37,6 @@ const textos = lecturas.map((l, i) => ({ id: `lectura-${i + 1}`, rotulo: rotuloL
       {dia > 1 ? <a class="boton secundario" href={url(`/biblia-en-un-ano/${dia - 1}/`)}>← Día {dia - 1}</a> : <span />}
       {dia < 365 && <a class="boton secundario" href={url(`/biblia-en-un-ano/${dia + 1}/`)}>Día {dia + 1} →</a>}
     </nav>
-    <p class="credito">{CREDITO}</p>
   </section>
 </Base>
 

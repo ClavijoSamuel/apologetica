@@ -1,7 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import Encabezado from '../../../components/Encabezado.astro';
-import { libros, CREDITO, type Libro } from '../../../lib/biblia';
+import { libros, type Libro } from '../../../lib/biblia';
 import { url } from '../../../lib/url';
 import '../../../styles/biblia.css';
 
@@ -19,6 +19,5 @@ const { l } = Astro.props as { l: Libro };
       ))}
     </ul>
     <p><a href={url('/biblia-straubinger/')}>Todos los libros</a></p>
-    <p class="credito">{CREDITO}</p>
   </section>
 </Base>

@@ -7,8 +7,8 @@ import { SITE } from '../config';
 import Cabecera from '../components/Cabecera.astro';
 import Pie from '../components/Pie.astro';
 
-interface Props { titulo?: string; descripcion?: string }
-const { titulo, descripcion = SITE.descripcion } = Astro.props;
+interface Props { titulo?: string; descripcion?: string; sinIndice?: boolean }
+const { titulo, descripcion = SITE.descripcion, sinIndice = false } = Astro.props;
 const tituloCompleto = titulo ? `${titulo} · ${SITE.nombre}` : `${SITE.nombre} · ${SITE.subtitulo}`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 ---
@@ -25,7 +25,8 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <meta property="og:description" content={descripcion} />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="es_ES" />
-    <meta name="theme-color" content="#ffffff" />
+    <meta name="theme-color" content="#4a0d17" />
+    <link rel="apple-touch-icon" href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/iconos/icono-192.png`} />
     <link rel="manifest" href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/manifest.webmanifest`} />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <script is:inline>
@@ -41,17 +42,23 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   <body>
     <a class="oculto" href="#contenido">Saltar al contenido</a>
     <Cabecera />
-    <main id="contenido">
+    <main id="contenido" data-pagefind-body={sinIndice ? undefined : ''}>
       <slot />
     </main>
     <Pie />
+    <script>
+      if ('serviceWorker' in navigator && isSecureContext) {
+        const base = document.querySelector<HTMLLinkElement>('link[rel=manifest]')!.href.replace(/manifest\.webmanifest$/, '');
+        addEventListener('load', () => navigator.serviceWorker.register(base + 'sw.js', { scope: base }).catch(() => {}));
+      }
+    </script>
     <script>
       const sel = '.seccion-titulo, .anuncios li, .ultimos, .biblia, .rejilla > li, .secciones > a, .lamina, .prosa > *, .pie';
       const items = [...document.querySelectorAll<HTMLElement>(sel)];
       if ('IntersectionObserver' in window) {
         const io = new IntersectionObserver((es) => es.forEach((e) => {
           if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
-        }), { threshold: 0.12, rootMargin: '0px 0px -5% 0px' });
+        }), { threshold: 0, rootMargin: '0px 0px -5% 0px' });
         items.forEach((el, i) => {
           el.classList.add('revelar');
           el.style.setProperty('--n', String(i % 4));

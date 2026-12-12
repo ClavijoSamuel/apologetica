@@ -18,12 +18,34 @@ const anio = new Date().getFullYear();
       <p class="capitales titulo">Sígueme</p>
       <p><a href={SITE.youtube.url} rel="noopener" target="_blank">Canal de YouTube</a></p>
       <p><a href={url('/acerca-de-mi#contacto')}>Escríbeme</a></p>
+      <p><a href={url('/buscar')}>Buscar en la web</a></p>
+      <p id="instalar" hidden><button type="button" class="enlace" id="boton-instalar">Instalar la app</button></p>
+      <p id="ayuda-ios" hidden class="ayuda">Para instalar la app: toca Compartir y «Añadir a pantalla de inicio».</p>
     </div>
   </div>
   <p class="cierre">© {anio} {SITE.nombre} · Omnia in laudem Dei · <span class="versalitas">Laus Deo Virginique Matri</span></p>
 </footer>
 
+<script>
+  let evento: any;
+  const standalone = matchMedia('(display-mode: standalone)').matches || (navigator as any).standalone;
+  addEventListener('beforeinstallprompt', (e) => {
+    e.preventDefault(); evento = e;
+    if (!standalone) document.getElementById('instalar')!.hidden = false;
+  });
+  document.getElementById('boton-instalar')?.addEventListener('click', async () => {
+    if (!evento) return;
+    evento.prompt(); await evento.userChoice; evento = null;
+    document.getElementById('instalar')!.hidden = true;
+  });
+  addEventListener('appinstalled', () => { document.getElementById('instalar')!.hidden = true; });
+  if (!standalone && /iphone|ipad|ipod/i.test(navigator.userAgent)) document.getElementById('ayuda-ios')!.hidden = false;
+</script>
+
 <style>
+  .enlace { background: none; border: 0; padding: 0; font: inherit; color: #f1e5c9; text-decoration: underline; text-decoration-color: rgba(205, 178, 103, 0.4); cursor: pointer; }
+  .enlace:hover { color: var(--oro-claro); }
+  .ayuda { font-size: 0.9rem; font-style: italic; opacity: 0.85; }
   .pie { margin-top: 5rem; border-top: 1px solid var(--oro-claro); background: var(--franja); color: #e9dcc0; font-size: 1.05rem; }
   .rejilla { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 2.5rem; padding: 3rem 0 2rem; }
   .pie :global(.cruz) { color: var(--oro); }
