@@ -1,3 +1,7 @@
+@import '@fontsource/literata/400.css';
+@import '@fontsource/literata/400-italic.css';
+@import '@fontsource/literata/500.css';
+@import '@fontsource/literata/600.css';
 @import '@fontsource/eb-garamond/400.css';
 @import '@fontsource/eb-garamond/400-italic.css';
 @import '@fontsource/eb-garamond/500.css';
@@ -22,7 +26,8 @@
   --menu: #ffffff;
   --brillo: rgba(255, 255, 255, 0.6);
 
-  --serif: 'EB Garamond', 'Garamond', 'Times New Roman', serif;
+  --serif: 'Literata', 'Georgia', 'Times New Roman', serif;
+  --garamond: 'EB Garamond', 'Garamond', 'Times New Roman', serif;
   --capitales: 'Cinzel', 'Trajan Pro', 'EB Garamond', serif;
 
   --ancho: 72rem;
@@ -39,15 +44,14 @@ html { scroll-behavior: smooth; }
 body {
   margin: 0;
   font-family: var(--serif);
-  font-size: 1.2rem;
-  line-height: 1.65;
+  font-size: 1.08rem;
+  line-height: 1.7;
   color: var(--tinta);
   background-color: var(--pergamino);
   background-image:
     radial-gradient(ellipse at top, var(--brillo), transparent 60%),
     radial-gradient(ellipse at bottom, rgba(168, 135, 47, 0.04), transparent 70%);
-  background-attachment: fixed;
-  font-feature-settings: 'liga', 'dlig', 'onum';
+  font-feature-settings: 'liga';
   -webkit-font-smoothing: antialiased;
 }
 

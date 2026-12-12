@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Encabezado from '../../components/Encabezado.astro';
+import ControlTexto from '../../components/ControlTexto.astro';
 import Pasaje from '../../components/Pasaje.astro';
 import plan from '../../data/plan-biblia.json';
 import { trozos, pasaje, rotuloLectura } from '../../lib/biblia';
@@ -20,6 +21,7 @@ const textos = lecturas.map((l, i) => ({ id: `lectura-${i + 1}`, rotulo: rotuloL
   <section class="contenedor biblia-pagina">
     <p><a href={url(`/biblia-en-un-ano/#dia-${dia}`)}>Volver al plan completo</a></p>
     <ul class="lista-biblia">{textos.map((t) => <li><a href={`#${t.id}`}>{t.rotulo}</a></li>)}</ul>
+    <ControlTexto />
     {textos.map((t) => (
       <article id={t.id}>
         <h2>{t.rotulo}</h2>

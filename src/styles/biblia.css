@@ -1,5 +1,5 @@
 .biblia-pagina { max-width: 46rem; }
-.escritura .texto { font-size: 1.15rem; line-height: 1.75; }
+.escritura .texto { font-size: calc(1.1rem * var(--escala, 1)); line-height: 1.75; }
 .escritura h3 { text-align: center; font-size: 1.15rem; font-style: italic; margin: 1.4rem 0 0.6rem; }
 .escritura h4 { text-align: center; font-size: 1rem; margin: 1rem 0 0.4rem; }
 .escritura .n { color: var(--burdeos); font-size: 0.7em; vertical-align: super; line-height: 0; margin-right: 0.2em; }
@@ -8,7 +8,7 @@
 .escritura .poesia p { margin: 0; padding-left: 1.5rem; text-indent: -1.5rem; }
 .escritura [id] { scroll-margin-top: 7rem; }
 .escritura :target, .escritura li:target { background: color-mix(in srgb, var(--oro) 25%, transparent); }
-.escritura .notas { border-top: 1px solid var(--oro); margin-top: 1.8rem; font-size: 1rem; line-height: 1.6; }
+.escritura .notas { border-top: 1px solid var(--oro); margin-top: 1.8rem; font-size: calc(1rem * var(--escala, 1)); line-height: 1.6; }
 .escritura .notas ol { list-style: none; padding: 0; margin: 0; }
 .escritura .notas li { display: flex; gap: 0.6rem; margin-bottom: 0.7rem; }
 .escritura .notas li p { margin: 0 0 0.4rem; }

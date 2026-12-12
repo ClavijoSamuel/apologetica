@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Encabezado from '../components/Encabezado.astro';
 import Filete from '../components/Filete.astro';
+import ControlTexto from '../components/ControlTexto.astro';
 
 // Horas aproximadas según la costumbre tradicional (hora solar).
 const horas = [
@@ -65,6 +66,7 @@ const pos = (h: number, r = R) => {
   <section class="contenedor rezar" id="rezar">
     <div class="seccion-titulo"><span class="etiqueta">Orate</span><h2>Rezar el Oficio de hoy</h2><p>Elige el rito y la hora. El texto se muestra completo, listo para rezar.</p></div>
 
+    <ControlTexto />
     <div class="ritos" role="tablist" aria-label="Rito">
       <button type="button" role="tab" aria-selected="true" data-rito="vetus">
         <span class="rito-nombre">Vetus Ordo</span>
@@ -151,7 +153,7 @@ const pos = (h: number, r = R) => {
   .titulo-dia { text-align: center; margin: 1.8rem 0 0.5rem; font-size: 1.2rem; }
   .cols-oficio { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; margin-bottom: 0.5rem; }
   .cols-oficio span { font-family: var(--capitales); font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--rubrica); border-bottom: 1px solid var(--linea); padding-bottom: 0.3rem; }
-  .oficio { font-size: 1.12rem; line-height: 1.6; }
+  .oficio { font-size: calc(1.05rem * var(--escala, 1)); line-height: 1.6; }
   .oficio :global(.dia) { text-align: center; margin-bottom: 1rem; }
   .oficio :global(.parte) { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; padding: 0.9rem 0; border-bottom: 1px solid rgba(203, 185, 143, 0.45); }
   .oficio :global(.lat) { color: var(--tinta-suave); }
