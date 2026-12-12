@@ -64,6 +64,7 @@ export const MENU: ({ label: string; href: string } | { label: string; grupo: { 
     { href: '/biblia-straubinger', label: 'Biblia Straubinger con comentarios' },
     { href: '/misa', label: 'La Santa Misa' },
     { href: '/monaguillos', label: 'Monaguillos' },
+    { href: '/vivir-la-misa', label: 'Vivir la Misa (juego)' },
     { href: '/liturgia-de-las-horas', label: 'Liturgia de las Horas' },
     { href: '/gregoriano', label: 'Canto gregoriano' },
   ] },

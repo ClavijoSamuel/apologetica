@@ -1,0 +1,182 @@
+---
+import Base from '../layouts/Base.astro';
+import Encabezado from '../components/Encabezado.astro';
+import { MODOS, ESCENAS } from '../data/juego';
+
+const datos = { MODOS, ESCENAS };
+---
+<Base titulo="Vivir la Misa" descripcion="Minijuego: vive la Santa Misa desde dentro, como fiel o sirviendo al altar como monaguillo, turiferario, cruciferario o con el obispo.">
+  <Encabezado titulo="Vivir la Misa" antetitulo="Ludus sacer" latin="Ministrare altari">
+    <p>Entra en la Misa y elige qué hacer en cada momento: la postura, el gesto, la respuesta o la campanilla. Te explico siempre el porqué.</p>
+  </Encabezado>
+
+<div class="pg-juego">
+  <section class="contenedor" id="juego" aria-live="polite">
+    <div id="j-menu">
+      <p class="j-intro">¿Cómo quieres vivir la Misa?</p>
+      <ul class="j-modos" id="j-modos"></ul>
+    </div>
+    <div id="j-partida" hidden></div>
+  </section>
+  <p class="j-fuente contenedor">Los modos de servicio siguen el <em>Manual del monaguillo</em> (liturgiapapal.org) y, en la Misa de los fieles, la guía de <a href="/apologetica/misa">La Santa Misa</a>. Forma ordinaria del rito romano.</p>
+</div>
+
+<script id="datos-juego" type="application/json" set:html={JSON.stringify(datos)}></script>
+<script is:inline>
+(function () {
+  var D = JSON.parse(document.getElementById('datos-juego').textContent);
+  var $ = function (id) { return document.getElementById(id); };
+  var KEY = 'juego-mejor';
+  var mejor = {};
+  try { mejor = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) {}
+  var POS = { pie: 'De pie', sentado: 'Sentado', rodillas: 'De rodillas', mov: 'En movimiento' };
+  var FIG = {
+    pie: '<circle cx="20" cy="8" r="5"/><path d="M20 13v22M20 18l-8 10M20 18l8 10M20 35l-6 13M20 35l6 13"/>',
+    sentado: '<circle cx="18" cy="9" r="5"/><path d="M18 14v18l14 0M18 20l-7 9M32 32v14M18 32l-4 14"/>',
+    rodillas: '<circle cx="20" cy="12" r="5"/><path d="M20 17v18l12 0M20 22l8 6M32 35v8M20 35l-3 10"/>',
+    mov: '<circle cx="22" cy="8" r="5"/><path d="M22 13l-3 20M19 33l-8 14M19 33l10 12M22 18l-9 6M22 18l8 8"/>'
+  };
+  var st;
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function barajar(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+
+  function menu() {
+    $('j-partida').hidden = true; $('j-menu').hidden = false;
+    $('j-modos').innerHTML = D.MODOS.map(function (m) {
+      var n = D.ESCENAS[m.id].length, b = mejor[m.id];
+      return '<li><button type="button" class="lamina j-modo" data-modo="' + m.id + '"><strong>' + esc(m.nombre) + '</strong><span>' + esc(m.resumen) + '</span><em>' + n + ' escenas' + (b != null ? ' · tu mejor marca: ' + b + ' puntos' : '') + '</em></button></li>';
+    }).join('');
+  }
+
+  function empezar(id) {
+    st = { modo: id, i: 0, pts: 0, racha: 0, mejorRacha: 0, fallos: [], respondida: false, orden: null };
+    $('j-menu').hidden = true; $('j-partida').hidden = false;
+    escena();
+    $('juego').scrollIntoView({ block: 'start' });
+  }
+
+  function escena() {
+    var lista = D.ESCENAS[st.modo], e = lista[st.i];
+    st.orden = barajar(e.op.map(function (t, k) { return { t: t, ok: k === 0 }; }));
+    st.respondida = false;
+    var pct = Math.round(st.i / lista.length * 100);
+    $('j-partida').innerHTML =
+      '<div class="j-top"><button type="button" class="j-sal" id="j-salir">Salir</button><span class="j-pts">' + st.pts + ' puntos' + (st.racha >= 2 ? ' · racha de ' + st.racha : '') + '</span></div>' +
+      '<div class="j-barra" role="progressbar" aria-valuemin="0" aria-valuemax="' + lista.length + '" aria-valuenow="' + st.i + '"><div style="width:' + pct + '%"></div></div>' +
+      '<article class="lamina j-escena">' +
+        '<div class="j-cab"><svg class="j-fig" viewBox="0 0 44 52" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">' + FIG[e.pos] + '</svg>' +
+        '<div><span class="j-fase">' + esc(e.fase) + ' · ' + (st.i + 1) + ' de ' + lista.length + '</span><h3>' + esc(e.titulo) + '</h3>' +
+        '<div class="j-ins"><span class="j-insig">' + POS[e.pos] + '</span>' + (e.campana ? '<span class="j-insig j-camp">Campanilla</span>' : '') + '</div></div></div>' +
+        '<p class="j-texto">' + esc(e.texto) + '</p>' +
+        '<p class="j-preg">' + esc(e.pregunta) + '</p>' +
+        '<ol class="j-ops">' + st.orden.map(function (o, k) { return '<li><button type="button" class="j-op" data-k="' + k + '"><b>' + (k + 1) + '</b><span>' + esc(o.t) + '</span></button></li>'; }).join('') + '</ol>' +
+        '<div id="j-res" class="j-res" hidden></div>' +
+      '</article>';
+  }
+
+  function responder(k) {
+    if (st.respondida) return;
+    st.respondida = true;
+    var lista = D.ESCENAS[st.modo], e = lista[st.i], ok = st.orden[k].ok;
+    var btns = document.querySelectorAll('.j-op');
+    Array.prototype.forEach.call(btns, function (b, n) { b.disabled = true; if (st.orden[n].ok) b.classList.add('ok'); else if (n === k) b.classList.add('mal'); });
+    var gana = 0;
+    if (ok) { st.racha++; st.mejorRacha = Math.max(st.mejorRacha, st.racha); gana = 10 + (st.racha >= 3 ? 5 : 0); st.pts += gana; }
+    else { st.racha = 0; st.fallos.push(e); }
+    var ult = st.i === lista.length - 1;
+    var r = $('j-res'); r.hidden = false; r.className = 'j-res ' + (ok ? 'ok' : 'mal');
+    r.innerHTML = '<p class="j-veredicto">' + (ok ? 'Correcto' + (gana ? ' · +' + gana : '') : 'No era esa') + '</p><p>' + esc(e.porque) + '</p><button type="button" class="boton j-sig" id="j-sig">' + (ult ? 'Ver resultado' : 'Siguiente') + '</button>';
+    var s = $('j-sig'); s.focus();
+    document.querySelector('.j-pts').textContent = st.pts + ' puntos' + (st.racha >= 2 ? ' · racha de ' + st.racha : '');
+  }
+
+  function siguiente() {
+    var lista = D.ESCENAS[st.modo];
+    if (st.i < lista.length - 1) { st.i++; escena(); $('juego').scrollIntoView({ block: 'start' }); } else fin();
+  }
+
+  function rango(pct) {
+    if (pct === 100) return ['Maestro de ceremonias', 'Ni un solo error. Se nota que has vivido esta Misa de verdad.'];
+    if (pct >= 80) return ['Monaguillo ejemplar', 'Muy bien. Repasa lo que fallaste y la próxima vez saldrá perfecto.'];
+    if (pct >= 50) return ['Aspirante', 'Vas por buen camino. Lee las explicaciones de abajo y vuelve a intentarlo.'];
+    return ['Recién llegado', 'No pasa nada: todos empezamos así. Repasa la guía y prueba de nuevo.'];
+  }
+
+  function fin() {
+    var lista = D.ESCENAS[st.modo], acertadas = lista.length - st.fallos.length;
+    var pct = Math.round(acertadas / lista.length * 100), r = rango(pct);
+    var nuevo = mejor[st.modo] == null || st.pts > mejor[st.modo];
+    if (nuevo) { mejor[st.modo] = st.pts; try { localStorage.setItem(KEY, JSON.stringify(mejor)); } catch (e) {} }
+    var modo = D.MODOS.filter(function (m) { return m.id === st.modo; })[0];
+    $('j-partida').innerHTML =
+      '<article class="lamina j-fin"><span class="j-fase">' + esc(modo.nombre) + '</span><h3>' + r[0] + '</h3><p class="j-big">' + st.pts + ' puntos</p>' +
+      '<p>' + acertadas + ' de ' + lista.length + ' aciertos · mejor racha: ' + st.mejorRacha + (nuevo ? ' · nueva mejor marca' : '') + '</p><p>' + r[1] + '</p>' +
+      (st.fallos.length ? '<h4>Para repasar</h4><ul class="j-rep">' + st.fallos.map(function (e) { return '<li><strong>' + esc(e.titulo) + '.</strong> ' + esc(e.porque) + '</li>'; }).join('') + '</ul>' : '') +
+      '<div class="j-acc"><button type="button" class="boton" id="j-otra">Jugar otra vez</button><button type="button" class="boton secundario" id="j-modos-b">Elegir otro modo</button></div></article>';
+    $('juego').scrollIntoView({ block: 'start' });
+  }
+
+  document.addEventListener('click', function (ev) {
+    var t = ev.target.closest('button'); if (!t) return;
+    if (t.dataset.modo) return empezar(t.dataset.modo);
+    if (t.classList.contains('j-op')) return responder(+t.dataset.k);
+    if (t.id === 'j-sig') return siguiente();
+    if (t.id === 'j-otra') return empezar(st.modo);
+    if (t.id === 'j-modos-b' || t.id === 'j-salir') return menu();
+  });
+  document.addEventListener('keydown', function (ev) {
+    if ($('j-partida').hidden || !st || ev.ctrlKey || ev.metaKey || ev.altKey) return;
+    if (ev.key >= '1' && ev.key <= '9') { var n = +ev.key - 1; if (st.orden && n < st.orden.length && document.querySelector('.j-op')) responder(n); }
+  });
+  menu();
+})();
+</script>
+</Base>
+
+<style is:global>
+.pg-juego .j-intro { text-align: center; font-style: italic; color: var(--tinta-suave); margin: 0 0 1.2rem; }
+.pg-juego .j-modos { list-style: none; margin: 0 auto; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; max-width: 52rem; }
+.pg-juego .j-modo { width: 100%; height: 100%; text-align: left; cursor: pointer; display: flex; flex-direction: column; gap: 0.35rem; padding: 1.2rem 1.4rem; font: inherit; color: inherit; }
+.pg-juego .j-modo strong { font-family: var(--capitales); letter-spacing: 0.06em; color: var(--burdeos); font-size: 1.1rem; }
+.pg-juego .j-modo span { color: var(--tinta-suave); }
+.pg-juego .j-modo em { font-size: 0.85rem; color: var(--rubrica); }
+.pg-juego .j-modo:hover, .pg-juego .j-modo:focus-visible { border-color: var(--rubrica); }
+#j-partida { max-width: 46rem; margin: 0 auto; }
+.pg-juego .j-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem; }
+.pg-juego .j-sal { background: none; border: 0; padding: 0.3rem 0; font: inherit; color: var(--tinta-suave); cursor: pointer; text-decoration: underline; }
+.pg-juego .j-pts { font-family: var(--capitales); letter-spacing: 0.08em; color: var(--burdeos); }
+.pg-juego .j-barra { height: 6px; background: var(--linea); border-radius: 3px; overflow: hidden; margin-bottom: 1rem; }
+.pg-juego .j-barra div { height: 100%; background: var(--oro); transition: width 0.3s; }
+.pg-juego .j-escena, .pg-juego .j-fin { padding: 1.6rem 1.8rem; }
+.pg-juego .j-cab { display: flex; gap: 1.1rem; align-items: center; margin-bottom: 0.8rem; }
+.pg-juego .j-fig { width: 3.2rem; height: 3.8rem; flex: none; color: var(--burdeos); }
+.pg-juego .j-fase { font-family: var(--capitales); font-size: 0.75rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--rubrica); }
+.pg-juego .j-escena h3, .pg-juego .j-fin h3 { margin: 0.15rem 0 0.4rem; font-size: 1.5rem; }
+.pg-juego .j-ins { display: flex; gap: 0.4rem; flex-wrap: wrap; }
+.pg-juego .j-insig { font-size: 0.85rem; padding: 0.15rem 0.7rem; border: 1px solid var(--oro); border-radius: 1rem; color: var(--burdeos); background: var(--pergamino); }
+.pg-juego .j-insig.j-camp { background: #e0a21a; color: #2a1c05; border-color: #e0a21a; font-weight: 600; }
+.pg-juego .j-texto { font-style: italic; color: var(--tinta-suave); margin: 0 0 0.8rem; }
+.pg-juego .j-preg { font-weight: 600; margin: 0 0 0.8rem; }
+.pg-juego .j-ops { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; }
+.pg-juego .j-op { width: 100%; display: flex; gap: 0.8rem; align-items: flex-start; text-align: left; padding: 0.75rem 1rem; border: 1px solid var(--oro); background: var(--papel); color: var(--tinta); font: inherit; cursor: pointer; }
+.pg-juego .j-op b { flex: none; width: 1.7rem; height: 1.7rem; border-radius: 50%; border: 1px solid var(--oro); display: grid; place-items: center; font-weight: 400; font-size: 0.85rem; color: var(--burdeos); }
+.pg-juego .j-op:hover:not(:disabled), .pg-juego .j-op:focus-visible { border-color: var(--rubrica); background: var(--pergamino); }
+.pg-juego .j-op:disabled { cursor: default; opacity: 0.6; }
+.pg-juego .j-op.ok { opacity: 1; border-color: #3f7a3f; background: rgba(63, 122, 63, 0.16); }
+.pg-juego .j-op.mal { opacity: 1; border-color: #a33; background: rgba(170, 51, 51, 0.14); }
+.pg-juego .j-res { margin-top: 1.1rem; padding: 0.9rem 1.1rem; border-left: 4px solid var(--oro); background: var(--pergamino); }
+.pg-juego .j-res.ok { border-left-color: #3f7a3f; }
+.pg-juego .j-res.mal { border-left-color: #a33; }
+.pg-juego .j-res p { margin: 0 0 0.6rem; }
+.pg-juego .j-veredicto { font-family: var(--capitales); letter-spacing: 0.08em; color: var(--burdeos); }
+.pg-juego .j-big { font-size: 2rem; font-family: var(--capitales); color: var(--burdeos); margin: 0.2rem 0; }
+.pg-juego .j-rep { padding-left: 1.2em; }
+.pg-juego .j-rep li { margin-bottom: 0.5rem; }
+.pg-juego .j-acc { display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1.2rem; }
+.pg-juego .j-fuente { text-align: center; font-size: 0.95rem; font-style: italic; color: var(--tinta-suave); margin-top: 2.5rem; margin-bottom: 2rem; }
+html[data-tema='oscuro'] .pg-juego .j-op.ok, :root[data-theme='dark'] .pg-juego .j-op.ok { border-color: #7bc27b; }
+@media (max-width: 720px) {
+  .pg-juego .j-modos { grid-template-columns: 1fr; }
+  .pg-juego .j-escena, .pg-juego .j-fin { padding: 1.2rem 1.1rem; }
+}
+</style>
