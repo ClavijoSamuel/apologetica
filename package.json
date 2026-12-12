@@ -11,8 +11,6 @@
   },
   "dependencies": {
     "@fontsource/cinzel": "^5.3.1",
-    "@fontsource/eb-garamond": "^5.3.1",
-    "@fontsource/im-fell-double-pica": "^5.3.1",
     "@fontsource/literata": "^5.3.1",
     "astro": "^7.4.14",
     "breviarium": "^3.2.1"

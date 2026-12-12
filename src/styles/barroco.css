@@ -1,20 +1,18 @@
 /* ───────── Capa «Catedral» ─────────
    Se carga después de global.css. Blanco limpio, franjas granate bajas con
    flor de lis suave, filetes finos dorados. */
-@import '@fontsource/im-fell-double-pica/400.css';
-@import '@fontsource/im-fell-double-pica/400-italic.css';
 
 :root {
-  --titulares: 'EB Garamond', serif;
+  --titulares: var(--serif);
   --carmesi: #5a1424;
   --noche: #3a0c17;
   --damasco: url('../assets/damasco.svg');
   --franja: linear-gradient(135deg, #5a1424, #3a0c17);
 }
 
-h1, h2 { font-family: var(--titulares); font-weight: 400; letter-spacing: 0; }
-h1 { font-size: clamp(2.2rem, 5vw, 3.2rem); line-height: 1.08; }
-h2 { font-size: clamp(1.7rem, 3.2vw, 2.2rem); }
+h1, h2 { font-family: var(--titulares); font-weight: 500; letter-spacing: -0.01em; }
+h1 { font-size: clamp(2rem, 4.6vw, 2.9rem); line-height: 1.15; }
+h2 { font-size: clamp(1.55rem, 3vw, 2rem); line-height: 1.2; }
 .prosa h2 { font-size: 1.7rem; }
 
 /* Franja granate con flor de lis suave (portada y cabeceras interiores) */
