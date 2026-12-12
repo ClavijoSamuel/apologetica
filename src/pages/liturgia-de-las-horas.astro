@@ -64,20 +64,9 @@ const pos = (h: number, r = R) => {
   <Filete />
 
   <section class="contenedor rezar" id="rezar">
-    <div class="seccion-titulo"><span class="etiqueta">Orate</span><h2>Rezar el Oficio de hoy</h2><p>Elige el rito y la hora. El texto se muestra completo, listo para rezar.</p></div>
+    <div class="seccion-titulo"><span class="etiqueta">Orate</span><h2>Rezar el Oficio de hoy</h2><p>Breviarium Romanum (1962), en latín y castellano. Elige el día y la hora.</p></div>
 
     <ControlTexto />
-    <div class="ritos" role="tablist" aria-label="Rito">
-      <button type="button" role="tab" aria-selected="true" data-rito="vetus">
-        <span class="rito-nombre">Vetus Ordo</span>
-        <span class="rito-sub">Breviarium Romanum (1962) · latín y castellano</span>
-      </button>
-      <button type="button" role="tab" aria-selected="false" data-rito="novus">
-        <span class="rito-nombre">Novus Ordo</span>
-        <span class="rito-sub">Liturgia de las Horas · en castellano</span>
-      </button>
-    </div>
-
     <div class="rito-panel" data-panel="vetus">
       <div class="barra lamina">
         <div class="campo">
@@ -94,28 +83,10 @@ const pos = (h: number, r = R) => {
       <p class="fuente">Textos y cómputo litúrgico: <a href="https://www.divinumofficium.com/" target="_blank" rel="noopener">Divinum Officium</a>, proyecto libre, según las rúbricas de 1960. Se actualiza cada día.</p>
     </div>
 
-    <div class="rito-panel" data-panel="novus" hidden>
-      <div class="barra lamina">
-        <div class="campo">
-          <label for="novus-fecha">Día</label>
-          <div class="selector-dia">
-            <button type="button" id="novus-ayer" aria-label="Día anterior">‹</button>
-            <select id="novus-fecha"><option>Cargando…</option></select>
-            <button type="button" id="novus-manana" aria-label="Día siguiente">›</button>
-          </div>
-        </div>
-        <div class="campo" id="novus-variante-caja" hidden>
-          <label for="novus-variante">Rezar</label>
-          <select id="novus-variante"></select>
-        </div>
-        <div class="horas-botones" id="novus-horas" role="group" aria-label="Hora"></div>
-      </div>
-      <p class="titulo-dia" id="novus-dia"></p>
-      <article class="oficio novus" id="novus-texto" aria-live="polite">
-        <p class="cargando">Cargando la Liturgia de las Horas…</p>
-      </article>
-      <p class="fuente">Cada día ofrece su celebración propia; en las memorias puedes elegir entre la memoria y la feria. Los oficios comunes (de la Virgen, de mártires, de pastores…) aún no figuran en la fuente de textos. Textos: <a href="https://breviarium.es/" target="_blank" rel="noopener">Breviarium</a>, proyecto libre de la Liturgia de las Horas. También puedes rezarla en su <a href="https://app.breviarium.es/" target="_blank" rel="noopener">aplicación ↗</a>.</p>
-    </div>
+    <aside class="cartel lamina">
+      <h3>¿Prefieres la Liturgia de las Horas actual (Novus Ordo)?</h3>
+      <p>Para rezar el oficio de la forma ordinaria, con sus memorias, fiestas y comunes, descarga la aplicación gratuita <strong>ePrex</strong> (<a href="https://apps.apple.com/es/app/id954001499" target="_blank" rel="noopener">App Store</a>; también disponible en Google Play).</p>
+    </aside>
   </section>
 
 </Base>
@@ -140,15 +111,10 @@ const pos = (h: number, r = R) => {
   .latin { font-style: italic; color: var(--rubrica); }
   .aviso { font-size: 0.95rem; font-style: italic; color: var(--tinta-suave); margin: 0; }
 
-  .ritos { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; max-width: 46rem; margin: 0 auto 1.8rem; }
-  .ritos button {
     cursor: pointer; font: inherit; color: var(--tinta); text-align: center; padding: 1rem;
     background: var(--velo); border: 1px solid var(--linea); outline: 1px solid var(--linea); outline-offset: -5px;
     display: flex; flex-direction: column; gap: 0.2rem; transition: background 0.2s;
   }
-  .ritos button[aria-selected='true'] { background: var(--burdeos); color: var(--pergamino); outline-color: var(--oro); border-color: var(--burdeos); }
-  .rito-nombre { font-family: var(--capitales); letter-spacing: 0.12em; font-size: 1.15rem; }
-  .rito-sub { font-style: italic; font-size: 0.95rem; opacity: 0.85; }
   .barra { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; align-items: end; padding: 1.2rem 1.5rem; }
   .barra .campo { min-width: 13rem; }
   .horas-botones { display: flex; flex-wrap: wrap; gap: 0.4rem; }
@@ -175,56 +141,25 @@ const pos = (h: number, r = R) => {
   .titulo-dia :global(.c-purple), .oficio :global(.c-purple) { color: #5b2a74; }
   .titulo-dia :global(.c-blue), .oficio :global(.c-blue) { color: #1e4b8f; }
   .titulo-dia :global(.c-green), .oficio :global(.c-green) { color: #2c6e2f; }
-  .novus { max-width: 44rem; margin: 0 auto; }
-  .novus :global(.bloque-hora) { padding: 0.8rem 0 1rem; border-bottom: 1px solid rgba(203, 185, 143, 0.45); }
-  .novus :global(.bloque-hora p) { margin: 0 0 0.6rem; }
-  .novus :global(.himno p), .novus :global(.salmo p) { margin-bottom: 0.9rem; }
-  .novus :global(.ant) { font-style: italic; }
-  .novus :global(.cita) { font-style: italic; color: var(--rubrica); font-size: 0.95em; }
-  .novus :global(.tit) { font-weight: 600; }
-  .novus :global(.cita-t) { font-family: var(--serif); font-style: italic; letter-spacing: 0; text-transform: none; color: var(--tinta-suave); font-size: 0.95rem; margin-left: 0.4rem; }
-  .novus :global(.gloria) { color: var(--tinta-suave); }
-  .novus :global(.salmo + .salmo) { margin-top: 1.2rem; padding-top: 1rem; border-top: 1px dotted var(--linea); }
-  .novus :global(.prez) { padding-left: 1rem; border-left: 2px solid var(--oro); }
-  .novus :global(.lengua-cantico) { display: flex; gap: 0.4rem; margin: 0 0 0.8rem; }
-  .novus :global(.lengua-cantico button) {
     font-family: var(--capitales); font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer;
     background: transparent; color: var(--burdeos); border: 1px solid var(--linea); border-radius: 2px; padding: 0.3rem 0.8rem;
   }
-  :global(html:not([data-cantico='la'])) .novus :global(.lengua-cantico button[data-cantico='es']),
-  :global(html[data-cantico='la']) .novus :global(.lengua-cantico button[data-cantico='la']) { background: var(--burdeos); color: var(--pergamino); border-color: var(--burdeos); }
-  :global(html[data-cantico='la']) .novus :global(.ce-es),
-  :global(html:not([data-cantico='la'])) .novus :global(.ce-la) { display: none; }
-  .novus :global(details) { border: 1px solid var(--linea); padding: 0.6rem 1rem; margin: 0.8rem 0; background: var(--velo); }
-  .novus :global(summary) { cursor: pointer; font-family: var(--capitales); color: var(--rubrica); letter-spacing: 0.08em; }
   .titulo-dia :global(.celebracion) { color: var(--burdeos); font-weight: 600; }
   .titulo-dia :global(.celebracion)::before { content: ''; display: inline-block; width: 0.7em; height: 0.7em; margin-right: 0.5em; border-radius: 50%; background: var(--color-lit, var(--burdeos)); border: 1px solid var(--oro); vertical-align: 0.02em; }
   .cargando, .fallo { text-align: center; font-style: italic; color: var(--tinta-suave); padding: 2rem 0; }
   .fuente { text-align: center; font-size: 0.95rem; font-style: italic; color: var(--tinta-suave); margin-top: 1.5rem; }
   @media (max-width: 720px) {
-    .ritos { grid-template-columns: 1fr; }
-    .cols-oficio { display: none; }
+      .cols-oficio { display: none; }
     .oficio :global(.parte) { grid-template-columns: 1fr; gap: 0.6rem; }
     .oficio :global(.lat) { border-left: 2px solid var(--oro); padding-left: 0.8rem; font-size: 0.95em; }
   }
   @media (max-width: 800px) { .reloj-zona { grid-template-columns: 1fr; } .reloj { max-width: 22rem; margin: 0 auto; } }
-  .selector-dia { display: flex; gap: 0.4rem; align-items: stretch; }
-  .selector-dia select { flex: 1; min-width: 0; font-size: 1rem; text-overflow: ellipsis; }
-  .selector-dia button { min-width: 2.75rem; font-size: 1.4rem; line-height: 1; cursor: pointer; border: 1px solid var(--oro); background: var(--papel); color: var(--tinta); font-family: var(--serif); }
-  .selector-dia button:hover { background: var(--burdeos); color: var(--pergamino); }
+  .cartel { max-width: 40rem; margin: 2.5rem auto 0; text-align: center; }
+  .cartel h3 { margin: 0 0 0.5rem; }
+  .cartel p { margin: 0; color: var(--tinta-suave); }
 </style>
 
 <script>
-  // Lengua de los cánticos evangélicos del Novus Ordo (castellano / latín)
-  try { if (localStorage.getItem('cantico') === 'la') document.documentElement.dataset.cantico = 'la'; } catch (e) {}
-  document.addEventListener('click', (e) => {
-    const b = (e.target as HTMLElement).closest<HTMLButtonElement>('.lengua-cantico button');
-    if (!b) return;
-    const lengua = b.dataset.cantico === 'la' ? 'la' : 'es';
-    document.documentElement.dataset.cantico = lengua;
-    try { localStorage.setItem('cantico', lengua); } catch (e) {}
-  });
-
   const ahora = new Date();
   const h = ahora.getHours() + ahora.getMinutes() / 60;
   document.getElementById('aguja')!.style.transform = `rotate(${((h - 12) / 24) * 360}deg)`;
@@ -326,15 +261,8 @@ const pos = (h: number, r = R) => {
   }
 
   const vetus = visor('oficio', 'oficio', { maitines: 'matutinum', laudes: 'laudes', prima: 'prima', tercia: 'tertia', sexta: 'sexta', nona: 'nona', visperas: 'vesperae', completas: 'completorium' }, 'https://www.divinumofficium.com/');
-  const novus = visor('novus', 'oficio-novus', { maitines: 'officium', laudes: 'laudes', prima: 'laudes', tercia: 'tertia', sexta: 'sexta', nona: 'nona', visperas: 'vesperae', completas: 'completorium' }, 'https://app.breviarium.es/');
 
-  // Al pulsar una hora en el reloj, se abre también en los dos oficios
-  botones.forEach((b) => b.addEventListener('click', () => { vetus.desdeReloj(b.dataset.id!); novus.desdeReloj(b.dataset.id!); }));
+  // Al pulsar una hora en el reloj, se abre en el oficio
+  botones.forEach((b) => b.addEventListener('click', () => { vetus.desdeReloj(b.dataset.id!); }));
 
-  // Pestañas de rito; el marco de Breviarium solo se carga al abrirlo
-  const ritos = [...document.querySelectorAll<HTMLButtonElement>('[data-rito]')];
-  ritos.forEach((t) => t.addEventListener('click', () => {
-    ritos.forEach((x) => x.setAttribute('aria-selected', String(x === t)));
-    document.querySelectorAll<HTMLElement>('.rito-panel').forEach((p) => (p.hidden = p.dataset.panel !== t.dataset.rito));
-  }));
 </script>
