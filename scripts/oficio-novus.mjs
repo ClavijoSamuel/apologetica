@@ -8,7 +8,7 @@
  * Escribe public/oficio-novus/AAAA-MM-DD/<hora>.html y public/oficio-novus/indice.json.
  */
 import Breviarium from 'breviarium';
-import { mkdirSync, writeFileSync, rmSync } from 'node:fs';
+import { mkdirSync, writeFileSync, rmSync, existsSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 
 const dias = Number(process.argv[2] ?? 10);
@@ -147,55 +147,88 @@ function completorium(o, aleluya, pascua) {
 
 // ---------- Generación ----------
 const b = new Breviarium();
+const datos = await b.getDataset();
 const salmosInv = await b.getInvitatoriumPsalms().catch(() => []);
 const hoy = new Date();
 rmSync(salida, { recursive: true, force: true });
-const indice = { generado: hoy.toISOString(), fuente: 'Breviarium (breviarium.es)', horas: HORAS, dias: {} };
+const indice = { generado: hoy.toISOString(), fuente: 'Breviarium (breviarium.es)', horas: HORAS, dias: {}, santoral: [] };
 
-for (let i = -1; i < dias; i++) {
+// Instancia que reza la feria en lugar de la memoria: cambia las entradas del propio por las de la feria.
+function instanciaFeria(idPropio, idFeria) {
+  const sch = {};
+  for (const [k, v] of Object.entries(datos.schedules)) {
+    if (!Array.isArray(v)) { sch[k] = v; continue; }
+    const feriales = v.filter((e) => e.id === idFeria);
+    sch[k] = feriales.length ? [...v.filter((e) => e.id !== idPropio), ...feriales.map((e) => ({ ...e, id: idPropio }))] : v;
+  }
+  return new Breviarium(undefined, { dataset: { ...datos, schedules: sch } });
+}
+
+async function escribirDia(bx, dl, dir, info, cabecera) {
+  mkdirSync(dir, { recursive: true });
+  const temporadas = info.seasons ?? [];
+  const cuaresma = temporadas.includes('LENT') || temporadas.includes('PASCHAL_TRIDUUM');
+  const pascua = temporadas.includes('EASTER_TIME') || temporadas.includes('EASTER');
+  const aleluya = !cuaresma;
+  const inv = await bx.getInvitatorium(dl).catch(() => undefined);
+  const salmoInv = salmosInv[0];
+  const generar = {
+    officium: async () => { const o = await bx.getOfficium(dl); return o && officium(o, aleluya, inv, salmoInv); },
+    laudes: async () => {
+      const op = (await bx.getLaudes(dl)) ?? [];
+      return op.length ? invitatorio(inv, salmoInv) + op.map((o, k) => (op.length > 1 ? `<details class="opcion" ${k ? '' : 'open'}><summary>Opción ${k + 1}</summary>${laudesVisperas(o, true, aleluya)}</details>` : laudesVisperas(o, true, aleluya))).join('') : '';
+    },
+    tertia: async () => { const o = await bx.getTertia(dl); return o && intermedia(o, aleluya); },
+    sexta: async () => { const o = await bx.getSexta(dl); return o && intermedia(o, aleluya); },
+    nona: async () => { const o = await bx.getNona(dl); return o && intermedia(o, aleluya); },
+    vesperae: async () => {
+      const op = (await bx.getVesperae(dl)) ?? [];
+      return op.map((o, k) => {
+        const t = o.primeras_visperas ? 'I Vísperas' : `Opción ${k + 1}`;
+        const html = laudesVisperas(o, false, aleluya);
+        return op.length > 1 ? `<details class="opcion" ${k ? '' : 'open'}><summary>${t}</summary>${html}</details>` : html;
+      }).join('');
+    },
+    completorium: async () => { const o = await bx.getCompletorium(dl); return o && completorium(o, aleluya, pascua); },
+  };
+  for (const h of HORAS) {
+    try {
+      const cuerpo = await generar[h.id]();
+      if (!cuerpo) throw new Error('sin contenido');
+      writeFileSync(join(dir, `${h.id}.html`), `<header class="dia">${cabecera}</header>\n${cuerpo}\n`);
+    } catch (e) {
+      console.warn(`[oficio-novus] ${dir.slice(-18)} ${h.nombre}: ${e.message}`);
+    }
+  }
+}
+
+const RANGOS = { SOLEMNITY: 'Solemnidad', FEAST: 'Fiesta', MEMORIAL: 'Memoria', OPTIONAL_MEMORIAL: 'Memoria libre', SUNDAY: 'Domingo' };
+const ferial = /^(Lunes|Martes|Miércoles|Jueves|Viernes|Sábado|Feria)\b/;
+
+for (let i = -1; i < 366; i++) {
   const d = new Date(Date.UTC(hoy.getUTCFullYear(), hoy.getUTCMonth(), hoy.getUTCDate() + i, 12));
   const fecha = d.toISOString().slice(0, 10);
   const dl = new Date(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate(), 12);
-  const dir = join(salida, fecha);
-  mkdirSync(dir, { recursive: true });
+  const enVentana = i < dias;
   try {
     const info = await b.getLiturgyInformation(dl);
-    const temporadas = info.seasons ?? [];
-    const cuaresma = temporadas.includes('LENT') || temporadas.includes('PASCHAL_TRIDUUM');
-    const pascua = temporadas.includes('EASTER_TIME') || temporadas.includes('EASTER');
-    const aleluya = !cuaresma;
-    const cabecera = `<span class="celebracion" style="--color-lit:${info.color_hex ?? '#6e1423'}">${info.celebration ?? ''}</span>${info.psaltery_week ? ` <span class="peq">· Semana ${info.psaltery_week} del salterio</span>` : ''}`;
-    indice.dias[fecha] = info.celebration ?? '';
-    const inv = await b.getInvitatorium(dl).catch(() => undefined);
-    const salmoInv = salmosInv[0];
-
-    const generar = {
-      officium: async () => { const o = await b.getOfficium(dl); return o && officium(o, aleluya, inv, salmoInv); },
-      laudes: async () => {
-        const op = (await b.getLaudes(dl)) ?? [];
-        return op.length ? invitatorio(inv, salmoInv) + op.map((o, k) => (op.length > 1 ? `<details class="opcion" ${k ? '' : 'open'}><summary>Opción ${k + 1}</summary>${laudesVisperas(o, true, aleluya)}</details>` : laudesVisperas(o, true, aleluya))).join('') : '';
-      },
-      tertia: async () => { const o = await b.getTertia(dl); return o && intermedia(o, aleluya); },
-      sexta: async () => { const o = await b.getSexta(dl); return o && intermedia(o, aleluya); },
-      nona: async () => { const o = await b.getNona(dl); return o && intermedia(o, aleluya); },
-      vesperae: async () => {
-        const op = (await b.getVesperae(dl)) ?? [];
-        return op.map((o, k) => {
-          const t = o.primeras_visperas ? 'I Vísperas' : `Opción ${k + 1}`;
-          const html = laudesVisperas(o, false, aleluya);
-          return op.length > 1 ? `<details class="opcion" ${k ? '' : 'open'}><summary>${t}</summary>${html}</details>` : html;
-        }).join('');
-      },
-      completorium: async () => { const o = await b.getCompletorium(dl); return o && completorium(o, aleluya, pascua); },
-    };
-
-    for (const h of HORAS) {
-      try {
-        const cuerpo = await generar[h.id]();
-        if (!cuerpo) throw new Error('sin contenido');
-        writeFileSync(join(dir, `${h.id}.html`), `<header class="dia">${cabecera}</header>\n${cuerpo}\n`);
-      } catch (e) {
-        console.warn(`[oficio-novus] ${fecha} ${h.nombre}: ${e.message}`);
+    const nombre = info.celebration ?? '';
+    const especial = info.rank && info.rank !== 'WEEKDAY';
+    if (!enVentana && !especial) continue;
+    const cabecera = `<span class="celebracion" style="--color-lit:${info.color_hex ?? '#6e1423'}">${nombre}</span>${info.psaltery_week ? ` <span class="peq">· Semana ${info.psaltery_week} del salterio</span>` : ''}`;
+    indice.dias[fecha] = { nombre, rango: RANGOS[info.rank] ?? '' };
+    await escribirDia(b, dl, join(salida, fecha), info, cabecera);
+    if (!existsSync(join(salida, fecha, 'laudes.html'))) { delete indice.dias[fecha]; continue; }
+    if (especial && info.rank !== 'SUNDAY' && !enVentana) indice.santoral.push({ fecha, nombre, rango: RANGOS[info.rank] ?? info.rank });
+    // Variante: rezar la feria en un día de memoria (la memoria libre es opcional; la obligatoria, también puede sustituirse por la feria en el rezo privado)
+    if (info.rank === 'MEMORIAL' || info.rank === 'OPTIONAL_MEMORIAL') {
+      const propio = await b.getOfficium(dl);
+      const opciones = (await b.getLaudes(dl)) ?? [];
+      const fer = opciones.find((o) => o.id !== propio?.id);
+      if (propio && fer) {
+        indice.dias[fecha].variantes = [{ id: 'propio', nombre: nombre }, { id: 'feria', nombre: 'Feria (sin la memoria)' }];
+        const cab2 = `<span class="celebracion" style="--color-lit:${info.color_hex ?? '#6e1423'}">Feria${info.psaltery_week ? '' : ''} · sin la memoria</span>${info.psaltery_week ? ` <span class="peq">· Semana ${info.psaltery_week} del salterio</span>` : ''}`;
+        await escribirDia(instanciaFeria(propio.id, fer.id), dl, join(salida, fecha, 'feria'), info, cab2);
       }
     }
   } catch (e) {

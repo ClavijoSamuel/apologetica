@@ -100,13 +100,21 @@ const pos = (h: number, r = R) => {
           <label for="novus-fecha">Día</label>
           <select id="novus-fecha"><option>Cargando…</option></select>
         </div>
+        <div class="campo">
+          <label for="novus-santoral">Fiestas y santos del año</label>
+          <select id="novus-santoral"><option value="">Elegir celebración…</option></select>
+        </div>
+        <div class="campo" id="novus-variante-caja" hidden>
+          <label for="novus-variante">Rezar</label>
+          <select id="novus-variante"></select>
+        </div>
         <div class="horas-botones" id="novus-horas" role="group" aria-label="Hora"></div>
       </div>
       <p class="titulo-dia" id="novus-dia"></p>
       <article class="oficio novus" id="novus-texto" aria-live="polite">
         <p class="cargando">Cargando la Liturgia de las Horas…</p>
       </article>
-      <p class="fuente">Textos: <a href="https://breviarium.es/" target="_blank" rel="noopener">Breviarium</a>, proyecto libre de la Liturgia de las Horas. También puedes rezarla en su <a href="https://app.breviarium.es/" target="_blank" rel="noopener">aplicación ↗</a>.</p>
+      <p class="fuente">Cada día ofrece su celebración propia; en las memorias puedes elegir entre la memoria y la feria. Los oficios comunes (de la Virgen, de mártires, de pastores…) aún no figuran en la fuente de textos. Textos: <a href="https://breviarium.es/" target="_blank" rel="noopener">Breviarium</a>, proyecto libre de la Liturgia de las Horas. También puedes rezarla en su <a href="https://app.breviarium.es/" target="_blank" rel="noopener">aplicación ↗</a>.</p>
     </div>
   </section>
 
@@ -243,6 +251,9 @@ const pos = (h: number, r = R) => {
     const texto = document.getElementById(`${pref}-texto`)!;
     const tituloDia = document.getElementById(`${pref}-dia`)!;
     const fallo = (m: string) => `<p class="fallo">${m} Puedes rezarlo en <a href="${enlaceFallo}" target="_blank" rel="noopener">${enlaceFallo.replace(/^https:\/\/(www\.)?|\/$/g, '')}</a>.</p>`;
+    const selSanto = document.getElementById(`${pref}-santoral`) as HTMLSelectElement | null;
+    const selVar = document.getElementById(`${pref}-variante`) as HTMLSelectElement | null;
+    const cajaVar = document.getElementById(`${pref}-variante-caja`);
     let hora = reloj[actual.dataset.id!];
     let listo = false;
 
@@ -251,7 +262,8 @@ const pos = (h: number, r = R) => {
       cajaHoras.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.hora === hora)));
       texto.innerHTML = '<p class="cargando">Cargando…</p>';
       try {
-        const r = await fetch(`${BASE}/${carpeta}/${selFecha.value}/${hora}.html`);
+        const sub = selVar && !cajaVar!.hidden && selVar.value === 'feria' ? '/feria' : '';
+        const r = await fetch(`${BASE}/${carpeta}/${selFecha.value}${sub}/${hora}.html`);
         if (!r.ok) throw new Error();
         const html = await r.text();
         const m = html.match(/<header class="dia">([\s\S]*?)<\/header>/);
@@ -263,7 +275,8 @@ const pos = (h: number, r = R) => {
     }
 
     (async () => {
-      let indice: { horas: { id: string; nombre: string }[]; dias: Record<string, string> };
+      type Dia = string | { nombre: string; rango?: string; variantes?: { id: string; nombre: string }[] };
+      let indice: { horas: { id: string; nombre: string }[]; dias: Record<string, Dia>; santoral?: { fecha: string; nombre: string; rango: string }[] };
       try {
         const r = await fetch(`${BASE}/${carpeta}/indice.json`);
         if (!r.ok) throw new Error();
@@ -274,13 +287,50 @@ const pos = (h: number, r = R) => {
         return;
       }
       const hoy = local(new Date());
-      const fechas = Object.keys(indice.dias).filter((f) => f >= hoy);
-      selFecha.innerHTML = fechas.map((f) => `<option value="${f}">${f === hoy ? 'Hoy, ' : ''}${fechaBonita(f)}</option>`).join('');
+      const enSantoral = new Set((indice.santoral ?? []).map((x) => x.fecha));
+      const fechas = Object.keys(indice.dias).filter((f) => f >= hoy && !enSantoral.has(f));
+      selFecha.innerHTML = fechas.map((f) => {
+        const d = indice.dias[f];
+        const n = typeof d === 'object' && d.rango && d.rango !== 'Domingo' ? ` — ${d.rango}` : '';
+        return `<option value="${f}">${f === hoy ? 'Hoy, ' : ''}${fechaBonita(f)}${n}</option>`;
+      }).join('');
       cajaHoras.innerHTML = indice.horas.map((h) => `<button type="button" data-hora="${h.id}" aria-pressed="false">${h.nombre}</button>`).join('');
       cajaHoras.querySelectorAll<HTMLButtonElement>('button').forEach((b) => b.addEventListener('click', () => { hora = b.dataset.hora!; cargar(); }));
-      selFecha.addEventListener('change', cargar);
+      const variantes = () => {
+        if (!selVar || !cajaVar) return;
+        const d = indice.dias[selFecha.value];
+        const v = typeof d === 'object' ? d.variantes : undefined;
+        cajaVar.hidden = !v;
+        selVar.innerHTML = v ? v.map((x) => `<option value="${x.id}">${x.nombre}</option>`).join('') : '';
+      };
+      selFecha.addEventListener('change', () => { variantes(); cargar(); });
+      selVar?.addEventListener('change', cargar);
+      if (selSanto && indice.santoral?.length) {
+        const mes = (f: string) => new Date(f + 'T12:00:00').toLocaleDateString('es-ES', { month: 'long', year: 'numeric' });
+        let grupo = '', html = '<option value="">Elegir celebración…</option>';
+        for (const s of indice.santoral) {
+          const m = mes(s.fecha);
+          if (m !== grupo) { if (grupo) html += '</optgroup>'; html += `<optgroup label="${m}">`; grupo = m; }
+          const dia = new Date(s.fecha + 'T12:00:00').getDate();
+          html += `<option value="${s.fecha}">${dia} · ${s.nombre} (${s.rango})</option>`;
+        }
+        selSanto.innerHTML = html + '</optgroup>';
+        selSanto.addEventListener('change', () => {
+          const f = selSanto.value;
+          if (!f) return;
+          if (!selFecha.querySelector(`option[value="${f}"]`)) {
+            const op = document.createElement('option');
+            op.value = f; op.textContent = fechaBonita(f);
+            const sig = [...selFecha.options].find((o) => o.value > f);
+            selFecha.insertBefore(op, sig ?? null);
+          }
+          selFecha.value = f;
+          variantes(); cargar();
+        });
+      }
       if (!indice.horas.some((h) => h.id === hora)) hora = indice.horas[0].id;
       listo = true;
+      variantes();
       cargar();
     })();
 
