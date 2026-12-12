@@ -66,7 +66,7 @@ const devocionario = defineCollection({
   schema: z.object({
     titulo: z.string(),
     latin: z.string().optional(),
-    categoria: z.enum(['Oraciones fundamentales', 'Oraciones a la Virgen', 'Santo Rosario', 'Oraciones diversas']),
+    categoria: z.enum(['Oraciones fundamentales', 'Oraciones a la Virgen', 'Santo Rosario', 'Oraciones diversas', 'Examen de conciencia']),
     orden: z.number().default(100),
     resumen: z.string(),
   }),
