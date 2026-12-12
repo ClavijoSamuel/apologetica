@@ -1,0 +1,88 @@
+---
+import Base from '../layouts/Base.astro';
+import Encabezado from '../components/Encabezado.astro';
+---
+<Base titulo="Servir la Misa (juego)" descripcion="Videojuego: sirve la Santa Misa como monaguillo, de la sacristía al altar, con campanilla, vinajeras y comunión. Misa ad orientem, forma ordinaria del rito romano.">
+  <Encabezado titulo="Servir la Misa" antetitulo="Ludus sacer" latin="Introibo ad altare Dei">
+    <p>Un videojuego sencillo: muévete por la iglesia, ve al sitio justo y haz el gesto en el momento exacto. Misa ad orientem, con el sacerdote revestido con casulla de guitarra.</p>
+  </Encabezado>
+
+<div class="pg-game">
+  <section class="contenedor">
+    <div id="g-inicio" class="lamina g-inicio">
+      <h2>Eres el monaguillo</h2>
+      <p>Hoy sirves la Misa. Llegas a la iglesia, ayudas al sacerdote a revestirse, precedes la procesión, sirves en el altar, tocas la campanilla en la consagración y acompañas la comunión con la bandeja.</p>
+      <ul class="g-ayuda">
+        <li><strong>Moverte:</strong> flechas o WASD (o la cruceta táctil).</li>
+        <li><strong>Actuar:</strong> tecla E, Espacio o Intro (o el botón «Actuar»). Aparece un globo cuando estás en el sitio correcto.</li>
+        <li><strong>Fíjate</strong> en lo que hace el sacerdote: la campanilla solo suena bien cuando él hace el gesto.</li>
+      </ul>
+      <p class="g-nota">Pensado para ordenador y tablet; en el móvil, mejor en horizontal. Después de jugar, el <a href="/apologetica/vivir-la-misa">modo repaso</a> te pone a prueba con preguntas.</p>
+      <div class="g-acc"><button class="boton" id="g-empezar" type="button">Comenzar la Misa</button></div>
+      <p class="g-mejor" id="g-mejor"></p>
+    </div>
+
+    <div id="g-juego" hidden>
+      <div class="g-barra">
+        <div class="g-fase" id="g-fase"></div>
+        <div class="g-pts"><span id="g-pts">0</span> puntos</div>
+        <button type="button" class="g-mini" id="g-sonido" aria-pressed="true">Sonido: sí</button>
+        <button type="button" class="g-mini" id="g-salir">Salir</button>
+      </div>
+      <div class="g-obj" id="g-obj" aria-live="polite"></div>
+      <div class="g-lienzo" id="g-lienzo">
+        <canvas id="g-canvas" aria-label="Escena de la iglesia: el altar, el sacerdote y tú, el monaguillo"></canvas>
+        <div class="g-toast" id="g-toast" hidden></div>
+      </div>
+      <div class="g-voz" id="g-voz" aria-live="polite"></div>
+      <div class="g-mando" id="g-mando">
+        <div class="g-cruz">
+          <button type="button" data-k="up" aria-label="Arriba">▲</button>
+          <button type="button" data-k="left" aria-label="Izquierda">◀</button>
+          <button type="button" data-k="down" aria-label="Abajo">▼</button>
+          <button type="button" data-k="right" aria-label="Derecha">▶</button>
+        </div>
+        <button type="button" class="g-actuar" data-k="act">Actuar</button>
+      </div>
+    </div>
+
+    <div id="g-fin" class="lamina g-inicio" hidden></div>
+  </section>
+</div>
+
+<script is:inline src="/apologetica/juego-misa.js" defer></script>
+</Base>
+
+<style is:global>
+.pg-game .g-inicio { max-width: 46rem; margin: 0 auto; padding: 1.6rem 1.8rem; }
+.pg-game .g-inicio h2 { margin-top: 0; }
+.pg-game .g-ayuda { padding-left: 1.2em; }
+.pg-game .g-ayuda li { margin-bottom: 0.4rem; }
+.pg-game .g-nota { font-style: italic; color: var(--tinta-suave); font-size: 0.95rem; }
+.pg-game .g-acc { display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; }
+.pg-game .g-mejor { color: var(--rubrica); font-size: 0.9rem; margin: 0.8rem 0 0; }
+.pg-game #g-juego { max-width: 60rem; margin: 0 auto; }
+.pg-game .g-barra { display: flex; gap: 0.6rem; align-items: center; margin-bottom: 0.5rem; flex-wrap: wrap; }
+.pg-game .g-fase { font-family: var(--capitales); letter-spacing: 0.14em; text-transform: uppercase; font-size: 0.78rem; color: var(--rubrica); flex: 1; min-width: 10rem; }
+.pg-game .g-pts { font-family: var(--capitales); letter-spacing: 0.08em; color: var(--burdeos); }
+.pg-game .g-mini { font: inherit; font-size: 0.85rem; padding: 0.25rem 0.8rem; border: 1px solid var(--oro); background: var(--papel); color: var(--tinta); cursor: pointer; }
+.pg-game .g-obj { padding: 0.7rem 1rem; border-left: 4px solid var(--oro); background: var(--pergamino); font-weight: 600; margin-bottom: 0.6rem; min-height: 2.9rem; }
+.pg-game .g-lienzo { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #1c1216; border: 2px solid var(--oro); box-shadow: 0 0 0 3px var(--burdeos); }
+.pg-game #g-canvas { width: 100%; height: 100%; display: block; touch-action: none; }
+.pg-game .g-toast { position: absolute; left: 50%; bottom: 4%; transform: translateX(-50%); max-width: 92%; padding: 0.5rem 0.9rem; background: rgba(20, 10, 14, 0.9); color: #f4ead2; border: 1px solid var(--oro); font-size: 0.95rem; text-align: center; }
+.pg-game .g-toast.mal { border-color: #e06666; }
+.pg-game .g-toast.bien { border-color: #7bc27b; }
+.pg-game .g-voz { min-height: 3.2rem; margin-top: 0.6rem; padding: 0.6rem 1rem; border: 1px solid var(--linea); background: var(--papel); font-style: italic; }
+.pg-game .g-voz b { font-style: normal; color: var(--burdeos); }
+.pg-game .g-voz mark { background: #e0a21a; color: #2a1c05; padding: 0 0.2em; font-weight: 700; font-style: normal; }
+.pg-game .g-mando { display: none; justify-content: space-between; align-items: center; margin-top: 0.8rem; user-select: none; -webkit-user-select: none; }
+.pg-game .g-cruz { display: grid; grid-template-columns: repeat(3, 3.6rem); grid-template-rows: repeat(2, 3.6rem); gap: 0.3rem; grid-template-areas: '. up .' 'left down right'; }
+.pg-game .g-cruz button { touch-action: none; font-size: 1.2rem; border: 1px solid var(--oro); background: var(--papel); color: var(--burdeos); cursor: pointer; }
+.pg-game .g-cruz [data-k='up'] { grid-area: up; } .pg-game .g-cruz [data-k='left'] { grid-area: left; } .pg-game .g-cruz [data-k='down'] { grid-area: down; } .pg-game .g-cruz [data-k='right'] { grid-area: right; }
+.pg-game .g-actuar { touch-action: none; width: 7.5rem; height: 7.5rem; border-radius: 50%; border: 2px solid var(--burdeos); background: var(--burdeos); color: var(--pergamino); font-family: var(--capitales); letter-spacing: 0.08em; font-size: 1rem; cursor: pointer; }
+.pg-game .g-actuar:active, .pg-game .g-cruz button:active { filter: brightness(1.3); }
+@media (hover: none), (max-width: 900px) { .pg-game .g-mando { display: flex; } }
+.pg-game .g-res { padding-left: 1.2em; }
+.pg-game .g-res li { margin-bottom: 0.5rem; }
+.pg-game .g-big { font-family: var(--capitales); font-size: 2rem; color: var(--burdeos); margin: 0.2rem 0; }
+</style>
