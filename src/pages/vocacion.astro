@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import Encabezado from '../components/Encabezado.astro';
 import Filete from '../components/Filete.astro';
 import Contacto from '../components/Contacto.astro';
+import { url } from '../lib/url';
 
 const caminos = [
   { titulo: 'Sacerdocio', texto: 'Configurarse con Cristo Sacerdote para ofrecer el Santo Sacrificio, perdonar los pecados y apacentar las almas.' },
@@ -56,6 +57,18 @@ const preguntas = [
 
   <Filete />
 
+  <section class="contenedor texto centrado" id="lectura">
+    <h2 class="centrado-h">Para leer</h2>
+    <a class="lamina lectura" href={url('/biblioteca/eleccion-de-estado')}>
+      <h3>Sobre la elección de estado</h3>
+      <p class="autor">D. Eduardo Vadillo Romero, pbro. · Instituto Teológico San Ildefonso de Toledo</p>
+      <p>¿Cómo conocer la voluntad de Dios al elegir entre matrimonio, vida consagrada o sacerdocio? Un artículo sobre el discernimiento, la acción de Dios en nuestra libertad y el peligro de buscar signos extraordinarios.</p>
+      <span class="leer">Leer el artículo</span>
+    </a>
+  </section>
+
+  <Filete />
+
   <section class="contenedor" id="escribeme">
     <div class="seccion-titulo"><span class="etiqueta">Confidencial</span><h2>Escríbeme</h2><p>Cuéntame tu situación. Te responderé personalmente o te orientaré hacia quien pueda ayudarte.</p></div>
     <Contacto id="vocacional" asunto="Consulta vocacional" />
@@ -76,6 +89,11 @@ const preguntas = [
   .faq { text-align: left; border-bottom: 1px solid var(--linea); padding: 0.9rem 0; }
   .faq summary { cursor: pointer; font-weight: 600; color: var(--burdeos-osc); }
   .faq p { margin: 0.6rem 0 0; }
+  .lectura { display: block; max-width: 42rem; margin: 0 auto; padding: 1.6rem 1.6rem 1.4rem; text-align: left; text-decoration: none; color: inherit; }
+  .lectura h3 { margin: 0 0 0.3rem; }
+  .lectura .autor { margin: 0 0 0.8rem; font-size: 0.95rem; color: var(--rubrica); }
+  .lectura p { margin: 0 0 0.8rem; }
+  .lectura .leer { font-family: var(--capitales); font-size: 0.85rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--burdeos); }
   @media (max-width: 860px) { .caminos { grid-template-columns: 1fr 1fr; } }
   @media (max-width: 520px) { .caminos { grid-template-columns: 1fr; } }
 </style>
