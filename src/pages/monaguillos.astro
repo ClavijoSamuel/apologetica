@@ -1,0 +1,430 @@
+---
+import Base from '../layouts/Base.astro';
+import Encabezado from '../components/Encabezado.astro';
+import Filete from '../components/Filete.astro';
+import { GLOSARIO, CATEGORIAS, ZONAS, COLORES, GESTOS, ROLES, PASOS, QUIZ, LISTA } from '../data/monaguillos';
+
+const datos = { GLOSARIO, ZONAS, COLORES, GESTOS, ROLES, PASOS, QUIZ, LISTA, CATEGORIAS };
+const grupos = [...new Set(LISTA.map((t) => t.grupo))];
+---
+<Base titulo="Monaguillos" descripcion="Guía interactiva para monaguillos y acólitos: el presbiterio, los objetos litúrgicos, los gestos, la Misa paso a paso según tu función, lista de preparación y un cuestionario.">
+  <Encabezado titulo="Monaguillos" antetitulo="Ministri altaris" latin="Introibo ad altare Dei">
+    <p>Servir al altar es un privilegio. Aquí aprenderás dónde está cada cosa, cómo moverte y qué hacer en cada momento de la Misa, según te toque ayudar.</p>
+  </Encabezado>
+<div class="pg-mon">
+
+  <nav class="indice-pagina contenedor" aria-label="Secciones">
+    <a href="#espiritu">Cómo ser monaguillo</a>
+    <a href="#presbiterio">El presbiterio</a>
+    <a href="#misa">La Misa paso a paso</a>
+    <a href="#glosario">Objetos litúrgicos</a>
+    <a href="#gestos">Gestos</a>
+    <a href="#colores">Colores</a>
+    <a href="#lista">Preparación</a>
+    <a href="#quiz">Pon a prueba</a>
+  </nav>
+
+  <section class="contenedor texto" id="espiritu">
+    <div class="seccion-titulo"><span class="etiqueta">Vocación al servicio</span><h2>Cómo ser monaguillo</h2></div>
+    <ul class="espiritu">
+      <li class="lamina"><h3>Cuida tu aspecto</h3><p>Ve siempre limpio, con las manos y la cara lavadas y las uñas cortas. El traje de monaguillo se lava cuando haga falta. Es una forma de mostrar el respeto a lo sagrado.</p></li>
+      <li class="lamina"><h3>Cuida tu alma</h3><p>Vive como cristiano todos los días, no solo en la Misa. Cuando ofendas a Dios, acude a la confesión. Si no te has podido confesar, puedes servir, pero no debes comulgar. Y no tienes obligación de comulgar en la Misa en la que ayudas.</p></li>
+      <li class="lamina"><h3>Sé discreto</h3><p>Tú no eres el protagonista: quien debe notarse es Dios. Para que se vea la luna, el sol tiene que esconderse. Evita estar distraído, hacerlo todo deprisa o hacerlo mal. Si algo sale mal, corrígelo con calma y sigue adelante.</p></li>
+      <li class="lamina"><h3>Estudia y practica</h3><p>Ser acólito implica estudiar más: el catecismo, la liturgia y también tus estudios. Si sois varios monaguillos, ensayad una vez por semana los movimientos que hay que hacer a la vez.</p></li>
+    </ul>
+    <p class="nota-i">San Juan Pablo II y Benedicto XVI fueron monaguillos de niños. Quizá Dios te llame luego a servirle de otra forma, sea en la vida sacerdotal, religiosa o familiar.</p>
+  </section>
+
+  <Filete />
+
+  <section class="contenedor" id="presbiterio">
+    <div class="seccion-titulo"><span class="etiqueta">Plano interactivo</span><h2>El presbiterio</h2><p>Toca cada zona de la iglesia para saber qué es y qué haces ahí.</p></div>
+    <div class="plano-caja">
+      <svg class="plano" viewBox="0 0 600 560" role="group" aria-label="Plano de una iglesia vista desde arriba">
+        <rect x="10" y="10" width="580" height="540" rx="6" class="muro" />
+        <g class="zona" data-zona="presbiterio" tabindex="0" role="button" aria-label="Presbiterio">
+          <rect x="60" y="30" width="480" height="190" rx="4" />
+          <text x="300" y="52" class="rotulo">PRESBITERIO</text>
+        </g>
+        <g class="zona" data-zona="altar" tabindex="0" role="button" aria-label="Altar">
+          <rect x="235" y="85" width="130" height="62" rx="3" class="mueble" />
+          <text x="300" y="122" class="rotulo m">ALTAR</text>
+        </g>
+        <g class="zona" data-zona="sagrario" tabindex="0" role="button" aria-label="Sagrario">
+          <rect x="266" y="58" width="68" height="22" rx="2" class="mueble" />
+          <circle cx="344" cy="69" r="4" class="lampara" />
+          <text x="300" y="73" class="rotulo s">SAGRARIO</text>
+        </g>
+        <g class="zona" data-zona="ambon" tabindex="0" role="button" aria-label="Ambón">
+          <rect x="80" y="100" width="70" height="46" rx="3" class="mueble" />
+          <text x="115" y="128" class="rotulo m">AMBÓN</text>
+        </g>
+        <g class="zona" data-zona="sede" tabindex="0" role="button" aria-label="Sede">
+          <rect x="445" y="100" width="70" height="46" rx="3" class="mueble" />
+          <text x="480" y="128" class="rotulo m">SEDE</text>
+        </g>
+        <g class="zona" data-zona="credencia" tabindex="0" role="button" aria-label="Credencia">
+          <rect x="445" y="165" width="70" height="38" rx="3" class="mueble" />
+          <text x="480" y="188" class="rotulo m">CREDENCIA</text>
+        </g>
+        <g class="zona" data-zona="nave" tabindex="0" role="button" aria-label="Nave">
+          <rect x="60" y="240" width="480" height="230" rx="4" />
+          <text x="300" y="262" class="rotulo">NAVE</text>
+          <g class="bancos"><rect x="100" y="290" width="160" height="14" /><rect x="340" y="290" width="160" height="14" /><rect x="100" y="320" width="160" height="14" /><rect x="340" y="320" width="160" height="14" /><rect x="100" y="350" width="160" height="14" /><rect x="340" y="350" width="160" height="14" /><rect x="100" y="380" width="160" height="14" /><rect x="340" y="380" width="160" height="14" /></g>
+        </g>
+        <g class="zona" data-zona="confesionario" tabindex="0" role="button" aria-label="Confesionarios">
+          <rect x="22" y="300" width="30" height="60" rx="2" class="mueble" />
+          <rect x="548" y="300" width="30" height="60" rx="2" class="mueble" />
+          <text x="37" y="293" class="rotulo s">CONF.</text><text x="563" y="293" class="rotulo s">CONF.</text>
+        </g>
+        <g class="zona" data-zona="bautisterio" tabindex="0" role="button" aria-label="Bautisterio">
+          <rect x="60" y="486" width="130" height="56" rx="4" />
+          <circle cx="125" cy="500" r="12" class="mueble" />
+          <text x="125" y="532" class="rotulo s dentro">BAUTISTERIO</text>
+        </g>
+      </svg>
+      <div class="plano-info lamina" id="zona-info" aria-live="polite">
+        <h3 id="zona-titulo">Toca una zona</h3>
+        <p id="zona-texto">Selecciona una parte del plano para conocerla.</p>
+      </div>
+    </div>
+  </section>
+
+  <Filete />
+
+  <section class="contenedor" id="misa">
+    <div class="seccion-titulo"><span class="etiqueta">Servir al altar</span><h2>La Misa paso a paso</h2><p>Elige tu función y avanza por cada momento de la celebración. Verás qué hacer, cómo ponerte y cuándo tocar la campanilla.</p></div>
+    <div class="roles" id="roles" role="tablist" aria-label="Función"></div>
+    <p class="rol-resumen" id="rol-resumen"></p>
+    <div class="paso-caja">
+      <div class="paso-barra"><div id="paso-prog"></div></div>
+      <div class="paso-lista" id="paso-lista" role="group" aria-label="Momentos de la Misa"></div>
+      <article class="mpaso lamina" id="paso" aria-live="polite"></article>
+      <div class="paso-nav">
+        <button type="button" class="boton secundario" id="paso-ant">← Anterior</button>
+        <span id="paso-cont"></span>
+        <button type="button" class="boton" id="paso-sig">Siguiente →</button>
+      </div>
+    </div>
+  </section>
+
+  <Filete />
+
+  <section class="contenedor" id="glosario">
+    <div class="seccion-titulo"><span class="etiqueta">Conocer lo que tocas</span><h2>Objetos litúrgicos</h2><p>Busca por nombre o filtra por tipo. Cada objeto indica qué te corresponde hacer con él.</p></div>
+    <div class="filtros-glo">
+      <input type="search" id="glo-buscar" placeholder="Buscar: cáliz, incensario…" aria-label="Buscar objeto" />
+      <div id="glo-cats" class="chips" role="group" aria-label="Tipo"></div>
+    </div>
+    <p class="glo-cuenta" id="glo-cuenta"></p>
+    <ul class="glo-lista" id="glo-lista"></ul>
+  </section>
+
+  <Filete />
+
+  <section class="contenedor texto" id="gestos">
+    <div class="seccion-titulo"><span class="etiqueta">Movimiento y reverencia</span><h2>Gestos y posturas</h2></div>
+    <div id="gestos-lista"></div>
+  </section>
+
+  <Filete />
+
+  <section class="contenedor" id="colores">
+    <div class="seccion-titulo"><span class="etiqueta">Año litúrgico</span><h2>Colores litúrgicos</h2><p>Elige un color: la casulla cambia y verás cuándo se usa.</p></div>
+    <div class="colores-caja">
+      <svg class="casulla" viewBox="0 0 200 240" aria-hidden="true">
+        <path id="casulla-forma" d="M70 10 Q100 34 130 10 L170 40 L152 74 L150 228 L50 228 L48 74 L30 40 Z" />
+        <path d="M100 34 L100 228" class="cruz-v" /><path d="M76 86 L124 86" class="cruz-h" />
+      </svg>
+      <div>
+        <div class="muestras" id="muestras" role="group" aria-label="Color"></div>
+        <div class="color-info lamina" id="color-info" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <Filete />
+
+  <section class="contenedor texto" id="lista">
+    <div class="seccion-titulo"><span class="etiqueta">Antes de que empiece</span><h2>Lista de preparación</h2><p>Marca lo que ya tienes listo. Se guarda en este navegador.</p></div>
+    <div class="lista-prog"><div class="paso-barra"><div id="lista-prog"></div></div><span id="lista-cont"></span></div>
+    <div id="lista-grupos">
+      {grupos.map((g) => (
+        <fieldset class="lista-g">
+          <legend>{g}</legend>
+          {LISTA.filter((t) => t.grupo === g).map((t) => (
+            <label class="check"><input type="checkbox" data-id={t.id} /><span>{t.texto}</span></label>
+          ))}
+        </fieldset>
+      ))}
+    </div>
+    <button type="button" class="boton secundario" id="lista-reset">Desmarcar todo</button>
+  </section>
+
+  <Filete />
+
+  <section class="contenedor texto" id="quiz">
+    <div class="seccion-titulo"><span class="etiqueta">Repaso</span><h2>Pon a prueba lo aprendido</h2></div>
+    <div class="quiz lamina" id="quiz-caja" aria-live="polite"></div>
+  </section>
+
+  <p class="contenedor fuente-i">Contenido elaborado a partir del <em>Manual del monaguillo</em> de <a href="https://www.liturgiapapal.org/" target="_blank" rel="noopener">liturgiapapal.org</a>, según la forma ordinaria del rito romano. En tu parroquia pueden existir costumbres distintas: sigue siempre las indicaciones del sacerdote o del encargado de monaguillos.</p>
+
+</div>
+  <script type="application/json" id="datos-mon" set:html={JSON.stringify(datos)} />
+</Base>
+
+<style is:global>
+.pg-mon .indice-pagina { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; padding: 1.2rem 0 0.2rem; }
+.pg-mon .indice-pagina a { font-family: var(--capitales); font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; padding: 0.45rem 0.9rem; border: 1px solid var(--oro); color: var(--burdeos); background: var(--papel); }
+.pg-mon .indice-pagina a:hover { background: var(--burdeos); color: var(--pergamino); }
+.pg-mon section[id] { scroll-margin-top: 5rem; }
+.pg-mon .espiritu { list-style: none; margin: 0 auto; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.2rem; max-width: 56rem; }
+.pg-mon .espiritu h3 { margin: 0 0 0.4rem; }
+.pg-mon .espiritu p { margin: 0; color: var(--tinta-suave); }
+.pg-mon .nota-i { text-align: center; font-style: italic; color: var(--tinta-suave); max-width: 40rem; margin: 1.5rem auto 0; }
+.pg-mon .fuente-i { text-align: center; font-size: 0.95rem; font-style: italic; color: var(--tinta-suave); margin-top: 2.5rem; margin-bottom: 2rem; }
+.pg-mon /* Plano */
+  .plano-caja { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 2rem; align-items: start; }
+.pg-mon .plano { width: 100%; height: auto; }
+.pg-mon .plano .muro { fill: var(--papel); stroke: var(--oro); stroke-width: 2; }
+.pg-mon .plano .zona rect:not(.mueble):not(.bancos rect) { fill: var(--pergamino-2, rgba(201, 169, 90, 0.08)); stroke: var(--oro); stroke-width: 1; }
+.pg-mon .plano .zona { cursor: pointer; outline: none; }
+.pg-mon .plano .mueble { fill: var(--pergamino); stroke: var(--burdeos); stroke-width: 1.5; }
+.pg-mon .plano .bancos rect { fill: none; stroke: var(--linea); stroke-width: 1; }
+.pg-mon .plano .lampara { fill: #e0a21a; }
+.pg-mon .plano .rotulo { font-family: var(--capitales); font-size: 11px; letter-spacing: 2px; text-anchor: middle; fill: var(--tinta-suave); pointer-events: none; }
+.pg-mon .plano .rotulo.m { font-size: 10px; letter-spacing: 1px; fill: var(--burdeos); }
+.pg-mon .plano .rotulo.s { font-size: 8px; letter-spacing: 1px; fill: var(--burdeos); }
+.pg-mon .plano .zona:hover rect:not(.bancos rect), .pg-mon .plano .zona:focus-visible rect:not(.bancos rect) { stroke: var(--rubrica); stroke-width: 2.5; }
+.pg-mon .plano .zona.activa rect:not(.bancos rect) { stroke: var(--rubrica); stroke-width: 3; fill: rgba(201, 169, 90, 0.28); }
+.pg-mon .plano-info { position: sticky; top: 5.5rem; min-height: 9rem; }
+.pg-mon .plano-info h3 { margin: 0 0 0.5rem; color: var(--burdeos); }
+.pg-mon .plano-info p { margin: 0; }
+.pg-mon /* Misa */
+  .roles { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; margin-bottom: 0.6rem; }
+.pg-mon .roles button { font-family: var(--capitales); font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.55rem 1.1rem; border: 1px solid var(--oro); background: var(--papel); color: var(--tinta); cursor: pointer; }
+.pg-mon .roles button[aria-selected='true'] { background: var(--burdeos); color: var(--pergamino); border-color: var(--burdeos); }
+.pg-mon .rol-resumen { text-align: center; font-style: italic; color: var(--tinta-suave); margin: 0 0 1.4rem; }
+.pg-mon .paso-caja { max-width: 50rem; margin: 0 auto; }
+.pg-mon .paso-barra { height: 6px; background: var(--linea); border-radius: 3px; overflow: hidden; }
+.pg-mon .paso-barra div { height: 100%; width: 0; background: var(--oro); transition: width 0.3s; }
+.pg-mon .paso-lista { display: flex; flex-wrap: wrap; gap: 0.35rem; justify-content: center; margin: 0.9rem 0 1.2rem; }
+.pg-mon .paso-lista button { width: 2rem; height: 2rem; border-radius: 50%; border: 1px solid var(--oro); background: var(--papel); color: var(--tinta); font-family: var(--serif); font-size: 0.85rem; cursor: pointer; padding: 0; }
+.pg-mon .paso-lista button.hecho { background: rgba(201, 169, 90, 0.35); }
+.pg-mon .paso-lista button[aria-current='step'] { background: var(--burdeos); color: var(--pergamino); border-color: var(--burdeos); }
+.pg-mon .paso-lista button.sin { opacity: 0.45; }
+.pg-mon .mpaso { padding: 1.6rem 1.8rem; }
+.pg-mon .mpaso .fase { font-family: var(--capitales); font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--rubrica); }
+.pg-mon .mpaso h3 { margin: 0.2rem 0 0.6rem; font-size: 1.5rem; }
+.pg-mon .insignias { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.9rem; }
+.pg-mon .insignia { font-size: 0.85rem; padding: 0.2rem 0.7rem; border: 1px solid var(--oro); border-radius: 1rem; color: var(--burdeos); background: var(--pergamino); }
+.pg-mon .insignia.campana { background: #e0a21a; color: #2a1c05; border-color: #e0a21a; font-weight: 600; }
+.pg-mon .mpaso ul { margin: 0; padding-left: 1.2em; }
+.pg-mon .mpaso li { margin-bottom: 0.6rem; }
+.pg-mon .mpaso li::marker { color: var(--rubrica); }
+.pg-mon .mpaso .vacio { font-style: italic; color: var(--tinta-suave); }
+.pg-mon .paso-nav { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-top: 1.2rem; }
+.pg-mon .paso-nav span { color: var(--tinta-suave); font-size: 0.95rem; }
+.pg-mon .paso-nav button:disabled { opacity: 0.4; cursor: default; }
+.pg-mon /* Glosario */
+  .filtros-glo { display: flex; flex-direction: column; gap: 0.9rem; align-items: center; margin-bottom: 0.8rem; }
+.pg-mon .filtros-glo input { width: 100%; max-width: 26rem; padding: 0.7rem 1rem; font-size: 1.05rem; border: 1px solid var(--oro); background: var(--papel); color: var(--tinta); font-family: var(--serif); }
+.pg-mon .chips { display: flex; flex-wrap: wrap; gap: 0.4rem; justify-content: center; }
+.pg-mon .chips button { padding: 0.4rem 0.9rem; border: 1px solid var(--oro); background: var(--papel); color: var(--tinta); cursor: pointer; font-family: var(--serif); font-size: 0.95rem; }
+.pg-mon .chips button[aria-pressed='true'] { background: var(--burdeos); color: var(--pergamino); border-color: var(--burdeos); }
+.pg-mon .glo-cuenta { text-align: center; color: var(--tinta-suave); font-size: 0.95rem; margin: 0 0 1rem; }
+.pg-mon .glo-lista { list-style: none; margin: 0 auto; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.8rem; max-width: 60rem; }
+.pg-mon .glo-lista details { border: 1px solid var(--linea); background: var(--papel); padding: 0.7rem 1rem; }
+.pg-mon .glo-lista summary { cursor: pointer; font-weight: 600; color: var(--burdeos-osc); display: flex; justify-content: space-between; gap: 0.8rem; align-items: baseline; }
+.pg-mon .glo-lista summary small { font-weight: 400; font-style: italic; color: var(--tinta-suave); font-size: 0.85rem; white-space: nowrap; }
+.pg-mon .glo-lista p { margin: 0.6rem 0 0; }
+.pg-mon .glo-lista .tarea { border-left: 3px solid var(--oro); padding-left: 0.8rem; color: var(--burdeos); }
+.pg-mon .glo-lista .vacia { grid-column: 1 / -1; text-align: center; font-style: italic; color: var(--tinta-suave); }
+.pg-mon /* Gestos */
+  .gesto { border-bottom: 1px solid var(--linea); padding: 0.8rem 0; }
+.pg-mon .gesto summary { cursor: pointer; font-weight: 600; color: var(--burdeos-osc); }
+.pg-mon .gesto p { margin: 0.6rem 0 0; }
+.pg-mon .gesto ul { margin: 0.5rem 0 0; padding-left: 1.2em; }
+.pg-mon .gesto .cuando { font-family: var(--capitales); font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--rubrica); margin-top: 0.7rem; display: block; }
+.pg-mon /* Colores */
+  .colores-caja { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); gap: 2.5rem; align-items: center; max-width: 52rem; margin: 0 auto; }
+.pg-mon .casulla { width: 100%; height: auto; filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.25)); }
+.pg-mon .casulla #casulla-forma { fill: #3d7a45; stroke: var(--oro); stroke-width: 2.5; transition: fill 0.4s; }
+.pg-mon .casulla .cruz-v, .pg-mon .casulla .cruz-h { stroke: var(--oro); stroke-width: 6; stroke-linecap: round; opacity: 0.85; }
+.pg-mon .muestras { display: flex; gap: 0.8rem; margin-bottom: 1.2rem; flex-wrap: wrap; }
+.pg-mon .muestras button { width: 4rem; height: 4rem; border-radius: 50%; border: 3px solid var(--oro); cursor: pointer; padding: 0; }
+.pg-mon .muestras button[aria-pressed='true'] { outline: 3px solid var(--rubrica); outline-offset: 3px; }
+.pg-mon .color-info h3 { margin: 0 0 0.3rem; }
+.pg-mon .color-info .sig { font-style: italic; color: var(--rubrica); margin: 0 0 0.6rem; }
+.pg-mon .color-info p:last-child { margin: 0; }
+.pg-mon /* Lista */
+  .lista-prog { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.2rem; }
+.pg-mon .lista-prog .paso-barra { flex: 1; }
+.pg-mon .lista-prog span { white-space: nowrap; font-size: 0.95rem; color: var(--tinta-suave); }
+.pg-mon .lista-g { border: 1px solid var(--linea); margin: 0 0 1rem; padding: 0.6rem 1rem 0.8rem; background: var(--papel); }
+.pg-mon .lista-g legend { font-family: var(--capitales); font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--burdeos); padding: 0 0.5rem; }
+.pg-mon .check { display: flex; gap: 0.7rem; align-items: flex-start; padding: 0.35rem 0; cursor: pointer; text-transform: none; letter-spacing: 0; font-family: var(--serif); font-size: 1.05rem; color: var(--tinta); margin: 0; }
+.pg-mon .check input { margin-top: 0.35rem; width: 1.1rem; height: 1.1rem; accent-color: var(--burdeos); flex: none; }
+.pg-mon .check input:checked + span { text-decoration: line-through; color: var(--tinta-suave); }
+.pg-mon /* Quiz */
+  .quiz { max-width: 44rem; margin: 0 auto; }
+.pg-mon .quiz h3 { margin: 0 0 1rem; font-size: 1.3rem; line-height: 1.35; }
+.pg-mon .quiz .q-num { font-family: var(--capitales); font-size: 0.78rem; letter-spacing: 0.15em; color: var(--rubrica); display: block; margin-bottom: 0.4rem; }
+.pg-mon .quiz .ops { display: grid; gap: 0.6rem; }
+.pg-mon .quiz .ops button { text-align: left; padding: 0.75rem 1rem; border: 1px solid var(--oro); background: var(--pergamino); color: var(--tinta); font-family: var(--serif); font-size: 1.05rem; cursor: pointer; }
+.pg-mon .quiz .ops button:hover:not(:disabled) { background: rgba(201, 169, 90, 0.2); }
+.pg-mon .quiz .ops button.ok { background: rgba(61, 122, 69, 0.25); border-color: #3d7a45; }
+.pg-mon .quiz .ops button.mal { background: rgba(163, 32, 28, 0.2); border-color: var(--rubrica); }
+.pg-mon .quiz .expl { margin: 1rem 0 0; padding-left: 0.8rem; border-left: 3px solid var(--oro); }
+.pg-mon .quiz .q-nav { margin-top: 1.2rem; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.pg-mon .quiz .resultado { text-align: center; }
+.pg-mon .quiz .resultado .nota { font-size: 3rem; color: var(--burdeos); margin: 0.2rem 0; }
+@media (max-width: 800px) {
+.pg-mon .espiritu, .pg-mon .plano-caja, .pg-mon .glo-lista, .pg-mon .colores-caja { grid-template-columns: 1fr; }
+.pg-mon .plano-info { position: static; }
+.pg-mon .colores-caja { max-width: 30rem; }
+.pg-mon .casulla { max-width: 12rem; margin: 0 auto; }
+.pg-mon .mpaso { padding: 1.2rem; }
+
+  }
+</style>
+
+<script>
+  const el = document.getElementById('datos-mon');
+  const D = el ? JSON.parse(el.textContent || '{}') : null;
+  const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
+  const esc = (s: string) => s.replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c] as string));
+  const guardar = (k: string, v: string) => { try { localStorage.setItem(k, v); } catch (e) {} };
+  const leer = (k: string) => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+
+  if (D) {
+    // ---------- Plano ----------
+    const zonas: Record<string, { nombre: string; texto: string }> = Object.fromEntries(D.ZONAS.map((z: any) => [z.id, z]));
+    const elegirZona = (id: string) => {
+      const z = zonas[id];
+      if (!z) return;
+      document.querySelectorAll('.plano .zona').forEach((g) => g.classList.toggle('activa', (g as HTMLElement).dataset.zona === id));
+      $('zona-titulo').textContent = z.nombre;
+      $('zona-texto').textContent = z.texto;
+    };
+    document.querySelectorAll<SVGGElement>('.plano .zona').forEach((g) => {
+      g.addEventListener('click', (e) => { e.stopPropagation(); elegirZona(g.dataset.zona!); });
+      g.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); elegirZona(g.dataset.zona!); } });
+    });
+
+    // ---------- Misa paso a paso ----------
+    let rol: string = leer('mon-rol') || 'monaguillo';
+    if (!D.ROLES.some((r: any) => r.id === rol)) rol = 'monaguillo';
+    let paso = 0;
+    const hechos = new Set<number>();
+    const POS: Record<string, string> = { pie: 'De pie', sentado: 'Sentado', rodillas: 'De rodillas', mov: 'En movimiento' };
+
+    const pintarRoles = () => {
+      $('roles').innerHTML = D.ROLES.map((r: any) => `<button type="button" role="tab" data-rol="${r.id}" aria-selected="${r.id === rol}">${r.nombre}</button>`).join('');
+      $('rol-resumen').textContent = D.ROLES.find((r: any) => r.id === rol).resumen;
+      $('roles').querySelectorAll('button').forEach((b) => b.addEventListener('click', () => {
+        rol = (b as HTMLElement).dataset.rol!; guardar('mon-rol', rol); paso = 0; hechos.clear(); pintarRoles(); pintarPaso();
+      }));
+    };
+    const pintarPaso = () => {
+      const total = D.PASOS.length;
+      $('paso-lista').innerHTML = D.PASOS.map((p: any, i: number) => {
+        const sin = !p.acciones[rol] ? ' sin' : '';
+        return `<button type="button" class="${hechos.has(i) ? 'hecho' : ''}${sin}" data-i="${i}" aria-label="${i + 1}. ${esc(p.titulo)}" ${i === paso ? 'aria-current="step"' : ''}>${i + 1}</button>`;
+      }).join('');
+      $('paso-lista').querySelectorAll('button').forEach((b) => b.addEventListener('click', () => { paso = Number((b as HTMLElement).dataset.i); pintarPaso(); }));
+      const p = D.PASOS[paso];
+      const acc: string[] | undefined = p.acciones[rol];
+      const ins: string[] = [];
+      if (p.pos) ins.push(`<span class="insignia">${POS[p.pos]}</span>`);
+      if (p.campana) ins.push('<span class="insignia campana">🔔 Campanilla</span>');
+      let cuerpo: string;
+      if (acc) cuerpo = `<ul>${acc.map((a) => `<li>${esc(a)}</li>`).join('')}</ul>`;
+      else {
+        const rolNombre = D.ROLES.find((r: any) => r.id === rol).nombre.toLowerCase();
+        cuerpo = `<p class="vacio">En este momento no tienes una función propia como ${rolNombre}. Mantente atento, en la postura indicada, y sigue la celebración con respeto.${p.acciones.monaguillo && rol !== 'monaguillo' ? ' Puedes ver lo que hace el resto de monaguillos en la pestaña «Monaguillo».' : ''}</p>`;
+      }
+      $('paso').innerHTML = `<span class="fase">${esc(p.fase)}</span><h3>${esc(p.titulo)}</h3><div class="insignias">${ins.join('')}</div>${cuerpo}`;
+      $('paso-prog').style.width = `${((paso + 1) / total) * 100}%`;
+      $('paso-cont').textContent = `Momento ${paso + 1} de ${total}`;
+      ($('paso-ant') as HTMLButtonElement).disabled = paso === 0;
+      ($('paso-sig') as HTMLButtonElement).disabled = paso === total - 1;
+    };
+    $('paso-ant').addEventListener('click', () => { if (paso > 0) { paso--; pintarPaso(); } });
+    $('paso-sig').addEventListener('click', () => { hechos.add(paso); if (paso < D.PASOS.length - 1) { paso++; } pintarPaso(); });
+    pintarRoles(); pintarPaso();
+
+    // ---------- Glosario ----------
+    let cat = '';
+    const buscar = $('glo-buscar') as HTMLInputElement;
+    const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+    const pintarCats = () => {
+      $('glo-cats').innerHTML = ['', ...D.CATEGORIAS].map((c: string) => `<button type="button" data-c="${c}" aria-pressed="${c === cat}">${c || 'Todos'}</button>`).join('');
+      $('glo-cats').querySelectorAll('button').forEach((b) => b.addEventListener('click', () => { cat = (b as HTMLElement).dataset.c!; pintarCats(); pintarGlo(); }));
+    };
+    const pintarGlo = () => {
+      const q = norm(buscar.value.trim());
+      const lista = D.GLOSARIO.filter((o: any) => (!cat || o.cat === cat) && (!q || norm(o.nombre + ' ' + o.texto + ' ' + (o.tarea || '')).includes(q)));
+      $('glo-cuenta').textContent = `${lista.length} ${lista.length === 1 ? 'objeto' : 'objetos'}`;
+      $('glo-lista').innerHTML = lista.length
+        ? lista.map((o: any) => `<li><details${q && lista.length <= 3 ? ' open' : ''}><summary>${esc(o.nombre)}<small>${o.cat}</small></summary><p>${esc(o.texto)}</p>${o.tarea ? `<p class="tarea"><strong>Tu tarea:</strong> ${esc(o.tarea)}</p>` : ''}</details></li>`).join('')
+        : '<li class="vacia">No hay ningún objeto con ese nombre.</li>';
+    };
+    buscar.addEventListener('input', pintarGlo);
+    pintarCats(); pintarGlo();
+
+    // ---------- Gestos ----------
+    $('gestos-lista').innerHTML = D.GESTOS.map((g: any) => `<details class="gesto"><summary>${esc(g.titulo)}</summary><p>${esc(g.texto)}</p>${g.cuando ? `<span class="cuando">Cuándo</span><ul>${g.cuando.map((c: string) => `<li>${esc(c)}</li>`).join('')}</ul>` : ''}</details>`).join('');
+
+    // ---------- Colores ----------
+    const pintarColor = (id: string) => {
+      const c = D.COLORES.find((x: any) => x.id === id);
+      ($('casulla-forma') as unknown as SVGElement).style.fill = c.hex;
+      $('color-info').innerHTML = `<h3>${c.nombre}</h3><p class="sig">${esc(c.significado)}</p><p>${esc(c.cuando)}</p>`;
+      $('muestras').querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String((b as HTMLElement).dataset.id === id)));
+    };
+    $('muestras').innerHTML = D.COLORES.map((c: any) => `<button type="button" data-id="${c.id}" style="background:${c.hex}" aria-label="${c.nombre}" aria-pressed="false" title="${c.nombre}"></button>`).join('');
+    $('muestras').querySelectorAll('button').forEach((b) => b.addEventListener('click', () => pintarColor((b as HTMLElement).dataset.id!)));
+    pintarColor('verde');
+
+    // ---------- Lista de preparación ----------
+    let marcados: string[] = [];
+    try { marcados = JSON.parse(leer('mon-lista') || '[]'); } catch (e) { marcados = []; }
+    const cajas = [...document.querySelectorAll<HTMLInputElement>('#lista-grupos input')];
+    const actLista = () => {
+      const n = cajas.filter((c) => c.checked).length;
+      $('lista-prog').style.width = `${(n / cajas.length) * 100}%`;
+      $('lista-cont').textContent = n === cajas.length ? '¡Todo listo!' : `${n} de ${cajas.length}`;
+      guardar('mon-lista', JSON.stringify(cajas.filter((c) => c.checked).map((c) => c.dataset.id)));
+    };
+    cajas.forEach((c) => { c.checked = marcados.includes(c.dataset.id!); c.addEventListener('change', actLista); });
+    $('lista-reset').addEventListener('click', () => { cajas.forEach((c) => (c.checked = false)); actLista(); });
+    actLista();
+
+    // ---------- Quiz ----------
+    let orden: number[] = [];
+    let q = 0, aciertos = 0;
+    const barajar = () => { orden = D.QUIZ.map((_: any, i: number) => i).sort(() => Math.random() - 0.5); q = 0; aciertos = 0; };
+    const pintarQuiz = () => {
+      const caja = $('quiz-caja');
+      if (q >= orden.length) {
+        const msg = aciertos === orden.length ? 'Perfecto. Estás listo para servir al altar.' : aciertos >= orden.length * 0.7 ? 'Muy bien. Repasa lo que fallaste y estarás listo.' : 'Sigue practicando: repasa las secciones de arriba y vuelve a intentarlo.';
+        caja.innerHTML = `<div class="resultado"><span class="q-num">Resultado</span><p class="nota">${aciertos} / ${orden.length}</p><p>${msg}</p><button type="button" class="boton" id="quiz-otra">Volver a empezar</button></div>`;
+        $('quiz-otra').addEventListener('click', () => { barajar(); pintarQuiz(); });
+        return;
+      }
+      const p = D.QUIZ[orden[q]];
+      caja.innerHTML = `<span class="q-num">Pregunta ${q + 1} de ${orden.length}</span><h3>${esc(p.p)}</h3><div class="ops">${p.o.map((o: string, i: number) => `<button type="button" data-i="${i}">${esc(o)}</button>`).join('')}</div><div id="quiz-fb"></div>`;
+      caja.querySelectorAll<HTMLButtonElement>('.ops button').forEach((b) => b.addEventListener('click', () => {
+        const i = Number(b.dataset.i);
+        const bien = i === p.c;
+        if (bien) aciertos++;
+        caja.querySelectorAll<HTMLButtonElement>('.ops button').forEach((x, k) => { x.disabled = true; if (k === p.c) x.classList.add('ok'); else if (k === i) x.classList.add('mal'); });
+        $('quiz-fb').innerHTML = `<p class="expl"><strong>${bien ? 'Correcto.' : 'No es esa.'}</strong> ${esc(p.e)}</p><div class="q-nav"><span>Aciertos: ${aciertos}</span><button type="button" class="boton" id="quiz-sig">${q === orden.length - 1 ? 'Ver resultado' : 'Siguiente →'}</button></div>`;
+        $('quiz-sig').addEventListener('click', () => { q++; pintarQuiz(); });
+      }));
+    };
+    barajar(); pintarQuiz();
+  }
+</script>

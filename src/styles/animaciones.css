@@ -8,9 +8,6 @@
 }
 .corazones { animation: latido 6s ease-in-out infinite; }
 
-/* 3. Deriva muy lenta de la flor de lis de fondo */
-@keyframes deriva { to { background-position: 90px 90px; } }
-.franja::after { animation: deriva 90s linear infinite; }
 
 /* 2. Aparición al desplazarse (la activa un guion en Base.astro) */
 .js .revelar {

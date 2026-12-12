@@ -1,0 +1,137 @@
+---
+import Base from '../layouts/Base.astro';
+import Encabezado from '../components/Encabezado.astro';
+import Filete from '../components/Filete.astro';
+import { url } from '../lib/url';
+import { MISA, POSTURAS, DUDAS } from '../data/misa';
+
+const partes = [...new Set(MISA.map((m) => m.parte))];
+const datos = { MISA, POSTURAS };
+---
+<Base titulo="La Santa Misa" descripcion="Guía interactiva para seguir la Misa: cada parte, la postura, lo que ocurre, las respuestas del pueblo y consejos para participar con fruto.">
+  <Encabezado titulo="La Santa Misa" antetitulo="Sacrificium laudis" latin="Introibo ad altare Dei">
+    <p>Sigue la Misa parte por parte: qué ocurre, en qué postura estar y qué responde el pueblo. Pensada para prepararte antes de ir, o para seguirla desde el móvil.</p>
+  </Encabezado>
+<div class="pg-misa">
+
+  <section class="contenedor" id="seguir">
+    <div class="seccion-titulo"><span class="etiqueta">Forma ordinaria</span><h2>Seguir la Misa</h2><p>Avanza con los botones o con las flechas del teclado.</p></div>
+    <div class="caja">
+      <div class="mbarra"><div id="m-prog"></div></div>
+      <div class="partes" id="m-partes" role="group" aria-label="Partes de la Misa"></div>
+      <article class="parte lamina" id="m-parte" aria-live="polite" tabindex="-1"></article>
+      <div class="mnav">
+        <button type="button" class="boton secundario" id="m-ant">← Anterior</button>
+        <span id="m-cont"></span>
+        <button type="button" class="boton" id="m-sig">Siguiente →</button>
+      </div>
+      <p class="leyenda"><span class="resp-ej">Respuestas del pueblo</span> en rojo; lo que dice el sacerdote, en negro.</p>
+    </div>
+  </section>
+
+  <Filete />
+
+  <section class="contenedor texto" id="esquema">
+    <div class="seccion-titulo"><span class="etiqueta">De un vistazo</span><h2>Estructura de la Misa</h2></div>
+    <div class="esquema">
+      {partes.map((p) => (
+        <div class="lamina bloque">
+          <h3>{p}</h3>
+          <ol>
+            {MISA.filter((m) => m.parte === p).map((m) => (
+              <li><button type="button" class="ir" data-id={m.id}>{m.titulo}</button><span class={`pos ${m.postura}`}>{POSTURAS[m.postura]}</span></li>
+            ))}
+          </ol>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <Filete />
+
+  <section class="contenedor texto" id="dudas">
+    <div class="seccion-titulo"><span class="etiqueta">Para participar con fruto</span><h2>Preguntas frecuentes</h2></div>
+    {DUDAS.map((d) => (
+      <details class="faq"><summary>{d.p}</summary><p>{d.r}</p></details>
+    ))}
+    <p class="enlaces">¿Eres monaguillo o quieres serlo? Mira la <a href={url('/monaguillos')}>guía de monaguillos</a>. Para rezar el Credo y otras oraciones, el <a href={url('/devocionario')}>devocionario</a>.</p>
+  </section>
+
+</div>
+  <script type="application/json" id="datos-misa" set:html={JSON.stringify(datos)} />
+</Base>
+
+<style is:global>
+.pg-misa .caja { max-width: 50rem; margin: 0 auto; }
+.pg-misa .mbarra { height: 6px; background: var(--linea); border-radius: 3px; overflow: hidden; }
+.pg-misa .mbarra div { height: 100%; width: 0; background: var(--oro); transition: width 0.3s; }
+.pg-misa .partes { display: flex; flex-wrap: wrap; gap: 0.35rem; justify-content: center; margin: 0.9rem 0 1.2rem; }
+.pg-misa .partes button { width: 2rem; height: 2rem; border-radius: 50%; border: 1px solid var(--oro); background: var(--papel); color: var(--tinta); font-family: var(--serif); font-size: 0.85rem; cursor: pointer; padding: 0; }
+.pg-misa .partes button[aria-current='step'] { background: var(--burdeos); color: var(--pergamino); border-color: var(--burdeos); }
+.pg-misa .parte { padding: 1.6rem 1.8rem; outline: none; }
+.pg-misa .parte .fase { font-family: var(--capitales); font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--rubrica); }
+.pg-misa .parte h3 { margin: 0.2rem 0 0.6rem; font-size: 1.55rem; }
+.pg-misa .parte .que { margin: 0.8rem 0; }
+.pg-misa .parte .consejo { border-left: 3px solid var(--oro); padding-left: 0.9rem; color: var(--burdeos); margin: 1rem 0 0; }
+.pg-misa .pos { display: inline-block; font-size: 0.85rem; padding: 0.2rem 0.75rem; border: 1px solid var(--oro); border-radius: 1rem; background: var(--pergamino); color: var(--burdeos); }
+.pg-misa .pos.rodillas { background: var(--burdeos); color: var(--pergamino); border-color: var(--burdeos); }
+.pg-misa .dialogo { margin: 1rem 0 0; display: grid; gap: 0.7rem; }
+.pg-misa .dialogo p { margin: 0; }
+.pg-misa .dialogo .s { color: var(--tinta); }
+.pg-misa .dialogo .p, .pg-misa .resp-ej { color: var(--rubrica); font-weight: 600; }
+.pg-misa .dialogo .p::before { content: '℟. '; font-family: var(--capitales); }
+.pg-misa .mnav { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-top: 1.2rem; }
+.pg-misa .mnav span { color: var(--tinta-suave); font-size: 0.95rem; text-align: center; }
+.pg-misa .mnav button:disabled { opacity: 0.4; cursor: default; }
+.pg-misa .leyenda { text-align: center; font-size: 0.9rem; color: var(--tinta-suave); margin: 1.2rem 0 0; }
+.pg-misa .esquema { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem; max-width: 60rem; margin: 0 auto; }
+.pg-misa .bloque h3 { margin: 0 0 0.6rem; color: var(--burdeos); font-size: 1.15rem; }
+.pg-misa .bloque ol { margin: 0; padding: 0; list-style: none; }
+.pg-misa .bloque li { display: flex; justify-content: space-between; gap: 0.6rem; align-items: center; padding: 0.35rem 0; border-bottom: 1px dotted var(--linea); }
+.pg-misa .ir { background: none; border: 0; padding: 0; text-align: left; font-family: var(--serif); font-size: 1.05rem; color: var(--tinta); cursor: pointer; text-decoration: underline; text-decoration-color: rgba(201, 169, 90, 0.7); text-underline-offset: 3px; }
+.pg-misa .ir:hover { color: var(--burdeos); }
+.pg-misa .faq { text-align: left; border-bottom: 1px solid var(--linea); padding: 0.9rem 0; }
+.pg-misa .faq summary { cursor: pointer; font-weight: 600; color: var(--burdeos-osc); }
+.pg-misa .faq p { margin: 0.6rem 0 0; }
+.pg-misa .enlaces { text-align: center; margin-top: 2rem; color: var(--tinta-suave); }
+@media (max-width: 800px) {
+.pg-misa .esquema { grid-template-columns: 1fr; }
+.pg-misa .parte { padding: 1.2rem; }
+ }
+</style>
+
+<script>
+  const el = document.getElementById('datos-misa');
+  const D = el ? JSON.parse(el.textContent || '{}') : null;
+  const $ = (id: string) => document.getElementById(id) as HTMLElement;
+  const esc = (s: string) => s.replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c] as string));
+  if (D) {
+    let i = 0;
+    const total = D.MISA.length;
+    const pintar = (enfocar = false) => {
+      $('m-partes').innerHTML = D.MISA.map((m: any, k: number) => `<button type="button" data-i="${k}" aria-label="${k + 1}. ${esc(m.titulo)}" ${k === i ? 'aria-current="step"' : ''}>${k + 1}</button>`).join('');
+      $('m-partes').querySelectorAll('button').forEach((b) => b.addEventListener('click', () => { i = Number((b as HTMLElement).dataset.i); pintar(); }));
+      const m = D.MISA[i];
+      const dia = m.dialogo ? `<div class="dialogo">${m.dialogo.map((d: any) => `<p class="s">${esc(d.s)}</p>${d.p ? `<p class="p">${esc(d.p)}</p>` : ''}`).join('')}</div>` : '';
+      $('m-parte').innerHTML = `<span class="fase">${esc(m.parte)}</span><h3>${esc(m.titulo)}</h3><span class="pos ${m.postura}">${esc(D.POSTURAS[m.postura])}</span><p class="que">${esc(m.que)}</p>${dia}${m.consejo ? `<p class="consejo">${esc(m.consejo)}</p>` : ''}`;
+      $('m-prog').style.width = `${((i + 1) / total) * 100}%`;
+      $('m-cont').textContent = `${i + 1} de ${total}`;
+      ($('m-ant') as HTMLButtonElement).disabled = i === 0;
+      ($('m-sig') as HTMLButtonElement).disabled = i === total - 1;
+      if (enfocar) $('m-parte').focus({ preventScroll: true });
+    };
+    $('m-ant').addEventListener('click', () => { if (i > 0) { i--; pintar(); } });
+    $('m-sig').addEventListener('click', () => { if (i < total - 1) { i++; pintar(); } });
+    document.addEventListener('keydown', (e) => {
+      const t = e.target as HTMLElement;
+      if (/INPUT|TEXTAREA|SELECT/.test(t.tagName) || e.metaKey || e.ctrlKey || e.altKey) return;
+      if (e.key === 'ArrowRight' && i < total - 1) { i++; pintar(); }
+      if (e.key === 'ArrowLeft' && i > 0) { i--; pintar(); }
+    });
+    document.querySelectorAll<HTMLButtonElement>('.ir').forEach((b) => b.addEventListener('click', () => {
+      const k = D.MISA.findIndex((m: any) => m.id === b.dataset.id);
+      if (k >= 0) { i = k; pintar(true); document.getElementById('seguir')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+    }));
+    pintar();
+  }
+</script>
