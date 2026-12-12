@@ -205,7 +205,7 @@ async function escribirDia(bx, dl, dir, info, cabecera) {
 const RANGOS = { SOLEMNITY: 'Solemnidad', FEAST: 'Fiesta', MEMORIAL: 'Memoria', OPTIONAL_MEMORIAL: 'Memoria libre', SUNDAY: 'Domingo' };
 const ferial = /^(Lunes|Martes|Miércoles|Jueves|Viernes|Sábado|Feria)\b/;
 
-for (let i = -1; i < dias; i++) {
+for (let i = -dias; i <= dias; i++) {
   const d = new Date(Date.UTC(hoy.getUTCFullYear(), hoy.getUTCMonth(), hoy.getUTCDate() + i, 12));
   const fecha = d.toISOString().slice(0, 10);
   const dl = new Date(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate(), 12);

@@ -98,7 +98,11 @@ const pos = (h: number, r = R) => {
       <div class="barra lamina">
         <div class="campo">
           <label for="novus-fecha">Día</label>
-          <select id="novus-fecha"><option>Cargando…</option></select>
+          <div class="selector-dia">
+            <button type="button" id="novus-ayer" aria-label="Día anterior">‹</button>
+            <select id="novus-fecha"><option>Cargando…</option></select>
+            <button type="button" id="novus-manana" aria-label="Día siguiente">›</button>
+          </div>
         </div>
         <div class="campo" id="novus-variante-caja" hidden>
           <label for="novus-variante">Rezar</label>
@@ -203,6 +207,10 @@ const pos = (h: number, r = R) => {
     .oficio :global(.lat) { border-left: 2px solid var(--oro); padding-left: 0.8rem; font-size: 0.95em; }
   }
   @media (max-width: 800px) { .reloj-zona { grid-template-columns: 1fr; } .reloj { max-width: 22rem; margin: 0 auto; } }
+  .selector-dia { display: flex; gap: 0.4rem; align-items: stretch; }
+  .selector-dia select { flex: 1; min-width: 0; }
+  .selector-dia button { min-width: 2.75rem; font-size: 1.4rem; line-height: 1; cursor: pointer; border: 1px solid var(--oro); background: var(--papel); color: var(--tinta); font-family: var(--serif); }
+  .selector-dia button:hover { background: var(--burdeos); color: var(--pergamino); }
 </style>
 
 <script>
@@ -282,7 +290,7 @@ const pos = (h: number, r = R) => {
         return;
       }
       const hoy = local(new Date());
-      const fechas = Object.keys(indice.dias).filter((f) => f >= hoy);
+      const fechas = Object.keys(indice.dias).filter((f) => pref !== 'oficio' || f >= hoy);
       selFecha.innerHTML = fechas.map((f) => {
         const d = indice.dias[f];
         const n = typeof d === 'object' && d.rango && d.rango !== 'Domingo' ? ` — ${d.rango}` : '';
@@ -298,8 +306,16 @@ const pos = (h: number, r = R) => {
         selVar.innerHTML = v ? v.map((x) => `<option value="${x.id}">${x.nombre}</option>`).join('') : '';
       };
       selFecha.addEventListener('change', () => { variantes(); cargar(); });
+      const mover = (n: number) => {
+        const i = selFecha.selectedIndex + n;
+        if (i < 0 || i >= selFecha.options.length) return;
+        selFecha.selectedIndex = i; variantes(); cargar();
+      };
+      document.getElementById(`${pref}-ayer`)?.addEventListener('click', () => mover(-1));
+      document.getElementById(`${pref}-manana`)?.addEventListener('click', () => mover(1));
       selVar?.addEventListener('change', cargar);
       if (!indice.horas.some((h) => h.id === hora)) hora = indice.horas[0].id;
+      if (selFecha.querySelector(`option[value="${hoy}"]`)) selFecha.value = hoy;
       listo = true;
       variantes();
       cargar();

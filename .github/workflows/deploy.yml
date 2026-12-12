@@ -41,7 +41,7 @@ jobs:
           git checkout -q
       - name: Generar la Liturgia de las Horas (forma ordinaria) con Breviarium
         continue-on-error: true
-        run: node scripts/oficio-novus.mjs 30
+        run: node scripts/oficio-novus.mjs 7
       - name: Generar el Oficio de los próximos días
         continue-on-error: true
         run: node scripts/oficio-tradicional.mjs "$RUNNER_TEMP/do" 10
