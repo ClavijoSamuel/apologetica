@@ -30,7 +30,7 @@ h2 { font-size: clamp(1.55rem, 3vw, 2rem); line-height: 1.2; }
   content: '';
   position: absolute; inset: 0;
   background: var(--damasco) 0 0 / 90px;
-  opacity: 0.14;
+  opacity: 0.28;
   mix-blend-mode: screen;
   pointer-events: none;
 }
@@ -64,7 +64,7 @@ h2 { font-size: clamp(1.55rem, 3vw, 2rem); line-height: 1.2; }
 
 /* ── Prueba G2: cabecera y franja en un solo bloque ── */
 html .cabecera.cabecera { background: linear-gradient(180deg, #4d1121, #5a1424); border-bottom: 1px solid rgba(201, 169, 90, 0.35); }
-html .cabecera.cabecera::after { content: ''; position: absolute; inset: 0; background: var(--damasco) 0 0 / 90px; opacity: 0.12; mix-blend-mode: screen; pointer-events: none; }
+html .cabecera.cabecera::after { content: ''; position: absolute; inset: 0; background: var(--damasco) 0 0 / 90px; opacity: 0.24; mix-blend-mode: screen; pointer-events: none; }
 html .cabecera.cabecera .barra { position: relative; z-index: 1; }
 html .cabecera.cabecera .nombre, html .cabecera.cabecera .nav a, html .cabecera.cabecera .grupo-boton { color: #f4e8cc; }
 html .cabecera.cabecera .apellido { color: var(--oro-claro); }
