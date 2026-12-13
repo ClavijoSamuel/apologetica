@@ -63,6 +63,13 @@ const modos = [
             <summary><span class="n">{m.n}</span><span class="nom">{m.nombre}</span></summary>
             <div class="cuerpo-modo">
             <Tetragrama final={m.f} tenor={m.t} desde={m.desde} hasta={m.hasta} titulo={`Modo ${m.n}: final ${m.final}, tenor ${m.tenor}`} />
+            <div class="audio-modo">
+              {['escala', 'salmodia'].map((tipo) => (
+                <button type="button" class="boton secundario oir" data-tipo={tipo} data-f={m.f} data-t={m.t} data-desde={m.desde} data-hasta={m.hasta} data-bemol={m.n === 'V' || m.n === 'VI' ? '1' : '0'}>
+                  <span class="ico" aria-hidden="true">▶︎</span> {tipo === 'escala' ? 'Escuchar la escala' : 'Escuchar final y tenor'}
+                </button>
+              ))}
+            </div>
             <p class="rasgo">{m.rasgo}</p>
             <dl>
               <dt>Final</dt><dd>{m.final}</dd>
@@ -74,7 +81,77 @@ const modos = [
         </li>
       ))}
     </ul>
+    <p class="nota-audio">Los ejemplos son sintéticos, con timbre de órgano: la <strong>escala</strong> recorre el ámbito del modo y termina en la final; el esquema de <strong>final y tenor</strong> sube de la final a la nota de recitación, recita sobre ella y vuelve a la final, como en la salmodia. En los modos V y VI se usa el Si bemol habitual. No son melodías gregorianas auténticas: para eso, el curso recomendado.</p>
   </section>
+
+<script is:inline>
+(function () {
+  var ctx = null, rev = null, activo = null, timers = [];
+  var SEMI = [0, 2, 4, 5, 7, 9, 11];
+  function freq(d, bemol) {
+    var oct = Math.floor(d / 7), g = ((d % 7) + 7) % 7, st = SEMI[g];
+    if (bemol && g === 6) st = 10;
+    return 196 * Math.pow(2, (oct * 12 + st) / 12);
+  }
+  function audio() {
+    if (!ctx) {
+      try { ctx = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { return null; }
+      var len = ctx.sampleRate * 2.4, buf = ctx.createBuffer(2, len, ctx.sampleRate);
+      for (var c = 0; c < 2; c++) { var d = buf.getChannelData(c); for (var i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 2.6); }
+      rev = ctx.createConvolver(); rev.buffer = buf;
+      var seco = ctx.createGain(); seco.gain.value = 0.75; var mojado = ctx.createGain(); mojado.gain.value = 0.55;
+      var master = ctx.createGain(); master.gain.value = 0.9; master.connect(ctx.destination);
+      seco.connect(master); rev.connect(mojado); mojado.connect(master);
+      ctx.__in = ctx.createGain(); ctx.__in.connect(seco); ctx.__in.connect(rev);
+    }
+    if (ctx.state === 'suspended') ctx.resume();
+    return ctx;
+  }
+  function nota(f, t0, dur, vol) {
+    var a = ctx, g = a.createGain(), fin = t0 + dur;
+    g.gain.setValueAtTime(0.0001, t0); g.gain.linearRampToValueAtTime(vol, t0 + 0.05);
+    g.gain.setValueAtTime(vol, Math.max(t0 + 0.06, fin - 0.08)); g.gain.exponentialRampToValueAtTime(0.0001, fin + 0.12);
+    var lfo = a.createOscillator(), lg = a.createGain(); lfo.frequency.value = 5; lg.gain.value = f * 0.004; lfo.connect(lg);
+    g.connect(a.__in);
+    [[1, 0.6], [2, 0.26], [3, 0.12], [4, 0.05]].forEach(function (p) {
+      var o = a.createOscillator(), pg = a.createGain(); o.type = 'sine'; o.frequency.value = f * p[0]; pg.gain.value = p[1] * 0.5;
+      lg.connect(o.frequency); o.connect(pg); pg.connect(g); o.start(t0); o.stop(fin + 0.2);
+    });
+    lfo.start(t0); lfo.stop(fin + 0.2);
+  }
+  function secuencia(b) {
+    var f = +b.dataset.f, t = +b.dataset.t, d = +b.dataset.desde, h = +b.dataset.hasta, bem = b.dataset.bemol === '1', seq = [], i;
+    if (b.dataset.tipo === 'escala') {
+      for (i = d; i <= h; i++) seq.push([i, 0.42]);
+      for (i = h - 1; i > f; i--) seq.push([i, 0.34]);
+      seq.push([f, 1.8]);
+    } else {
+      seq.push([f, 0.9]);
+      for (i = f + 1; i < t; i++) seq.push([i, 0.4]);
+      for (i = 0; i < 6; i++) seq.push([t, 0.26]);
+      seq.push([t - 1, 0.36]); seq.push([t, 0.36]);
+      for (i = 0; i < 4; i++) seq.push([t, 0.26]);
+      for (i = t - 1; i > f; i--) seq.push([i, 0.4]);
+      seq.push([f, 2.0]);
+    }
+    return { seq: seq, bem: bem };
+  }
+  function parar() {
+    timers.forEach(clearTimeout); timers = [];
+    if (ctx) { try { ctx.close(); } catch (e) {} ctx = null; }
+    if (activo) { activo.classList.remove('sonando'); activo.querySelector('.ico').textContent = '▶︎'; activo = null; }
+  }
+  document.addEventListener('click', function (ev) {
+    var b = ev.target.closest && ev.target.closest('button.oir'); if (!b) return;
+    var mismo = activo === b; parar(); if (mismo) return;
+    var a = audio(); if (!a) return;
+    var s = secuencia(b), t0 = a.currentTime + 0.1, tt = t0;
+    s.seq.forEach(function (n) { nota(freq(n[0], s.bem), tt, n[1] * 0.97, 0.22); tt += n[1]; });
+    activo = b; b.classList.add('sonando'); b.querySelector('.ico').textContent = '■';
+    timers.push(setTimeout(function () { if (activo === b) parar(); }, (tt - t0 + 0.6) * 1000));
+  });
+})();
+</script>
 </Base>
 
 <style>
@@ -89,6 +166,10 @@ const modos = [
   .nom { font-size: 1rem; color: var(--tinta-suave); }
   details[open] { background: var(--papel); border-color: var(--oro); }
   .cuerpo-modo { padding: 0 0.9rem 0.2rem; }
+  .audio-modo { display: flex; flex-direction: column; gap: 0.4rem; margin: 0.2rem 0 0.8rem; }
+  .audio-modo .boton { justify-content: center; font-size: 0.7rem; letter-spacing: 0.1em; padding: 0.55em 0.8em; }
+  .audio-modo .boton.sonando { background: var(--burdeos); color: var(--pergamino); }
+  .nota-audio { max-width: 52rem; margin: 1.5rem auto 0; text-align: center; font-style: italic; color: var(--tinta-suave); font-size: 0.95rem; }
   .rasgo { font-size: 1rem; line-height: 1.45; margin: 0 0 0.7rem; }
   .leyenda-final { color: var(--rubrica); }
   .leyenda-tenor { color: var(--oro); }
