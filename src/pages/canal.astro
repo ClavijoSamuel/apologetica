@@ -25,14 +25,14 @@ const listaUrl = (id: string) => `https://www.youtube.com/playlist?list=${id}`;
       <div class="protagonista">
         <a class="mini grande" href={protagonista.url} target="_blank" rel="noopener" aria-label={`Ver «${protagonista.titulo}»`}>
           <img src={protagonista.miniatura} alt="" width="1280" height="720" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" />
-          <span class="play" aria-hidden="true">▶</span>
+          <span class="play" aria-hidden="true">▶︎</span>
         </a>
         <div class="info">
           <span class="etiqueta">Último vídeo · {fechaLarga(protagonista.fecha)}</span>
           <h2>{protagonista.titulo}</h2>
           {protagonista.descripcion && <p class="desc">{protagonista.descripcion}</p>}
           <p class="acciones">
-            <a class="boton" href={protagonista.url} target="_blank" rel="noopener">▶ Ver ahora</a>
+            <a class="boton" href={protagonista.url} target="_blank" rel="noopener">▶︎ Ver ahora</a>
             <a class="boton secundario" href={`${SITE.youtube.url}/videos`} target="_blank" rel="noopener">Todos los vídeos</a>
           </p>
         </div>
@@ -45,7 +45,7 @@ const listaUrl = (id: string) => `https://www.youtube.com/playlist?list=${id}`;
             {anteriores.map((v) => (
               <li>
                 <a href={v.url} target="_blank" rel="noopener">
-                  <span class="mini"><img src={v.miniatura} alt="" loading="lazy" width="1280" height="720" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" /><span class="play" aria-hidden="true">▶</span></span>
+                  <span class="mini"><img src={v.miniatura} alt="" loading="lazy" width="1280" height="720" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" /><span class="play" aria-hidden="true">▶︎</span></span>
                   <span class="fecha">{fechaLarga(v.fecha)}</span>
                   <span class="titulo">{v.titulo}</span>
                 </a>
@@ -72,7 +72,7 @@ const listaUrl = (id: string) => `https://www.youtube.com/playlist?list=${id}`;
         {s.videos.map((v) => (
           <li>
             <a href={v.url} target="_blank" rel="noopener">
-              <span class="mini"><img src={v.miniatura} alt="" loading="lazy" width="1280" height="720" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" /><span class="play" aria-hidden="true">▶</span></span>
+              <span class="mini"><img src={v.miniatura} alt="" loading="lazy" width="1280" height="720" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" /><span class="play" aria-hidden="true">▶︎</span></span>
               <span class="titulo">{v.titulo}</span>
             </a>
           </li>
