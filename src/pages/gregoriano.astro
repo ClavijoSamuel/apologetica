@@ -4,6 +4,15 @@ import Encabezado from '../components/Encabezado.astro';
 import Filete from '../components/Filete.astro';
 import { SITE } from '../config';
 import Tetragrama from '../components/Tetragrama.astro';
+import piezas from '../data/gregoriano-piezas.json';
+
+const pz = piezas as Record<string, any>;
+// Sílabas agrupadas en palabras, con salto de línea tras cada barra mayor
+const letra = (m: string) => {
+  const out: { i: number; t: string; sp: boolean; br: boolean }[] = [];
+  pz[m].syl.forEach((y: any, i: number) => { if (y.t) out.push({ i, t: y.t, sp: y.sp, br: /[:;]/.test(y.b) }); else if (out.length && /[:;]/.test(y.b)) out[out.length - 1].br = true; });
+  return out;
+};
 
 // Notas numeradas diatónicamente: Do=0, Re=1, Mi=2, Fa=3, Sol=4, La=5, Si=6, Do agudo=7…
 const modos = [
@@ -56,6 +65,7 @@ const modos = [
 
   <section class="contenedor">
     <div class="seccion-titulo"><span class="etiqueta">Octo toni</span><h2>Los ocho modos</h2><p>Pulsa cada modo para ver en el tetragrama su ámbito, su nota final <span class="leyenda-final">■</span> y su nota de recitación o tenor <span class="leyenda-tenor">■</span>, con el carácter que le atribuía la tradición medieval.</p></div>
+    <label class="bordon"><input type="checkbox" id="bordon" /> Con bordón: una nota grave sostenida en la final, para oír hacia dónde «tira» cada melodía</label>
     <ul class="modos">
       {modos.map((m) => (
         <li>
@@ -70,6 +80,14 @@ const modos = [
                 </button>
               ))}
             </div>
+            <div class="pieza">
+              <p class="pieza-tit"><strong>Un canto real en este modo:</strong> <em>{pz[m.n].titulo}</em> <span>({pz[m.n].tipo})</span></p>
+              <p class="letra" data-modo={m.n} aria-label={`Letra de ${pz[m.n].titulo}`}>
+                {letra(m.n).map((y) => (<Fragment>{y.sp ? ' ' : ''}<span data-i={y.i}>{y.t}</span>{y.br ? <br /> : null}</Fragment>))}
+              </p>
+              <button type="button" class="boton oir-pieza" data-modo={m.n}><span class="ico" aria-hidden="true">▶︎</span> Escuchar el canto</button>
+              <p class="trad">{pz[m.n].trad}</p>
+            </div>
             <p class="rasgo">{m.rasgo}</p>
             <dl>
               <dt>Final</dt><dd>{m.final}</dd>
@@ -81,17 +99,19 @@ const modos = [
         </li>
       ))}
     </ul>
-    <p class="nota-audio">Los ejemplos son sintéticos, con timbre de órgano: la <strong>escala</strong> recorre el ámbito del modo y termina en la final; el esquema de <strong>final y tenor</strong> sube de la final a la nota de recitación, recita sobre ella y vuelve a la final, como en la salmodia. En los modos V y VI se usa el Si bemol habitual. No son melodías gregorianas auténticas: para eso, el curso recomendado.</p>
+    <p class="nota-audio">Los <strong>cantos reales</strong> (ocho piezas, una por modo) están transcritos de <a href="https://gregobase.selapa.net/" target="_blank" rel="noopener">GregoBase</a> (dominio público, licencia CC0) y sintetizados aquí con timbre de órgano: oirás la melodía auténtica, con ritmo simplificado y sin los matices de una voz humana, y la sílaba que suena se marca en la letra. La escala y el esquema de final y tenor también son sintéticos, con timbre de órgano: la <strong>escala</strong> recorre el ámbito del modo y termina en la final; el esquema de <strong>final y tenor</strong> sube de la final a la nota de recitación, recita sobre ella y vuelve a la final, como en la salmodia. En los modos V y VI se usa el Si bemol habitual. No son melodías gregorianas auténticas: para eso, el curso recomendado.</p>
   </section>
 
+<script id="datos-piezas" type="application/json" set:html={JSON.stringify(piezas)}></script>
 <script is:inline>
 (function () {
+  var PIEZAS = JSON.parse(document.getElementById('datos-piezas').textContent);
   var ctx = null, rev = null, activo = null, timers = [];
   var SEMI = [0, 2, 4, 5, 7, 9, 11];
   function freq(d, bemol) {
     var oct = Math.floor(d / 7), g = ((d % 7) + 7) % 7, st = SEMI[g];
     if (bemol && g === 6) st = 10;
-    return 196 * Math.pow(2, (oct * 12 + st) / 12);
+    return 130.81 * Math.pow(2, (oct * 12 + st) / 12);
   }
   function audio() {
     if (!ctx) {
@@ -139,9 +159,36 @@ const modos = [
   function parar() {
     timers.forEach(clearTimeout); timers = [];
     if (ctx) { try { ctx.close(); } catch (e) {} ctx = null; }
-    if (activo) { activo.classList.remove('sonando'); activo.querySelector('.ico').textContent = '▶︎'; activo = null; }
+    if (activo) { if (activo.__modo) marcar(activo.__modo, -1); activo.classList.remove('sonando'); activo.querySelector('.ico').textContent = '▶︎'; activo = null; }
   }
+  function marcar(modo, i) {
+    var cont = document.querySelector('.letra[data-modo="' + modo + '"]'); if (!cont) return;
+    Array.prototype.forEach.call(cont.querySelectorAll('span.sonando'), function (e) { e.classList.remove('sonando'); });
+    if (i >= 0) { var e = cont.querySelector('span[data-i="' + i + '"]'); if (e) e.classList.add('sonando'); }
+  }
+  var pausa = { ',': 0.18, ';': 0.4, ':': 0.55 };
+  function tocarPieza(b) {
+    var P = PIEZAS[b.dataset.modo], a = audio(); if (!a || !P) return;
+    var t0 = a.currentTime + 0.15, tt = t0, bem = false, UN = 0.027, sy = [];
+    P.syl.forEach(function (y, i) {
+      sy.push([(tt - t0), i]);
+      y.n.forEach(function (n, k) {
+        var d = n[1] * UN * (y.n.length > 2 ? 0.85 : 1), ult = (i === P.syl.length - 1 && k === y.n.length - 1);
+        if (ult) d = 2.2;
+        notaSt(n[0], tt, d * 0.97, 0.22); tt += d;
+      });
+      if (y.b) tt += y.b.indexOf('::') >= 0 ? 0.9 : (pausa[y.b.charAt(0)] || 0.2);
+    });
+    if (document.getElementById('bordon').checked) { notaSt(P.final - 12, t0, tt - t0, 0.09); notaSt(P.final, t0, tt - t0, 0.04); }
+    activo = b; b.classList.add('sonando'); b.querySelector('.ico').textContent = '■';
+    b.__modo = b.dataset.modo;
+    sy.forEach(function (x) { timers.push(setTimeout(function () { marcar(b.dataset.modo, x[1]); }, x[0] * 1000 + 100)); });
+    timers.push(setTimeout(function () { if (activo === b) parar(); }, (tt - t0 + 0.9) * 1000));
+  }
+  function notaSt(st, t0, dur, vol) { nota(130.81 * Math.pow(2, st / 12), t0, dur, vol); }
   document.addEventListener('click', function (ev) {
+    var bp = ev.target.closest && ev.target.closest('button.oir-pieza');
+    if (bp) { var igual = activo === bp; parar(); if (!igual) tocarPieza(bp); return; }
     var b = ev.target.closest && ev.target.closest('button.oir'); if (!b) return;
     var mismo = activo === b; parar(); if (mismo) return;
     var a = audio(); if (!a) return;
@@ -170,6 +217,16 @@ const modos = [
   .audio-modo .boton { justify-content: center; font-size: 0.7rem; letter-spacing: 0.1em; padding: 0.55em 0.8em; }
   .audio-modo .boton.sonando { background: var(--burdeos); color: var(--pergamino); }
   .nota-audio { max-width: 52rem; margin: 1.5rem auto 0; text-align: center; font-style: italic; color: var(--tinta-suave); font-size: 0.95rem; }
+  .pieza { border-top: 1px solid var(--linea); padding: 0.7rem 0 0.4rem; margin-bottom: 0.4rem; }
+  .pieza-tit { margin: 0 0 0.4rem; font-size: 0.95rem; line-height: 1.35; }
+  .pieza-tit span { color: var(--tinta-suave); }
+  .letra { font-size: 1.05rem; line-height: 1.5; margin: 0 0 0.6rem; font-style: italic; }
+  .letra span { padding: 0 0.03em; border-radius: 2px; transition: background 0.1s, color 0.1s; }
+  .letra span.sonando { background: var(--oro); color: #1a1413; }
+  .pieza .boton { width: 100%; justify-content: center; font-size: 0.72rem; padding: 0.6em 0.8em; }
+  .pieza .boton.sonando { background: var(--burdeos); color: var(--pergamino); }
+  .trad { font-size: 0.9rem; color: var(--tinta-suave); margin: 0.5rem 0 0; }
+  .bordon { display: block; text-align: center; margin: 0 0 1.2rem; font-size: 0.95rem; color: var(--tinta-suave); }
   .rasgo { font-size: 1rem; line-height: 1.45; margin: 0 0 0.7rem; }
   .leyenda-final { color: var(--rubrica); }
   .leyenda-tenor { color: var(--oro); }
