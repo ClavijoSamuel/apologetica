@@ -86,5 +86,16 @@
       "ficha": 1
     }
   ],
-  "solidosTitulo": "Los pasajes más útiles"
+  "solidosTitulo": "Los pasajes más útiles",
+  "patristica": [
+    {
+      "pasaje": "2 Sam 11–12 (con Sal 51)",
+      "autor": "San Agustín",
+      "obra": "Comentarios a los Salmos",
+      "ref": "50 (51),2-3",
+      "texto": "Se cometió el pecado, y quedó escrito. […] No se propone el ejemplo para caer, sino para levantarse si has caído.",
+      "url": "https://www.newadvent.org/fathers/1801051.htm",
+      "nota": "Agustín comenta el pecado de David y la visita del profeta Natán."
+    }
+  ]
 }

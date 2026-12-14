@@ -36,5 +36,15 @@
       "ficha": 1
     }
   ],
-  "solidosTitulo": "El pasaje más útil"
+  "solidosTitulo": "El pasaje más útil",
+  "patristica": [
+    {
+      "pasaje": "Sof 1,10",
+      "autor": "San Jerónimo",
+      "obra": "Carta 53, a Paulino",
+      "ref": "8",
+      "texto": "Sofonías, es decir, el guardián y conocedor de los secretos del Señor, oye «un clamor desde la puerta de los Peces, un alarido desde la segunda [puerta] y un gran estruendo desde las colinas».",
+      "url": "https://www.newadvent.org/fathers/3001053.htm"
+    }
+  ]
 }

@@ -141,5 +141,15 @@
       "ficha": 3
     }
   ],
-  "solidosTitulo": "Los pasajes más sólidos"
+  "solidosTitulo": "Los pasajes más sólidos",
+  "patristica": [
+    {
+      "pasaje": "2 Mac 12,43-46",
+      "autor": "San Agustín",
+      "obra": "Sobre el cuidado de los difuntos",
+      "ref": "1,3",
+      "texto": "En los libros de los Macabeos leemos que se ofreció un sacrificio por los muertos. […] [Es autoridad de toda la Iglesia] que, en las oraciones del sacerdote que se ofrecen al Señor Dios en su altar, tenga su lugar también la recomendación de los difuntos.",
+      "url": "https://www.newadvent.org/fathers/1316.htm"
+    }
+  ]
 }

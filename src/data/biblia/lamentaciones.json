@@ -51,5 +51,16 @@
       "ficha": 1
     }
   ],
-  "solidosTitulo": "Los pasajes más útiles"
+  "solidosTitulo": "Los pasajes más útiles",
+  "patristica": [
+    {
+      "pasaje": "Lam 1–4",
+      "autor": "San Jerónimo",
+      "obra": "Carta 53, a Paulino",
+      "ref": "8",
+      "texto": "Recorre también cuatro veces el alfabeto en metros diversos.",
+      "url": "https://www.newadvent.org/fathers/3001053.htm",
+      "nota": "Jerónimo se refiere a Jeremías y a las Lamentaciones, compuestas en acrósticos alfabéticos."
+    }
+  ]
 }

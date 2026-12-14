@@ -107,5 +107,15 @@
       "ficha": 4
     }
   ],
-  "solidosTitulo": "Los pasajes más sólidos"
+  "solidosTitulo": "Los pasajes más sólidos",
+  "patristica": [
+    {
+      "pasaje": "1 Pe 1–5",
+      "autor": "Eusebio de Cesarea",
+      "obra": "Historia eclesiástica",
+      "ref": "III,3,1",
+      "texto": "Una carta de Pedro, la llamada primera, es reconocida como auténtica; y de ella se sirvieron libremente los antiguos presbíteros en sus escritos como obra indiscutida.",
+      "url": "https://www.newadvent.org/fathers/250103.htm"
+    }
+  ]
 }

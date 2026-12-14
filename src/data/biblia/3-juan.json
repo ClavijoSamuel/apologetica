@@ -52,5 +52,15 @@
       "ficha": 2
     }
   ],
-  "solidosTitulo": "Los pasajes más útiles"
+  "solidosTitulo": "Los pasajes más útiles",
+  "patristica": [
+    {
+      "pasaje": "3 Jn 1-15",
+      "autor": "Eusebio de Cesarea",
+      "obra": "Historia eclesiástica",
+      "ref": "III,25,3",
+      "texto": "Entre los escritos discutidos, que sin embargo son reconocidos por muchos, están la llamada carta de Santiago, la de Judas, la segunda de Pedro y las llamadas segunda y tercera de Juan.",
+      "url": "https://www.newadvent.org/fathers/250103.htm"
+    }
+  ]
 }

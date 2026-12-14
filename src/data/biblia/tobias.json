@@ -102,5 +102,15 @@
       "ficha": 2
     }
   ],
-  "solidosTitulo": "Los pasajes más útiles"
+  "solidosTitulo": "Los pasajes más útiles",
+  "patristica": [
+    {
+      "pasaje": "Tob 12,8-9",
+      "autor": "San Cipriano de Cartago",
+      "obra": "Sobre las buenas obras y la limosna",
+      "ref": "5",
+      "texto": "[Dice el ángel Rafael:] «Buena es la oración con el ayuno y la limosna, porque la limosna libra de la muerte y purifica de los pecados».",
+      "url": "https://www.newadvent.org/fathers/050708.htm"
+    }
+  ]
 }

@@ -102,5 +102,25 @@
       "ficha": 3
     }
   ],
-  "solidosTitulo": "Los pasajes más útiles"
+  "solidosTitulo": "Los pasajes más útiles",
+  "patristica": [
+    {
+      "pasaje": "Prov 9,1-5",
+      "autor": "San Cipriano de Cartago",
+      "obra": "Carta 63 a Cecilio (62 en la edición inglesa)",
+      "ref": "5",
+      "texto": "«La Sabiduría se edificó una casa […], mezcló su vino en la copa».",
+      "url": "https://www.newadvent.org/fathers/050662.htm",
+      "nota": "Cipriano lee este pasaje de Salomón como figura del sacrificio del Señor; en el cap. 4 relaciona también el pan y el vino de Melquisedec con el cuerpo y la sangre de Cristo."
+    },
+    {
+      "pasaje": "Prov 1–31",
+      "autor": "San Jerónimo",
+      "obra": "Carta 53, a Paulino",
+      "ref": "8",
+      "texto": "Salomón, amante de la paz y del Señor, corrige las costumbres […].",
+      "url": "https://www.newadvent.org/fathers/3001053.htm",
+      "nota": "«Corrige las costumbres» se refiere a los Proverbios."
+    }
+  ]
 }

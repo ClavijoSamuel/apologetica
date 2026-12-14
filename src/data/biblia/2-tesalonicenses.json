@@ -56,5 +56,16 @@
       "ficha": 1
     }
   ],
-  "solidosTitulo": "El pasaje más sólido"
+  "solidosTitulo": "El pasaje más sólido",
+  "patristica": [
+    {
+      "pasaje": "2 Tes 2,3-4",
+      "autor": "San Ireneo de Lyon",
+      "obra": "Contra las herejías",
+      "ref": "V,25,1",
+      "texto": "[El hombre de la impiedad] intentará, de manera tiránica, presentarse a sí mismo como Dios.",
+      "url": "https://www.newadvent.org/fathers/0103525.htm",
+      "nota": "Ireneo lo entiende de un adversario futuro y personal, que se sentará en el templo de Dios."
+    }
+  ]
 }

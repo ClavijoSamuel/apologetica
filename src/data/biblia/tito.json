@@ -71,5 +71,15 @@
       "ficha": 2
     }
   ],
-  "solidosTitulo": "Los pasajes más útiles"
+  "solidosTitulo": "Los pasajes más útiles",
+  "patristica": [
+    {
+      "pasaje": "Tit 1,5-6",
+      "autor": "San Juan Crisóstomo",
+      "obra": "Homilías sobre la carta a Tito",
+      "ref": "2 (sobre 1,5-6)",
+      "texto": "«En cada ciudad», dice, porque no quería que toda la isla se confiara a uno solo. […] Quien no sabe educar a sus propios hijos, ¿cómo va a ser maestro de otros?",
+      "url": "https://www.newadvent.org/fathers/23082.htm"
+    }
+  ]
 }

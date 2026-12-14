@@ -55,5 +55,16 @@
       "ficha": 2
     }
   ],
-  "solidosTitulo": "Los pasajes más útiles"
+  "solidosTitulo": "Los pasajes más útiles",
+  "patristica": [
+    {
+      "pasaje": "Bar 4,36–5,9",
+      "autor": "San Ireneo de Lyon",
+      "obra": "Contra las herejías",
+      "ref": "V,35,1",
+      "texto": "«Mira, Jerusalén, hacia oriente, y contempla la alegría que te viene de Dios mismo».",
+      "url": "https://www.newadvent.org/fathers/0103535.htm",
+      "nota": "Ireneo cita este texto de Baruc como palabra del «profeta Jeremías»: en la Iglesia antigua, Baruc se leía como parte del libro de Jeremías."
+    }
+  ]
 }

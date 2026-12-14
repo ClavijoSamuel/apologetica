@@ -166,5 +166,24 @@
       "porque": "El que está en pie puede ser cortado."
     }
   ],
-  "solidosTitulo": "Los pasajes más sólidos"
+  "solidosTitulo": "Los pasajes más sólidos",
+  "patristica": [
+    {
+      "pasaje": "Rom 13,13-14",
+      "autor": "San Agustín",
+      "obra": "Confesiones",
+      "ref": "VIII,12,29",
+      "texto": "«Toma y lee, toma y lee». […] Como si una luz de seguridad se hubiera infundido en mi corazón, se disiparon todas las tinieblas de la duda.",
+      "url": "https://www.newadvent.org/fathers/110108.htm",
+      "nota": "Agustín relata su conversión al leer este pasaje de Romanos."
+    },
+    {
+      "pasaje": "Rom 5,5",
+      "autor": "San Agustín",
+      "obra": "Sobre el espíritu y la letra",
+      "ref": "28 (17)",
+      "texto": "[El Espíritu Santo,] por quien se derrama en nuestros corazones el amor, que es la plenitud de la ley.",
+      "url": "https://www.newadvent.org/fathers/1502.htm"
+    }
+  ]
 }

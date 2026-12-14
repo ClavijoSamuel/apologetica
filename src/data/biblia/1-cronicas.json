@@ -93,5 +93,16 @@
       "ficha": 2
     }
   ],
-  "solidosTitulo": "Los pasajes más útiles"
+  "solidosTitulo": "Los pasajes más útiles",
+  "patristica": [
+    {
+      "pasaje": "1 Cr 1–29",
+      "autor": "San Jerónimo",
+      "obra": "Carta 53, a Paulino",
+      "ref": "8",
+      "texto": "El libro de las cosas omitidas, o compendio de la antigua alianza, es de tanta importancia y valor que, sin él, quien pretendiera conocer las Escrituras [se pondría en ridículo ante sí mismo].",
+      "url": "https://www.newadvent.org/fathers/3001053.htm",
+      "nota": "Jerónimo se refiere a Crónicas (en griego, Paralipómenos, «cosas omitidas»), que en la Biblia hebrea forman un solo libro."
+    }
+  ]
 }
