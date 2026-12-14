@@ -116,13 +116,12 @@
       "url": "https://www.newadvent.org/fathers/230201.htm"
     },
     {
-      "pasaje": "Flp 4,4",
-      "autor": "San Ambrosio de Milán",
-      "obra": "Tratado sobre la carta a los Filipenses",
-      "ref": "(PLS 1, 617-618)",
-      "texto": "Las alegrías de este mundo conducen a la tristeza eterna.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_06.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+      "pasaje": "Flp 2,6",
+      "autor": "Novaciano",
+      "obra": "Sobre la Trinidad",
+      "ref": "22,2 (CCL 4, 55)",
+      "texto": "Si Cristo fuera solo hombre, se diría que estaba «a imagen de Dios», no «en forma de Dios». Sabemos que el hombre fue hecho a imagen de Dios, no en su forma.",
+      "nota": "Versión libre del pasaje."
     },
     {
       "pasaje": "Flp 3,9",
@@ -131,6 +130,15 @@
       "ref": "6,1–8,2",
       "texto": "Mantengámonos, pues, firmemente adheridos a nuestra esperanza y a Jesucristo, prenda de nuestra justicia.",
       "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_10.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Flp 4,4",
+      "autor": "San Ambrosio de Milán",
+      "obra": "Tratado sobre la carta a los Filipenses",
+      "ref": "(PLS 1, 617-618)",
+      "texto": "Las alegrías de este mundo conducen a la tristeza eterna.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_06.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     }
   ]

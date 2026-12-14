@@ -265,13 +265,13 @@
   "solidosTitulo": "Los pasajes más sólidos",
   "patristica": [
     {
-      "pasaje": "Rom 13,13-14",
-      "autor": "San Agustín",
-      "obra": "Confesiones",
-      "ref": "VIII,12,29",
-      "texto": "«Toma y lee, toma y lee». […] Como si una luz de seguridad se hubiera infundido en mi corazón, se disiparon todas las tinieblas de la duda.",
-      "url": "https://www.newadvent.org/fathers/110108.htm",
-      "nota": "Agustín relata su conversión al leer este pasaje de Romanos."
+      "pasaje": "Rom 3,25",
+      "autor": "Orígenes",
+      "obra": "Comentario sobre la carta a los Romanos",
+      "ref": "III,8",
+      "texto": "En su calidad de sacrificio, se convierte, por su sangre, en víctima de propiciación por los pecados del pasado.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/CUA_IMPAR_SEMANA_04.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
       "pasaje": "Rom 5,5",
@@ -282,39 +282,28 @@
       "url": "https://www.newadvent.org/fathers/1502.htm"
     },
     {
-      "pasaje": "Rom 8,26",
-      "autor": "San Agustín",
-      "obra": "Carta 130, a Proba",
-      "ref": "14,27–15,28",
-      "texto": "El Espíritu, pues, incita a los santos a que intercedan con gemidos inefables.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_24.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+      "pasaje": "Rom 5,12",
+      "autor": "San Juan Crisóstomo",
+      "obra": "Homilías sobre la carta a los Romanos",
+      "ref": "10 (NPNF I/11, 401)",
+      "texto": "Pablo indaga cómo entró la muerte en el mundo y por qué prevaleció: entró por el pecado de un solo hombre. Una vez caído Adán, también los que no habían comido del árbol se hicieron mortales por causa de él.",
+      "url": "https://ccel.org/ccel/schaff/npnf111"
     },
     {
-      "pasaje": "Rom 12,1",
-      "autor": "Orígenes",
-      "obra": "Comentario sobre la carta a los Romanos",
-      "ref": "IX,1",
-      "texto": "La llama santa porque en ella inhabita el Espíritu Santo.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_04.htm",
-      "nota": "Sobre la «hostia viva, santa» que es el cuerpo del cristiano. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+      "pasaje": "Rom 5,12",
+      "autor": "Ambrosiáster",
+      "obra": "Comentario a la carta a los Romanos",
+      "ref": "5,12 (CSEL 81/1, 165-167)",
+      "texto": "Es claro que todos pecaron en Adán como en una masa: corrompido él por el pecado, todos los que engendró nacieron bajo el pecado.",
+      "nota": "Versión libre del pasaje."
     },
     {
-      "pasaje": "Rom 12,3-6",
-      "autor": "Orígenes",
-      "obra": "Comentario sobre la carta a los Romanos",
-      "ref": "IX,2",
-      "texto": "Que cada uno sepa y entienda el cupo de gracia que Dios le ha concedido en atención a su fe.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_07.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Rom 3,25",
-      "autor": "Orígenes",
-      "obra": "Comentario sobre la carta a los Romanos",
-      "ref": "III,8",
-      "texto": "En su calidad de sacrificio, se convierte, por su sangre, en víctima de propiciación por los pecados del pasado.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/CUA_IMPAR_SEMANA_04.htm",
+      "pasaje": "Rom 6,4",
+      "autor": "San Gregorio Nacianceno",
+      "obra": "Sermón 7, en honor de su hermano Cesáreo",
+      "ref": "23-24 (PG 35, 786-787)",
+      "texto": "Con Cristo soy sepultado, y con Cristo debo resucitar […]",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_33.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
@@ -327,13 +316,13 @@
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
-      "pasaje": "Rom 14,10",
+      "pasaje": "Rom 8,26",
       "autor": "San Agustín",
-      "obra": "Comentario sobre el salmo 32",
-      "ref": "II, sermón 2, 29 (CCL 38, 272-273)",
-      "texto": "Esos, pues, que dicen: «No sois hermanos nuestros», nos llaman paganos.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_16.htm",
-      "nota": "Agustín insiste en que los donatistas, aunque separados, siguen siendo hermanos. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+      "obra": "Carta 130, a Proba",
+      "ref": "14,27–15,28",
+      "texto": "El Espíritu, pues, incita a los santos a que intercedan con gemidos inefables.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_24.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
       "pasaje": "Rom 8,26",
@@ -363,13 +352,21 @@
       "nota": "Para Clemente, el «gnóstico» es el cristiano maduro en la fe. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
-      "pasaje": "Rom 6,4",
-      "autor": "San Gregorio Nacianceno",
-      "obra": "Sermón 7, en honor de su hermano Cesáreo",
-      "ref": "23-24 (PG 35, 786-787)",
-      "texto": "Con Cristo soy sepultado, y con Cristo debo resucitar […]",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_33.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+      "pasaje": "Rom 8,28-29",
+      "autor": "San Juan Crisóstomo",
+      "obra": "Homilías sobre la carta a los Romanos",
+      "ref": "15 (NPNF I/11, 452-453)",
+      "texto": "Al decir «todas las cosas» incluye las que parecen penosas: tribulación, pobreza, cárcel, hambre o muerte, Dios puede convertirlas en lo contrario. […] ¡Qué honor! Lo que el Unigénito es por naturaleza, nosotros lo hemos llegado a ser por gracia.",
+      "url": "https://ccel.org/ccel/schaff/npnf111"
+    },
+    {
+      "pasaje": "Rom 12,1",
+      "autor": "Orígenes",
+      "obra": "Comentario sobre la carta a los Romanos",
+      "ref": "IX,1",
+      "texto": "La llama santa porque en ella inhabita el Espíritu Santo.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_04.htm",
+      "nota": "Sobre la «hostia viva, santa» que es el cuerpo del cristiano. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
       "pasaje": "Rom 12,1",
@@ -378,6 +375,24 @@
       "ref": "PL 52, 499-500",
       "texto": "Hombre, procura, pues, ser tú mismo el sacrificio y el sacerdote de Dios.",
       "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/PAS_IMPAR_04.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Rom 12,2",
+      "autor": "San Gregorio de Nisa",
+      "obra": "Sobre el perfecto modelo del cristiano",
+      "ref": "PG 46, 262-263",
+      "texto": "En consecuencia, su voluntad ha de ser la norma de nuestro vivir.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/PAS_PAR_03.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Rom 12,3-6",
+      "autor": "Orígenes",
+      "obra": "Comentario sobre la carta a los Romanos",
+      "ref": "IX,2",
+      "texto": "Que cada uno sepa y entienda el cupo de gracia que Dios le ha concedido en atención a su fe.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_07.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
@@ -390,13 +405,22 @@
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
-      "pasaje": "Rom 12,2",
-      "autor": "San Gregorio de Nisa",
-      "obra": "Sobre el perfecto modelo del cristiano",
-      "ref": "PG 46, 262-263",
-      "texto": "En consecuencia, su voluntad ha de ser la norma de nuestro vivir.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/PAS_PAR_03.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+      "pasaje": "Rom 13,13-14",
+      "autor": "San Agustín",
+      "obra": "Confesiones",
+      "ref": "VIII,12,29",
+      "texto": "«Toma y lee, toma y lee». […] Como si una luz de seguridad se hubiera infundido en mi corazón, se disiparon todas las tinieblas de la duda.",
+      "url": "https://www.newadvent.org/fathers/110108.htm",
+      "nota": "Agustín relata su conversión al leer este pasaje de Romanos."
+    },
+    {
+      "pasaje": "Rom 14,10",
+      "autor": "San Agustín",
+      "obra": "Comentario sobre el salmo 32",
+      "ref": "II, sermón 2, 29 (CCL 38, 272-273)",
+      "texto": "Esos, pues, que dicen: «No sois hermanos nuestros», nos llaman paganos.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_16.htm",
+      "nota": "Agustín insiste en que los donatistas, aunque separados, siguen siendo hermanos. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     }
   ]
 }

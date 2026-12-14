@@ -173,6 +173,15 @@
   "solidosTitulo": "Los pasajes más sólidos",
   "patristica": [
     {
+      "pasaje": "Ez 1–48",
+      "autor": "San Gregorio Magno",
+      "obra": "Homilías sobre el profeta Ezequiel",
+      "ref": "II, hom. 4,19-20",
+      "texto": "Allí, efectivamente, se contiene la encarnación, allí la pasión, la resurrección y la ascensión de Cristo.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_33.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
       "pasaje": "Ez 1; 40–48",
       "autor": "San Jerónimo",
       "obra": "Carta 53, a Paulino",
@@ -180,15 +189,6 @@
       "texto": "El principio y el final de Ezequiel, el tercero de los cuatro [profetas mayores], están envueltos en tan gran oscuridad […]",
       "url": "https://www.newadvent.org/fathers/3001053.htm",
       "nota": "Jerónimo añade que, como el comienzo del Génesis, los hebreos no estudiaban estas partes antes de los treinta años."
-    },
-    {
-      "pasaje": "Ez 40,2",
-      "autor": "San Gregorio Magno",
-      "obra": "Homilías sobre el profeta Ezequiel",
-      "ref": "II, hom. 1,5",
-      "texto": "Y esa misma ciudad, es decir, la santa Iglesia destinada a reinar en el cielo, de momento se fatiga en la tierra.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_11.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
       "pasaje": "Ez 34,4",
@@ -200,13 +200,20 @@
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
-      "pasaje": "Ez 1–48",
-      "autor": "San Gregorio Magno",
-      "obra": "Homilías sobre el profeta Ezequiel",
-      "ref": "II, hom. 4,19-20",
-      "texto": "Allí, efectivamente, se contiene la encarnación, allí la pasión, la resurrección y la ascensión de Cristo.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_33.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+      "pasaje": "Ez 37,1-14",
+      "autor": "San Ambrosio de Milán",
+      "obra": "Sobre la muerte de su hermano Sátiro",
+      "ref": "II,72-73 (NPNF II/10, 185)",
+      "texto": "Grande es la misericordia del Señor, que toma al profeta como testigo de la resurrección futura, para que también nosotros la veamos con sus ojos.",
+      "url": "https://ccel.org/ccel/schaff/npnf210"
+    },
+    {
+      "pasaje": "Ez 37,1-14",
+      "autor": "Afraates",
+      "obra": "Demostraciones",
+      "ref": "8,13 (NPNF II/13, 379)",
+      "texto": "Por una palabra se juntaron los huesos y por otra vino el espíritu, para dejar la plenitud a nuestro Señor Jesucristo, que con una sola palabra resucitará a todos en el último día.",
+      "url": "https://ccel.org/ccel/schaff/npnf213"
     },
     {
       "pasaje": "Ez 40",
@@ -215,6 +222,15 @@
       "ref": "II, hom. 1,7",
       "texto": "Entra en el edificio de la ciudad celestial quien, en la santa Iglesia, considera la conducta de los buenos y la imita.",
       "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_21.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Ez 40,2",
+      "autor": "San Gregorio Magno",
+      "obra": "Homilías sobre el profeta Ezequiel",
+      "ref": "II, hom. 1,5",
+      "texto": "Y esa misma ciudad, es decir, la santa Iglesia destinada a reinar en el cielo, de momento se fatiga en la tierra.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_11.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     }
   ]

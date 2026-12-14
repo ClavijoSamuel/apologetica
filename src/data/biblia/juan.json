@@ -398,60 +398,6 @@
       "url": "https://www.newadvent.org/fathers/1701001.htm"
     },
     {
-      "pasaje": "Jn 6,56",
-      "autor": "San Cirilo de Alejandría",
-      "obra": "Comentario sobre el evangelio de san Juan",
-      "ref": "X",
-      "texto": "Lo mismo que si fundimos al fuego dos trozos de cera, de ambos se forma una sola masa.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_20.htm",
-      "nota": "Así explica Cirilo la unión con Cristo que produce la comunión. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Jn 17,19",
-      "autor": "San Cirilo de Alejandría",
-      "obra": "Comentario sobre el evangelio de san Juan",
-      "ref": "IV,2",
-      "texto": "Así Cristo entregó su cuerpo por la vida de todos, y a todos nos devolvió la vida.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/PAS_IMPAR_03.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Jn 15,13",
-      "autor": "San Agustín",
-      "obra": "Tratados sobre el Evangelio de san Juan",
-      "ref": "84,1-2",
-      "texto": "Lo que hemos dicho no hay que entenderlo como si nosotros pudiéramos igualarnos al Señor.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_09.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Jn 14,2",
-      "autor": "San Ireneo de Lyon",
-      "obra": "Contra las herejías",
-      "ref": "III,19,1.3–20,1",
-      "texto": "En la casa del Padre hay muchas moradas, porque muchos son los miembros del cuerpo.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_06.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Jn 4,23-24",
-      "autor": "Tertuliano",
-      "obra": "Sobre la oración",
-      "ref": "28-29",
-      "texto": "La oración es el sacrificio espiritual que abrogó los antiguos sacrificios.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/CUA_PAR_SEMANA_03.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Jn 6,51-56",
-      "autor": "San Gaudencio de Brescia",
-      "obra": "Tratado 2",
-      "ref": "(CSEL 68, 26-30)",
-      "texto": "Lo que recibes es el cuerpo de aquel pan celestial y la sangre de aquella sagrada vid.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/PAS_IMPAR_05.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
       "pasaje": "Jn 1,1-3",
       "autor": "San Hipólito de Roma",
       "obra": "Contra la herejía de Noeto",
@@ -461,13 +407,29 @@
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
-      "pasaje": "Jn 6,28-29",
-      "autor": "San Agustín",
-      "obra": "Sermón 49",
-      "ref": "2-3",
-      "texto": "Es difícil que viva mal quien cree bien.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/epifania_PAR.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+      "pasaje": "Jn 1,14",
+      "autor": "San Atanasio de Alejandría",
+      "obra": "Sobre la encarnación del Verbo",
+      "ref": "9 (NPNF II/4, 40-41)",
+      "texto": "El Verbo comprendió que la corrupción de los hombres solo podía deshacerse por la muerte; pero, siendo inmortal, no podía morir. Por eso tomó un cuerpo capaz de morir, para que, participando del Verbo que está sobre todos, fuera digno de morir por todos y permaneciera incorruptible por el Verbo que habitaba en él.",
+      "url": "https://ccel.org/ccel/schaff/npnf204"
+    },
+    {
+      "pasaje": "Jn 1,14",
+      "autor": "San Cirilo de Alejandría",
+      "obra": "Segunda carta a Nestorio",
+      "ref": " (NPNF II/14, 197-198)",
+      "texto": "No decimos que la naturaleza del Verbo se transformara en carne, sino que el Verbo, uniendo a sí según la persona una carne animada por un alma racional, se hizo hombre de modo inefable e incomprensible.",
+      "url": "https://ccel.org/ccel/schaff/npnf214",
+      "nota": "Carta leída y aprobada en el concilio de Éfeso (431)."
+    },
+    {
+      "pasaje": "Jn 1,14",
+      "autor": "San Juan Crisóstomo",
+      "obra": "Homilías sobre el Evangelio de san Juan",
+      "ref": "11,1 (NPNF I/14, 38-39)",
+      "texto": "Se hizo Hijo del hombre el que era Hijo propio de Dios, para hacer a los hijos de los hombres hijos de Dios.",
+      "url": "https://ccel.org/ccel/schaff/npnf114"
     },
     {
       "pasaje": "Jn 1,29",
@@ -488,12 +450,55 @@
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
+      "pasaje": "Jn 3,5",
+      "autor": "San Justino Mártir",
+      "obra": "Primera apología",
+      "ref": "61 (ANF 1, 183)",
+      "texto": "Los que creen que lo que enseñamos es verdad son llevados a donde hay agua y son regenerados del mismo modo que nosotros: en el nombre de Dios Padre y Señor de todo, de nuestro Salvador Jesucristo y del Espíritu Santo reciben el baño del agua. Porque Cristo dijo: «Si no nacéis de nuevo, no entraréis en el reino de los cielos».",
+      "url": "https://ccel.org/ccel/schaff/anf01"
+    },
+    {
+      "pasaje": "Jn 3,16",
+      "autor": "San Juan Crisóstomo",
+      "obra": "Homilías sobre el Evangelio de san Juan",
+      "ref": "27,2-3 (NPNF I/14, 95-96)",
+      "texto": "«Tanto amó Dios al mundo» muestra la intensidad de ese amor. Inmensa es la distancia: el Inmortal, sin principio ni fin, amó a quienes son polvo y ceniza, cargados de pecados e ingratos. Y no dio un siervo, ni un ángel, ni un arcángel, sino a su Hijo unigénito.",
+      "url": "https://ccel.org/ccel/schaff/npnf114"
+    },
+    {
+      "pasaje": "Jn 4,14",
+      "autor": "San Cirilo de Jerusalén",
+      "obra": "Catequesis 16, sobre el Espíritu Santo",
+      "ref": "1.11-12.16 (PG 33, 931-942)",
+      "texto": "Una nueva clase de agua que corre y salta; pero que salta en los que son dignos de ella.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/PAS_PAR_07.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Jn 4,23-24",
+      "autor": "Tertuliano",
+      "obra": "Sobre la oración",
+      "ref": "28-29",
+      "texto": "La oración es el sacrificio espiritual que abrogó los antiguos sacrificios.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/CUA_PAR_SEMANA_03.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
       "pasaje": "Jn 5,39",
       "autor": "San Ambrosio de Milán",
       "obra": "Comentario sobre el salmo 1",
       "ref": "33",
       "texto": "Primeramente has de beber el antiguo Testamento, para poder beber también el nuevo.",
       "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_10.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Jn 6,28-29",
+      "autor": "San Agustín",
+      "obra": "Sermón 49",
+      "ref": "2-3",
+      "texto": "Es difícil que viva mal quien cree bien.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/epifania_PAR.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
@@ -506,12 +511,46 @@
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
-      "pasaje": "Jn 11,25",
+      "pasaje": "Jn 6,51-56",
+      "autor": "San Gaudencio de Brescia",
+      "obra": "Tratado 2",
+      "ref": "(CSEL 68, 26-30)",
+      "texto": "Lo que recibes es el cuerpo de aquel pan celestial y la sangre de aquella sagrada vid.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/PAS_IMPAR_05.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Jn 6,53-56",
+      "autor": "San Ireneo de Lyon",
+      "obra": "Contra las herejías",
+      "ref": "IV,18,5 (ANF 1, 486)",
+      "texto": "Así como el pan que viene de la tierra, al recibir la invocación de Dios, ya no es pan común sino eucaristía, compuesta de dos realidades, terrena y celestial, así también nuestros cuerpos, al recibir la eucaristía, ya no son corruptibles, porque tienen la esperanza de la resurrección.",
+      "url": "https://ccel.org/ccel/schaff/anf01"
+    },
+    {
+      "pasaje": "Jn 6,55",
       "autor": "San Juan Crisóstomo",
-      "obra": "Sobre el consuelo de la muerte",
-      "ref": "Sermón 1, 5-7 (PG 56, 297-298)",
-      "texto": "Pues Jesús es para nosotros salvación mientras todavía vivimos en el mundo y, además, vida cuando lo abandonamos.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_25.htm",
+      "obra": "Homilías sobre el Evangelio de san Juan",
+      "ref": "47,1 (NPNF I/14, 168)",
+      "texto": "Quiere asegurarles que lo dicho no era un enigma ni una parábola, sino que de verdad hay que comer el cuerpo de Cristo.",
+      "url": "https://ccel.org/ccel/schaff/npnf114"
+    },
+    {
+      "pasaje": "Jn 6,56",
+      "autor": "San Cirilo de Alejandría",
+      "obra": "Comentario sobre el evangelio de san Juan",
+      "ref": "X",
+      "texto": "Lo mismo que si fundimos al fuego dos trozos de cera, de ambos se forma una sola masa.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_20.htm",
+      "nota": "Así explica Cirilo la unión con Cristo que produce la comunión. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Jn 7,38-39",
+      "autor": "San Agustín",
+      "obra": "Tratados sobre la primera carta de san Juan",
+      "ref": "6,11 (SC 75, 300-304)",
+      "texto": "El agua del sacramento es visible; el agua del Espíritu es invisible.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/PAS_IMPAR_07.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
@@ -524,22 +563,29 @@
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
-      "pasaje": "Jn 4,14",
-      "autor": "San Cirilo de Jerusalén",
-      "obra": "Catequesis 16, sobre el Espíritu Santo",
-      "ref": "1.11-12.16 (PG 33, 931-942)",
-      "texto": "Una nueva clase de agua que corre y salta; pero que salta en los que son dignos de ella.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/PAS_PAR_07.htm",
+      "pasaje": "Jn 10,11",
+      "autor": "San Gregorio Nacianceno",
+      "obra": "Discurso 45 (Segundo sobre la Pascua)",
+      "ref": "26 (NPNF II/7, 432)",
+      "texto": "Por su rebaño el pastor fue inmolado como una oveja. No rehusó la muerte ni destruyó a sus verdugos, aunque podía; su pasión no le fue impuesta: dio su vida por sus ovejas voluntariamente.",
+      "url": "https://ccel.org/ccel/schaff/npnf207"
+    },
+    {
+      "pasaje": "Jn 11,25",
+      "autor": "San Juan Crisóstomo",
+      "obra": "Sobre el consuelo de la muerte",
+      "ref": "Sermón 1, 5-7 (PG 56, 297-298)",
+      "texto": "Pues Jesús es para nosotros salvación mientras todavía vivimos en el mundo y, además, vida cuando lo abandonamos.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_25.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
-      "pasaje": "Jn 16,7",
-      "autor": "San Cirilo de Alejandría",
-      "obra": "Comentario sobre el evangelio de san Juan",
-      "ref": "X (PG 74, 434)",
-      "texto": "Esto sólo podía llevarse a efecto con la comunicación del Espíritu Santo.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/PAS_PAR_07.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+      "pasaje": "Jn 11,25-26",
+      "autor": "Constituciones apostólicas",
+      "obra": "Libro V",
+      "ref": "7 (ANF 7, 439-440)",
+      "texto": "Dios todopoderoso nos resucitará por nuestro Señor Jesucristo, según su promesa infalible, con todos los que durmieron desde el principio del mundo, aunque hayamos muerto en el mar o estemos dispersos por la tierra. Porque Él dice: «Yo soy la resurrección y la vida».",
+      "url": "https://ccel.org/ccel/schaff/anf07"
     },
     {
       "pasaje": "Jn 12,24",
@@ -551,12 +597,29 @@
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
-      "pasaje": "Jn 7,38-39",
+      "pasaje": "Jn 14,2",
+      "autor": "San Ireneo de Lyon",
+      "obra": "Contra las herejías",
+      "ref": "III,19,1.3–20,1",
+      "texto": "En la casa del Padre hay muchas moradas, porque muchos son los miembros del cuerpo.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_06.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Jn 14,6",
+      "autor": "San León Magno",
+      "obra": "Sermón 72",
+      "ref": "1 (NPNF II/12, 184)",
+      "texto": "La cruz de Cristo es a la vez sacramento y ejemplo: sacramento por el que actúa el poder divino, ejemplo que mueve la devoción. Él es el camino de una vida santa, la verdad de la doctrina divina y la vida de la felicidad eterna.",
+      "url": "https://ccel.org/ccel/schaff/npnf212"
+    },
+    {
+      "pasaje": "Jn 15,13",
       "autor": "San Agustín",
-      "obra": "Tratados sobre la primera carta de san Juan",
-      "ref": "6,11 (SC 75, 300-304)",
-      "texto": "El agua del sacramento es visible; el agua del Espíritu es invisible.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/PAS_IMPAR_07.htm",
+      "obra": "Tratados sobre el Evangelio de san Juan",
+      "ref": "84,1-2",
+      "texto": "Lo que hemos dicho no hay que entenderlo como si nosotros pudiéramos igualarnos al Señor.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_09.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
@@ -576,6 +639,72 @@
       "texto": "Lo dará el Espíritu Santo, lo daréis también vosotros.",
       "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/PAS_IMPAR_07.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Jn 16,7",
+      "autor": "San Cirilo de Alejandría",
+      "obra": "Comentario sobre el evangelio de san Juan",
+      "ref": "X (PG 74, 434)",
+      "texto": "Esto sólo podía llevarse a efecto con la comunicación del Espíritu Santo.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/PAS_PAR_07.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Jn 17,19",
+      "autor": "San Cirilo de Alejandría",
+      "obra": "Comentario sobre el evangelio de san Juan",
+      "ref": "IV,2",
+      "texto": "Así Cristo entregó su cuerpo por la vida de todos, y a todos nos devolvió la vida.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/PAS_IMPAR_03.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Jn 19,34",
+      "autor": "San Cirilo de Jerusalén",
+      "obra": "Catequesis",
+      "ref": "13,21 (NPNF II/7, 88)",
+      "texto": "El primero de los signos de Moisés fue la sangre y el agua, y el último de Jesús fue lo mismo. […] El poder salvador del bautismo se da de dos modos: por el agua a los iluminados, y por la propia sangre a los mártires.",
+      "url": "https://ccel.org/ccel/schaff/npnf207"
+    },
+    {
+      "pasaje": "Jn 19,34",
+      "autor": "Rufino de Aquilea",
+      "obra": "Comentario al Símbolo de los Apóstoles",
+      "ref": "23 (NPNF II/3, 552)",
+      "texto": "Del costado traspasado salió sangre y agua, y esto tiene un sentido místico, porque Él mismo había dicho: «De su seno correrán ríos de agua viva».",
+      "url": "https://ccel.org/ccel/schaff/npnf203"
+    },
+    {
+      "pasaje": "Jn 20,22-23",
+      "autor": "San Gregorio Nacianceno",
+      "obra": "Discurso 41 (Sobre Pentecostés)",
+      "ref": "11 (NPNF II/7, 383)",
+      "texto": "Los discípulos pudieron recibir el Espíritu en tres momentos: antes de que Cristo fuese glorificado por la pasión, después, por la resurrección, y tras su ascensión. […] El soplo después de la resurrección fue claramente una inspiración más divina.",
+      "url": "https://ccel.org/ccel/schaff/npnf207"
+    },
+    {
+      "pasaje": "Jn 20,22-23",
+      "autor": "San Agustín",
+      "obra": "Sobre la Trinidad",
+      "ref": "XV,26,46 (NPNF I/3, 224)",
+      "texto": "Dio el Espíritu Santo dos veces, primero en la tierra y luego desde el cielo, porque por ese don se derrama el amor en nuestros corazones, con el que amamos a Dios y al prójimo, según los dos mandamientos de los que dependen la Ley y los Profetas.",
+      "url": "https://ccel.org/ccel/schaff/npnf103"
+    },
+    {
+      "pasaje": "Jn 21,15-17",
+      "autor": "San Juan Crisóstomo",
+      "obra": "Homilías sobre el Evangelio de san Juan",
+      "ref": "88,1 (NPNF I/14, 331)",
+      "texto": "¿Por qué habla de esto con Pedro, dejando a los demás? Porque era el escogido de los apóstoles, la boca de los discípulos y el jefe del grupo. […] Jesús le confía la presidencia sobre sus hermanos.",
+      "url": "https://ccel.org/ccel/schaff/npnf114"
+    },
+    {
+      "pasaje": "Jn 21,15-17",
+      "autor": "San Ambrosio de Milán",
+      "obra": "Sobre la fe",
+      "ref": "V, prólogo 2 (NPNF II/10, 284)",
+      "texto": "Pedro, elegido por el Señor para apacentar su rebaño, merece oír tres veces «apacienta mis ovejas»; y apacentando el rebaño con el alimento de la fe borra el pecado de su caída: confiesa tres veces su amor al que había negado tres veces.",
+      "url": "https://ccel.org/ccel/schaff/npnf210"
     }
   ]
 }

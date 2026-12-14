@@ -161,21 +161,21 @@
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
-      "pasaje": "Col 3,1-2",
-      "autor": "San León Magno",
-      "obra": "Sermón 2 en la resurrección del Señor",
-      "ref": "3-5 (CCL 138A, 443-446)",
-      "texto": "Ni entre las vanidades hemos de perder el seso, ni entre las adversidades echarnos a temblar.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/PAS_IMPAR_02.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
       "pasaje": "Col 2,11-12",
       "autor": "San Basilio Magno",
       "obra": "Sobre el Espíritu Santo",
       "ref": "15,35 (PG 32, 127-130)",
       "texto": "Por esto reconocemos un solo bautismo salvador […]",
       "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/CUA_IMPAR_SEMANA_05.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Col 3,1-2",
+      "autor": "San León Magno",
+      "obra": "Sermón 2 en la resurrección del Señor",
+      "ref": "3-5 (CCL 138A, 443-446)",
+      "texto": "Ni entre las vanidades hemos de perder el seso, ni entre las adversidades echarnos a temblar.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/PAS_IMPAR_02.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     }
   ]

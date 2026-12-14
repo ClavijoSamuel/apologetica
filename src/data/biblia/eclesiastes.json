@@ -116,6 +116,14 @@
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
+      "pasaje": "Ecl 3,1",
+      "autor": "Orígenes",
+      "obra": "Comentario a san Mateo",
+      "ref": "X,10 (ANF 9, 418)",
+      "texto": "«Todo tiene su tiempo»: hay un tiempo para reunir perlas buenas, y otro, después, para encontrar la perla preciosa, cuando conviene ir a vender todo lo que se tiene para comprarla.",
+      "url": "https://ccel.org/ccel/schaff/anf09"
+    },
+    {
       "pasaje": "Ecl 3,2",
       "autor": "San Gregorio de Nisa",
       "obra": "Homilías sobre el Eclesiastés",

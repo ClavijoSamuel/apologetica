@@ -300,6 +300,33 @@
       "url": "https://www.newadvent.org/fathers/220101.htm"
     },
     {
+      "pasaje": "1 Cor 2,7",
+      "autor": "San Juan Crisóstomo",
+      "obra": "Homilías sobre la primera carta a los Corintios",
+      "ref": "7,1-2 (PG 61, 55-56)",
+      "texto": "El misterio no admite demostración, pero anuncia lo que es.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_05.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "1 Cor 3,16-17",
+      "autor": "San Cesáreo de Arlés",
+      "obra": "Sermón 229",
+      "ref": "2 (CCL 104, 905-907)",
+      "texto": "Un cristiano, un templo de Dios; muchos cristianos, muchos templos de Dios.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_16.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "1 Cor 5,7-8",
+      "autor": "San Agustín",
+      "obra": "Sermón 155",
+      "ref": "5-6 (PL 38, 843-844)",
+      "texto": "Como bien sabéis, el pueblo hebreo celebraba la Pascua con la inmolación del cordero y con los ázimos.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/PAS_PAR_04.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
       "pasaje": "1 Cor 6,19",
       "autor": "San Basilio Magno",
       "obra": "Carta 8",
@@ -318,6 +345,15 @@
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
+      "pasaje": "1 Cor 8,6",
+      "autor": "San Hilario de Poitiers",
+      "obra": "Sobre la Trinidad",
+      "ref": "II,1.33.35 (PL 10, 50-75)",
+      "texto": "Uno solo es el Creador de todo, ya que uno solo es Dios Padre, de quien procede todo […]",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/PAS_PAR_07.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
       "pasaje": "1 Cor 10,1-4",
       "autor": "San Agustín",
       "obra": "Tratados sobre el Evangelio de san Juan",
@@ -327,66 +363,12 @@
       "nota": "Sobre la «bebida espiritual» de los padres en el desierto y la de los cristianos. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
-      "pasaje": "1 Cor 2,7",
-      "autor": "San Juan Crisóstomo",
-      "obra": "Homilías sobre la primera carta a los Corintios",
-      "ref": "7,1-2 (PG 61, 55-56)",
-      "texto": "El misterio no admite demostración, pero anuncia lo que es.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_05.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "1 Cor 15,21-22",
-      "autor": "San Ambrosio de Milán",
-      "obra": "Sobre la muerte de su hermano Sátiro",
-      "ref": "II,89-93 (CSEL 73, 298-300)",
-      "texto": "[…] como Adán es la primicia de la muerte, así Cristo es la primicia de la resurrección.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_08.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "1 Cor 16,2",
-      "autor": "San Juan Crisóstomo",
-      "obra": "Homilía sobre la limosna",
-      "ref": "3 (PG 51, 263-265)",
-      "texto": "Estábamos perdidos y fuimos reconciliados.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_05.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "1 Cor 3,16-17",
-      "autor": "San Cesáreo de Arlés",
-      "obra": "Sermón 229",
-      "ref": "2 (CCL 104, 905-907)",
-      "texto": "Un cristiano, un templo de Dios; muchos cristianos, muchos templos de Dios.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_16.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
       "pasaje": "1 Cor 10,31",
       "autor": "San Máximo de Turín",
       "obra": "Sermón 73",
       "ref": "1-4 (CCL 23, 305-307)",
       "texto": "Cristo en las cosas buenas es nuestra ayuda, en las malas es nuestro conservador.",
       "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_25.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "1 Cor 15,49",
-      "autor": "San Paciano de Barcelona",
-      "obra": "Sermón sobre el bautismo",
-      "ref": "6-7 (PL 13, 1093-1094)",
-      "texto": "Aunque nuestro cuerpo se deshaga, viviremos en Cristo, como él mismo dice […]",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_22.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "1 Cor 5,7-8",
-      "autor": "San Agustín",
-      "obra": "Sermón 155",
-      "ref": "5-6 (PL 38, 843-844)",
-      "texto": "Como bien sabéis, el pueblo hebreo celebraba la Pascua con la inmolación del cordero y con los ázimos.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/PAS_PAR_04.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
@@ -399,12 +381,54 @@
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
-      "pasaje": "1 Cor 8,6",
-      "autor": "San Hilario de Poitiers",
-      "obra": "Sobre la Trinidad",
-      "ref": "II,1.33.35 (PL 10, 50-75)",
-      "texto": "Uno solo es el Creador de todo, ya que uno solo es Dios Padre, de quien procede todo […]",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/PAS_PAR_07.htm",
+      "pasaje": "1 Cor 13,4-7",
+      "autor": "San Juan Crisóstomo",
+      "obra": "Homilías sobre la primera carta a los Corintios",
+      "ref": "33,3-4 (NPNF I/12, 195-198)",
+      "texto": "La caridad se adorna no solo con lo que tiene, sino también con lo que no tiene: produce la virtud y expulsa el vicio, sin dejarlo siquiera brotar. Por su paciencia lo soporta todo, sean ofensas, azotes o la misma muerte.",
+      "url": "https://ccel.org/ccel/schaff/npnf112"
+    },
+    {
+      "pasaje": "1 Cor 15,3-4",
+      "autor": "San Juan Crisóstomo",
+      "obra": "Homilías sobre la primera carta a los Corintios",
+      "ref": "38,3-4 (NPNF I/12, 228-229)",
+      "texto": "¿Cómo habría muerto Cristo por los pecadores si fuera pecador? Si murió por nuestros pecados, es claro que Él no tenía pecado. Y al decir que fue sepultado confirma que murió con verdadera muerte humana, y que resucitó ese mismo cuerpo.",
+      "url": "https://ccel.org/ccel/schaff/npnf112"
+    },
+    {
+      "pasaje": "1 Cor 15,21-22",
+      "autor": "San Ambrosio de Milán",
+      "obra": "Sobre la muerte de su hermano Sátiro",
+      "ref": "II,89-93 (CSEL 73, 298-300)",
+      "texto": "[…] como Adán es la primicia de la muerte, así Cristo es la primicia de la resurrección.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_08.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "1 Cor 15,44",
+      "autor": "San Juan Crisóstomo",
+      "obra": "Homilías sobre la primera carta a los Corintios",
+      "ref": "41,5 (NPNF I/12, 252)",
+      "texto": "¿No es espiritual ya nuestro cuerpo? Lo es, pero entonces lo será mucho más. Ahora la gracia del Espíritu abandona a menudo a quien peca gravemente; después de la resurrección, el Espíritu habitará para siempre en la carne de los justos.",
+      "url": "https://ccel.org/ccel/schaff/npnf112"
+    },
+    {
+      "pasaje": "1 Cor 15,49",
+      "autor": "San Paciano de Barcelona",
+      "obra": "Sermón sobre el bautismo",
+      "ref": "6-7 (PL 13, 1093-1094)",
+      "texto": "Aunque nuestro cuerpo se deshaga, viviremos en Cristo, como él mismo dice […]",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_22.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "1 Cor 16,2",
+      "autor": "San Juan Crisóstomo",
+      "obra": "Homilía sobre la limosna",
+      "ref": "3 (PG 51, 263-265)",
+      "texto": "Estábamos perdidos y fuimos reconciliados.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_05.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     }
   ]

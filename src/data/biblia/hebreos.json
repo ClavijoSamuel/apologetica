@@ -189,6 +189,15 @@
   "solidosTitulo": "Los pasajes más sólidos",
   "patristica": [
     {
+      "pasaje": "Heb 7–10",
+      "autor": "San Fulgencio de Ruspe",
+      "obra": "Sobre la fe, a Pedro",
+      "ref": "22,62",
+      "texto": "Él mismo fue el sacerdote y el sacrificio, él mismo fue Dios y templo.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/CUA_IMPAR_SEMANA_04.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
       "pasaje": "Heb 1,1-3",
       "autor": "San Juan Crisóstomo",
       "obra": "Homilías sobre la carta a los hebreos",
@@ -197,21 +206,12 @@
       "url": "https://www.newadvent.org/fathers/240201.htm"
     },
     {
-      "pasaje": "Heb 7,23-25",
-      "autor": "Ferrando de Cartago",
-      "obra": "Carta dogmática contra los arrianos",
-      "ref": "(PLS 4, 34-35)",
-      "texto": "Pues el sacerdote es siempre menor que Dios, de quien es sacerdote.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_23.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Heb 7–10",
-      "autor": "San Fulgencio de Ruspe",
-      "obra": "Sobre la fe, a Pedro",
-      "ref": "22,62",
-      "texto": "Él mismo fue el sacerdote y el sacrificio, él mismo fue Dios y templo.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/CUA_IMPAR_SEMANA_04.htm",
+      "pasaje": "Heb 1,3",
+      "autor": "San Juan Crisóstomo",
+      "obra": "Homilías sobre la carta a los Hebreos",
+      "ref": "2,3 (PG 63, 23-25)",
+      "texto": "Conservar el mundo no es menos importante que crearlo […]",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/CUA_IMPAR_SEMANA_03.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
@@ -224,12 +224,20 @@
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
-      "pasaje": "Heb 1,3",
-      "autor": "San Juan Crisóstomo",
-      "obra": "Homilías sobre la carta a los Hebreos",
-      "ref": "2,3 (PG 63, 23-25)",
-      "texto": "Conservar el mundo no es menos importante que crearlo […]",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/CUA_IMPAR_SEMANA_03.htm",
+      "pasaje": "Heb 4,15",
+      "autor": "Focio de Constantinopla",
+      "obra": "Fragmentos sobre la carta a los Hebreos",
+      "ref": "4,15 (NTA 15, 642)",
+      "texto": "Puede compadecerse de nuestras debilidades por dos razones: porque es grande y fuerte, siendo Hijo de Dios y Dios verdadero, y porque, como verdadero hombre, sufrió y soportó las pruebas y la debilidad de la carne.",
+      "nota": "Autor del siglo IX, recogido en las catenas griegas. Versión libre del pasaje."
+    },
+    {
+      "pasaje": "Heb 7,23-25",
+      "autor": "Ferrando de Cartago",
+      "obra": "Carta dogmática contra los arrianos",
+      "ref": "(PLS 4, 34-35)",
+      "texto": "Pues el sacerdote es siempre menor que Dios, de quien es sacerdote.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_23.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {

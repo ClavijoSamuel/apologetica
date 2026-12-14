@@ -139,13 +139,12 @@
   "solidosTitulo": "Los pasajes más útiles",
   "patristica": [
     {
-      "pasaje": "2 Re 6,1-7",
-      "autor": "San Ireneo de Lyon",
-      "obra": "Contra las herejías",
-      "ref": "V,17,4",
-      "texto": "Como la perdimos por medio de un árbol, por medio de un árbol volvió a manifestarse a todos.",
-      "url": "https://www.newadvent.org/fathers/0103517.htm",
-      "nota": "Ireneo ve en el hierro del hacha que Eliseo hace flotar echando un madero en el Jordán una figura de la Palabra de Dios recuperada por la cruz."
+      "pasaje": "2 Re 2,11",
+      "autor": "Orígenes",
+      "obra": "Comentario a san Mateo",
+      "ref": "XIII,2 (ANF 9, 476)",
+      "texto": "No te extrañe lo que se dice de Elías, arrebatado al cielo en un torbellino: su espíritu tenía tal excelencia que no solo reposó sobre Eliseo, sino que acompañó a Juan desde su nacimiento, para preparar a los hombres a recibir la palabra perfecta.",
+      "url": "https://ccel.org/ccel/schaff/anf09"
     },
     {
       "pasaje": "2 Re 5,14",
@@ -155,6 +154,15 @@
       "texto": "El dudó antes de ser curado; pero tú, que ya estás curado, no debes dudar.",
       "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_18.htm",
       "nota": "Ambrosio lee la curación de Naamán en el Jordán como figura del bautismo. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "2 Re 6,1-7",
+      "autor": "San Ireneo de Lyon",
+      "obra": "Contra las herejías",
+      "ref": "V,17,4",
+      "texto": "Como la perdimos por medio de un árbol, por medio de un árbol volvió a manifestarse a todos.",
+      "url": "https://www.newadvent.org/fathers/0103517.htm",
+      "nota": "Ireneo ve en el hierro del hacha que Eliseo hace flotar echando un madero en el Jordán una figura de la Palabra de Dios recuperada por la cruz."
     }
   ]
 }

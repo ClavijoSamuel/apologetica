@@ -156,15 +156,6 @@
       "url": "https://www.newadvent.org/fathers/250103.htm"
     },
     {
-      "pasaje": "1 Pe 2,11",
-      "autor": "San León Magno",
-      "obra": "Tratado 74",
-      "ref": "5",
-      "texto": "Resistamos, pues, amadísimos, a este pestífero mal y cultivemos la caridad, sin la que ninguna virtud puede resplandecer.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/PAS_PAR_06.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
       "pasaje": "1 Pe 1,6-7",
       "autor": "Ammonio, ermitaño",
       "obra": "Carta 9",
@@ -183,6 +174,15 @@
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
+      "pasaje": "1 Pe 2,11",
+      "autor": "San León Magno",
+      "obra": "Tratado 74",
+      "ref": "5",
+      "texto": "Resistamos, pues, amadísimos, a este pestífero mal y cultivemos la caridad, sin la que ninguna virtud puede resplandecer.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/PAS_PAR_06.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
       "pasaje": "1 Pe 2,24",
       "autor": "San Ambrosio de Milán",
       "obra": "Sobre el Espíritu Santo",
@@ -190,6 +190,14 @@
       "texto": "Sí, Cristo murió por nosotros, para que nosotros pudiéramos vivir en su cuerpo redivivo.",
       "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/PAS_IMPAR_04.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "1 Pe 3,19",
+      "autor": "Tertuliano",
+      "obra": "Sobre el alma",
+      "ref": "55,2 (FC 10, 298)",
+      "texto": "Cristo descendió a los infiernos para dar a conocer a los patriarcas y profetas su obra redentora.",
+      "nota": "Versión libre del pasaje."
     }
   ]
 }

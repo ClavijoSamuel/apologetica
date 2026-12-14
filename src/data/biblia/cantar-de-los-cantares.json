@@ -108,15 +108,6 @@
       "nota": "Las tres acciones corresponden a Proverbios, Eclesiastés y Cantar de los Cantares."
     },
     {
-      "pasaje": "Cant 1,7",
-      "autor": "San Gregorio de Nisa",
-      "obra": "Comentario sobre el Cantar de los Cantares",
-      "ref": "2",
-      "texto": "Te nombro de este modo, porque tu nombre supera cualquier otro nombre y cualquier inteligencia.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_19.htm",
-      "nota": "Sobre «Avísame, amor de mi alma, dónde pastoreas». Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
       "pasaje": "Cant 1,3-4",
       "autor": "San Gregorio de Nisa",
       "obra": "Comentario sobre el Cantar de los Cantares",
@@ -126,6 +117,15 @@
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
+      "pasaje": "Cant 1,7",
+      "autor": "San Gregorio de Nisa",
+      "obra": "Comentario sobre el Cantar de los Cantares",
+      "ref": "2",
+      "texto": "Te nombro de este modo, porque tu nombre supera cualquier otro nombre y cualquier inteligencia.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_19.htm",
+      "nota": "Sobre «Avísame, amor de mi alma, dónde pastoreas». Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
       "pasaje": "Cant 2,9",
       "autor": "San Gregorio de Nisa",
       "obra": "Comentario sobre el Cantar de los Cantares",
@@ -133,6 +133,14 @@
       "texto": "De modo que en las «ventanas» vemos prefigurados a los profetas que dan paso a la luz.",
       "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/navidad_par.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Cant 2,10-12",
+      "autor": "San Jerónimo",
+      "obra": "Contra Joviniano",
+      "ref": "I,30 (NPNF II/6, 368)",
+      "texto": "El esposo responde a la esposa y le enseña que ha pasado la sombra de la ley antigua y ha llegado la verdad del Evangelio: «Levántate, amada mía, y ven, que el invierno ha pasado». La tórtola, la más casta de las aves, que habita en lo alto, es figura del Salvador.",
+      "url": "https://ccel.org/ccel/schaff/npnf206"
     },
     {
       "pasaje": "Cant 5,2",

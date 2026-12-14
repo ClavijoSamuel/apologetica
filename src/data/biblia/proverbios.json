@@ -149,15 +149,6 @@
   "solidosTitulo": "Los pasajes más útiles",
   "patristica": [
     {
-      "pasaje": "Prov 9,1-5",
-      "autor": "San Cipriano de Cartago",
-      "obra": "Carta 63 a Cecilio (62 en la edición inglesa)",
-      "ref": "5",
-      "texto": "«La Sabiduría se edificó una casa […], mezcló su vino en la copa».",
-      "url": "https://www.newadvent.org/fathers/050662.htm",
-      "nota": "Cipriano lee este pasaje de Salomón como figura del sacrificio del Señor; en el cap. 4 relaciona también el pan y el vino de Melquisedec con el cuerpo y la sangre de Cristo."
-    },
-    {
       "pasaje": "Prov 1–31",
       "autor": "San Jerónimo",
       "obra": "Carta 53, a Paulino",
@@ -167,15 +158,6 @@
       "nota": "«Corrige las costumbres» se refiere a los Proverbios."
     },
     {
-      "pasaje": "Prov 20,27",
-      "autor": "San Clemente Romano",
-      "obra": "Carta a los corintios",
-      "ref": "21-23",
-      "texto": "Consideremos cuán cerca está de nosotros y cómo no se le oculta ninguno de nuestros pensamientos ni de nuestras palabras.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_03.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
       "pasaje": "Prov 8,22",
       "autor": "San Atanasio de Alejandría",
       "obra": "Discursos contra los arrianos",
@@ -183,6 +165,40 @@
       "texto": "En nosotros y en todos los seres hay una imagen creada de la Sabiduría eterna.",
       "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_30.htm",
       "nota": "Atanasio distingue la Sabiduría increada, que es el Hijo, de su impronta en las criaturas. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Prov 8,22",
+      "autor": "Tertuliano",
+      "obra": "Contra Práxeas",
+      "ref": "6-7 (ANF 3, 601)",
+      "texto": "Este poder y disposición de la inteligencia divina se presenta en la Escritura con el nombre de Sabiduría, constituida como segunda persona: «El Señor me estableció al principio de sus caminos». […] Es la Palabra engendrada por Dios, de modo propio, del seno de su corazón.",
+      "url": "https://ccel.org/ccel/schaff/anf03"
+    },
+    {
+      "pasaje": "Prov 9,1-5",
+      "autor": "San Cipriano de Cartago",
+      "obra": "Carta 63 a Cecilio (62 en la edición inglesa)",
+      "ref": "5",
+      "texto": "«La Sabiduría se edificó una casa […], mezcló su vino en la copa».",
+      "url": "https://www.newadvent.org/fathers/050662.htm",
+      "nota": "Cipriano lee este pasaje de Salomón como figura del sacrificio del Señor; en el cap. 4 relaciona también el pan y el vino de Melquisedec con el cuerpo y la sangre de Cristo."
+    },
+    {
+      "pasaje": "Prov 9,1",
+      "autor": "San Hipólito de Roma",
+      "obra": "Fragmentos sobre los Proverbios",
+      "ref": "9,1 (ANF 5, 175)",
+      "texto": "Cristo, sabiduría y poder de Dios Padre, edificó su casa, es decir, su naturaleza en la carne tomada de la Virgen, como dijo Juan: «El Verbo se hizo carne y habitó entre nosotros».",
+      "url": "https://ccel.org/ccel/schaff/anf05"
+    },
+    {
+      "pasaje": "Prov 20,27",
+      "autor": "San Clemente Romano",
+      "obra": "Carta a los corintios",
+      "ref": "21-23",
+      "texto": "Consideremos cuán cerca está de nosotros y cómo no se le oculta ninguno de nuestros pensamientos ni de nuestras palabras.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_03.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     }
   ]
 }

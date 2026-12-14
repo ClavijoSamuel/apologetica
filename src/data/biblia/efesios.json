@@ -138,6 +138,14 @@
   "solidosTitulo": "Los pasajes más útiles",
   "patristica": [
     {
+      "pasaje": "Ef 1,1",
+      "autor": "San Juan Crisóstomo",
+      "obra": "Homilías sobre la carta a los efesios",
+      "ref": "1 (sobre 1,1)",
+      "texto": "Observa que llama santos a hombres con mujer, hijos y criados.",
+      "url": "https://www.newadvent.org/fathers/230101.htm"
+    },
+    {
       "pasaje": "Ef 1,7",
       "autor": "San Juan Crisóstomo",
       "obra": "Homilías sobre la carta a los efesios",
@@ -146,12 +154,22 @@
       "url": "https://www.newadvent.org/fathers/230101.htm"
     },
     {
-      "pasaje": "Ef 1,1",
-      "autor": "San Juan Crisóstomo",
-      "obra": "Homilías sobre la carta a los efesios",
-      "ref": "1 (sobre 1,1)",
-      "texto": "Observa que llama santos a hombres con mujer, hijos y criados.",
-      "url": "https://www.newadvent.org/fathers/230101.htm"
+      "pasaje": "Ef 1,7",
+      "autor": "San Proclo de Constantinopla",
+      "obra": "Sermón 1 en alabanza de santa María",
+      "ref": "4-10",
+      "texto": "Pues bien: al hallarse el hombre gravado por la deuda del pecado, no podía pretender salvarse por sí mismo.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/navidad_par.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Ef 2,14",
+      "autor": "San Pedro Crisólogo",
+      "obra": "Sermón 149",
+      "ref": "(PL 52, 598-599)",
+      "texto": "La paz es el nombre personal de Cristo.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/navidad_impar.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
       "pasaje": "Ef 3,10",
@@ -161,6 +179,15 @@
       "texto": "Mediante la Iglesia se da a conocer a las potestades supramundanas la multiforme e inabarcable sabiduría de Dios.",
       "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_20.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Ef 4,3",
+      "autor": "San Fulgencio de Ruspe",
+      "obra": "Libros a Mónimo",
+      "ref": "II,11-12 (CCL 91, 46-48)",
+      "texto": "Esto es lo que pedimos que se realice en nosotros por la gracia del Espíritu […]",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/PAS_IMPAR_02.htm",
+      "nota": "Fulgencio habla de la unidad del cuerpo de Cristo que se pide en el sacrificio eucarístico. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
       "pasaje": "Ef 5,25-27",
@@ -179,33 +206,6 @@
       "texto": "Estas son nuestras armas, armas que nos hacen invulnerables a todo evento.",
       "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_21.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Ef 2,14",
-      "autor": "San Pedro Crisólogo",
-      "obra": "Sermón 149",
-      "ref": "(PL 52, 598-599)",
-      "texto": "La paz es el nombre personal de Cristo.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/navidad_impar.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Ef 1,7",
-      "autor": "San Proclo de Constantinopla",
-      "obra": "Sermón 1 en alabanza de santa María",
-      "ref": "4-10",
-      "texto": "Pues bien: al hallarse el hombre gravado por la deuda del pecado, no podía pretender salvarse por sí mismo.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/navidad_par.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Ef 4,3",
-      "autor": "San Fulgencio de Ruspe",
-      "obra": "Libros a Mónimo",
-      "ref": "II,11-12 (CCL 91, 46-48)",
-      "texto": "Esto es lo que pedimos que se realice en nosotros por la gracia del Espíritu […]",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/PAS_IMPAR_02.htm",
-      "nota": "Fulgencio habla de la unidad del cuerpo de Cristo que se pide en el sacrificio eucarístico. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     }
   ]
 }

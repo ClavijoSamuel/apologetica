@@ -272,13 +272,20 @@
       "nota": "Jerónimo continúa: todas sus palabras son medicina para el alma enferma."
     },
     {
-      "pasaje": "Hch 8,36-38",
-      "autor": "San Gregorio de Nisa",
-      "obra": "Discurso sobre el bautismo",
-      "ref": "(PG 46, 420-422)",
-      "texto": "Juzgando correctamente que cualquier agua es apta para el bautismo, a condición de que tenga fe el que lo recibe.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_18.htm",
-      "nota": "Sobre el eunuco etíope bautizado por Felipe. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+      "pasaje": "Hch 2,1-4",
+      "autor": "San Juan Crisóstomo",
+      "obra": "Homilías sobre los Hechos de los Apóstoles",
+      "ref": "4 (NPNF I/11, 25)",
+      "texto": "¿Qué es Pentecostés? El tiempo de meter la hoz en la mies y recoger los frutos. Mira la realidad: ha llegado el momento de la hoz de la Palabra, y el Espíritu, como hoz afilada, desciende.",
+      "url": "https://ccel.org/ccel/schaff/npnf111"
+    },
+    {
+      "pasaje": "Hch 2,1-4",
+      "autor": "San Juan Crisóstomo",
+      "obra": "Homilías sobre los Hechos de los Apóstoles",
+      "ref": "4 (NPNF I/11, 27)",
+      "texto": "Cuando los ancianos recibieron el espíritu, Moisés vio disminuido el suyo; aquí no ocurre así. Como un fuego enciende cuantas lámparas quiere, así se muestra la abundancia del Espíritu: cada uno recibió en sí una fuente.",
+      "url": "https://ccel.org/ccel/schaff/npnf111"
     },
     {
       "pasaje": "Hch 5,1-11",
@@ -288,6 +295,15 @@
       "texto": "No lo hizo el Espíritu Santo por avaricia; lo hizo por sancionar una mentira.",
       "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/PAS_PAR_02.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Hch 8,36-38",
+      "autor": "San Gregorio de Nisa",
+      "obra": "Discurso sobre el bautismo",
+      "ref": "(PG 46, 420-422)",
+      "texto": "Juzgando correctamente que cualquier agua es apta para el bautismo, a condición de que tenga fe el que lo recibe.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_18.htm",
+      "nota": "Sobre el eunuco etíope bautizado por Felipe. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     }
   ]
 }

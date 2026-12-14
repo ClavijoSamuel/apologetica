@@ -383,6 +383,22 @@
       "nota": "Cirilo explica a los recién bautizados la salida de Egipto como figura del bautismo."
     },
     {
+      "pasaje": "Éx 3,14",
+      "autor": "San Jerónimo",
+      "obra": "Carta 15 (al papa Dámaso)",
+      "ref": "4 (NPNF II/6, 19)",
+      "texto": "Una sola es la naturaleza de Dios, y solo ella es verdaderamente. Las criaturas, aunque parezcan ser, un día no eran y pueden dejar de ser. Solo Dios, eterno y sin principio, merece con propiedad el nombre de «esencia»; por eso dice: «El que es me ha enviado».",
+      "url": "https://ccel.org/ccel/schaff/npnf206"
+    },
+    {
+      "pasaje": "Éx 3,14",
+      "autor": "San Ambrosio de Milán",
+      "obra": "Sobre la fe",
+      "ref": "V,1,26 (NPNF II/10, 287)",
+      "texto": "Cristo es, y es siempre; porque el que es, siempre es. De Él dice Moisés: «El que es me ha enviado».",
+      "url": "https://ccel.org/ccel/schaff/npnf210"
+    },
+    {
       "pasaje": "Éx 14,2",
       "autor": "Orígenes",
       "obra": "Homilías sobre el Éxodo",
@@ -390,6 +406,30 @@
       "texto": "El camino que conduce a la virtud no es un descenso: se asciende y se asciende escarpadamente, trabajosamente.",
       "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/CUA_PAR_SEMANA_02.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Éx 16,4",
+      "autor": "Casiodoro",
+      "obra": "Exposición de los Salmos",
+      "ref": "104,40 (ACW 53, 62-63)",
+      "texto": "Para mostrar que se trataba de una prefiguración, no se habla aquí de maná, sino de «pan del cielo», para que en ese don se viera la venida del Señor Salvador, que es «el pan vivo bajado del cielo».",
+      "nota": "Versión libre del pasaje."
+    },
+    {
+      "pasaje": "Éx 33,20-23",
+      "autor": "San Gregorio de Nisa",
+      "obra": "Vida de Moisés",
+      "ref": "II,239",
+      "texto": "Dios no se habría mostrado a su siervo si la visión pusiera fin al deseo del que mira. Esta es en verdad la visión de Dios: que quien levanta los ojos hacia Él nunca deje de desearlo.",
+      "nota": "Versión libre del pasaje."
+    },
+    {
+      "pasaje": "Éx 33,20-23",
+      "autor": "San Agustín",
+      "obra": "Sobre la Trinidad",
+      "ref": "II,17,28 (FC 45, 84-85)",
+      "texto": "Las palabras del Señor a Moisés se entienden, no sin razón, como figura de nuestro Señor Jesucristo: su «espalda» es su carne, en la que nació de la Virgen y resucitó, llamada así por la posterioridad de su naturaleza mortal o porque la tomó al final de los tiempos.",
+      "nota": "Versión libre del pasaje."
     }
   ]
 }

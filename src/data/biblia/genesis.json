@@ -475,12 +475,20 @@
       "url": "https://www.newadvent.org/fathers/32011.htm"
     },
     {
-      "pasaje": "Gén 4,1-16",
-      "autor": "San Agustín",
-      "obra": "La ciudad de Dios",
-      "ref": "XV,5",
-      "texto": "[La disputa entre Caín y Abel] mostró el odio que existe entre las dos ciudades, la de Dios y la de los hombres.",
-      "url": "https://www.newadvent.org/fathers/120115.htm"
+      "pasaje": "Gén 1,1",
+      "autor": "San Basilio Magno",
+      "obra": "Homilías sobre el Hexamerón",
+      "ref": "I,5 (NPNF II/8, 54-55)",
+      "texto": "Antes de este mundo parece haber existido un orden de cosas que nuestra mente puede concebir pero no describir, porque es tema demasiado alto para quienes aún somos principiantes. Al nacimiento del mundo precedió un estado propio de las potencias espirituales, por encima del tiempo; y a ese mundo invisible e inteligible se añadió luego el mundo visible, el de los sentidos.",
+      "url": "https://ccel.org/ccel/schaff/npnf208"
+    },
+    {
+      "pasaje": "Gén 1,1",
+      "autor": "Orígenes",
+      "obra": "Homilías sobre el Génesis",
+      "ref": "1,1 (FC 71, 47)",
+      "texto": "¿Cuál es el principio de todas las cosas sino nuestro Señor Jesucristo, primogénito de toda criatura? En este principio, es decir, en su Palabra, «hizo Dios el cielo y la tierra», como dice también Juan al comienzo de su evangelio.",
+      "nota": "Versión libre del pasaje."
     },
     {
       "pasaje": "Gén 1,2",
@@ -501,13 +509,12 @@
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
-      "pasaje": "Gén 49,11",
-      "autor": "Orígenes",
-      "obra": "Homilías sobre el Génesis",
-      "ref": "17,8-9",
-      "texto": "Pero nuestra interpretación mística nos introduce en una significación más noble.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_05.htm",
-      "nota": "Sobre la bendición de Judá: «lava su ropa en vino y su túnica en sangre de uvas», que Orígenes aplica a la pasión de Cristo. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+      "pasaje": "Gén 1,26",
+      "autor": "San Gregorio Nacianceno",
+      "obra": "Discurso 45 (Segundo sobre la Pascua)",
+      "ref": "7 (NPNF II/7, 424-425)",
+      "texto": "Dios quiso mostrar que podía llamar a la existencia no solo una naturaleza semejante a Él, sino también una del todo distinta. Así unió en el hombre lo espiritual y lo sensible, para que fuese un mundo nuevo, pequeño y grande a la vez, santificado por su inclinación hacia Dios.",
+      "url": "https://ccel.org/ccel/schaff/npnf207"
     },
     {
       "pasaje": "Gén 2,2-3",
@@ -519,13 +526,37 @@
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
-      "pasaje": "Gén 14,18-20",
-      "autor": "San Cirilo de Alejandría",
-      "obra": "Comentario sobre el libro del Génesis",
-      "ref": "II,7-9",
-      "texto": "Estableció, pues, a Melquisedec como imagen y figura de Cristo.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/CUA_IMPAR_SEMANA_04.htm",
+      "pasaje": "Gén 2,7",
+      "autor": "San Gregorio Nacianceno",
+      "obra": "Poemas dogmáticos",
+      "ref": "7 (PG 37, 446)",
+      "texto": "El alma es soplo de Dios: sustancia celeste mezclada con lo más bajo de la tierra, luz escondida en una cueva, pero divina y que nunca se apagará. Tomó tierra recién hecha, la modeló con sus manos inmortales y le infundió algo de su propia vida.",
+      "nota": "Versión libre del pasaje."
+    },
+    {
+      "pasaje": "Gén 2,9; 3,6",
+      "autor": "San Teodoro Estudita",
+      "obra": "Sermón sobre la adoración de la cruz",
+      "ref": "PG 99, 691-695",
+      "texto": "Si al principio un madero nos trajo la muerte, ahora otro madero nos da la vida […]",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/PAS_IMPAR_02.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Gén 3,15",
+      "autor": "San Ambrosio de Milán",
+      "obra": "La huida del mundo",
+      "ref": "7,43 (FC 65, 313-314)",
+      "texto": "Dios juzgó que el mal debía ser contenido por un tiempo y no destruido enseguida; por eso dice a la serpiente: «Pondré enemistad entre ti y la mujer, entre tu linaje y el suyo». Donde hay enemistad hay lucha, y donde hay lucha está la ocasión de la victoria.",
+      "nota": "Versión libre del pasaje."
+    },
+    {
+      "pasaje": "Gén 4,1-16",
+      "autor": "San Agustín",
+      "obra": "La ciudad de Dios",
+      "ref": "XV,5",
+      "texto": "[La disputa entre Caín y Abel] mostró el odio que existe entre las dos ciudades, la de Dios y la de los hombres.",
+      "url": "https://www.newadvent.org/fathers/120115.htm"
     },
     {
       "pasaje": "Gén 12,1",
@@ -537,13 +568,62 @@
       "nota": "Cirilo pone como ejemplo la salida de Abrahán de su tierra. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
-      "pasaje": "Gén 2,9; 3,6",
-      "autor": "San Teodoro Estudita",
-      "obra": "Sermón sobre la adoración de la cruz",
-      "ref": "PG 99, 691-695",
-      "texto": "Si al principio un madero nos trajo la muerte, ahora otro madero nos da la vida […]",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/PAS_IMPAR_02.htm",
+      "pasaje": "Gén 14,18-20",
+      "autor": "San Cirilo de Alejandría",
+      "obra": "Comentario sobre el libro del Génesis",
+      "ref": "II,7-9",
+      "texto": "Estableció, pues, a Melquisedec como imagen y figura de Cristo.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/CUA_IMPAR_SEMANA_04.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Gén 15,6",
+      "autor": "San Juan Crisóstomo",
+      "obra": "Homilías sobre el Génesis",
+      "ref": "36,15 (FC 82, 336-337)",
+      "texto": "Aprendamos del patriarca: creamos en las palabras de Dios y fiémonos de su promesa, sin medirla por nuestros razonamientos. Así seremos también contados entre los justos y alcanzaremos pronto lo prometido.",
+      "nota": "Versión libre del pasaje."
+    },
+    {
+      "pasaje": "Gén 22,1-14",
+      "autor": "San Cesáreo de Arles",
+      "obra": "Sermón 84",
+      "ref": "2 (FC 47, 16)",
+      "texto": "Cuando Abraham ofreció a su hijo Isaac, era figura de Dios Padre, mientras que Isaac prefiguraba a nuestro Señor y Salvador.",
+      "nota": "Versión libre del pasaje."
+    },
+    {
+      "pasaje": "Gén 22,1-14",
+      "autor": "Orígenes",
+      "obra": "Homilías sobre el Génesis",
+      "ref": "8,1 (FC 71, 137-138)",
+      "texto": "¿Qué pensamientos se agitaban en tu corazón, Abraham? […] Pero Abraham sabía que el hijo ofrecido iba a ser figura de una víctima más verdadera para todo el mundo, que había de ser resucitado de entre los muertos.",
+      "nota": "Versión libre del pasaje."
+    },
+    {
+      "pasaje": "Gén 28,12",
+      "autor": "Afraates",
+      "obra": "Demostraciones",
+      "ref": "4 (Sobre la oración), 5 (CS 101, 8-9)",
+      "texto": "Jacob vio en Betel la puerta del cielo abierta y una escalera que subía a lo alto. Era símbolo de nuestro Salvador: la puerta del cielo es Cristo, que dijo «Yo soy la puerta». Y la escalera es nuestro Salvador, levantado como una escala, con el Señor en lo alto.",
+      "nota": "Versión libre del pasaje."
+    },
+    {
+      "pasaje": "Gén 49,10",
+      "autor": "Rufino de Aquilea",
+      "obra": "Las bendiciones de los patriarcas",
+      "ref": "I,7 (SC 140, 50)",
+      "texto": "Hasta el nacimiento de Cristo no faltaron príncipes de la tribu de Judá, hasta que llegó Herodes, extranjero según Josefo, que usurpó el trono. En cuanto faltó un jefe de Judá, vino enseguida Aquel a quien el reino estaba reservado.",
+      "nota": "Versión libre del pasaje."
+    },
+    {
+      "pasaje": "Gén 49,11",
+      "autor": "Orígenes",
+      "obra": "Homilías sobre el Génesis",
+      "ref": "17,8-9",
+      "texto": "Pero nuestra interpretación mística nos introduce en una significación más noble.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_05.htm",
+      "nota": "Sobre la bendición de Judá: «lava su ropa en vino y su túnica en sangre de uvas», que Orígenes aplica a la pasión de Cristo. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     }
   ]
 }

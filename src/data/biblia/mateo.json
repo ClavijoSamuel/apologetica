@@ -385,60 +385,6 @@
       "nota": "Crisóstomo explica que las pequeñas diferencias entre los evangelistas confirman su veracidad, porque en lo esencial coinciden."
     },
     {
-      "pasaje": "Mt 6,9-13",
-      "autor": "San Cipriano de Cartago",
-      "obra": "Tratado sobre el Padrenuestro",
-      "ref": "28-29",
-      "texto": "Dios nos enseñó a orar no sólo con palabras, sino también con los hechos.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_12.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Mt 18,23-35",
-      "autor": "Orígenes",
-      "obra": "Sobre la oración",
-      "ref": "28-33",
-      "texto": "Todos tenemos, pues, potestad para perdonar los pecados cometidos contra nosotros.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_27.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Mt 5,44",
-      "autor": "San Fulgencio de Ruspe",
-      "obra": "Sermón 5",
-      "ref": "5-6",
-      "texto": "Ved cómo el Señor nos manda envolver en nuestra caridad hasta a los mismos enemigos.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_09.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Mt 5,8",
-      "autor": "San Teófilo de Antioquía",
-      "obra": "A Autólico",
-      "ref": "I,2.7",
-      "texto": "Si entiendes todo esto y vives pura, santa y justamente, podrás ver a Dios.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/CUA_PAR_SEMANA_03.htm",
-      "nota": "Teófilo, obispo de Antioquía hacia el año 180, es uno de los apologistas griegos. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Mt 5,7",
-      "autor": "San Gregorio Nacianceno",
-      "obra": "Sermón 14, sobre el amor a los pobres",
-      "ref": "38.40",
-      "texto": "No es, por cierto, la misericordia una de las últimas bienaventuranzas.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/CUA_PAR_SEMANA_03.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Mt 24,36",
-      "autor": "San Efrén de Siria",
-      "obra": "Comentario sobre el Diatésaron",
-      "ref": "18,15-17",
-      "texto": "Ha dicho muy claramente que vendrá, pero sin precisar en qué momento.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/adv_semana_1_PAR.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
       "pasaje": "Mt 1,1-17",
       "autor": "San León Magno",
       "obra": "Carta 31",
@@ -484,12 +430,65 @@
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
+      "pasaje": "Mt 3,13",
+      "autor": "San Máximo de Turín",
+      "obra": "Sermón 13",
+      "ref": "1-4 (CCL 23, 51-52)",
+      "texto": "Hemos de bañarnos, pues, hermanos, en la misma fuente en que Cristo se bañó […]",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_19.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
       "pasaje": "Mt 3,16-17",
       "autor": "San Gregorio Nacianceno",
       "obra": "Sermón 39, en las sagradas Luminarias",
       "ref": "14-16.20",
       "texto": "Cristo es iluminado: dejémonos iluminar junto con él.",
       "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/epifania_impar.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Mt 5,3",
+      "autor": "San León Magno",
+      "obra": "Sermón 95, sobre las bienaventuranzas",
+      "ref": "2-3 (CCL 138A, 584-585)",
+      "texto": "No puede dudarse de que los pobres consiguen con más facilidad que los ricos el don de la humildad […]",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_34.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Mt 5,4",
+      "autor": "San Juan Crisóstomo",
+      "obra": "Homilías sobre el Evangelio de san Mateo",
+      "ref": "15,3 (NPNF I/10, 93)",
+      "texto": "No dice simplemente «los que están tristes», sino «los que lloran»: un duelo intenso. Quien llora a un hijo o a una esposa no tiene gusto por ganancias ni placeres mientras dura su pena; así debe ocupar el dolor por el pecado toda nuestra atención.",
+      "url": "https://ccel.org/ccel/schaff/npnf110"
+    },
+    {
+      "pasaje": "Mt 5,7",
+      "autor": "San Gregorio Nacianceno",
+      "obra": "Sermón 14, sobre el amor a los pobres",
+      "ref": "38.40",
+      "texto": "No es, por cierto, la misericordia una de las últimas bienaventuranzas.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/CUA_PAR_SEMANA_03.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Mt 5,8",
+      "autor": "San Teófilo de Antioquía",
+      "obra": "A Autólico",
+      "ref": "I,2.7",
+      "texto": "Si entiendes todo esto y vives pura, santa y justamente, podrás ver a Dios.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/CUA_PAR_SEMANA_03.htm",
+      "nota": "Teófilo, obispo de Antioquía hacia el año 180, es uno de los apologistas griegos. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Mt 5,8",
+      "autor": "San Gregorio de Nisa",
+      "obra": "Homilías sobre las bienaventuranzas",
+      "ref": "6 (PG 44, 1263-1271)",
+      "texto": "Dios se deja contemplar por los que tienen el corazón purificado. […] La divinidad es pureza, es carencia de toda inclinación viciosa, es apartamiento de todo mal.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_14.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
@@ -502,39 +501,12 @@
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
-      "pasaje": "Mt 6,9",
-      "autor": "San Cipriano de Cartago",
-      "obra": "Tratado sobre el Padrenuestro",
-      "ref": "8-9 (CSEL 3, 271-272)",
-      "texto": "Nuestra oración es pública y común, y cuando oramos lo hacemos no por uno solo, sino por todo el pueblo […]",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_11.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Mt 6,10",
-      "autor": "San Cipriano de Cartago",
-      "obra": "Tratado sobre el Padrenuestro",
-      "ref": "13-14 (CSEL 3, 275-277)",
-      "texto": "Pedimos que se haga presente en nosotros el reino de Dios […]",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_11.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Mt 10,16",
-      "autor": "San Ignacio de Antioquía",
-      "obra": "Carta a san Policarpo",
-      "ref": "1-2 (Funck 1, 247-249)",
-      "texto": "Donde mayor es el trabajo, allí hay rica ganancia.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_08.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Mt 5,8",
-      "autor": "San Gregorio de Nisa",
-      "obra": "Homilías sobre las bienaventuranzas",
-      "ref": "6 (PG 44, 1263-1271)",
-      "texto": "Dios se deja contemplar por los que tienen el corazón purificado. […] La divinidad es pureza, es carencia de toda inclinación viciosa, es apartamiento de todo mal.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_14.htm",
+      "pasaje": "Mt 5,44",
+      "autor": "San Fulgencio de Ruspe",
+      "obra": "Sermón 5",
+      "ref": "5-6",
+      "texto": "Ved cómo el Señor nos manda envolver en nuestra caridad hasta a los mismos enemigos.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_09.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
@@ -547,6 +519,24 @@
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
+      "pasaje": "Mt 6,9-13",
+      "autor": "San Cipriano de Cartago",
+      "obra": "Tratado sobre el Padrenuestro",
+      "ref": "28-29",
+      "texto": "Dios nos enseñó a orar no sólo con palabras, sino también con los hechos.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_12.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Mt 6,9",
+      "autor": "San Cipriano de Cartago",
+      "obra": "Tratado sobre el Padrenuestro",
+      "ref": "8-9 (CSEL 3, 271-272)",
+      "texto": "Nuestra oración es pública y común, y cuando oramos lo hacemos no por uno solo, sino por todo el pueblo […]",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_11.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
       "pasaje": "Mt 6,9",
       "autor": "San Germán de Constantinopla",
       "obra": "Tratado sobre la contemplación de los bienes eclesiásticos",
@@ -556,30 +546,12 @@
       "nota": "Obra atribuida a san Germán (siglo VIII). Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
-      "pasaje": "Mt 11,27",
-      "autor": "San Ireneo de Lyon",
-      "obra": "Contra las herejías",
-      "ref": "IV,6,3-7 (SC 100, 442-454)",
-      "texto": "Nadie puede conocer al Padre sin el Verbo de Dios, esto es, si no se lo revela el Hijo […]",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_28.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Mt 3,13",
-      "autor": "San Máximo de Turín",
-      "obra": "Sermón 13",
-      "ref": "1-4 (CCL 23, 51-52)",
-      "texto": "Hemos de bañarnos, pues, hermanos, en la misma fuente en que Cristo se bañó […]",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_19.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Mt 17,20",
-      "autor": "San Cirilo de Jerusalén",
-      "obra": "Catequesis 5, sobre la fe y el símbolo",
-      "ref": "10-11 (PG 33, 518-519)",
-      "texto": "La fe, aunque por su nombre es una, tiene dos realidades distintas.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_32.htm",
+      "pasaje": "Mt 6,10",
+      "autor": "San Cipriano de Cartago",
+      "obra": "Tratado sobre el Padrenuestro",
+      "ref": "13-14 (CSEL 3, 275-277)",
+      "texto": "Pedimos que se haga presente en nosotros el reino de Dios […]",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_11.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
@@ -592,13 +564,73 @@
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
-      "pasaje": "Mt 5,3",
-      "autor": "San León Magno",
-      "obra": "Sermón 95, sobre las bienaventuranzas",
-      "ref": "2-3 (CCL 138A, 584-585)",
-      "texto": "No puede dudarse de que los pobres consiguen con más facilidad que los ricos el don de la humildad […]",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_34.htm",
+      "pasaje": "Mt 10,16",
+      "autor": "San Ignacio de Antioquía",
+      "obra": "Carta a san Policarpo",
+      "ref": "1-2 (Funck 1, 247-249)",
+      "texto": "Donde mayor es el trabajo, allí hay rica ganancia.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_08.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Mt 11,27",
+      "autor": "San Ireneo de Lyon",
+      "obra": "Contra las herejías",
+      "ref": "IV,6,3-7 (SC 100, 442-454)",
+      "texto": "Nadie puede conocer al Padre sin el Verbo de Dios, esto es, si no se lo revela el Hijo […]",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_28.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Mt 16,18-19",
+      "autor": "Epifanio el Latino",
+      "obra": "Interpretación de los Evangelios",
+      "ref": "28 (PL Supl. 3, 869-870)",
+      "texto": "Cristo es la roca que no se conmueve ni se desgasta; por eso Pedro recibió de Cristo su nombre, para significar la fe firme y establecida de la Iglesia. […] La fe del apóstol, fundada sobre la roca de Cristo, permanece siempre invicta y firme.",
+      "nota": "Versión libre del pasaje."
+    },
+    {
+      "pasaje": "Mt 17,20",
+      "autor": "San Cirilo de Jerusalén",
+      "obra": "Catequesis 5, sobre la fe y el símbolo",
+      "ref": "10-11 (PG 33, 518-519)",
+      "texto": "La fe, aunque por su nombre es una, tiene dos realidades distintas.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_32.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Mt 18,23-35",
+      "autor": "Orígenes",
+      "obra": "Sobre la oración",
+      "ref": "28-33",
+      "texto": "Todos tenemos, pues, potestad para perdonar los pecados cometidos contra nosotros.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_27.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Mt 24,36",
+      "autor": "San Efrén de Siria",
+      "obra": "Comentario sobre el Diatésaron",
+      "ref": "18,15-17",
+      "texto": "Ha dicho muy claramente que vendrá, pero sin precisar en qué momento.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/adv_semana_1_PAR.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Mt 26,26-28",
+      "autor": "San Juan Crisóstomo",
+      "obra": "Homilías sobre el Evangelio de san Mateo",
+      "ref": "82,1 (NPNF I/10, 491)",
+      "texto": "¿Por qué instituyó este sacramento en la Pascua? Para que aprendamos que Él es el legislador y que lo anunciado en la Ley se cumple en Él. El Antiguo Testamento era figura de lo que había de venir; Él es la verdad de esas figuras.",
+      "url": "https://ccel.org/ccel/schaff/npnf110"
+    },
+    {
+      "pasaje": "Mt 28,19-20",
+      "autor": "San Juan Crisóstomo",
+      "obra": "Homilías sobre el Evangelio de san Mateo",
+      "ref": "90,2 (NPNF I/10, 531)",
+      "texto": "No prometió estar solo con aquellos discípulos, sino con todos los que después creyeran: «Yo estoy con vosotros todos los días hasta el fin del mundo» se dice a todos ellos como a un solo cuerpo.",
+      "url": "https://ccel.org/ccel/schaff/npnf110"
     }
   ]
 }

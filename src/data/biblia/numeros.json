@@ -228,6 +228,15 @@
       "url": "https://www.newadvent.org/fathers/3001053.htm"
     },
     {
+      "pasaje": "Núm 9,15-23",
+      "autor": "San Cirilo de Alejandría",
+      "obra": "Sobre la adoración en espíritu y en verdad",
+      "ref": "V (PG 68, 394-395)",
+      "texto": "Pues la Iglesia sigue a Cristo doquiera que va […]",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/CUA_PAR_SEMANA_04.htm",
+      "nota": "Cirilo lee la nube que guía al pueblo como figura de Cristo que guía a la Iglesia. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
       "pasaje": "Núm 12,1-15",
       "autor": "Orígenes",
       "obra": "Homilías sobre el libro de los Números",
@@ -237,13 +246,20 @@
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
-      "pasaje": "Núm 9,15-23",
-      "autor": "San Cirilo de Alejandría",
-      "obra": "Sobre la adoración en espíritu y en verdad",
-      "ref": "V (PG 68, 394-395)",
-      "texto": "Pues la Iglesia sigue a Cristo doquiera que va […]",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/CUA_PAR_SEMANA_04.htm",
-      "nota": "Cirilo lee la nube que guía al pueblo como figura de Cristo que guía a la Iglesia. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+      "pasaje": "Núm 21,8-9",
+      "autor": "San Gregorio Nacianceno",
+      "obra": "Discurso 45 (Segundo sobre la Pascua)",
+      "ref": "22 (NPNF II/7, 431)",
+      "texto": "La serpiente de bronce fue colgada como remedio contra las serpientes que mordían, no como figura del que sufrió por nosotros, sino por contraste. Salvaba a quienes la miraban porque estaba muerta, y con ella morían los poderes que le estaban sometidos.",
+      "url": "https://ccel.org/ccel/schaff/npnf207"
+    },
+    {
+      "pasaje": "Núm 21,8-9",
+      "autor": "San Justino Mártir",
+      "obra": "Diálogo con Trifón",
+      "ref": "94 (FC 6, 297)",
+      "texto": "¿No prohibió Dios por Moisés hacer imagen alguna? Y, sin embargo, Moisés hizo la serpiente de bronce como señal por la que se curaban los mordidos. Con ella anunciaba el misterio por el que Dios iba a romper el poder de la serpiente y salvar a los que creen en el que había de morir en este signo, la cruz.",
+      "nota": "Versión libre del pasaje."
     }
   ]
 }
