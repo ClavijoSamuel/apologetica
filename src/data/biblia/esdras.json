@@ -89,5 +89,15 @@
       "ficha": 3
     }
   ],
-  "solidosTitulo": "Los pasajes más útiles"
+  "solidosTitulo": "Los pasajes más útiles",
+  "patristica": [
+    {
+      "pasaje": "Esd – Neh",
+      "autor": "San Jerónimo",
+      "obra": "Carta 53, a Paulino",
+      "ref": "8",
+      "texto": "Esdras y Nehemías, es decir, el auxiliador y el consolador del Señor, están unidos en un solo libro.",
+      "url": "https://www.newadvent.org/fathers/3001053.htm"
+    }
+  ]
 }

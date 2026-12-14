@@ -92,5 +92,15 @@
       "ficha": 2
     }
   ],
-  "solidosTitulo": "Los pasajes más sólidos"
+  "solidosTitulo": "Los pasajes más sólidos",
+  "patristica": [
+    {
+      "pasaje": "Mal 1,10-11",
+      "autor": "San Jerónimo",
+      "obra": "Carta 53, a Paulino",
+      "ref": "8",
+      "texto": "Malaquías, el último de todos los profetas, habla abiertamente del rechazo de Israel y de la llamada de las naciones.",
+      "url": "https://www.newadvent.org/fathers/3001053.htm"
+    }
+  ]
 }

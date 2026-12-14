@@ -36,5 +36,16 @@
       "ficha": 1
     }
   ],
-  "solidosTitulo": "El pasaje más útil"
+  "solidosTitulo": "El pasaje más útil",
+  "patristica": [
+    {
+      "pasaje": "Ag 1–2",
+      "autor": "San Jerónimo",
+      "obra": "Carta 53, a Paulino",
+      "ref": "8",
+      "texto": "Ageo, es decir, el alegre o gozoso, que sembró con lágrimas para cosechar con gozo […]",
+      "url": "https://www.newadvent.org/fathers/3001053.htm",
+      "nota": "Ageo anima a reconstruir el Templo a la vuelta del destierro."
+    }
+  ]
 }

@@ -71,7 +71,16 @@
       "objecion": "Muchos evangélicos y reformados rechazan que Dios perdone el pecado a través de signos materiales y de ministros (sacramentos), porque solo Dios perdona y lo hace directamente al que cree. La idea de un «sacramento eficaz» les parece mágica.",
       "respuesta": "Isaías ve al Señor en el Templo y oye a los serafines cantar «Santo, santo, santo» (6,3). Reconoce su impureza, y «uno de los serafines voló hacia mí con una brasa que había tomado del altar con unas tenazas; tocó mi boca y dijo: Mira, esto ha tocado tus labios: tu culpa ha sido quitada, tu pecado está perdonado» (6,6-7). Dios perdona el pecado de Isaías, pero lo hace por medio de un ministro (el serafín), con un elemento material tomado del altar (la brasa) y una palabra que explica lo que se realiza («tu pecado está perdonado»). Es la estructura de los sacramentos: signo, palabra y ministro, al servicio de la acción de Dios (CIC 1084; 1145-1152). En la liturgia bizantina, el sacerdote repite las palabras del serafín tras la comunión, y la tradición vio en la brasa una figura de la Eucaristía. Además, el canto de 6,3 pasa a la liturgia del cielo (Ap 4,8) y al Sanctus de la misa.",
       "apoyo": "Núm 21,8-9; 2 Re 5,10-14; Jn 9,6-7; 20,22-23; Hch 2,38; 22,16; Sant 5,14-15; Ap 4,8; CIC 1084, 1127-1128 y 1145-1152.",
-      "replica": "«Es una visión simbólica, no un rito». Respuesta: cierto, por eso la ficha es complementaria. Pero el símbolo muestra cómo actúa Dios: no tiene inconveniente en usar criaturas y gestos para comunicar su perdón, como hace también con Naamán (2 Re 5) o con el ciego de nacimiento (Jn 9). La objeción de principio («Dios no actúa a través de cosas») cae."
+      "replica": "«Es una visión simbólica, no un rito». Respuesta: cierto, por eso la ficha es complementaria. Pero el símbolo muestra cómo actúa Dios: no tiene inconveniente en usar criaturas y gestos para comunicar su perdón, como hace también con Naamán (2 Re 5) o con el ciego de nacimiento (Jn 9). La objeción de principio («Dios no actúa a través de cosas») cae.",
+      "padres": [
+        {
+          "autor": "San Cirilo de Jerusalén",
+          "obra": "Catequesis mistagógicas",
+          "ref": "V,6 (Catequesis 23)",
+          "texto": "[Recordamos a los serafines que Isaías vio] clamando: «Santo, santo, santo es el Señor de los ejércitos» […], para ser partícipes, con los ejércitos del mundo celeste, de su himno de alabanza.",
+          "url": "https://www.newadvent.org/fathers/310123.htm"
+        }
+      ]
     },
     {
       "n": 7,
@@ -137,5 +146,23 @@
       "ficha": 2
     }
   ],
-  "solidosTitulo": "Los pasajes más sólidos"
+  "solidosTitulo": "Los pasajes más sólidos",
+  "patristica": [
+    {
+      "pasaje": "Is 1–66",
+      "autor": "San Jerónimo",
+      "obra": "Carta 53, a Paulino",
+      "ref": "8",
+      "texto": "El primero [de los profetas mayores] parece componer no una profecía, sino un evangelio.",
+      "url": "https://www.newadvent.org/fathers/3001053.htm"
+    },
+    {
+      "pasaje": "Is 7; 9; 53",
+      "autor": "San Agustín",
+      "obra": "La ciudad de Dios",
+      "ref": "XVIII,29",
+      "texto": "[Isaías] profetizó mucho más que los demás sobre Cristo y la Iglesia, es decir, sobre el Rey y la ciudad que él fundó.",
+      "url": "https://www.newadvent.org/fathers/120118.htm"
+    }
+  ]
 }

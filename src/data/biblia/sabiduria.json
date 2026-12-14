@@ -107,5 +107,16 @@
       "ficha": 5
     }
   ],
-  "solidosTitulo": "Los pasajes más sólidos"
+  "solidosTitulo": "Los pasajes más sólidos",
+  "patristica": [
+    {
+      "pasaje": "Sab 4,11",
+      "autor": "San Agustín",
+      "obra": "Sobre la predestinación de los santos",
+      "ref": "26-27",
+      "texto": "[El libro de la Sabiduría] ha merecido ser leído en la Iglesia de Cristo [durante tanto tiempo], y su juicio no debe ser rechazado.",
+      "url": "https://www.newadvent.org/fathers/15121.htm",
+      "nota": "Agustín defiende la autoridad del libro, del que cita «fue arrebatado para que la maldad no pervirtiera su inteligencia» (Sab 4,11)."
+    }
+  ]
 }

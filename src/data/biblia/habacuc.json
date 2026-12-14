@@ -44,5 +44,15 @@
       "ficha": 1
     }
   ],
-  "solidosTitulo": "El pasaje más útil"
+  "solidosTitulo": "El pasaje más útil",
+  "patristica": [
+    {
+      "pasaje": "Hab 2,1",
+      "autor": "San Jerónimo",
+      "obra": "Carta 53, a Paulino",
+      "ref": "8",
+      "texto": "Habacuc, como un luchador fuerte e invencible, se mantiene en su puesto de guardia.",
+      "url": "https://www.newadvent.org/fathers/3001053.htm"
+    }
+  ]
 }

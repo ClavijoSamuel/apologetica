@@ -201,5 +201,16 @@
       "ficha": 6
     }
   ],
-  "solidosTitulo": "Los pasajes más sólidos"
+  "solidosTitulo": "Los pasajes más sólidos",
+  "patristica": [
+    {
+      "pasaje": "Lc 1,26-38",
+      "autor": "San Justino",
+      "obra": "Diálogo con Trifón",
+      "ref": "100",
+      "texto": "Eva, siendo virgen e incorrupta, concibió la palabra de la serpiente y dio a luz la desobediencia y la muerte. Pero la Virgen María concibió fe y alegría cuando el ángel Gabriel le anunció la buena nueva.",
+      "url": "https://www.newadvent.org/fathers/01287.htm",
+      "nota": "Es el testimonio más antiguo (hacia el año 155) del paralelo entre Eva y María, que desarrollará san Ireneo."
+    }
+  ]
 }

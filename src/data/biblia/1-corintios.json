@@ -196,5 +196,15 @@
       "ficha": 8
     }
   ],
-  "solidosTitulo": "Los pasajes más sólidos"
+  "solidosTitulo": "Los pasajes más sólidos",
+  "patristica": [
+    {
+      "pasaje": "1 Cor 1,2",
+      "autor": "San Juan Crisóstomo",
+      "obra": "Homilías sobre la primera carta a los corintios",
+      "ref": "1,1",
+      "texto": "[El nombre de la Iglesia] no es un nombre de separación, sino de unidad y concordia.",
+      "url": "https://www.newadvent.org/fathers/220101.htm"
+    }
+  ]
 }

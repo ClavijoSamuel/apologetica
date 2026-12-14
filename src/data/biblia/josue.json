@@ -27,7 +27,23 @@
       "objecion": "Los reformados sostienen que la fe de Rahab precede a su acción (Jos 2,9-11) y que Santiago usa «justificada» en el sentido de «mostrada justa». Heb 11,31 dice que fue «por la fe».",
       "respuesta": "Dos textos del Nuevo Testamento hablan del mismo hecho. Santiago pregunta si Rahab no fue «justificada por las obras al acoger a los mensajeros y hacerlos salir por otro camino» (2,25), y Hebreos dice que «por la fe… no pereció con los incrédulos, por haber acogido amistosamente a los espías» (11,31). La misma acción es de fe y de obras: la fe que salva obra, y la obra expresa y perfecciona la fe (Stg 2,22; Gál 5,6). Rahab aparece además en la genealogía de Jesús (Mt 1,5). Clemente Romano la presenta como ejemplo de «fe y hospitalidad» y ve en el cordón escarlata una figura de la sangre de Cristo (1 Corintios 12). Aclaración moral: la Iglesia no aprueba la mentira de Rahab (Jos 2,4-5); santo Tomás sostiene que se elogia su misericordia y no su mentira (STh II-II, q. 110, a. 3, ad 3).",
       "apoyo": "Stg 2,22-25; Heb 11,31; Mt 1,5; Gál 5,6; san Clemente Romano, 1 Corintios 12; CIC 1814-1816.",
-      "replica": "«Santiago habla de justificación ante los hombres; Pablo, ante Dios (Rom 4)». Respuesta: es la lectura reformada clásica. Pero Santiago cita Gén 15,6 como «cumplido» (2,23) y concluye «no solo por la fe» (2,24), con el mismo verbo de Pablo; y Hebreos atribuye a la fe de Rahab su salvación (11,31): fe y obras van unidas. Ver Gén 15,6 y Gén 22."
+      "replica": "«Santiago habla de justificación ante los hombres; Pablo, ante Dios (Rom 4)». Respuesta: es la lectura reformada clásica. Pero Santiago cita Gén 15,6 como «cumplido» (2,23) y concluye «no solo por la fe» (2,24), con el mismo verbo de Pablo; y Hebreos atribuye a la fe de Rahab su salvación (11,31): fe y obras van unidas. Ver Gén 15,6 y Gén 22.",
+      "padres": [
+        {
+          "autor": "San Clemente Romano",
+          "obra": "Carta a los corintios",
+          "ref": "12,1",
+          "texto": "Por su fe y su hospitalidad fue salvada Rajab, la prostituta.",
+          "url": "https://www.newadvent.org/fathers/1010.htm"
+        },
+        {
+          "autor": "San Justino",
+          "obra": "Diálogo con Trifón",
+          "ref": "111",
+          "texto": "La señal del hilo escarlata que los espías enviados a Jericó por Josué dieron a Rajab, la prostituta, […] manifestaba también el símbolo de la sangre de Cristo.",
+          "url": "https://www.newadvent.org/fathers/01288.htm"
+        }
+      ]
     },
     {
       "n": 3,
@@ -112,5 +128,16 @@
       "ficha": 4
     }
   ],
-  "solidosTitulo": "Los pasajes más sólidos"
+  "solidosTitulo": "Los pasajes más sólidos",
+  "patristica": [
+    {
+      "pasaje": "Jos 3–12",
+      "autor": "San Jerónimo",
+      "obra": "Carta 53, a Paulino",
+      "ref": "8",
+      "texto": "[Josué], hijo de Nun, figura del Señor tanto en el nombre como en los hechos, que cruzó el Jordán, sometió reinos enemigos […]",
+      "url": "https://www.newadvent.org/fathers/3001053.htm",
+      "nota": "En griego, Josué y Jesús son el mismo nombre (Iesous)."
+    }
+  ]
 }

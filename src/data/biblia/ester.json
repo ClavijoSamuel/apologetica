@@ -87,5 +87,15 @@
       "ficha": 3
     }
   ],
-  "solidosTitulo": "Los pasajes más útiles"
+  "solidosTitulo": "Los pasajes más útiles",
+  "patristica": [
+    {
+      "pasaje": "Est 7–9",
+      "autor": "San Jerónimo",
+      "obra": "Carta 53, a Paulino",
+      "ref": "8",
+      "texto": "Ester, figura de la Iglesia, libra a su pueblo del peligro y, tras dar muerte a Amán, cuyo nombre significa iniquidad, transmite a la posteridad un día memorable y una gran fiesta.",
+      "url": "https://www.newadvent.org/fathers/3001053.htm"
+    }
+  ]
 }

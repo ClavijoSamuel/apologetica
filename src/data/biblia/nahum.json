@@ -36,5 +36,15 @@
       "ficha": 1
     }
   ],
-  "solidosTitulo": "El pasaje más útil"
+  "solidosTitulo": "El pasaje más útil",
+  "patristica": [
+    {
+      "pasaje": "Nah 3,1",
+      "autor": "San Jerónimo",
+      "obra": "Carta 53, a Paulino",
+      "ref": "8",
+      "texto": "Nahúm, el consolador del mundo, reprende a «la ciudad sanguinaria».",
+      "url": "https://www.newadvent.org/fathers/3001053.htm"
+    }
+  ]
 }

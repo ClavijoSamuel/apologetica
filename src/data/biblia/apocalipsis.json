@@ -37,7 +37,17 @@
       "objecion": "Algunos protestantes (adventistas, testigos de Jehová y otros) sostienen que los muertos duermen inconscientes hasta la resurrección; más en general, se niega que los santos sepan lo que ocurre en la tierra.",
       "respuesta": "«Vi bajo el altar las almas (psychás) de los degollados por causa de la palabra de Dios… y gritaron con voz potente: \"¿Hasta cuándo, Señor santo y veraz, vas a estar sin juzgar y sin vengar nuestra sangre en los habitantes de la tierra?\". Y se le dio a cada uno una túnica blanca, y se les dijo que descansaran un poco más» (6,9-11). Las almas de los mártires, antes de la resurrección: (1) están conscientes, (2) hablan con Dios, (3) saben lo que pasa en la tierra (su sangre aún no ha sido vengada), y (4) interceden sobre los acontecimientos de la tierra. Es la base para la intercesión de los santos y contra el «sueño del alma» (CIC 1023; Benedicto XII, Benedictus Deus, 1336).",
       "apoyo": "Mt 17,3; 22,32; Lc 16,19-31; 20,38; 23,43; Flp 1,23; Heb 12,23; Ap 6,9-11; 7,9-17; 20,4; Benedicto XII, Benedictus Deus; CIC 1023-1029.",
-      "replica": "«Su \"grito\" es simbólico, como la sangre de Abel que clama (Gén 4,10)». Respuesta: aquí no clama la sangre, sino las almas, que reciben una respuesta personal («descansad un poco más») y túnicas blancas. Es una conversación, no una metáfora."
+      "replica": "«Su \"grito\" es simbólico, como la sangre de Abel que clama (Gén 4,10)». Respuesta: aquí no clama la sangre, sino las almas, que reciben una respuesta personal («descansad un poco más») y túnicas blancas. Es una conversación, no una metáfora.",
+      "padres": [
+        {
+          "autor": "San Jerónimo",
+          "obra": "Contra Vigilancio",
+          "ref": "6",
+          "texto": "Si los apóstoles y mártires, estando aún en el cuerpo, pueden orar por otros […], ¡cuánto más lo harán una vez que han obtenido sus coronas!",
+          "url": "https://www.newadvent.org/fathers/3010.htm",
+          "nota": "Jerónimo cita en el mismo capítulo el clamor de los mártires de Ap 6,10."
+        }
+      ]
     },
     {
       "n": 3,
@@ -143,5 +153,15 @@
       "ficha": 7
     }
   ],
-  "solidosTitulo": "Los pasajes más sólidos"
+  "solidosTitulo": "Los pasajes más sólidos",
+  "patristica": [
+    {
+      "pasaje": "Ap 1–22",
+      "autor": "San Jerónimo",
+      "obra": "Carta 53, a Paulino",
+      "ref": "9",
+      "texto": "El Apocalipsis de Juan tiene tantos misterios como palabras.",
+      "url": "https://www.newadvent.org/fathers/3001053.htm"
+    }
+  ]
 }

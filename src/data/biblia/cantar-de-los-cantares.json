@@ -67,5 +67,16 @@
       "ficha": 3
     }
   ],
-  "solidosTitulo": "Los pasajes más útiles"
+  "solidosTitulo": "Los pasajes más útiles",
+  "patristica": [
+    {
+      "pasaje": "Cant 1–8",
+      "autor": "San Jerónimo",
+      "obra": "Carta 53, a Paulino",
+      "ref": "8",
+      "texto": "Salomón, amante de la paz y del Señor, corrige las costumbres, enseña la naturaleza, une a Cristo y la Iglesia y canta un dulce canto nupcial para celebrar aquellas santas bodas.",
+      "url": "https://www.newadvent.org/fathers/3001053.htm",
+      "nota": "Las tres acciones corresponden a Proverbios, Eclesiastés y Cantar de los Cantares."
+    }
+  ]
 }

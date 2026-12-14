@@ -102,5 +102,16 @@
       "ficha": 3
     }
   ],
-  "solidosTitulo": "Los pasajes más sólidos"
+  "solidosTitulo": "Los pasajes más sólidos",
+  "patristica": [
+    {
+      "pasaje": "Ez 1; 40–48",
+      "autor": "San Jerónimo",
+      "obra": "Carta 53, a Paulino",
+      "ref": "8",
+      "texto": "El principio y el final de Ezequiel, el tercero de los cuatro [profetas mayores], están envueltos en tan gran oscuridad […]",
+      "url": "https://www.newadvent.org/fathers/3001053.htm",
+      "nota": "Jerónimo añade que, como el comienzo del Génesis, los hebreos no estudiaban estas partes antes de los treinta años."
+    }
+  ]
 }

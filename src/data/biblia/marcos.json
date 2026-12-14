@@ -27,7 +27,24 @@
       "objecion": "Bautistas, pentecostales y la mayoría de evangélicos sostienen que el bautismo es un acto de obediencia y testimonio, sin efecto salvífico: se es salvo solo por la fe, y el bautismo lo manifiesta. Algunos señalan, además, que Mc 16,9-20 no está en los manuscritos más antiguos.",
       "respuesta": "Jesús resucitado envía a los Once: «Id al mundo entero y proclamad el Evangelio a toda la creación. El que crea y sea bautizado se salvará; el que no crea será condenado» (16,15-16). La salvación se une a la fe y al bautismo juntos; la condena, a la falta de fe (no a la falta de bautismo, porque quien no cree no se bautiza, y porque Dios no está atado a sus sacramentos, CIC 1257). El mismo vínculo aparece en Jn 3,5 («el que no nazca del agua y del Espíritu no puede entrar en el Reino de Dios») y en 1 Pe 3,21 («el bautismo os salva ahora»). En cuanto al final largo de Marcos: falta en los códices Vaticano y Sinaítico, pero está en la gran mayoría de manuscritos y lo conocen Ireneo (Contra las herejías III,10,5, cita Mc 16,19) y Taciano en el siglo II. La Iglesia lo recibe como canónico, inspirado, sea quien sea su autor humano (Trento, Ses. IV, «con todas sus partes»).",
       "apoyo": "Mc 16,15-16; Jn 3,5; Hch 2,38; 22,16; Rom 6,3-4; Tit 3,5; 1 Pe 3,20-21; Ireneo, Contra las herejías III,10,5; Trento, Ses. IV; Ses. VII, can. 5 sobre el bautismo; CIC 1213, 1257 y 1263.",
-      "replica": "«La segunda parte del versículo no dice \"el que no se bautice será condenado\"; luego el bautismo no es necesario». Respuesta: la Iglesia lo reconoce: la necesidad del bautismo es para quien conoce el Evangelio y puede recibirlo (CIC 1257); existe el bautismo de deseo y de sangre (CIC 1258-1260). Pero el texto une fe y bautismo en la promesa de salvación: no presenta el bautismo como un simple testimonio posterior."
+      "replica": "«La segunda parte del versículo no dice \"el que no se bautice será condenado\"; luego el bautismo no es necesario». Respuesta: la Iglesia lo reconoce: la necesidad del bautismo es para quien conoce el Evangelio y puede recibirlo (CIC 1257); existe el bautismo de deseo y de sangre (CIC 1258-1260). Pero el texto une fe y bautismo en la promesa de salvación: no presenta el bautismo como un simple testimonio posterior.",
+      "padres": [
+        {
+          "autor": "Tertuliano",
+          "obra": "Sobre el bautismo",
+          "ref": "12",
+          "texto": "Sin el bautismo nadie puede alcanzar la salvación.",
+          "url": "https://www.newadvent.org/fathers/0321.htm",
+          "nota": "Tertuliano se apoya en Jn 3,5."
+        },
+        {
+          "autor": "San Cirilo de Jerusalén",
+          "obra": "Catequesis",
+          "ref": "III,10",
+          "texto": "Si alguno no recibe el bautismo, no tiene la salvación; excepto solo los mártires, que aun sin el agua reciben el Reino.",
+          "url": "https://www.newadvent.org/fathers/310103.htm"
+        }
+      ]
     },
     {
       "n": 3,
@@ -104,5 +121,15 @@
       "ficha": 4
     }
   ],
-  "solidosTitulo": "Los pasajes más útiles"
+  "solidosTitulo": "Los pasajes más útiles",
+  "patristica": [
+    {
+      "pasaje": "Mc 1,1",
+      "autor": "San Jerónimo",
+      "obra": "Carta 53, a Paulino",
+      "ref": "9",
+      "texto": "Mateo, Marcos, Lucas y Juan son la cuadriga del Señor, los verdaderos querubines o tesoro de sabiduría.",
+      "url": "https://www.newadvent.org/fathers/3001053.htm"
+    }
+  ]
 }

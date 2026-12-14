@@ -16,7 +16,16 @@
       "objecion": "El protestantismo sostiene, en la práctica, el libre examen: cada creyente, guiado por el Espíritu, puede interpretar la Escritura por sí mismo, sin necesidad de un magisterio.",
       "respuesta": "Pedro escribe: «Ante todo tened presente que ninguna profecía de la Escritura es de interpretación privada (idías epilýseos ou gínetai), pues nunca fue proferida profecía alguna por voluntad humana, sino que, movidos por el Espíritu Santo, hablaron los hombres de parte de Dios» (1,20-21). El sentido directo es que la profecía no nació de la interpretación propia del profeta, sino del Espíritu; pero la consecuencia es la misma: si la Escritura procede del Espíritu y no de una opinión privada, tampoco puede interpretarse según la opinión privada, sino en la Iglesia que tiene el Espíritu. Y la carta lo ilustra inmediatamente con los falsos maestros (2,1) que la tergiversan. La Iglesia enseña que la Escritura debe leerse «en el mismo Espíritu con que fue escrita», en la Tradición viva de la Iglesia y bajo el Magisterio (Dei Verbum 10 y 12; CIC 85-86 y 113).",
       "apoyo": "Neh 8,8; Lc 24,27.45; Hch 8,30-31; 15; 2 Tim 3,16; 2 Pe 1,19-21; 3,15-16; Ireneo, Adv. haer. III,4,1; Dei Verbum 10 y 12; CIC 85-86, 111-113.",
-      "replica": "«El versículo habla del origen de la profecía, no de su interpretación por los lectores». Respuesta: esa es la lectura de muchos exegetas, también católicos; pero el término epílysis significa «explicación, interpretación», y el contexto (2,1; 3,16) se ocupa de los que interpretan mal. Incluso en la lectura «de origen», el principio se mantiene: lo que no nació de la voluntad privada no se puede someter a ella."
+      "replica": "«El versículo habla del origen de la profecía, no de su interpretación por los lectores». Respuesta: esa es la lectura de muchos exegetas, también católicos; pero el término epílysis significa «explicación, interpretación», y el contexto (2,1; 3,16) se ocupa de los que interpretan mal. Incluso en la lectura «de origen», el principio se mantiene: lo que no nació de la voluntad privada no se puede someter a ella.",
+      "padres": [
+        {
+          "autor": "Tertuliano",
+          "obra": "Prescripción contra los herejes",
+          "ref": "19",
+          "texto": "Donde se muestre que están la verdadera regla y la fe cristiana, allí estarán también las verdaderas Escrituras, sus interpretaciones y todas las tradiciones cristianas.",
+          "url": "https://www.newadvent.org/fathers/0311.htm"
+        }
+      ]
     },
     {
       "n": 2,
@@ -82,5 +91,15 @@
       "ficha": 2
     }
   ],
-  "solidosTitulo": "Los pasajes más sólidos"
+  "solidosTitulo": "Los pasajes más sólidos",
+  "patristica": [
+    {
+      "pasaje": "2 Pe 1–3",
+      "autor": "Eusebio de Cesarea",
+      "obra": "Historia eclesiástica",
+      "ref": "III,25,3",
+      "texto": "Entre los escritos discutidos, que sin embargo son reconocidos por muchos, están la llamada carta de Santiago, la de Judas, la segunda de Pedro y las llamadas segunda y tercera de Juan.",
+      "url": "https://www.newadvent.org/fathers/250103.htm"
+    }
+  ]
 }

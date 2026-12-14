@@ -96,5 +96,15 @@
       "ficha": 4
     }
   ],
-  "solidosTitulo": "Los pasajes más sólidos"
+  "solidosTitulo": "Los pasajes más sólidos",
+  "patristica": [
+    {
+      "pasaje": "Jue 2,16-19",
+      "autor": "San Jerónimo",
+      "obra": "Carta 53, a Paulino",
+      "ref": "8",
+      "texto": "En el libro de los Jueces, cada uno de los caudillos del pueblo es una figura.",
+      "url": "https://www.newadvent.org/fathers/3001053.htm"
+    }
+  ]
 }

@@ -27,7 +27,16 @@
       "objecion": "Luteranos y reformados enseñan que la justicia por la que el hombre es aceptado ante Dios es la de Cristo, imputada por la fe, mientras que el creyente sigue siendo en sí mismo pecador (simul iustus et peccator). Las obras del justificado siguen manchadas de pecado (Is 64,5) y no pueden agradar a Dios en sí mismas.",
       "respuesta": "El libro empieza diciendo que Job era «íntegro y recto, temeroso de Dios y apartado del mal» (1,1), y es Dios quien lo repite ante el Satán: «no hay nadie como él en la tierra» (1,8; 2,3). Ezequiel lo pone con Noé y Daniel entre los justos por excelencia (Ez 14,14.20). La Escritura, que no ignora el pecado de los hombres (el propio Job lo reconoce, 9,2; 42,6), habla de una justicia real, que Dios ve y alaba, en personas concretas: Zacarías e Isabel «eran justos ante Dios y caminaban sin tacha en todos los mandamientos» (Lc 1,6). La doctrina católica enseña que la gracia justificante transforma interiormente al hombre (Trento, Ses. VI, cap. 7: la justicia de Dios «por la que él nos hace justos»), aunque permanece la concupiscencia y caben los pecados veniales (Ses. VI, cap. 11; CIC 1989-1992).",
       "apoyo": "Gén 6,9; Ez 14,14.20; Lc 1,6; 1 Jn 3,7; 2 Pe 1,4; Trento, Ses. VI, caps. 7 y 11 y cáns. 10-11; CIC 1989-1992 y 1999.",
-      "replica": "«Job es justo antes de Cristo y en sentido relativo; además se arrepiente al final (42,6)». Respuesta: precisamente: que Dios llame justo a un hombre que no es perfecto muestra que la justicia de los santos es real y a la vez compatible con faltas leves. Nadie dice que Job no necesitara la gracia; se dice que Dios lo hizo verdaderamente justo, no solo lo declaró tal."
+      "replica": "«Job es justo antes de Cristo y en sentido relativo; además se arrepiente al final (42,6)». Respuesta: precisamente: que Dios llame justo a un hombre que no es perfecto muestra que la justicia de los santos es real y a la vez compatible con faltas leves. Nadie dice que Job no necesitara la gracia; se dice que Dios lo hizo verdaderamente justo, no solo lo declaró tal.",
+      "padres": [
+        {
+          "autor": "San Clemente Romano",
+          "obra": "Carta a los corintios",
+          "ref": "17,3",
+          "texto": "Job era justo e irreprochable, veraz, temeroso de Dios y apartado de todo mal.",
+          "url": "https://www.newadvent.org/fathers/1010.htm"
+        }
+      ]
     },
     {
       "n": 3,
@@ -80,5 +89,15 @@
       "ficha": 3
     }
   ],
-  "solidosTitulo": "Los pasajes más útiles"
+  "solidosTitulo": "Los pasajes más útiles",
+  "patristica": [
+    {
+      "pasaje": "Job 1–42",
+      "autor": "San Jerónimo",
+      "obra": "Carta 53, a Paulino",
+      "ref": "8",
+      "texto": "Job, ese modelo de paciencia: ¿qué misterios no encierran sus discursos?",
+      "url": "https://www.newadvent.org/fathers/3001053.htm"
+    }
+  ]
 }

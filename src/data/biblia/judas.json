@@ -16,7 +16,16 @@
       "objecion": "Los protestantes acusan a la Iglesia católica de añadir doctrinas nuevas a lo largo de los siglos; Jds 3 probaría que la fe se dio completa desde el principio y que la Iglesia no puede definir dogmas nuevos.",
       "respuesta": "Judas exhorta a «combatir por la fe transmitida (paradotheíse) a los santos de una vez para siempre (hápax)» (v. 3). La Iglesia está completamente de acuerdo: la revelación pública terminó con la muerte del último apóstol (Dei Verbum 4; CIC 66), y la Iglesia no puede crear dogmas nuevos, sino solo custodiar, explicar y definir lo recibido. El verbo usado, paradídomi, es el de la Tradición (parádosis): la fe fue «entregada», transmitida, no solo escrita. Judas escribe antes de que existiera el Nuevo Testamento como colección: la fe «transmitida» que defiende es la que la Iglesia recibió de los apóstoles, por escrito y de palabra. Los dogmas definidos más tarde (por ejemplo, la Trinidad en Nicea o la Asunción) no añaden, sino que formulan con más precisión esa fe única.",
       "apoyo": "1 Cor 11,2.23; 15,3; 2 Tes 2,15; 1 Tim 6,20; 2 Tim 1,13-14; Jds 3; Vicente de Lerins, Commonitorium 2 y 23; Dei Verbum 4, 8 y 10; CIC 66-67 y 84-88.",
-      "replica": "«La Asunción no estaba en la fe transmitida: no aparece hasta siglos después». Respuesta: es la objeción seria. La Iglesia responde que no todo lo transmitido se explicita desde el principio, como la Trinidad (fórmula del siglo IV) o el canon del NT (fijado en los siglos IV-V), que los protestantes también aceptan. Si el canon puede ser «fe transmitida» definida tarde, también otros dogmas."
+      "replica": "«La Asunción no estaba en la fe transmitida: no aparece hasta siglos después». Respuesta: es la objeción seria. La Iglesia responde que no todo lo transmitido se explicita desde el principio, como la Trinidad (fórmula del siglo IV) o el canon del NT (fijado en los siglos IV-V), que los protestantes también aceptan. Si el canon puede ser «fe transmitida» definida tarde, también otros dogmas.",
+      "padres": [
+        {
+          "autor": "San Policarpo de Esmirna",
+          "obra": "Carta a los filipenses",
+          "ref": "7,2",
+          "texto": "Volvamos a la palabra que nos fue transmitida desde el principio.",
+          "url": "https://www.newadvent.org/fathers/0136.htm"
+        }
+      ]
     },
     {
       "n": 2,
@@ -67,5 +76,16 @@
       "ficha": 2
     }
   ],
-  "solidosTitulo": "Los pasajes más útiles"
+  "solidosTitulo": "Los pasajes más útiles",
+  "patristica": [
+    {
+      "pasaje": "Jds 1-25",
+      "autor": "Eusebio de Cesarea",
+      "obra": "Historia eclesiástica",
+      "ref": "III,25,3",
+      "texto": "Entre los escritos discutidos, que sin embargo son reconocidos por muchos, están la llamada carta de Santiago, la de Judas, la segunda de Pedro y las llamadas segunda y tercera de Juan.",
+      "url": "https://www.newadvent.org/fathers/250103.htm",
+      "nota": "Hacia el año 325, también algunos libros del Nuevo Testamento seguían siendo discutidos en ciertas Iglesias: el canon se fija por la recepción de la Iglesia."
+    }
+  ]
 }

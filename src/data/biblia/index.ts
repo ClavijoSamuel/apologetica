@@ -27,6 +27,8 @@ export interface Libro {
   solidos?: { pasaje: string; porque: string; ficha?: number }[];
   /** Título del bloque de «solidos» (por defecto, «Los pasajes más sólidos»). */
   solidosTitulo?: string;
+  /** Lectura patrística del libro: textos de los Padres sobre pasajes no necesariamente polémicos. */
+  patristica?: (TextoPadre & { pasaje: string })[];
 }
 
 

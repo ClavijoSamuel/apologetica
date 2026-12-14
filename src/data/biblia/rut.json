@@ -80,5 +80,16 @@
       "ficha": 1
     }
   ],
-  "solidosTitulo": "Los pasajes más útiles"
+  "solidosTitulo": "Los pasajes más útiles",
+  "patristica": [
+    {
+      "pasaje": "Rut 1,16; 4,13-22",
+      "autor": "San Jerónimo",
+      "obra": "Carta 53, a Paulino",
+      "ref": "8",
+      "texto": "Rut la moabita cumple la profecía de Isaías: «Envía, Señor, el cordero dominador de la tierra, desde la roca del desierto al monte de la hija de Sión».",
+      "url": "https://www.newadvent.org/fathers/3001053.htm",
+      "nota": "Is 16,1 según la Vulgata. Rut, extranjera, entra en la genealogía de David y de Cristo (Mt 1,5)."
+    }
+  ]
 }

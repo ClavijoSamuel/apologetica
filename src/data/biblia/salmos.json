@@ -27,7 +27,17 @@
       "objecion": "Los protestantes, sobre todo reformados y evangélicos, sostienen que el sacerdocio de Cristo según Melquisedec es único e intransferible: se ejerce en el cielo (Heb 7,24-25), no tiene sucesores y excluye cualquier sacerdocio ministerial o sacrificio en la Iglesia. La misa, como sacrificio, sería una repetición de la cruz.",
       "respuesta": "Dios jura al Mesías: «Tú eres sacerdote eterno según el orden de Melquisedec» (110,4). Hebreos aplica el salmo a Cristo (5,6; 6,20; 7,17.21). ¿Qué distingue el «orden de Melquisedec»? El único dato de su culto es que «sacó pan y vino», y era «sacerdote del Dios altísimo» (Gén 14,18). La tradición patrística, desde Cipriano, vio en esto la figura de la Eucaristía: Cristo es sacerdote eterno porque sigue ofreciendo, bajo signos de pan y vino, el único sacrificio de la cruz (Cipriano, Carta 63,4). La misa no repite ni añade nada a la cruz: la hace presente (Trento, Ses. XXII, cap. 1-2; CIC 1366-1367). Y Cristo ejerce su sacerdocio en la Iglesia por medio de ministros a los que manda «haced esto» (Lc 22,19).",
       "apoyo": "Gén 14,18-20; Heb 5,5-10; 7,1-28; Mal 1,11; Lc 22,19; 1 Cor 11,23-26; Cipriano, Carta 63,4; Trento, Ses. XXII, caps. 1-2; CIC 1330, 1350, 1366-1367 y 1544-1545.",
-      "replica": "«Heb 7 no dice nada del pan y el vino; subraya que Melquisedec no tiene genealogía y que su sacerdocio es eterno». Respuesta: cierto, Hebreos no desarrolla ese aspecto; por eso la ficha es complementaria. Pero Hebreos no excluye el pan y el vino, y la conexión con la Última Cena es natural. El peso del argumento está en Mal 1,11 y en las palabras de la institución; ver la ficha de Gén 14 en el estudio de Génesis."
+      "replica": "«Heb 7 no dice nada del pan y el vino; subraya que Melquisedec no tiene genealogía y que su sacerdocio es eterno». Respuesta: cierto, Hebreos no desarrolla ese aspecto; por eso la ficha es complementaria. Pero Hebreos no excluye el pan y el vino, y la conexión con la Última Cena es natural. El peso del argumento está en Mal 1,11 y en las palabras de la institución; ver la ficha de Gén 14 en el estudio de Génesis.",
+      "padres": [
+        {
+          "autor": "San Agustín",
+          "obra": "La ciudad de Dios",
+          "ref": "XVI,22",
+          "texto": "Entonces apareció por primera vez el sacrificio que ahora ofrecen a Dios los cristianos en todo el orbe.",
+          "url": "https://www.newadvent.org/fathers/120116.htm",
+          "nota": "Se refiere a Melquisedec, que bendice a Abrahán (Gén 14,18-20); el Sal 110 lo aplica a Cristo, «sacerdote eterno según el orden de Melquisedec»."
+        }
+      ]
     },
     {
       "n": 3,
@@ -38,7 +48,17 @@
       "objecion": "Los protestantes rechazan que María sea «Reina del cielo» o «Reina de los santos»: les parece un título que la Escritura no da y que eleva a una criatura a un rango divino. Algunos lo relacionan con la «reina del cielo» de Jr 44.",
       "respuesta": "El Sal 45 es un canto de bodas del rey. Hebreos aplica sus versos 7-8 directamente a Cristo: «Tu trono, oh Dios, permanece para siempre» (Heb 1,8-9). Si el rey del salmo es Cristo, la reina que «está de pie a tu derecha, enjoyada con oro de Ofir» (45,10) tiene un lugar junto a él. La tradición la leyó como la Iglesia esposa y, de modo eminente, como María, primera de la Iglesia (la liturgia usa este salmo en las fiestas marianas, sobre todo en la Asunción). El título de reina se apoya, además, en la figura de la reina madre (guebirá): en Judá, la madre del rey se sentaba a su derecha e intercedía (1 Re 2,19-20; Jr 13,18). María es reina por ser madre del Rey cuyo reino no tendrá fin (Lc 1,32-33), y Ap 12,1 la presenta coronada de estrellas (CIC 966; Lumen gentium 59).",
       "apoyo": "Heb 1,8-9; 1 Re 2,19-20; Jr 13,18; Lc 1,32-33.43; Ap 12,1-5; Lumen gentium 59; CIC 966; Pío XII, Ad caeli Reginam (1954).",
-      "replica": "«La reina del Sal 45 es la esposa, no la madre». Respuesta: es cierto; por eso el argumento principal es la guebirá de 1 Re 2, y el Sal 45 es complementario. La lectura eclesial (la Iglesia esposa) y la mariana no se oponen: María es figura y miembro eminente de la Iglesia (Lumen gentium 63). Sobre Jr 44, ver la ficha de Ester."
+      "replica": "«La reina del Sal 45 es la esposa, no la madre». Respuesta: es cierto; por eso el argumento principal es la guebirá de 1 Re 2, y el Sal 45 es complementario. La lectura eclesial (la Iglesia esposa) y la mariana no se oponen: María es figura y miembro eminente de la Iglesia (Lumen gentium 63). Sobre Jr 44, ver la ficha de Ester.",
+      "padres": [
+        {
+          "autor": "San Agustín",
+          "obra": "La ciudad de Dios",
+          "ref": "XVII,16",
+          "texto": "Mire luego a su Iglesia, unida a tan gran Esposo en matrimonio espiritual y amor divino […]: «De pie a tu derecha está la reina, con vestido bordado de oro».",
+          "url": "https://www.newadvent.org/fathers/120117.htm",
+          "nota": "Agustín aplica la reina del salmo a la Iglesia. La aplicación a María, imagen y primer miembro de la Iglesia, es una lectura posterior que se apoya en esta misma clave eclesial."
+        }
+      ]
     },
     {
       "n": 4,
@@ -173,5 +193,39 @@
       "ficha": 3
     }
   ],
-  "solidosTitulo": "Los pasajes más sólidos"
+  "solidosTitulo": "Los pasajes más sólidos",
+  "patristica": [
+    {
+      "pasaje": "Sal 1–150",
+      "autor": "San Jerónimo",
+      "obra": "Carta 53, a Paulino",
+      "ref": "8",
+      "texto": "David, nuestro Simónides, Píndaro y Alceo, nuestro Horacio, Catulo y Sereno a la vez, canta a Cristo con su lira.",
+      "url": "https://www.newadvent.org/fathers/3001053.htm"
+    },
+    {
+      "pasaje": "Sal 1,1",
+      "autor": "San Agustín",
+      "obra": "Comentarios a los Salmos",
+      "ref": "1,1",
+      "texto": "[“Dichoso el hombre”] se ha de entender de nuestro Señor Jesucristo, el Hombre Señor.",
+      "url": "https://www.newadvent.org/fathers/1801001.htm"
+    },
+    {
+      "pasaje": "Sal 22,2 (Vg 21)",
+      "autor": "San Agustín",
+      "obra": "Comentarios a los Salmos",
+      "ref": "21 (22),1",
+      "texto": "Lo que sigue se dice en la persona del Crucificado. […] Nuestro hombre viejo fue clavado con él en la cruz.",
+      "url": "https://www.newadvent.org/fathers/1801022.htm"
+    },
+    {
+      "pasaje": "Sal 51,3 (Vg 50)",
+      "autor": "San Agustín",
+      "obra": "Comentarios a los Salmos",
+      "ref": "50 (51),5-6",
+      "texto": "El pecado con desesperación es muerte segura. […] Quien implora gran misericordia confiesa una gran miseria.",
+      "url": "https://www.newadvent.org/fathers/1801051.htm"
+    }
+  ]
 }

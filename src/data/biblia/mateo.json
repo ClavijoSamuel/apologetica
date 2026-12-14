@@ -77,7 +77,23 @@
       "objecion": "Los protestantes sostienen que la autoridad última es la Escritura interpretada por cada creyente o por cada comunidad, y que ninguna institución eclesial tiene potestad vinculante en la conciencia sobre la doctrina.",
       "respuesta": "Jesús establece un procedimiento: corrección privada, luego con testigos, y «si no les hace caso, díselo a la Iglesia; y si no hace caso ni siquiera a la Iglesia, considéralo como un pagano o un publicano. En verdad os digo: todo lo que atéis en la tierra quedará atado en el cielo» (18,17-18). La Iglesia es aquí una instancia visible, a la que se puede acudir y que puede excluir, con una autoridad que el cielo ratifica. Mateo es el único evangelio que usa la palabra «Iglesia», y lo hace en dos pasajes: aquí y en 16,18. En los dos aparece el poder de atar y desatar, que en el lenguaje rabínico significaba declarar algo prohibido o permitido y excluir o readmitir en la comunidad. La Iglesia es así «columna y fundamento de la verdad» (1 Tim 3,15), con autoridad para enseñar y disciplinar (CIC 553; 1444-1445).",
       "apoyo": "Mt 16,19; 18,15-20; Lc 10,16; Jn 20,23; Hch 15,28; 1 Cor 5,3-5; 1 Tim 3,15; Tit 3,10; CIC 553, 881 y 1444-1445.",
-      "replica": "«Mt 18 habla de una disputa personal entre hermanos, no de doctrina». Respuesta: el caso concreto es un pecado entre hermanos, pero el principio es general: la Iglesia visible juzga y su juicio vincula ante Dios. Y el poder de atar y desatar, en el lenguaje judío de la época, se refería precisamente a decisiones sobre la Ley (en la literatura rabínica, «atar» y «desatar» significan prohibir y permitir)."
+      "replica": "«Mt 18 habla de una disputa personal entre hermanos, no de doctrina». Respuesta: el caso concreto es un pecado entre hermanos, pero el principio es general: la Iglesia visible juzga y su juicio vincula ante Dios. Y el poder de atar y desatar, en el lenguaje judío de la época, se refería precisamente a decisiones sobre la Ley (en la literatura rabínica, «atar» y «desatar» significan prohibir y permitir).",
+      "padres": [
+        {
+          "autor": "San Cirilo de Jerusalén",
+          "obra": "Catequesis",
+          "ref": "XVIII,26",
+          "texto": "No preguntes simplemente dónde está la casa del Señor […], ni solamente dónde está la Iglesia, sino dónde está la Iglesia católica.",
+          "url": "https://www.newadvent.org/fathers/310118.htm"
+        },
+        {
+          "autor": "San Cirilo de Jerusalén",
+          "obra": "Catequesis",
+          "ref": "XVIII,23",
+          "texto": "Se llama católica porque se extiende por todo el mundo, de un extremo a otro de la tierra.",
+          "url": "https://www.newadvent.org/fathers/310118.htm"
+        }
+      ]
     },
     {
       "n": 5,
@@ -254,5 +270,16 @@
       "ficha": 11
     }
   ],
-  "solidosTitulo": "Los pasajes más sólidos"
+  "solidosTitulo": "Los pasajes más sólidos",
+  "patristica": [
+    {
+      "pasaje": "Mt 1,1",
+      "autor": "San Juan Crisóstomo",
+      "obra": "Homilías sobre el Evangelio de san Mateo",
+      "ref": "1,6",
+      "texto": "Esa discordancia que parece haber en pequeñas cosas los libra de toda sospecha.",
+      "url": "https://www.newadvent.org/fathers/200101.htm",
+      "nota": "Crisóstomo explica que las pequeñas diferencias entre los evangelistas confirman su veracidad, porque en lo esencial coinciden."
+    }
+  ]
 }

@@ -91,7 +91,17 @@
       "objecion": "Reformados y muchos evangélicos rechazan el crucifijo y las imágenes (Catecismo de Heidelberg, pregunta 98); la serpiente de bronce fue destruida por Ezequías porque el pueblo le quemaba incienso (2 Re 18,4), lo que mostraría el peligro de las imágenes. Algunos objetan además que Cristo ya resucitó y no debe representarse en la cruz.",
       "respuesta": "Dios manda hacer una imagen de bronce y mirarla para sanar (21,8-9). Jesús aplica el signo a sí mismo: «como Moisés levantó la serpiente en el desierto, así tiene que ser levantado el Hijo del hombre» (Jn 3,14-15); mirar la cruz es mirar a Cristo (Jn 19,37; Zac 12,10). Sab 16,6-7 aclara que la salud no venía de lo que se veía, sino de Dios. Ezequías rompe la serpiente cuando se convierte en objeto de culto idolátrico (2 Re 18,4): la Iglesia condena también la idolatría, no la imagen. Pablo predica «a Cristo crucificado» (1 Cor 1,23; 2,2) y recuerda a los gálatas que «ante sus ojos fue presentado Jesucristo crucificado» (Gál 3,1). Los luteranos conservan crucifijos.",
       "apoyo": "Jn 3,14-15; 19,37; Sab 16,6-7; 2 Re 18,4; 1 Cor 1,23; Nicea II (787); CIC 1159-1162 y 2129-2132.",
-      "replica": "2 Re 18,4. Respuesta: Ezequías destruyó la serpiente por el abuso del pueblo, no porque Dios hubiera errado al mandarla. La veneración se dirige al original, no a la materia (Nicea II)."
+      "replica": "2 Re 18,4. Respuesta: Ezequías destruyó la serpiente por el abuso del pueblo, no porque Dios hubiera errado al mandarla. La veneración se dirige al original, no a la materia (Nicea II).",
+      "padres": [
+        {
+          "autor": "San Justino",
+          "obra": "Diálogo con Trifón",
+          "ref": "112",
+          "texto": "Él mismo hizo una serpiente de bronce, la puso sobre un estandarte y mandó a los que habían sido mordidos que la miraran; y se salvaban al mirarla.",
+          "url": "https://www.newadvent.org/fathers/01288.htm",
+          "nota": "Justino insiste (caps. 91, 94 y 112) en que Moisés no levantó un ídolo: la señal anunciaba la salvación por el que había de ser crucificado."
+        }
+      ]
     },
     {
       "n": 8,
@@ -170,5 +180,15 @@
       "ficha": 1
     }
   ],
-  "solidosTitulo": "Los pasajes más sólidos"
+  "solidosTitulo": "Los pasajes más sólidos",
+  "patristica": [
+    {
+      "pasaje": "Núm 22–24; 33",
+      "autor": "San Jerónimo",
+      "obra": "Carta 53, a Paulino",
+      "ref": "8",
+      "texto": "Y el libro de los Números: ¿no son misterios sus mismas cifras, la profecía de Balaán y las cuarenta y dos etapas en el desierto?",
+      "url": "https://www.newadvent.org/fathers/3001053.htm"
+    }
+  ]
 }

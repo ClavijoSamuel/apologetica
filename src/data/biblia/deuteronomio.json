@@ -152,5 +152,15 @@
       "ficha": 2
     }
   ],
-  "solidosTitulo": "Los pasajes más sólidos"
+  "solidosTitulo": "Los pasajes más sólidos",
+  "patristica": [
+    {
+      "pasaje": "Dt 1–34",
+      "autor": "San Jerónimo",
+      "obra": "Carta 53, a Paulino",
+      "ref": "8",
+      "texto": "El Deuteronomio, es decir, la segunda ley o prefiguración de la ley del Evangelio […]",
+      "url": "https://www.newadvent.org/fathers/3001053.htm"
+    }
+  ]
 }

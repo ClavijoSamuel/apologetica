@@ -20,7 +20,7 @@ const PARTES = [
 ---
 <Base titulo={`${libro.libro} · Biblia Apologética`} descripcion={`${libro.titulo}. ${libro.subtitulo}.`}>
   <Encabezado titulo={libro.libro} antetitulo="Biblia Apologética" latin={libro.subtitulo}>
-    <p><a href={url('/biblioteca/biblia-apologetica')}>← Todos los libros</a> · {libro.fichas.length} {libro.fichas.length === 1 ? "ficha" : "fichas"} · {libro.autor}</p>
+    <p><a href={url('/biblioteca/biblia-apologetica')}>← Todos los libros</a> · {libro.fichas.length} {libro.fichas.length === 1 ? "ficha" : "fichas"}{libro.patristica?.length ? <> · <a href="#lectura-patristica">Los Padres leen {libro.libro}</a></> : ''} · {libro.autor}</p>
   </Encabezado>
 
   <section class="contenedor">
@@ -81,6 +81,26 @@ const PARTES = [
     ))}
   </section>
 
+  {libro.patristica?.length && (
+    <>
+      <Filete />
+      <section class="contenedor lectura" id="lectura-patristica">
+        <div class="seccion-titulo"><span class="etiqueta">Lectura patrística</span><h2>Los Padres leen {libro.libro}</h2><p>Cómo comentaron los Padres de la Iglesia algunos pasajes de este libro, más allá de las cuestiones controvertidas. Traducción propia desde la edición enlazada.</p></div>
+        <ol class="padres lectura-lista">
+          {libro.patristica.map((t) => (
+            <li>
+              <p class="pasaje">{t.pasaje}</p>
+              <figure>
+                <blockquote>«{t.texto}»</blockquote>
+                <figcaption>{t.autor}, <cite>{t.obra}</cite> {t.ref} · <a href={t.url} target="_blank" rel="noopener">texto completo</a>{t.nota && <span class="nota-padre"> {t.nota}</span>}</figcaption>
+              </figure>
+            </li>
+          ))}
+        </ol>
+      </section>
+    </>
+  )}
+
   {libro.solidos?.length && (
     <>
       <Filete />
@@ -139,6 +159,9 @@ const PARTES = [
   .padres blockquote { margin: 0; line-height: 1.6; font-style: italic; }
   .padres figcaption { margin-top: 0.25rem; font-size: 0.92rem; color: var(--tinta-suave); }
   .padres .nota-padre { display: block; font-style: italic; }
+  .lectura-lista { list-style: none; padding: 0; max-width: 46rem; margin: 1.2rem auto 0; }
+  .lectura-lista li { margin-bottom: 1.4rem; }
+  .lectura-lista .pasaje { margin: 0 0 0.3rem; font-weight: 600; color: var(--burdeos); letter-spacing: 0.02em; }
   .arriba { display: inline-block; margin-top: 0.8rem; font-size: 0.9rem; }
 
   .tabla { list-style: none; margin: 0 auto; padding: 0; max-width: 56rem; }

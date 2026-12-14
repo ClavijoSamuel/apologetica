@@ -116,5 +116,15 @@
       "ficha": 3
     }
   ],
-  "solidosTitulo": "Los pasajes más sólidos"
+  "solidosTitulo": "Los pasajes más sólidos",
+  "patristica": [
+    {
+      "pasaje": "1 Tim 1,1",
+      "autor": "San Juan Crisóstomo",
+      "obra": "Homilías sobre la primera carta a Timoteo",
+      "ref": "1 (sobre 1,1)",
+      "texto": "Grande y admirable es la dignidad de un apóstol.",
+      "url": "https://www.newadvent.org/fathers/230601.htm"
+    }
+  ]
 }

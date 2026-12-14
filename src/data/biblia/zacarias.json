@@ -91,5 +91,15 @@
       "ficha": 3
     }
   ],
-  "solidosTitulo": "Los pasajes más útiles"
+  "solidosTitulo": "Los pasajes más útiles",
+  "patristica": [
+    {
+      "pasaje": "Zac 1–14",
+      "autor": "San Jerónimo",
+      "obra": "Carta 53, a Paulino",
+      "ref": "8",
+      "texto": "Zacarías, el que se acuerda de su Señor, nos da muchas profecías.",
+      "url": "https://www.newadvent.org/fathers/3001053.htm"
+    }
+  ]
 }

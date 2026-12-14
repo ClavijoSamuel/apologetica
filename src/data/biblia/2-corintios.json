@@ -82,5 +82,15 @@
       "ficha": 2
     }
   ],
-  "solidosTitulo": "Los pasajes más útiles"
+  "solidosTitulo": "Los pasajes más útiles",
+  "patristica": [
+    {
+      "pasaje": "2 Cor 1,5",
+      "autor": "San Juan Crisóstomo",
+      "obra": "Homilías sobre la segunda carta a los corintios",
+      "ref": "1,4",
+      "texto": "¿Qué alegría puedo tener tan grande como ser partícipe con Cristo y sufrir estas cosas por él?",
+      "url": "https://www.newadvent.org/fathers/220201.htm"
+    }
+  ]
 }

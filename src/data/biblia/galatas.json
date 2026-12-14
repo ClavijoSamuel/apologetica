@@ -16,7 +16,17 @@
       "objecion": "Luteranos, reformados y evangélicos leen Gálatas como el manifiesto contra cualquier papel de las obras en la justificación: «el hombre no es justificado por las obras de la ley, sino por la fe en Jesucristo» (2,16). Ven en la doctrina católica del mérito el mismo error de los judaizantes de Galacia.",
       "respuesta": "El conflicto de Gálatas es concreto: unos predicadores exigían a los cristianos venidos del paganismo que se circuncidaran y observaran la ley de Moisés para ser parte del pueblo de Dios (2,3-5.12-14; 5,2-4; 6,12-13). Pablo responde que la justificación viene por la fe en Cristo, no por la incorporación a Israel mediante la Ley. Las «obras de la ley» son, en este contexto, la circuncisión, el calendario judío y las leyes de pureza (4,10; 2,12). La Iglesia está de acuerdo: nadie se justifica por la Ley de Moisés, ni por obras hechas sin la gracia (Trento, Ses. VI, can. 1). Pero en la misma carta Pablo dice qué fe justifica: «en Cristo Jesús ni la circuncisión ni la incircuncisión valen nada, sino la fe que actúa por la caridad» (5,6), y advierte que «los que hacen tales cosas [las obras de la carne] no heredarán el Reino de Dios» (5,21). Los judaizantes no son los católicos: el Concilio de Jerusalén (Hch 15) les dio la misma respuesta que Pablo.",
       "apoyo": "Hch 15,1-29; Rom 3,28-30; Gál 2,11-21; 3,1-14; 4,10; 5,1-6.19-25; 6,7-10.15; Trento, Ses. VI, caps. 1 y 8 y can. 1; Declaración conjunta (1999), nn. 15-19 y 25; CIC 1987-1995.",
-      "replica": "«Pablo incluye todo intento de ganarse la salvación, también las obras morales». Respuesta: la Iglesia también lo rechaza: la salvación no se gana. Pero Pablo, en la misma carta, pide obras (5,13-6,10), dice que «cosecharéis lo que sembréis» (6,7-8) y que la fe actúa por la caridad (5,6). Lo que rechaza es la Ley como camino de justificación, no las obras de la caridad como fruto y crecimiento de la gracia."
+      "replica": "«Pablo incluye todo intento de ganarse la salvación, también las obras morales». Respuesta: la Iglesia también lo rechaza: la salvación no se gana. Pero Pablo, en la misma carta, pide obras (5,13-6,10), dice que «cosecharéis lo que sembréis» (6,7-8) y que la fe actúa por la caridad (5,6). Lo que rechaza es la Ley como camino de justificación, no las obras de la caridad como fruto y crecimiento de la gracia.",
+      "padres": [
+        {
+          "autor": "San Agustín",
+          "obra": "Sobre el espíritu y la letra",
+          "ref": "16 (9)",
+          "texto": "[La gracia se nos da] no porque hayamos cumplido la ley, sino para que podamos cumplirla.",
+          "url": "https://www.newadvent.org/fathers/1502.htm",
+          "nota": "Para Agustín, las «obras de la ley» no justifican; la gracia que justifica es la que hace capaz de obrar el bien."
+        }
+      ]
     },
     {
       "n": 2,
@@ -102,5 +112,15 @@
       "ficha": 3
     }
   ],
-  "solidosTitulo": "Los pasajes más sólidos"
+  "solidosTitulo": "Los pasajes más sólidos",
+  "patristica": [
+    {
+      "pasaje": "Gál 2,20",
+      "autor": "San Juan Crisóstomo",
+      "obra": "Comentario a la carta a los gálatas",
+      "ref": "2,20",
+      "texto": "Cada uno debe a Cristo, con justicia, una gran deuda de gratitud, como si hubiera venido solo por él.",
+      "url": "https://www.newadvent.org/fathers/23102.htm"
+    }
+  ]
 }

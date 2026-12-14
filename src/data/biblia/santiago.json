@@ -107,5 +107,15 @@
       "ficha": 4
     }
   ],
-  "solidosTitulo": "Los pasajes más sólidos"
+  "solidosTitulo": "Los pasajes más sólidos",
+  "patristica": [
+    {
+      "pasaje": "Sant 1–5",
+      "autor": "San Jerónimo",
+      "obra": "Carta 53, a Paulino",
+      "ref": "9",
+      "texto": "Los apóstoles Santiago, Pedro, Juan y Judas publicaron siete cartas, a la vez espirituales y concisas, breves y largas: breves en palabras, pero extensas en sustancia.",
+      "url": "https://www.newadvent.org/fathers/3001053.htm"
+    }
+  ]
 }
