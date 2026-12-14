@@ -174,7 +174,7 @@ const datos = { MISA, MISA_1962, POSTURAS };
       const i = pos[forma];
       const total = L.length;
       $('m-partes').innerHTML = L.map((m: any, k: number) => `<button type="button" data-i="${k}" aria-label="${k + 1}. ${esc(m.titulo)}" ${k === i ? 'aria-current="step"' : ''}>${k + 1}</button>`).join('');
-      $('m-partes').querySelectorAll('button').forEach((b) => b.addEventListener('click', () => { pos[forma] = Number((b as HTMLElement).dataset.i); pintar(); }));
+      $('m-partes').querySelectorAll('button').forEach((b) => b.addEventListener('click', () => { pos[forma] = Number((b as HTMLElement).dataset.i); pintar(); alInicio(); }));
       $('m-parte').innerHTML = cuerpo(L[i]);
       $('m-prog').style.width = `${((i + 1) / total) * 100}%`;
       $('m-cont').textContent = `${i + 1} de ${total}`;
@@ -182,7 +182,18 @@ const datos = { MISA, MISA_1962, POSTURAS };
       ($('m-sig') as HTMLButtonElement).disabled = i === total - 1;
       if (enfocar) $('m-parte').focus({ preventScroll: true });
     };
-    const mover = (d: number) => { const k = pos[forma] + d; if (k >= 0 && k < lista().length) { pos[forma] = k; pintar(); } };
+    // Al cambiar de paso, si el comienzo del paso nuevo ha quedado fuera de la pantalla
+    // (pasos largos con el texto a doble columna), se sube hasta la barra de progreso.
+    const alInicio = () => {
+      const barra = document.querySelector('.pg-misa .mbarra') as HTMLElement;
+      const arriba = barra.getBoundingClientRect().top;
+      if (arriba < 0 || arriba > window.innerHeight * 0.5) {
+        const suave = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        window.scrollTo({ top: window.scrollY + arriba - 12, behavior: suave ? 'smooth' : 'auto' });
+      }
+      $('m-parte').focus({ preventScroll: true });
+    };
+    const mover = (d: number) => { const k = pos[forma] + d; if (k >= 0 && k < lista().length) { pos[forma] = k; pintar(); alInicio(); } };
     const ponerForma = (f: string, guardar = true) => {
       if (!listas[f]) return;
       forma = f;
