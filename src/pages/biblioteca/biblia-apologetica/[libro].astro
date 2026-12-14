@@ -3,7 +3,7 @@ import Base from '../../../layouts/Base.astro';
 import Encabezado from '../../../components/Encabezado.astro';
 import Filete from '../../../components/Filete.astro';
 import Fuerza from '../../../components/Fuerza.astro';
-import { LIBROS, NIVELES, type Libro, type Nivel } from '../../../data/biblia';
+import { LIBROS, NIVELES, TEMAS, type Libro, type Nivel } from '../../../data/biblia';
 import { url } from '../../../lib/url';
 
 export function getStaticPaths() {
@@ -55,6 +55,7 @@ const PARTES = [
             <p class="pasaje">{f.pasaje}</p>
             <h2>{f.tema}</h2>
             <Fuerza nivel={f.nivel} texto={f.fuerza} />
+            {f.temas?.length && <p class="temas-ficha">{f.temas.map((t) => <a href={url(`/biblioteca/biblia-apologetica/temas/${t}`)}>{TEMAS[t].nombre}</a>)}</p>}
           </div>
         </header>
         <div class="partes">
@@ -126,6 +127,8 @@ const PARTES = [
 </Base>
 
 <style>
+  .temas-ficha { margin: 0.5rem 0 0; display: flex; flex-wrap: wrap; gap: 0.3rem 0.5rem; }
+  .temas-ficha a { font-family: var(--capitales); font-size: 0.64rem; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; border: 1px solid var(--linea); padding: 0.1rem 0.45rem; border-radius: 2px; }
   .indice { max-width: 56rem; margin: 0 auto; }
   .indice-cab { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.8rem; margin-bottom: 0.8rem; }
   .indice h2 { margin: 0; font-size: 1.7rem; }

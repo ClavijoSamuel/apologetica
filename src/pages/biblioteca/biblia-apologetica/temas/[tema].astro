@@ -1,0 +1,59 @@
+---
+import Base from '../../../../layouts/Base.astro';
+import Encabezado from '../../../../components/Encabezado.astro';
+import Fuerza from '../../../../components/Fuerza.astro';
+import { LIBROS, TEMAS, type Tema } from '../../../../data/biblia';
+import { url } from '../../../../lib/url';
+
+export function getStaticPaths() {
+  return (Object.keys(TEMAS) as Tema[]).map((tema) => ({ params: { tema }, props: { tema } }));
+}
+const { tema } = Astro.props as { tema: Tema };
+const info = TEMAS[tema];
+const grupos = LIBROS.map((libro) => ({ libro, fichas: libro.fichas.filter((f) => f.temas?.includes(tema)) })).filter((g) => g.fichas.length);
+const total = grupos.reduce((n, g) => n + g.fichas.length, 0);
+const otros = (Object.keys(TEMAS) as Tema[]).filter((t) => t !== tema);
+---
+<Base titulo={`${info.nombre} · Biblia Apologética`} descripcion={info.descripcion}>
+  <Encabezado titulo={info.nombre} antetitulo="Biblia Apologética · Por temas">
+    <p>{info.descripcion}</p>
+    <p><a href={url('/biblioteca/biblia-apologetica')}>← Biblia Apologética</a> · {total} {total === 1 ? 'ficha' : 'fichas'} en {grupos.length} {grupos.length === 1 ? 'libro' : 'libros'}</p>
+  </Encabezado>
+
+  <section class="contenedor">
+    <div class="lamina lista">
+      {grupos.map(({ libro, fichas }) => (
+        <section class="libro">
+          <h2><a href={url(`/biblioteca/biblia-apologetica/${libro.slug}`)}>{libro.libro}</a></h2>
+          <ol>
+            {fichas.map((f) => (
+              <li>
+                <a href={url(`/biblioteca/biblia-apologetica/${libro.slug}#ficha-${f.n}`)}><span class="pas">{f.pasaje}</span><span class="tem">{f.tema}</span></a>
+                <Fuerza nivel={f.nivel} />
+              </li>
+            ))}
+          </ol>
+        </section>
+      ))}
+    </div>
+  </section>
+
+  <section class="contenedor seccion">
+    <div class="seccion-titulo"><span class="etiqueta">Otros temas</span></div>
+    <ul class="otros">
+      {otros.map((t) => <li><a href={url(`/biblioteca/biblia-apologetica/temas/${t}`)}>{TEMAS[t].nombre}</a></li>)}
+    </ul>
+  </section>
+</Base>
+
+<style>
+  .lista { max-width: 52rem; margin: 0 auto; display: grid; gap: 1.6rem; }
+  .libro h2 { font-size: 1.5rem; margin: 0 0 0.5rem; border-bottom: 1px solid var(--linea); padding-bottom: 0.3rem; }
+  .libro ol { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.45rem; }
+  .libro li { display: grid; grid-template-columns: 1fr auto; gap: 0.8rem; align-items: baseline; }
+  .libro li a { display: grid; grid-template-columns: 10rem 1fr; gap: 0.8rem; text-decoration: none; }
+  .pas { font-family: var(--capitales); font-size: 0.8rem; letter-spacing: 0.05em; color: var(--oro); }
+  .tem { font-size: 1.05rem; }
+  .otros { list-style: none; padding: 0; margin: 0 auto; max-width: 52rem; display: flex; flex-wrap: wrap; gap: 0.5rem 1.2rem; justify-content: center; }
+  @media (max-width: 640px) { .libro li { grid-template-columns: 1fr; gap: 0.2rem; } .libro li a { grid-template-columns: 1fr; gap: 0.1rem; } }
+</style>

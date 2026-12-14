@@ -2,11 +2,14 @@
 import Base from '../../../layouts/Base.astro';
 import Encabezado from '../../../components/Encabezado.astro';
 import Fuerza from '../../../components/Fuerza.astro';
-import { LIBROS, CANON, NIVELES, type Nivel } from '../../../data/biblia';
+import { LIBROS, CANON, NIVELES, TEMAS, PREGUNTAS, type Nivel, type Tema } from '../../../data/biblia';
 import { url } from '../../../lib/url';
 import { SITE } from '../../../config';
 
 const disponible = new Map(LIBROS.map((l) => [l.libro, l]));
+const porSlug = new Map(LIBROS.map((l) => [l.slug, l]));
+const cuentaTema = (t: Tema) => LIBROS.reduce((n, l) => n + l.fichas.filter((f) => f.temas?.includes(t)).length, 0);
+const totalFichas = LIBROS.reduce((n, l) => n + l.fichas.length, 0);
 ---
 <Base titulo="Biblia Apologética" descripcion="La Sagrada Escritura explicada apologéticamente, libro a libro: objeciones, respuesta católica, fuentes patrísticas y magisteriales, y alcance de cada argumento.">
   <Encabezado titulo="Biblia Apologética" antetitulo="Biblioteca" latin="Scrutamini Scripturas">
@@ -14,6 +17,52 @@ const disponible = new Map(LIBROS.map((l) => [l.libro, l]));
   </Encabezado>
 
   <section class="contenedor">
+    <nav class="entradas" aria-label="Formas de consultar la Biblia Apologética">
+      <a class="puerta lamina" href="#libros"><span class="etiqueta">Por libro</span><strong>Los 73 libros</strong><span>{totalFichas} fichas, del Génesis al Apocalipsis, con la lectura de los Padres en cada libro.</span></a>
+      <a class="puerta lamina" href="#temas"><span class="etiqueta">Por tema</span><strong>{Object.keys(TEMAS).length} temas</strong><span>Eucaristía, María, Pedro, justificación, purgatorio… todas las fichas de un mismo asunto, reunidas.</span></a>
+      <a class="puerta lamina" href="#preguntas"><span class="etiqueta">Por pregunta</span><strong>Preguntas frecuentes</strong><span>Las dudas más habituales, con acceso directo a la ficha que las responde.</span></a>
+    </nav>
+  </section>
+
+  <section class="contenedor seccion" id="preguntas">
+    <div class="seccion-titulo"><span class="etiqueta">Por pregunta</span><h2>Preguntas frecuentes</h2></div>
+    <ul class="preguntas">
+      {PREGUNTAS.map((q) => {
+        const l = porSlug.get(q.libro);
+        const f = l?.fichas.find((x) => x.n === q.ficha);
+        return l && f ? <li><a href={url(`/biblioteca/biblia-apologetica/${l.slug}#ficha-${f.n}`)}><strong>{q.pregunta}</strong><span>{f.pasaje} · {f.tema}</span></a></li> : null;
+      })}
+    </ul>
+  </section>
+
+  <section class="contenedor seccion" id="temas">
+    <div class="seccion-titulo"><span class="etiqueta">Por tema</span><h2>Temas doctrinales</h2><p>Cada ficha está clasificada en uno o varios temas.</p></div>
+    <ul class="temas">
+      {(Object.keys(TEMAS) as Tema[]).map((t) => (
+        <li><a href={url(`/biblioteca/biblia-apologetica/temas/${t}`)}><strong>{TEMAS[t].nombre} <span>{cuentaTema(t)}</span></strong><em>{TEMAS[t].descripcion}</em></a></li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="contenedor seccion" id="libros">
+    <div class="seccion-titulo"><span class="etiqueta">Libros</span><h2>Antiguo y Nuevo Testamento</h2><p>Los 73 libros del canon católico, del Génesis al Apocalipsis.</p></div>
+    <div class="canon">
+      {CANON.map(([grupo, libros]) => (
+        <div class="grupo">
+          <h3>{grupo}</h3>
+          <ul>
+            {libros.map((nombre) => {
+              const l = disponible.get(nombre);
+              return l ? (
+                <li class="si"><a href={url(`/biblioteca/biblia-apologetica/${l.slug}`)}>{nombre} <span>{l.fichas.length} {l.fichas.length === 1 ? "ficha" : "fichas"}</span></a></li>
+              ) : <li class="no">{nombre}</li>;
+            })}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </section>
+  <section class="contenedor seccion">
     <div class="como lamina">
       <h2>Cómo leer las fichas</h2>
       <p>Cada pasaje sigue la misma estructura: <strong>objeción</strong> (indicando qué corriente la sostiene), <strong>respuesta católica</strong>, <strong>fuentes</strong> en la Escritura, los Padres y el Magisterio, y <strong>debate</strong>, con la réplica habitual y su respuesta. Cada ficha indica además el alcance del argumento:</p>
@@ -38,27 +87,25 @@ const disponible = new Map(LIBROS.map((l) => [l.libro, l]));
     </div>
   </section>
 
-  <section class="contenedor seccion">
-    <div class="seccion-titulo"><span class="etiqueta">Libros</span><h2>Antiguo y Nuevo Testamento</h2><p>Los 73 libros del canon católico, del Génesis al Apocalipsis.</p></div>
-    <div class="canon">
-      {CANON.map(([grupo, libros]) => (
-        <div class="grupo">
-          <h3>{grupo}</h3>
-          <ul>
-            {libros.map((nombre) => {
-              const l = disponible.get(nombre);
-              return l ? (
-                <li class="si"><a href={url(`/biblioteca/biblia-apologetica/${l.slug}`)}>{nombre} <span>{l.fichas.length} {l.fichas.length === 1 ? "ficha" : "fichas"}</span></a></li>
-              ) : <li class="no">{nombre}</li>;
-            })}
-          </ul>
-        </div>
-      ))}
-    </div>
-  </section>
 </Base>
 
 <style>
+  .entradas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
+  .puerta { display: grid; gap: 0.35rem; text-decoration: none; color: inherit; }
+  .puerta strong { font-family: var(--titulares); font-size: 1.5rem; color: inherit; }
+  .puerta span:last-child { color: var(--tinta-suave); font-size: 1rem; }
+  .puerta:hover strong { text-decoration: underline; }
+  .preguntas { list-style: none; padding: 0; margin: 0 auto; max-width: 56rem; display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem 2rem; }
+  .preguntas a { display: grid; gap: 0.1rem; text-decoration: none; padding: 0.4rem 0; border-bottom: 1px solid var(--linea); }
+  .preguntas strong { font-size: 1.1rem; }
+  .preguntas span { font-size: 0.9rem; color: var(--tinta-suave); }
+  .temas { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem 2rem; }
+  .temas a { display: grid; gap: 0.15rem; text-decoration: none; }
+  .temas strong { font-family: var(--titulares); font-size: 1.25rem; }
+  .temas strong span { font-family: var(--capitales); font-size: 0.62rem; letter-spacing: 0.12em; color: var(--oro); margin-left: 0.2rem; }
+  .temas em { font-size: 0.95rem; color: var(--tinta-suave); }
+  @media (max-width: 860px) { .entradas, .temas { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 560px) { .entradas, .temas, .preguntas { grid-template-columns: 1fr; } }
   .como { max-width: 50rem; margin: 0 auto; }
   .como h2 { margin-top: 0.4rem; font-size: 1.8rem; }
   .niveles { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; gap: 0.5rem; }
