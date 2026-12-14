@@ -64,6 +64,17 @@ const PARTES = [
               <p>{f[k]}</p>
             </section>
           ))}
+          {f.padres?.length && (
+            <section class="parte padres">
+              <h3>Testimonio de los Padres</h3>
+              {f.padres.map((t) => (
+                <figure>
+                  <blockquote>«{t.texto}»</blockquote>
+                  <figcaption>{t.autor}, <cite>{t.obra}</cite> {t.ref} · <a href={t.url} target="_blank" rel="noopener">texto completo</a>{t.nota && <span class="nota-padre"> {t.nota}</span>}</figcaption>
+                </figure>
+              ))}
+            </section>
+          )}
         </div>
         <a class="arriba" href="#indice">↑ Índice</a>
       </article>
@@ -124,6 +135,10 @@ const PARTES = [
   .parte.objecion p { padding-left: 0.9rem; border-left: 2px solid var(--linea); color: var(--tinta-suave); }
   .parte.respuesta p { padding-left: 0.9rem; border-left: 2px solid var(--oro); }
   .parte.apoyo p { font-size: 1.02rem; font-style: italic; }
+  .padres figure { margin: 0 0 0.9rem; padding: 0.2rem 0 0 0.9rem; border-left: 2px solid var(--burdeos); }
+  .padres blockquote { margin: 0; line-height: 1.6; font-style: italic; }
+  .padres figcaption { margin-top: 0.25rem; font-size: 0.92rem; color: var(--tinta-suave); }
+  .padres .nota-padre { display: block; font-style: italic; }
   .arriba { display: inline-block; margin-top: 0.8rem; font-size: 0.9rem; }
 
   .tabla { list-style: none; margin: 0 auto; padding: 0; max-width: 56rem; }

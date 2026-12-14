@@ -27,7 +27,16 @@
       "objecion": "Los protestantes sostienen que en el Nuevo Testamento no hay una jerarquía de tres grados (obispo, presbítero, diácono): «presbítero» y «obispo» son el mismo oficio (Hch 20,17.28; Tit 1,5-7), y la estructura posterior sería una evolución humana. El propio san Jerónimo lo afirmó (Carta 146,1, a Evángelo).",
       "respuesta": "El culto de Israel tenía una jerarquía establecida por Dios: sumo sacerdote, sacerdotes organizados en veinticuatro turnos (1 Cr 24,1-19) y levitas que los auxiliaban (23,28-32). Esa organización seguía vigente en tiempos de Jesús: Zacarías sirve «en el turno de Abías» (Lc 1,5-9; cf. 1 Cr 24,10). En el Nuevo Testamento aparecen apóstoles con autoridad (Mt 16,18-19; Hch 15), presbíteros nombrados (Hch 14,23; Tit 1,5), un «obispo» o supervisor (1 Tim 3,1-7) y diáconos (Hch 6,1-6; 1 Tim 3,8-13). A comienzos del siglo II, san Ignacio de Antioquía habla de un obispo con presbíteros y diáconos en cada Iglesia (Magnesios 6,1; Esmirniotas 8,1), y la tradición ve en la triple jerarquía del Templo una figura de la Iglesia (san Jerónimo, Carta 146,2). Hay que reconocer que «obispo» y «presbítero» se usan casi como sinónimos en el Nuevo Testamento y que la distinción se consolidó en el siglo II; la Iglesia lo entiende como un desarrollo bajo la guía del Espíritu, con Timoteo y Tito como figuras de supervisión sobre presbíteros (1 Tim 5,17-22; Tit 1,5).",
       "apoyo": "1 Cr 24,1-19; Lc 1,5-9; Hch 6,1-6; 14,23; 1 Tim 3,1-13; Tit 1,5; san Ignacio de Antioquía, Magnesios 6,1; san Jerónimo, Carta 146,1-2; Lumen gentium 28; CIC 1554 y 1593.",
-      "replica": "«Si Jerónimo dice que obispo y presbítero eran lo mismo, no hay tres grados desde los apóstoles». Respuesta: la Iglesia reconoce la fluidez terminológica inicial; sostiene que la función de supervisión apostólica (Timoteo y Tito) está presente desde el principio y que Ignacio atestigua el episcopado monárquico hacia el año 107. Es un debate real entre historiadores y conviene presentarlo con matices."
+      "replica": "«Si Jerónimo dice que obispo y presbítero eran lo mismo, no hay tres grados desde los apóstoles». Respuesta: la Iglesia reconoce la fluidez terminológica inicial; sostiene que la función de supervisión apostólica (Timoteo y Tito) está presente desde el principio y que Ignacio atestigua el episcopado monárquico hacia el año 107. Es un debate real entre historiadores y conviene presentarlo con matices.",
+      "padres": [
+        {
+          "autor": "San Ignacio de Antioquía",
+          "obra": "Carta a los esmirniotas",
+          "ref": "8,1-2",
+          "texto": "Donde aparezca el obispo, allí esté la comunidad […]. No es lícito sin el obispo ni bautizar ni celebrar el ágape.",
+          "url": "https://www.newadvent.org/fathers/0109.htm"
+        }
+      ]
     },
     {
       "n": 3,

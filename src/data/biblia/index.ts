@@ -5,9 +5,19 @@
 const ARCHIVOS = import.meta.glob<{ default: unknown }>('./*.json', { eager: true });
 
 export type Nivel = 'solido' | 'complementario' | 'fragil';
+/** Texto breve de un Padre de la Iglesia, cotejado con una edición publicada. */
+export interface TextoPadre {
+  autor: string; obra: string; ref: string;
+  /** Traducción española del pasaje (a partir de la edición enlazada). */
+  texto: string;
+  /** Enlace al texto completo. */
+  url: string;
+  nota?: string;
+}
 export interface Ficha {
   n: number; pasaje: string; tema: string; fuerza: string; nivel: Nivel;
   objecion: string; respuesta: string; apoyo: string; replica: string;
+  padres?: TextoPadre[];
 }
 export interface Libro {
   slug: string; libro: string; abreviatura: string; seccion: string;

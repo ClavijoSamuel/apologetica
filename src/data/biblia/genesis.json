@@ -38,7 +38,16 @@
       "objecion": "Los protestantes aceptan el sentido mesiánico (el «linaje» de la mujer es Cristo) y niegan que el texto hable de María. Subrayan que el hebreo dice «él» (hû’) y no «ella», como la Vulgata (ipsa). Algunos añaden que la Mujer es Eva y el «linaje» la humanidad.",
       "respuesta": "El sentido primario es el Redentor, linaje de la mujer (CIC 410). Conviene reconocer que el hebreo apunta a una persona masculina y que los LXX usan autós («él»), aunque «descendencia» es neutro en griego, lo que sugiere un individuo. Aun así, la Mujer queda unida a su linaje y a su victoria: la Tradición la lee como María, Nueva Eva, a la luz de Jn 2,4 y 19,26 (Jesús la llama «Mujer») y de Ap 12 (la Mujer frente a la «serpiente antigua», 12,9).",
       "apoyo": "san Justino, Diálogo con Trifón 100; san Ireneo, Contra los herejes III,22,4 y V,19,1; Lc 1,28.38; Pío IX, Ineffabilis Deus (1854); CIC 410-411, 489 y 494.",
-      "replica": "«En el texto no hay nada de María». Respuesta: es cierto en la letra; la lectura mariana es canónica y patrística, y se ve a la luz de Lc 1 y Ap 12. El argumento de la «enemistad total» (’êbāh) como prueba directa de la Inmaculada Concepción es una inferencia de congruencia teológica, no exégesis directa: preséntalo como tal."
+      "replica": "«En el texto no hay nada de María». Respuesta: es cierto en la letra; la lectura mariana es canónica y patrística, y se ve a la luz de Lc 1 y Ap 12. El argumento de la «enemistad total» (’êbāh) como prueba directa de la Inmaculada Concepción es una inferencia de congruencia teológica, no exégesis directa: preséntalo como tal.",
+      "padres": [
+        {
+          "autor": "San Ireneo de Lyon",
+          "obra": "Contra las herejías",
+          "ref": "III,22,4",
+          "texto": "El nudo de la desobediencia de Eva fue desatado por la obediencia de María; pues lo que la virgen Eva ató por su incredulidad, la Virgen María lo desató por su fe.",
+          "url": "https://www.newadvent.org/fathers/0103322.htm"
+        }
+      ]
     },
     {
       "n": 4,
@@ -104,7 +113,16 @@
       "objecion": "Los protestantes ven en Melquisedec una figura del sacerdocio único de Cristo (Sal 110,4; Heb 7), entienden el pan y el vino como hospitalidad y no como sacrificio, y oponen Heb 7,24-27 y 10,10-14 («una vez para siempre») a la Misa.",
       "respuesta": "El texto dice que Melquisedec «sacó pan y vino», que era «sacerdote del Dios Altísimo» y que bendijo a Abraham. Hebreos 7 argumenta desde el sacerdocio, la bendición, el diezmo y la ausencia de genealogía; no menciona el pan y el vino. La lectura eucarística procede de la Tradición: ya san Cipriano la aplica en el siglo III (Carta 63,4) y Trento la recoge (Ses. XXII, cap. 1). Cristo instituye la Eucaristía con pan y vino (Lc 22,19-20), y el Canon Romano evoca «el sacrificio de Melquisedec, tu sumo sacerdote».",
       "apoyo": "Sal 110,4; Heb 5,6-10; 6,20; 7; Mal 1,11; 1 Cor 10,16-21; Clemente de Alejandría, Stromata IV,25; san Cipriano, Carta 63,4; CIC 1333, 1544 y 1366-1367.",
-      "replica": "Heb 10,10-14: «una vez para siempre». Respuesta: la Misa no repite el sacrificio del Calvario, lo hace presente de modo sacramental (CIC 1362-1367; cf. Lc 22,19 y 1 Cor 11,26, anamnesis)."
+      "replica": "Heb 10,10-14: «una vez para siempre». Respuesta: la Misa no repite el sacrificio del Calvario, lo hace presente de modo sacramental (CIC 1362-1367; cf. Lc 22,19 y 1 Cor 11,26, anamnesis).",
+      "padres": [
+        {
+          "autor": "San Cipriano de Cartago",
+          "obra": "Carta 63 (62 en la numeración de la edición inglesa)",
+          "ref": "4",
+          "texto": "«Melquisedec, rey de Salén, presentó pan y vino» […]. Cristo ofreció lo mismo que había ofrecido Melquisedec, es decir, pan y vino.",
+          "url": "https://www.newadvent.org/fathers/050662.htm"
+        }
+      ]
     },
     {
       "n": 10,
