@@ -105,6 +105,12 @@ function init(contenedor) {
   fijos.cingulo.position.set(-9.45, 0.99, 1.55); fijos.cingulo.rotation.set(Math.PI / 2, 0, 0.2);
   fijos.vinajeras.position.set(7.0, 0.965, 1.25); fijos.aguamanil.position.set(7.6, 0.965, 1.2); fijos.bandeja.position.set(8.25, 0.965, 1.2);
   Object.values(fijos).forEach(o => escena.add(o));
+  // reclinatorio de la comunión, ante el presbiterio (los fieles comulgan de rodillas)
+  const reclinatorio = new THREE.Group(), tabla = (w, h, d, m, x, y, z) => { const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m); b.position.set(x, y, z); b.castShadow = b.receiveShadow = true; reclinatorio.add(b); };
+  tabla(0.95, 0.06, 0.75, M.maderaOsc, 0, 0.03, 1.8); tabla(0.9, 0.06, 0.7, M.alfombra, 0, 0.09, 1.8);
+  [-0.43, 0.43].forEach(x => tabla(0.06, 0.72, 0.06, M.maderaOsc, x, 0.36, 1.3));
+  tabla(1.0, 0.05, 0.2, M.maderaOsc, 0, 0.74, 1.3); tabla(0.86, 0.5, 0.025, M.madera, 0, 0.36, 1.3); tabla(0.95, 0.04, 0.05, M.maderaOsc, 0, 0.06, 1.42);
+  escena.add(reclinatorio);
 
   // Personajes
   const mon = persona('monaguillo', { piel: 0, pelo: 0x2e1c10 });
@@ -122,7 +128,7 @@ function init(contenedor) {
   composer.addPass(bloom);
   composer.addPass(new OutputPass());
 
-  R = { din, renderer, escena, camara, composer, bloom, contenedor, sol, luzVelas, luzLampara, haloLamp, llamas, polvo, pv, anillo, disco, fijos, mon, sac, fieles: [], npc: new Map(), ultimo: 0, camX: 0 };
+  R = { reclinatorio, din, renderer, escena, camara, composer, bloom, contenedor, sol, luzVelas, luzLampara, haloLamp, llamas, polvo, pv, anillo, disco, fijos, mon, sac, fieles: [], npc: new Map(), ultimo: 0, camX: 0 };
   resize();
   return true;
 }
@@ -173,32 +179,46 @@ function frame(ST, PASOS, ZONAS, t, info) {
   const dxm = mx - mon.raiz.position.x, dzm = mz - mon.raiz.position.z;
   mon.raiz.position.set(mx, alturaSuelo(mx, mz), mz);
   if (q.mov && Math.hypot(dxm, dzm) > 1e-4) mon.yawObj = Math.atan2(-dxm, -dzm);
+  else if (!q.mov && q.yawFijo != null) mon.yawObj = q.yawFijo;
   else if (!q.mov) mon.yawObj = q.dir === 'front' ? Math.PI : (mon.yawObj !== undefined && Math.abs(mon.yawObj) > 0.01 && q.lock <= 0 && !q.kneel && !q.bow ? mon.yawObj * 0.9 : 0);
   mon.raiz.rotation.y = angulo(mon.raiz.rotation.y, mon.yawObj || 0, 0.18);
   mon.calle.visible = !q.traje; mon.sotana.visible = mon.roquete.visible = mon.encaje.visible = q.traje; mon.zapatos.forEach(z => { z.visible = q.traje; });
   mon.mangasBlancas.forEach(m => { m.material = q.traje ? m.userData.blanca : mon.mangaCalle; });
-  mon.bajar = q.kneel ? -0.4 : 0;
+  // gesto en curso (genuflexión, coger, ofrecer, verter, dejar): 0 → 1 → 0
+  const A = q.anim, at = A && A.tipo, ak = A ? Math.sin(Math.min(1, A.t / A.dur) * Math.PI) : 0, genu = at === 'genu' ? Math.min(1, ak * 1.7) : 0;
+  mon.bajar = q.kneel ? -0.4 : -0.3 * genu;
   const bow = q.bow > 0 ? Math.sin(Math.min(1, q.bow / 400) * Math.PI) : 0;
-  mon.sup.rotation.x = lerp(mon.sup.rotation.x, -bow * 0.75, 0.3);
+  const alcanzar = at === 'coger' || at === 'dejar' ? ak : 0;
+  mon.sup.rotation.x = lerp(mon.sup.rotation.x, -bow * 0.75 - alcanzar * 0.38, 0.3);
   ponerObjeto(mon, q.item);
   animar(mon, q.mov, dt, t);
-  // brazo derecho: lleva el objeto delante
-  const llevar = !!q.item, tender = q.tend > 0;
-  mon.bR.rotation.x = lerp(mon.bR.rotation.x, tender ? 1.25 : llevar ? 0.9 : (q.mov ? Math.sin(mon.fase) * 0.35 : 0), 0.25);
-  mon.bR.rotation.z = lerp(mon.bR.rotation.z, llevar ? -0.15 : 0.08, 0.25);
-  mon.objeto.rotation.set(-mon.bR.rotation.x, 0, q.ring > 0 ? Math.sin(q.ring / 28) * 0.6 : 0);
-  if (q.kneel && !llevar) { mon.bL.rotation.x = 0.6; mon.bR.rotation.x = 0.6; mon.bL.rotation.z = 0.35; mon.bR.rotation.z = -0.35; }
+  if (genu > 0) { mon.piernas.forEach((p, i) => { if (p.isGroup) p.rotation.x = (i ? -0.9 : 0.6) * genu; }); mon.cabeza.rotation.x = lerp(mon.cabeza.rotation.x, -0.3 * genu, 0.3); } else if (mon.cabeza.rotation.x) mon.cabeza.rotation.x = lerp(mon.cabeza.rotation.x, 0, 0.3);
+  // brazos: llevar, tender la bandeja, ofrecer, verter
+  const llevar = !!q.item, sostener = q.item === 'bandeja' && ST.i === 15 && !q.mov && q.yawFijo != null;
+  let brR = q.mov ? Math.sin(mon.fase) * 0.35 : 0, brL = null, zR = 0.08, zL = null, verterK = 0;
+  if (llevar) { brR = 0.9; zR = -0.15; }
+  if (sostener || q.tend > 0) { brR = 1.35; zR = -0.25; }
+  if (at === 'coger' || at === 'dejar') { brR = 0.5 + 0.8 * ak; zR = -0.1; }
+  if (at === 'ofrecer') { brR = 0.9 + 0.55 * ak; brL = 0.3 + 0.9 * ak; zR = -0.25; zL = 0.25; }
+  if (at === 'verter') { brR = 1.25; brL = 1.1; zR = -0.3; zL = 0.3; verterK = ak; }
+  if (genu > 0 || (q.kneel && !llevar)) { brR = brL = 0.65; zR = -0.38; zL = 0.38; }
+  mon.bR.rotation.x = lerp(mon.bR.rotation.x, brR, 0.25); mon.bR.rotation.z = lerp(mon.bR.rotation.z, zR, 0.25);
+  if (brL !== null) { mon.bL.rotation.x = lerp(mon.bL.rotation.x, brL, 0.25); mon.bL.rotation.z = lerp(mon.bL.rotation.z, zL, 0.25); }
+  mon.objeto.rotation.set(-mon.bR.rotation.x, 0, q.ring > 0 ? Math.sin(q.ring / 28) * 0.6 : -verterK * 1.1);
 
   // ---- sacerdote ----
   const s = ST.s, sac = R.sac, sx = aX(s.x), sz = aZ(s.y);
   const dxs = sx - sac.raiz.position.x, dzs = sz - sac.raiz.position.z;
   sac.raiz.position.set(sx, alturaSuelo(sx, sz), sz);
   if (s.mov && Math.hypot(dxs, dzs) > 1e-4) sac.yawObj = Math.atan2(-dxs, -dzs);
-  else if (!s.mov) sac.yawObj = s.x > 700 && Math.abs(s.y - 346) < 12 ? Math.PI - 0.4 : s.mira === 'pueblo' ? Math.PI : (s.vestido ? 0 : Math.PI * 0.5);
+  else if (!s.mov) sac.yawObj = s.x > 700 && Math.abs(s.y - 346) < 12 ? Math.PI - 0.4 : s.mira === 'pueblo' ? Math.PI : s.mira === 'derecha' ? -Math.PI / 2 : (s.vestido ? 0 : Math.PI * 0.5);
   sac.raiz.rotation.y = angulo(sac.raiz.rotation.y, sac.yawObj || 0, 0.12);
   sac.casulla.visible = s.vestido;
   sac.pose = s.pose !== 'normal' ? s.pose : null;
+  const sg = s.genu ? Math.min(1, Math.sin(Math.min(1, s.genu.t / s.genu.dur) * Math.PI) * 1.7) : 0;
+  sac.bajar = -0.3 * sg;
   animar(sac, s.mov, dt, t);
+  if (sg > 0) sac.piernas.forEach((p, i) => { if (p.isGroup) p.rotation.x = (i ? -0.9 : 0.6) * sg; });
   const P = s.pose, k = 0.15;
   const incl = P === 'cabeza' ? -0.28 : P === 'inclina' ? -0.75 : 0;
   sac.sup.rotation.x = lerp(sac.sup.rotation.x, incl, 0.12);
@@ -207,7 +227,10 @@ function frame(ST, PASOS, ZONAS, t, info) {
   if (!sac.copon) { sac.copon = objeto('caliz'); sac.copon.scale.setScalar(1.1); sac.bL.userData.mano.add(sac.copon); sac.copon.position.set(0, 0.02, -0.04); }
   sac.copon.visible = P === 'comulga';
   if (P === 'bendice') { const c = Math.sin(t / 380); sac.bR.rotation.x = lerp(sac.bR.rotation.x, 2.1 + c * 0.25, k); sac.bR.rotation.z = lerp(sac.bR.rotation.z, Math.cos(t / 380) * 0.3, k); sac.bL.rotation.x = lerp(sac.bL.rotation.x, 0.9, k); sac.bL.rotation.z = lerp(sac.bL.rotation.z, 0.3, k); }
-  else if (P === 'comulga') { sac.bL.rotation.x = lerp(sac.bL.rotation.x, 1.1, k); sac.bL.rotation.z = lerp(sac.bL.rotation.z, 0.25, k); sac.bR.rotation.x = lerp(sac.bR.rotation.x, 1.35, k); sac.bR.rotation.z = lerp(sac.bR.rotation.z, -0.2, k); }
+  else if (P === 'comulga') { const da = ST.npc.some(n => n.est === 'recibe'); sac.bL.rotation.x = lerp(sac.bL.rotation.x, 1.1, k); sac.bL.rotation.z = lerp(sac.bL.rotation.z, 0.25, k); sac.bR.rotation.x = lerp(sac.bR.rotation.x, da ? 1.55 : 1.3, k); sac.bR.rotation.z = lerp(sac.bR.rotation.z, -0.2, k); sac.sup.rotation.x = lerp(sac.sup.rotation.x, da ? -0.22 : 0, k); }
+  else if (P === 'recibe') { sac.bL.rotation.x = lerp(sac.bL.rotation.x, 1.0, k); sac.bR.rotation.x = lerp(sac.bR.rotation.x, 1.0, k); sac.bL.rotation.z = lerp(sac.bL.rotation.z, 0.3, k); sac.bR.rotation.z = lerp(sac.bR.rotation.z, -0.3, k); }
+  else if (P === 'lavabo') { sac.bL.rotation.x = lerp(sac.bL.rotation.x, 1.15, k); sac.bR.rotation.x = lerp(sac.bR.rotation.x, 1.15, k); sac.bL.rotation.z = lerp(sac.bL.rotation.z, 0.42, k); sac.bR.rotation.z = lerp(sac.bR.rotation.z, -0.42, k); sac.sup.rotation.x = lerp(sac.sup.rotation.x, -0.15, k); }
+  else if (sg > 0) { sac.bL.rotation.x = lerp(sac.bL.rotation.x, 0.65, k); sac.bR.rotation.x = lerp(sac.bR.rotation.x, 0.65, k); sac.bL.rotation.z = lerp(sac.bL.rotation.z, 0.38, k); sac.bR.rotation.z = lerp(sac.bR.rotation.z, -0.38, k); }
   else if (P === 'manos') { sac.bL.rotation.x = lerp(sac.bL.rotation.x, 1.25, k); sac.bR.rotation.x = lerp(sac.bR.rotation.x, 1.25, k); sac.bL.rotation.z = lerp(sac.bL.rotation.z, -0.2, k); sac.bR.rotation.z = lerp(sac.bR.rotation.z, 0.2, k); }
   else if (P === 'hostia' || P === 'caliz') { sac.bL.rotation.x = lerp(sac.bL.rotation.x, 2.7, k); sac.bR.rotation.x = lerp(sac.bR.rotation.x, 2.7, k); sac.bL.rotation.z = lerp(sac.bL.rotation.z, 0.18, k); sac.bR.rotation.z = lerp(sac.bR.rotation.z, -0.18, k); }
   else { sac.bR.rotation.x = lerp(sac.bR.rotation.x, s.mov ? Math.sin(sac.fase) * 0.3 : 0.35, k); sac.bL.rotation.x = lerp(sac.bL.rotation.x, s.mov ? -Math.sin(sac.fase) * 0.3 : 0.35, k); sac.bR.rotation.z = lerp(sac.bR.rotation.z, 0.08, k); }
@@ -237,10 +260,14 @@ function frame(ST, PASOS, ZONAS, t, info) {
     F.raiz.position.set(nx, 0, nz);
     if (mov && Math.hypot(dx, dz) > 1e-4) F.yawObj = Math.atan2(-dx, -dz); else if (!mov) F.yawObj = 0;
     F.raiz.rotation.y = angulo(F.raiz.rotation.y, F.yawObj || 0, 0.15);
-    animar(F, mov, dt, t);
+    // de rodillas en el reclinatorio, con las manos juntas; al recibir, la cabeza un poco alzada
     const rec = n.est === 'espera' || n.est === 'recibe';
-    F.bR.rotation.x = lerp(F.bR.rotation.x, rec ? 1.0 : (mov ? Math.sin(F.fase) * 0.35 : 0), 0.2); F.bL.rotation.x = lerp(F.bL.rotation.x, rec ? 1.0 : F.bL.rotation.x, 0.2);
-    F.bR.rotation.z = lerp(F.bR.rotation.z, rec ? -0.45 : 0.08, 0.2); F.bL.rotation.z = lerp(F.bL.rotation.z, rec ? 0.45 : -0.08, 0.2);
+    F.bajar = rec ? -0.46 : 0;
+    animar(F, mov, dt, t);
+    if (rec) F.piernas.forEach(p => { if (p.isGroup) p.rotation.x = -1.4; });
+    F.cabeza.rotation.x = lerp(F.cabeza.rotation.x, n.est === 'recibe' ? 0.22 : 0, 0.15);
+    F.bR.rotation.x = lerp(F.bR.rotation.x, rec ? 0.75 : (mov ? Math.sin(F.fase) * 0.35 : 0), 0.2); F.bL.rotation.x = lerp(F.bL.rotation.x, rec ? 0.75 : (mov ? -Math.sin(F.fase) * 0.35 : 0), 0.2);
+    F.bR.rotation.z = lerp(F.bR.rotation.z, rec ? -0.4 : 0.08, 0.2); F.bL.rotation.z = lerp(F.bL.rotation.z, rec ? 0.4 : -0.08, 0.2);
     F.raiz.visible = n.est !== 'fuera';
   });
   R.npc.forEach((e, n) => { if (!vivos.has(n)) { R.escena.remove(e.P.raiz); R.npc.delete(n); } });
@@ -251,7 +278,8 @@ function frame(ST, PASOS, ZONAS, t, info) {
   f.cingulo.visible = i <= 2;
   f.vinajeras.visible = i <= 8 && q.item !== 'vinajeras';
   f.aguamanil.visible = i <= 10 && q.item !== 'aguamanil';
-  f.bandeja.visible = i <= 14 && q.item !== 'bandeja';
+  f.bandeja.visible = (i <= 14 || i > 16 || (i === 16 && !q.item)) && q.item !== 'bandeja';
+  R.reclinatorio.visible = i >= 14 && i <= 16;
 
   // ---- indicador de destino ----
   const p = PASOS[i];
@@ -287,11 +315,11 @@ function frame(ST, PASOS, ZONAS, t, info) {
   if (R.debugCam) { R.camara.position.set(...R.debugCam[0]); R.camara.lookAt(...R.debugCam[1]); }
   else {
     // en los momentos de seguir los gestos, la cámara se pone de lado para ver bien al sacerdote
-    const lado = info && info.camara === 'altar', sacr = info && info.sacristia;
-    const pos = lado ? new THREE.Vector3(3.6, 2.3, 4.4) : sacr ? new THREE.Vector3(-3.6, 3.9, 7.2) : new THREE.Vector3(R.camX, 3.7, 9.6 + R.camZ * 0.55);
-    const mira = lado ? new THREE.Vector3(-0.4, 1.5, -0.6) : sacr ? new THREE.Vector3(-7.6, 0.9, 1.4) : new THREE.Vector3(R.camX * 0.92, 1.25, R.camZ * 0.35 - 2.2);
+    const lado = info && info.camara === 'altar', sacr = info && info.sacristia, gen = at === 'genu', com = ST.i === 15 && q.yawFijo != null && !q.mov;
+    const pos = gen ? new THREE.Vector3(mx + 2.9, 1.9, mz + 3.4) : com ? new THREE.Vector3(-2.7, 1.9, 4.0) : lado ? new THREE.Vector3(3.6, 2.3, 4.4) : sacr ? new THREE.Vector3(-3.6, 3.9, 7.2) : new THREE.Vector3(R.camX, 3.7, 9.6 + R.camZ * 0.55);
+    const mira = gen ? new THREE.Vector3(mx + 0.4, 0.85, mz - 0.3) : com ? new THREE.Vector3(0.0, 0.85, 1.1) : lado ? new THREE.Vector3(-0.4, 1.5, -0.6) : sacr ? new THREE.Vector3(-7.6, 0.9, 1.4) : new THREE.Vector3(R.camX * 0.92, 1.25, R.camZ * 0.35 - 2.2);
     if (!R.camPos) { R.camPos = pos.clone(); R.camMira = mira.clone(); }
-    R.camPos.lerp(pos, 0.04); R.camMira.lerp(mira, 0.05);
+    R.camPos.lerp(pos, gen ? 0.07 : 0.04); R.camMira.lerp(mira, gen ? 0.08 : 0.05);
     R.camara.position.copy(R.camPos); R.camara.lookAt(R.camMira);
   }
   // tabique de la sacristía: se vuelve transparente cuando estás dentro
