@@ -27,7 +27,17 @@
       "objecion": "Luteranos y reformados consideran el matrimonio una institución divina, pero no un sacramento (Lutero lo llamaba «asunto mundano»; Calvino, Institución IV,19,34-37), y admiten el divorcio por adulterio (Mt 5,32; 19,9) o por abandono (1 Cor 7,15). Precisión: la objeción «mero contrato civil» no la sostiene el protestantismo clásico.",
       "respuesta": "Gén 2,24 funda la unidad («una sola carne») y Cristo lo cita para rechazar el divorcio: «lo que Dios unió, que no lo separe el hombre» (Mt 19,4-6), apelando al «principio» (19,8). San Pablo vuelve a Gén 2,24 en Ef 5,31-32 y lo llama «gran misterio» (mysterion, en la Vulgata sacramentum) referido a Cristo y la Iglesia: de ahí la lectura sacramental.",
       "apoyo": "Mc 10,6-9; Mal 2,14-16; 1 Cor 7,10-11; san Agustín, De bono coniugali 18 y 24; Trento, Ses. XXIV; CIC 1601, 1612-1617 y 1638-1640.",
-      "replica": "La «cláusula de excepción» de Mt 19,9 (porneia). Respuesta: muchos exegetas católicos la entienden como uniones ilegítimas o inválidas (por ejemplo, incestuosas), no como causa para disolver un matrimonio válido; Marcos, Lucas y Pablo la omiten y prohíben el nuevo matrimonio (Mc 10,11-12; Lc 16,18; 1 Cor 7,10-11)."
+      "replica": "La «cláusula de excepción» de Mt 19,9 (porneia). Respuesta: muchos exegetas católicos la entienden como uniones ilegítimas o inválidas (por ejemplo, incestuosas), no como causa para disolver un matrimonio válido; Marcos, Lucas y Pablo la omiten y prohíben el nuevo matrimonio (Mc 10,11-12; Lc 16,18; 1 Cor 7,10-11).",
+      "padres": [
+        {
+          "autor": "San Juan Crisóstomo",
+          "obra": "Homilía 3 sobre cómo han de ser los desposados",
+          "ref": "3",
+          "texto": "Como Eva salió del costado de Adán, así también nosotros del costado de Cristo.",
+          "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_21.htm",
+          "nota": "Crisóstomo comenta Ef 5,31-32: «Es este un gran misterio». Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+        }
+      ]
     },
     {
       "n": 3,
@@ -58,7 +68,17 @@
       "objecion": "Luteranos y reformados afirman el pecado original, así que el desacuerdo es sobre su efecto: para ellos la culpa se imputa y la naturaleza queda corrompida incluso en el bautizado; para los católicos el bautismo borra la culpa y la concupiscencia que permanece no es pecado en sentido propio. Muchos bautistas y evangélicos rechazan la culpa heredada (relevante para el bautismo de niños).",
       "respuesta": "Gén 3 narra la caída y sus consecuencias (muerte, trabajo, dolor, expulsión), pero la transmisión a toda la humanidad se formula en Rom 5,12-19 («por un solo hombre entró el pecado en el mundo»). Gén 3,19 solo anuncia la muerte, así que no basta por sí solo como prueba.",
       "apoyo": "Sal 51,7 (51,5 en otras numeraciones); Job 14,4 (LXX); Ef 2,3; Rom 5,12-19; san Agustín contra los pelagianos; Concilio de Cartago (418); Trento, Ses. V; CIC 396-409.",
-      "replica": "«El catolicismo niega la corrupción de la naturaleza». Respuesta: Trento (Ses. V, can. 5) afirma que la concupiscencia permanece tras el bautismo para el combate, procede del pecado e inclina al pecado, pero no es pecado propiamente. Hay mucho terreno común con luteranos y reformados."
+      "replica": "«El catolicismo niega la corrupción de la naturaleza». Respuesta: Trento (Ses. V, can. 5) afirma que la concupiscencia permanece tras el bautismo para el combate, procede del pecado e inclina al pecado, pero no es pecado propiamente. Hay mucho terreno común con luteranos y reformados.",
+      "padres": [
+        {
+          "autor": "San Paciano de Barcelona",
+          "obra": "Sermón sobre el bautismo",
+          "ref": "5-6",
+          "texto": "Por lo tanto, es necesario que la justicia de Cristo sea transmitida a todo el género humano.",
+          "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_21.htm",
+          "nota": "Paciano (s. IV) comenta Rom 5,12-19: como el pecado de Adán alcanza a todos, así la justicia de Cristo. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+        }
+      ]
     },
     {
       "n": 5,
@@ -407,6 +427,24 @@
       "texto": "Pero nuestra interpretación mística nos introduce en una significación más noble.",
       "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_05.htm",
       "nota": "Sobre la bendición de Judá: «lava su ropa en vino y su túnica en sangre de uvas», que Orígenes aplica a la pasión de Cristo. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Gén 2,2-3",
+      "autor": "San Agustín",
+      "obra": "Confesiones",
+      "ref": "XIII,35,50–38,53",
+      "texto": "Pero el día séptimo no tiene ni tarde ni ocaso, porque tú lo santificaste para que durase eternamente.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_16.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Gén 14,18-20",
+      "autor": "San Cirilo de Alejandría",
+      "obra": "Comentario sobre el libro del Génesis",
+      "ref": "II,7-9",
+      "texto": "Estableció, pues, a Melquisedec como imagen y figura de Cristo.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/CUA_IMPAR_SEMANA_04.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     }
   ]
 }
