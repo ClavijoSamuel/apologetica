@@ -67,7 +67,7 @@ function init(contenedor) {
 
   // Llamas y halos (sprites aditivos; el bloom hace el resto)
   const matLlama = new THREE.SpriteMaterial({ map: TX.llama(), color: 0xffffff, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true });
-  const matHalo = new THREE.SpriteMaterial({ map: TX.destello(), color: 0xff9a40, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0.55 });
+  const matHalo = new THREE.SpriteMaterial({ map: TX.destello(), color: 0xff9a40, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0.35 });
   const llamas = din.velas.map(p => {
     const l = new THREE.Sprite(matLlama); l.position.copy(p).add(new THREE.Vector3(0, 0.03, 0)); l.scale.set(0.045, 0.1, 1); escena.add(l);
     const h = new THREE.Sprite(matHalo); h.position.copy(p).add(new THREE.Vector3(0, 0.03, 0)); h.scale.set(0.5, 0.5, 1); escena.add(h);
@@ -102,11 +102,9 @@ function init(contenedor) {
     campanilla: objeto('campanilla'), cingulo: objeto('cingulo'), vinajeras: objeto('vinajeras'), aguamanil: objeto('aguamanil'), bandeja: objeto('bandeja')
   };
   fijos.campanilla.position.set(-3.5, 0.32, -0.15);
-  fijos.cingulo.position.set(-5.5, 0.97, 1.4); fijos.cingulo.rotation.set(Math.PI / 2, 0, 0.6);
+  fijos.cingulo.position.set(-9.45, 0.99, 1.55); fijos.cingulo.rotation.set(Math.PI / 2, 0, 0.2);
   fijos.vinajeras.position.set(7.0, 0.965, 1.25); fijos.aguamanil.position.set(7.6, 0.965, 1.2); fijos.bandeja.position.set(8.25, 0.965, 1.2);
   Object.values(fijos).forEach(o => escena.add(o));
-  // casulla y misal sobre la mesa de la sacristía
-  const dobl = new THREE.Mesh(new THREE.BoxGeometry(0.6, 0.04, 0.45), new THREE.MeshPhysicalMaterial({ map: TX.damasco('#1e5a32', '#2f7a46', false, 'dob'), roughness: 0.6, sheen: 0.8 })); dobl.position.set(-6.2, 0.985, 1.35); escena.add(dobl);
 
   // Personajes
   const mon = persona('monaguillo', { piel: 0, pelo: 0x2e1c10 });
@@ -124,7 +122,7 @@ function init(contenedor) {
   composer.addPass(bloom);
   composer.addPass(new OutputPass());
 
-  R = { renderer, escena, camara, composer, bloom, contenedor, sol, luzVelas, luzLampara, haloLamp, llamas, polvo, pv, anillo, disco, fijos, mon, sac, fieles: [], npc: new Map(), ultimo: 0, camX: 0 };
+  R = { din, renderer, escena, camara, composer, bloom, contenedor, sol, luzVelas, luzLampara, haloLamp, llamas, polvo, pv, anillo, disco, fijos, mon, sac, fieles: [], npc: new Map(), ultimo: 0, camX: 0 };
   resize();
   return true;
 }
@@ -196,13 +194,21 @@ function frame(ST, PASOS, ZONAS, t, info) {
   const dxs = sx - sac.raiz.position.x, dzs = sz - sac.raiz.position.z;
   sac.raiz.position.set(sx, alturaSuelo(sx, sz), sz);
   if (s.mov && Math.hypot(dxs, dzs) > 1e-4) sac.yawObj = Math.atan2(-dxs, -dzs);
-  else if (!s.mov) sac.yawObj = s.x > 700 ? -Math.PI * 0.75 : (s.vestido ? 0 : Math.PI * 0.5);
+  else if (!s.mov) sac.yawObj = s.x > 700 && Math.abs(s.y - 346) < 12 ? Math.PI - 0.4 : s.mira === 'pueblo' ? Math.PI : (s.vestido ? 0 : Math.PI * 0.5);
   sac.raiz.rotation.y = angulo(sac.raiz.rotation.y, sac.yawObj || 0, 0.12);
   sac.casulla.visible = s.vestido;
   sac.pose = s.pose !== 'normal' ? s.pose : null;
   animar(sac, s.mov, dt, t);
   const P = s.pose, k = 0.15;
-  if (P === 'manos') { sac.bL.rotation.x = lerp(sac.bL.rotation.x, 1.25, k); sac.bR.rotation.x = lerp(sac.bR.rotation.x, 1.25, k); sac.bL.rotation.z = lerp(sac.bL.rotation.z, -0.2, k); sac.bR.rotation.z = lerp(sac.bR.rotation.z, 0.2, k); }
+  const incl = P === 'cabeza' ? -0.28 : P === 'inclina' ? -0.75 : 0;
+  sac.sup.rotation.x = lerp(sac.sup.rotation.x, incl, 0.12);
+  sac.cabeza.rotation.x = lerp(sac.cabeza.rotation.x, P === 'cabeza' ? -0.45 : 0, 0.12);
+  ponerObjeto(sac, P === 'comulga' ? 'hostia' : null);
+  if (!sac.copon) { sac.copon = objeto('caliz'); sac.copon.scale.setScalar(1.1); sac.bL.userData.mano.add(sac.copon); sac.copon.position.set(0, 0.02, -0.04); }
+  sac.copon.visible = P === 'comulga';
+  if (P === 'bendice') { const c = Math.sin(t / 380); sac.bR.rotation.x = lerp(sac.bR.rotation.x, 2.1 + c * 0.25, k); sac.bR.rotation.z = lerp(sac.bR.rotation.z, Math.cos(t / 380) * 0.3, k); sac.bL.rotation.x = lerp(sac.bL.rotation.x, 0.9, k); sac.bL.rotation.z = lerp(sac.bL.rotation.z, 0.3, k); }
+  else if (P === 'comulga') { sac.bL.rotation.x = lerp(sac.bL.rotation.x, 1.1, k); sac.bL.rotation.z = lerp(sac.bL.rotation.z, 0.25, k); sac.bR.rotation.x = lerp(sac.bR.rotation.x, 1.35, k); sac.bR.rotation.z = lerp(sac.bR.rotation.z, -0.2, k); }
+  else if (P === 'manos') { sac.bL.rotation.x = lerp(sac.bL.rotation.x, 1.25, k); sac.bR.rotation.x = lerp(sac.bR.rotation.x, 1.25, k); sac.bL.rotation.z = lerp(sac.bL.rotation.z, -0.2, k); sac.bR.rotation.z = lerp(sac.bR.rotation.z, 0.2, k); }
   else if (P === 'hostia' || P === 'caliz') { sac.bL.rotation.x = lerp(sac.bL.rotation.x, 2.7, k); sac.bR.rotation.x = lerp(sac.bR.rotation.x, 2.7, k); sac.bL.rotation.z = lerp(sac.bL.rotation.z, 0.18, k); sac.bR.rotation.z = lerp(sac.bR.rotation.z, -0.18, k); }
   else { sac.bR.rotation.x = lerp(sac.bR.rotation.x, s.mov ? Math.sin(sac.fase) * 0.3 : 0.35, k); sac.bL.rotation.x = lerp(sac.bL.rotation.x, s.mov ? -Math.sin(sac.fase) * 0.3 : 0.35, k); sac.bR.rotation.z = lerp(sac.bR.rotation.z, 0.08, k); }
   const elevando = P === 'hostia' || P === 'caliz';
@@ -276,10 +282,23 @@ function frame(ST, PASOS, ZONAS, t, info) {
   pa.needsUpdate = true;
 
   // ---- cámara: sigue suavemente al monaguillo ----
-  const objX = Math.max(-4.6, Math.min(4.6, mx * 0.8)), objZ = Math.max(0, Math.min(5.5, mz));
+  const objX = Math.max(-6.6, Math.min(4.6, mx * 0.8)), objZ = Math.max(0, Math.min(5.5, mz));
   R.camX = lerp(R.camX, objX, R.camIni ? 0.04 : 1); R.camZ = lerp(R.camZ || objZ, objZ, R.camIni ? 0.03 : 1); R.camIni = true;
   if (R.debugCam) { R.camara.position.set(...R.debugCam[0]); R.camara.lookAt(...R.debugCam[1]); }
-  else { R.camara.position.set(R.camX, 3.7, 9.6 + R.camZ * 0.55); R.camara.lookAt(R.camX * 0.92, 1.25, R.camZ * 0.35 - 2.2); }
+  else {
+    // en los momentos de seguir los gestos, la cámara se pone de lado para ver bien al sacerdote
+    const lado = info && info.camara === 'altar', sacr = info && info.sacristia;
+    const pos = lado ? new THREE.Vector3(3.6, 2.3, 4.4) : sacr ? new THREE.Vector3(-3.6, 3.9, 7.2) : new THREE.Vector3(R.camX, 3.7, 9.6 + R.camZ * 0.55);
+    const mira = lado ? new THREE.Vector3(-0.4, 1.5, -0.6) : sacr ? new THREE.Vector3(-7.6, 0.9, 1.4) : new THREE.Vector3(R.camX * 0.92, 1.25, R.camZ * 0.35 - 2.2);
+    if (!R.camPos) { R.camPos = pos.clone(); R.camMira = mira.clone(); }
+    R.camPos.lerp(pos, 0.04); R.camMira.lerp(mira, 0.05);
+    R.camara.position.copy(R.camPos); R.camara.lookAt(R.camMira);
+  }
+  // tabique de la sacristía: se vuelve transparente cuando estás dentro
+  const sa = R.din.sacristia, op = info && info.sacristia ? 0.15 : 1;
+  sa.matMuro.opacity = lerp(sa.matMuro.opacity, op, 0.1); sa.matMuro.depthWrite = sa.matMuro.opacity > 0.9;
+  sa.matPuerta.opacity = sa.matMuro.opacity; sa.matPuerta.depthWrite = sa.matMuro.depthWrite;
+  sa.muros.forEach(m => { m.castShadow = sa.matMuro.opacity > 0.9; });
 
   R.composer.render();
 }

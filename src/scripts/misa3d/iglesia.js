@@ -232,12 +232,12 @@ export function construirIglesia(escena) {
   din.lampara = new THREE.Vector3(-2.6, 3.47, -0.6);
 
   // muebles
-  din.sede = sede(); din.sede.position.set(-4.9, 0, -0.2); din.sede.rotation.y = Math.PI / 2 * 0.6; escena.add(din.sede);
-  din.ambon = ambon(); din.ambon.position.set(5.85, 0, 0.0); din.ambon.rotation.y = -0.5; escena.add(din.ambon);
-  din.mesa = mesa(2.2, 0.8); din.mesa.position.set(-5.6, 0, 1.4); escena.add(din.mesa);
-  din.credencia = mesa(2.6, 0.7); din.credencia.position.set(7.6, 0, 1.2); escena.add(din.credencia);
+  din.sede = sede(); din.sede.position.set(-4.65, 0, -1.2); din.sede.rotation.y = Math.PI / 2 * 0.55; escena.add(din.sede);
+  // el ambón mira al pueblo: el lector queda detrás, de cara a los fieles
+  din.ambon = ambon(); din.ambon.position.set(5.75, 0, 1.15); din.ambon.rotation.y = -0.4; escena.add(din.ambon);
+  din.credencia = mesa(2.6, 0.7, true); din.credencia.position.set(7.6, 0, 1.2); escena.add(din.credencia);
+  din.sacristia = sacristia(escena);
   // puerta de la sacristía (muro izquierdo)
-  const pu = puerta(); pu.position.set(-9.98, 0, 2.0); pu.rotation.y = Math.PI / 2; escena.add(pu);
 
   // bancos
   [7.75, 9.8].forEach(z => [-1, 1].forEach(s => { const b = banco(8.6); b.position.set(s * 5.1, 0, z + 0.42); escena.add(b); }));
@@ -269,14 +269,78 @@ function ambon() {
   const libro = caja(0.5, 0.06, 0.36, new THREE.MeshStandardMaterial({ color: 0xf1e8d4, roughness: 0.8 }), 0, 1.3, 0); libro.rotation.x = 0.25; g.add(libro);
   return g;
 }
-function mesa(w, d) {
+function mesa(w, d, mantel) {
   const g = new THREE.Group();
   g.add(caja(w, 0.06, d, M.madera, 0, 0.92, 0));
   [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(([a, b]) => g.add(caja(0.07, 0.9, 0.07, M.maderaOsc, a * (w / 2 - 0.08), 0.45, b * (d / 2 - 0.08))));
-  g.add(caja(w + 0.06, 0.01, d + 0.06, M.lino, 0, 0.955, 0, false));
-  const caida = new THREE.Mesh(new THREE.PlaneGeometry(w + 0.06, 0.24), new THREE.MeshStandardMaterial({ map: M.lino.map, alphaMap: TX.encaje(), transparent: true, alphaTest: 0.4, roughness: 0.9, side: THREE.DoubleSide }));
-  caida.position.set(0, 0.84, d / 2 + 0.03); g.add(caida);
+  g.add(caja(w + 0.06, 0.012, d + 0.06, M.lino, 0, 0.956, 0, false));
+  if (mantel) {
+    // mantel blanco que cae hasta cerca del suelo por delante y por los lados, con encaje en el borde
+    const alto = 0.8, lin = new THREE.MeshStandardMaterial({ map: M.lino.map, normalMap: M.lino.normalMap, color: 0xffffff, roughness: 0.9, side: THREE.DoubleSide });
+    const enc = new THREE.MeshStandardMaterial({ map: M.lino.map, alphaMap: TX.encaje(), transparent: true, alphaTest: 0.4, roughness: 0.9, side: THREE.DoubleSide });
+    const pano = (ancho, x, z, ry) => {
+      const p = new THREE.Mesh(new THREE.PlaneGeometry(ancho, alto - 0.18, 24, 1), lin); const pp = p.geometry.attributes.position;
+      for (let i = 0; i < pp.count; i++) pp.setZ(i, Math.sin(pp.getX(i) * 22) * 0.012 * (0.5 - pp.getY(i) / (alto - 0.18)));
+      p.geometry.computeVertexNormals(); p.position.set(x, 0.96 - (alto - 0.18) / 2, z); p.rotation.y = ry; p.receiveShadow = true; g.add(p);
+      const e = new THREE.Mesh(new THREE.PlaneGeometry(ancho, 0.24), enc); e.position.set(x, 0.96 - (alto - 0.18) - 0.09, z); e.rotation.y = ry; g.add(e);
+    };
+    pano(w + 0.06, 0, d / 2 + 0.035, 0); pano(d + 0.06, -w / 2 - 0.035, 0, Math.PI / 2); pano(d + 0.06, w / 2 + 0.035, 0, Math.PI / 2);
+  } else {
+    const caida = new THREE.Mesh(new THREE.PlaneGeometry(w + 0.06, 0.24), new THREE.MeshStandardMaterial({ map: M.lino.map, alphaMap: TX.encaje(), transparent: true, alphaTest: 0.4, roughness: 0.9, side: THREE.DoubleSide }));
+    caida.position.set(0, 0.84, d / 2 + 0.03); g.add(caida);
+  }
   return g;
+}
+
+function rotulo(texto) {
+  const c = document.createElement('canvas'); c.width = 512; c.height = 112; const x = c.getContext('2d');
+  x.fillStyle = '#2a1a0c'; x.fillRect(0, 0, 512, 112); x.strokeStyle = '#d8b060'; x.lineWidth = 8; x.strokeRect(6, 6, 500, 100);
+  x.fillStyle = '#f0d690'; x.font = '600 54px Cinzel, Georgia, serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(texto, 256, 60);
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t;
+}
+
+// Sacristía: sala aparte a la izquierda del presbiterio, con su puerta
+export const SACRISTIA = { muro: -5.625, z0: 1.3, z1: 3.15 };
+function sacristia(escena) {
+  const g = new THREE.Group(); escena.add(g);
+  const X = SACRISTIA.muro, H = 5.2, Zf = 6.7, Zb = -4.3;
+  const matMuro = M.piedraLisa.clone(); matMuro.transparent = true; matMuro.opacity = 1;
+  const muros = [];
+  const m = (w, h, d, x, y, z) => { const b = caja(w, h, d, matMuro, x, y, z); g.add(b); muros.push(b); return b; };
+  m(0.3, H, SACRISTIA.z0 - Zb, X, H / 2, (Zb + SACRISTIA.z0) / 2);
+  m(0.3, H, Zf - SACRISTIA.z1, X, H / 2, (SACRISTIA.z1 + Zf) / 2);
+  m(0.3, H - 2.55, SACRISTIA.z1 - SACRISTIA.z0, X, 2.55 + (H - 2.55) / 2, (SACRISTIA.z0 + SACRISTIA.z1) / 2);
+  m(10.3 + X, H, 0.3, (X - 10.3) / 2, H / 2, Zf);
+  const cornisa = caja(0.45, 0.2, Zf - Zb, M.piedraLisa, X, H + 0.1, (Zb + Zf) / 2); g.add(cornisa);
+  // marco de piedra y puerta de nogal abierta hacia dentro
+  [SACRISTIA.z0, SACRISTIA.z1].forEach(z => g.add(caja(0.42, 2.6, 0.16, M.piedraLisa, X, 1.3, z)));
+  g.add(caja(0.42, 0.22, SACRISTIA.z1 - SACRISTIA.z0 + 0.3, M.piedraLisa, X, 2.62, (SACRISTIA.z0 + SACRISTIA.z1) / 2));
+  const matPuerta = M.maderaOsc.clone(); matPuerta.transparent = true;
+  const hoja = caja(0.07, 2.45, SACRISTIA.z1 - SACRISTIA.z0 - 0.1, matPuerta, 0, 1.23, -(SACRISTIA.z1 - SACRISTIA.z0) / 2 + 0.05);
+  const bis = new THREE.Group(); bis.position.set(X - 0.1, 0, SACRISTIA.z1 - 0.05); bis.rotation.y = 1.25; bis.add(hoja); g.add(bis);
+  [0.5, 2.0].forEach(y => bis.add(caja(0.08, 0.05, 0.5, M.hierro, 0.01, y, -0.3, false)));
+  // rótulo
+  const r = new THREE.Mesh(new THREE.PlaneGeometry(1.3, 0.28), new THREE.MeshStandardMaterial({ map: rotulo('SACRISTÍA'), roughness: 0.6 }));
+  r.position.set(X + 0.16, 3.05, (SACRISTIA.z0 + SACRISTIA.z1) / 2); r.rotation.y = Math.PI / 2; g.add(r);
+  // cajonera para revestirse, con crucifijo encima
+  const caj = new THREE.Group(); caj.position.set(-9.55, 0, 1.0); g.add(caj);
+  caj.add(caja(0.8, 0.92, 2.3, M.madera, 0, 0.46, 0)); caj.add(caja(0.86, 0.05, 2.4, M.maderaOsc, 0, 0.945, 0));
+  for (let k = 0; k < 3; k++) for (let j = 0; j < 2; j++) { caj.add(caja(0.02, 0.24, 1.05, M.maderaOsc, 0.41, 0.2 + k * 0.28, -0.55 + j * 1.1, false)); caj.add(caja(0.04, 0.03, 0.14, M.laton, 0.43, 0.2 + k * 0.28, -0.55 + j * 1.1, false)); }
+  const lin = caja(0.7, 0.01, 2.1, M.lino, 0, 0.976, 0, false); caj.add(lin);
+  const cas = new THREE.Mesh(new THREE.BoxGeometry(0.55, 0.03, 0.75), new THREE.MeshPhysicalMaterial({ map: TX.damasco('#1e5a32', '#2f7a46', false, 'dob'), roughness: 0.6, sheen: 0.8 })); cas.position.set(0, 0.995, -0.55); caj.add(cas);
+  caj.add(caja(0.36, 0.02, 0.36, M.lino, 0, 0.99, 0.6, false));
+  const cr = new THREE.Group(); cr.add(caja(0.06, 0.9, 0.05, M.maderaOsc, 0, 0.45, 0)); cr.add(caja(0.5, 0.06, 0.05, M.maderaOsc, 0, 0.65, 0));
+  const cuerpo = new THREE.Mesh(new THREE.CapsuleGeometry(0.035, 0.32, 4, 8), M.carne); cuerpo.position.set(0, 0.5, 0.04); cr.add(cuerpo);
+  cr.position.set(-9.97, 1.7, 1.0); cr.rotation.y = Math.PI / 2; g.add(cr);
+  // armario de ornamentos al fondo y reclinatorio
+  const arm = caja(1.8, 2.4, 0.6, M.maderaOsc, -7.9, 1.2, -3.9); g.add(arm);
+  [-0.45, 0.45].forEach(x => g.add(caja(0.8, 2.1, 0.02, M.madera, -7.9 + x, 1.2, -3.59, false)));
+  const rec = new THREE.Group(); rec.add(caja(0.55, 0.12, 0.3, M.maderaOsc, 0, 0.06, 0.15)); rec.add(caja(0.55, 0.85, 0.06, M.maderaOsc, 0, 0.45, -0.12)); rec.add(caja(0.6, 0.06, 0.25, M.maderaOsc, 0, 0.9, -0.05));
+  rec.position.set(-6.4, 0, -1.6); rec.rotation.y = -Math.PI / 2; g.add(rec);
+  // luz cálida de la sacristía
+  const luz = new THREE.PointLight(0xffd6a0, 9, 9, 2); luz.position.set(-7.8, 3.4, 1.6); g.add(luz);
+  muros.push(hoja);
+  return { grupo: g, muros, matMuro, matPuerta };
 }
 function puerta() {
   const g = new THREE.Group(), f = arcoForma(1.5, 2.2, 0.8);

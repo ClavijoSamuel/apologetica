@@ -47,15 +47,17 @@
 
   var ZONAS = {
     frente:     { x0: 380, x1: 580, y0: 385, y1: 452, nom: 'ante el altar' },
-    puerta:     { x0: 30,  x1: 150, y0: 330, y1: 420, nom: 'la puerta de la sacristía' },
-    mesa:       { x0: 150, x1: 280, y0: 330, y1: 420, nom: 'la mesa de la sacristía' },
+    puerta:     { x0: 110, x1: 205, y0: 345, y1: 430, nom: 'la sacristía, junto a la puerta' },
+    mesa:       { x0: 30,  x1: 125, y0: 318, y1: 380, nom: 'la cajonera de la sacristía' },
     credencia:  { x0: 760, x1: 925, y0: 330, y1: 430, nom: 'la credencia' },
     ambon:      { x0: 610, x1: 720, y0: 350, y1: 450, nom: 'el ambón' },
     altar_der:  { x0: 545, x1: 640, y0: 350, y1: 450, nom: 'el lado derecho del altar' },
     grada:      { x0: 250, x1: 380, y0: 330, y1: 430, nom: 'la grada de la campanilla' },
     comulgatorio: { x0: 380, x1: 600, y0: 395, y1: 452, nom: 'el comulgatorio' }
   };
-  var POS = { sacristia: [150, 400], altar: [480, 340], ambon: [745, 346] };
+  var POS = { sacristia: [120, 415], altar: [480, 340], ambon: [745, 346], comunion: [490, 402] };
+  var MURO = 210, PUERTA = [362, 398]; // tabique de la sacristía y hueco de la puerta
+  function cruzaMuro(x0, x1, y) { return ((x0 < MURO) !== (x1 < MURO) || Math.abs(x1 - MURO) < 8) && (y < PUERTA[0] || y > PUERTA[1]); }
   function dentro(p, z) { z = ZONAS[z]; return p.x >= z.x0 && p.x <= z.x1 && p.y >= z.y0 && p.y <= z.y1; }
 
   var OBJ_NOM = { cingulo: 'el cíngulo', vinajeras: 'las vinajeras', aguamanil: 'el aguamanil y la jofaina', campanilla: 'la campanilla', bandeja: 'la bandeja de comunión' };
@@ -64,36 +66,36 @@
   function Paso(o) { return o; }
   var PASOS = [
     Paso({ fase: 'Antes de la Misa', obj: 'Llegas a la iglesia. Ve ante el altar y haz genuflexión al sagrario.', zona: 'frente', acc: 'Genuflexión', voz: ['Narrador', 'Llegas con tiempo. En el sagrario, la lamparilla roja indica que Jesús está presente.'], porque: 'Saludamos a Jesús en el sagrario con genuflexión al llegar.', fin: function () { ST.p.lock = 900; ST.p.kneel = true; } }),
-    Paso({ fase: 'Antes de la Misa', obj: 'Entra en la sacristía (a la izquierda) y ponte el traje de monaguillo.', zona: 'puerta', acc: 'Ponerte el traje', porque: 'Llegas pronto y te vistes con el traje de monaguillo, limpio y con las manos lavadas.', fin: function () { ST.p.traje = true; } }),
-    Paso({ fase: 'Antes de la Misa', obj: 'Coge el cíngulo de la mesa de la sacristía.', zona: 'mesa', acc: 'Coger el cíngulo', da: 'cingulo', porque: 'El cíngulo es el cordón que ajusta el alba a la cintura.', voz: ['Sacerdote', 'Se está poniendo el alba. ¿Me pasas el cíngulo?'] }),
+    Paso({ fase: 'Antes de la Misa', obj: 'Entra en la sacristía (la puerta de la izquierda) y ponte el traje de monaguillo.', zona: 'puerta', acc: 'Ponerte el traje', porque: 'Llegas pronto y te vistes con el traje de monaguillo, limpio y con las manos lavadas.', fin: function () { ST.p.traje = true; } }),
+    Paso({ fase: 'Antes de la Misa', obj: 'Coge el cíngulo de la cajonera de la sacristía, al fondo.', zona: 'mesa', acc: 'Coger el cíngulo', da: 'cingulo', porque: 'El cíngulo es el cordón que ajusta el alba a la cintura.', voz: ['Sacerdote', 'Se está poniendo el alba. ¿Me pasas el cíngulo?'] }),
     Paso({ fase: 'Antes de la Misa', obj: 'Acércate al sacerdote y pásale el cíngulo doblado por la mitad.', zona: 'sacerdote', acc: 'Pasar el cíngulo', req: 'cingulo', quita: 'cingulo', porque: 'Se pasa doblado por la mitad, por la espalda, a la altura de la cintura. Después se coloca la estola y la casulla.', fin: function () { ST.s.vestido = true; ST.s.pose = 'normal'; } }),
     Paso({ fase: 'Ritos iniciales', obj: 'Procesión de entrada: camina delante del sacerdote hasta el altar y haz inclinación profunda.', zona: 'frente', acc: 'Inclinación profunda', sigue: true, porque: 'Los monaguillos preceden al sacerdote. Al llegar al altar, inclinación profunda a la vez que él.', voz: ['Pueblo', 'Canto de entrada… (todos de pie)'], ini: function () { setFieles('pie'); }, fin: function () { ST.p.bow = 700; ST.s.destino = POS.altar; ST.s.sigue = false; } }),
     Paso({ fase: 'Ritos iniciales', obj: 'Gloria: inclina la cabeza cada vez que se diga «Jesucristo».', tipo: 'ritmo', tecla: 'Inclinar la cabeza', porque: 'En el Gloria se inclina la cabeza al nombre de Jesús.',
       lineas: [[0, 'Pueblo', 'Gloria a Dios en el cielo, y en la tierra paz a los hombres que ama el Señor…'], [3800, 'Pueblo', 'Señor, Hijo único, <mark>Jesucristo</mark>…'], [7600, 'Pueblo', '…Tú solo Santo, tú solo Señor, tú solo Altísimo, <mark>Jesucristo</mark>, con el Espíritu Santo…']],
-      cues: [{ t: 3800, w: 1700, anim: function () {}, hit: 'Bien: inclinación de cabeza al nombre de Jesús.', tarde: 'Has llegado tarde al nombre de Jesús.' }, { t: 7600, w: 1700, anim: function () {}, hit: 'Muy bien, otra vez al nombre de Jesús.', tarde: 'Se te pasó el segundo «Jesucristo».' }],
+      cues: [{ t: 3800, w: 2500, anim: function () { ST.s.pose = 'cabeza'; }, fin: function () { ST.s.pose = 'normal'; }, hit: 'Bien: inclinación de cabeza al nombre de Jesús.', tarde: 'Has llegado tarde al nombre de Jesús.' }, { t: 7600, w: 2500, anim: function () { ST.s.pose = 'cabeza'; }, fin: function () { ST.s.pose = 'normal'; }, hit: 'Muy bien, otra vez al nombre de Jesús.', tarde: 'Se te pasó el segundo «Jesucristo».' }],
       onHit: function () { ST.p.bow = 600; } }),
     Paso({ fase: 'Liturgia de la Palabra', obj: 'Aleluya: el sacerdote va al ambón. Colócate a su lado y gírate hacia él.', zona: 'ambon', acc: 'Girarte hacia el ambón', porque: 'Con el Aleluya nos ponemos de pie y nos giramos hacia el ambón, donde se proclama el Evangelio.', voz: ['Pueblo', 'Aleluya, aleluya… (de pie)'], ini: function () { ST.s.destino = POS.ambon; setFieles('pie'); }, fin: function () { toast('El sacerdote proclama el Evangelio. Después, homilía (sentados).'); setFieles('sentado'); } }),
     Paso({ fase: 'Liturgia de la Palabra', obj: 'Credo: haz inclinación profunda en «y por obra del Espíritu Santo».', tipo: 'ritmo', tecla: 'Inclinación profunda', porque: 'En el Credo se hace inclinación profunda en «y por obra del Espíritu Santo se encarnó…»: Dios se hizo hombre.',
       ini: function () { setFieles('pie'); ST.s.destino = POS.altar; },
       lineas: [[0, 'Pueblo', 'Creo en un solo Dios, Padre todopoderoso, creador del cielo y de la tierra…'], [3600, 'Pueblo', '…que por nosotros, los hombres, y por nuestra salvación bajó del cielo, <mark>y por obra del Espíritu Santo se encarnó de María, la Virgen, y se hizo hombre</mark>.']],
-      cues: [{ t: 3600, w: 2600, anim: function () {}, hit: 'Muy bien: inclinación profunda ante la Encarnación.', tarde: 'Se te pasó la inclinación profunda.' }],
+      cues: [{ t: 3600, w: 3200, anim: function () { ST.s.pose = 'inclina'; }, fin: function () { ST.s.pose = 'normal'; }, hit: 'Muy bien: inclinación profunda ante la Encarnación.', tarde: 'Se te pasó la inclinación profunda.' }],
       onHit: function () { ST.p.bow = 1200; } }),
     Paso({ fase: 'Liturgia Eucarística', obj: 'Presentación de los dones: coge las vinajeras en la credencia (a la derecha).', zona: 'credencia', acc: 'Coger las vinajeras', da: 'vinajeras', porque: 'Para el ofertorio llevas al altar el vino y el agua en las vinajeras.', ini: function () { setFieles('sentado'); } }),
     Paso({ fase: 'Liturgia Eucarística', obj: 'Ve al lado derecho del altar y sirve el vino; después, una gota de agua.', zona: 'altar_der', acc: 'Servir', req: 'vinajeras', quita: 'vinajeras', veces: 2, acc2: ['Servir el vino', 'Servir el agua'], porque: 'Se sirve primero el vino y luego una gota de agua, sujetando la vinajera por el lado contrario al asa.' }),
     Paso({ fase: 'Liturgia Eucarística', obj: 'Lavabo: coge el aguamanil y la jofaina en la credencia.', zona: 'credencia', acc: 'Coger aguamanil', da: 'aguamanil', porque: 'El sacerdote se lava las manos pidiendo ser purificado.' }),
-    Paso({ fase: 'Liturgia Eucarística', obj: 'Ve al altar y vierte agua sobre las manos del sacerdote.', zona: 'altar_der', acc: 'Lavabo', req: 'aguamanil', quita: 'aguamanil', porque: 'Con la mano derecha viertes el agua sobre sus manos y con la izquierda sostienes la jofaina; luego le das el manutergio.' }),
+    Paso({ fase: 'Liturgia Eucarística', obj: 'Ve al altar y vierte agua sobre las manos del sacerdote.', zona: 'altar_der', acc: 'Lavabo', req: 'aguamanil', quita: 'aguamanil', porque: 'Con la mano derecha viertes el agua sobre sus manos y con la izquierda sostienes la jofaina; luego le das el manutergio.', fin: function () { mirarPueblo(3500); voz('Sacerdote', 'Orad, hermanos, para que este sacrificio, mío y vuestro, sea agradable a Dios, Padre todopoderoso.'); } }),
     Paso({ fase: 'Liturgia Eucarística', obj: 'Santo: coge la campanilla de la grada, a la izquierda del altar.', zona: 'grada', acc: 'Coger la campanilla', da: 'campanilla', porque: 'La campanilla se prepara durante el Santo, para tocarla en la consagración.', ini: function () { setFieles('pie'); }, fin: function () { ST.p.x = 330; ST.p.y = 415; ST.p.kneel = true; ST.p.lock = 99999; setFieles('rodillas'); } }),
     Paso({ fase: 'Liturgia Eucarística', obj: 'Consagración. Fíjate en el sacerdote: toca la campanilla en cada gesto que te indique.', tipo: 'ritmo', tecla: 'Tocar la campanilla', campana: true, porque: 'Se toca la campanilla cuando el sacerdote extiende las manos sobre las ofrendas y en cada elevación, para que todos adoren.',
       lineas: [[600, 'Sacerdote', '…Por eso te pedimos que santifiques estos dones con la efusión de tu Espíritu…'], [3800, 'Sacerdote', '…Tomad y comed todos de él, porque esto es mi Cuerpo…'], [7800, 'Sacerdote', '…Tomad y bebed todos de él, porque este es el cáliz de mi Sangre…']],
       cues: [
-        { t: 1200, w: 1800, anim: function () { ST.s.pose = 'manos'; }, fin: function () { ST.s.pose = 'normal'; }, hit: 'Epíclesis: la campanilla avisa de que se arrodillen y atiendan.', tarde: 'No tocaste en la epíclesis (cuando extiende las manos).' },
-        { t: 4600, w: 2000, anim: function () { ST.s.pose = 'hostia'; }, fin: function () { ST.s.pose = 'normal'; }, hit: 'Elevación del Cuerpo de Cristo: ¡adoramos!', tarde: 'Se te pasó la elevación de la Hostia.' },
-        { t: 8600, w: 2000, anim: function () { ST.s.pose = 'caliz'; }, fin: function () { ST.s.pose = 'normal'; }, hit: 'Elevación del cáliz: ¡adoramos!', tarde: 'Se te pasó la elevación del cáliz.' }],
+        { t: 1200, w: 2600, anim: function () { ST.s.pose = 'manos'; }, fin: function () { ST.s.pose = 'normal'; }, hit: 'Epíclesis: la campanilla avisa de que se arrodillen y atiendan.', tarde: 'No tocaste en la epíclesis (cuando extiende las manos).' },
+        { t: 4600, w: 2600, anim: function () { ST.s.pose = 'hostia'; }, fin: function () { ST.s.pose = 'normal'; }, hit: 'Elevación del Cuerpo de Cristo: ¡adoramos!', tarde: 'Se te pasó la elevación de la Hostia.' },
+        { t: 8600, w: 2600, anim: function () { ST.s.pose = 'caliz'; }, fin: function () { ST.s.pose = 'normal'; }, hit: 'Elevación del cáliz: ¡adoramos!', tarde: 'Se te pasó la elevación del cáliz.' }],
       onHit: function () { ST.p.ring = 500; }, fin: function () { ST.p.kneel = false; ST.p.lock = 0; ST.p.item = null; } }),
     Paso({ fase: 'Rito de la comunión', obj: 'Comunión: coge la bandeja de comunión en la credencia.', zona: 'credencia', acc: 'Coger la bandeja', da: 'bandeja', porque: 'La bandeja se coloca bajo la boca o las manos de quien comulga para que no caiga el Cuerpo de Cristo.', ini: function () { setFieles('pie'); } }),
-    Paso({ fase: 'Rito de la comunión', obj: 'Ponte ante el altar y sostén la bandeja a cada fiel que se acerque.', tipo: 'comunion', zona: 'comulgatorio', acc: 'Sostener la bandeja', porque: 'Acompañas al sacerdote con la bandeja bajo la boca o las manos de cada fiel, atento por si algo cae.' }),
-    Paso({ fase: 'Rito de la comunión', obj: 'Deja la bandeja en la credencia.', zona: 'credencia', acc: 'Dejar la bandeja', req: 'bandeja', quita: 'bandeja', porque: 'Tras la comunión se recoge todo y se purifican los vasos.', ini: function () { setFieles('rodillas'); } }),
-    Paso({ fase: 'Ritos de conclusión', obj: 'Bendición. Ve ante el altar y haz inclinación profunda.', zona: 'frente', acc: 'Inclinación profunda', porque: 'Antes de retirarse, inclinación profunda ante el altar junto con el sacerdote.', voz: ['Sacerdote', 'La bendición de Dios todopoderoso, Padre, Hijo + y Espíritu Santo, descienda sobre vosotros. — Podéis ir en paz.'], ini: function () { setFieles('pie'); }, fin: function () { ST.p.bow = 800; ST.s.sigue = true; ST.s.pose = 'normal'; } }),
+    Paso({ fase: 'Rito de la comunión', obj: 'Ponte ante el altar y sostén la bandeja a cada fiel que se acerque.', tipo: 'comunion', zona: 'comulgatorio', acc: 'Sostener la bandeja', ini: function () { ST.s.destino = POS.comunion; ST.s.mira = 'pueblo'; ST.s.pose = 'comulga'; voz('Sacerdote', 'Este es el Cordero de Dios, que quita el pecado del mundo. Dichosos los invitados a la cena del Señor.'); }, porque: 'Acompañas al sacerdote con la bandeja bajo la boca o las manos de cada fiel, atento por si algo cae.' }),
+    Paso({ fase: 'Rito de la comunión', obj: 'Deja la bandeja en la credencia.', zona: 'credencia', acc: 'Dejar la bandeja', req: 'bandeja', quita: 'bandeja', porque: 'Tras la comunión se recoge todo y se purifican los vasos.', ini: function () { setFieles('rodillas'); ST.s.destino = POS.altar; ST.s.mira = null; ST.s.pose = 'normal'; } }),
+    Paso({ fase: 'Ritos de conclusión', obj: 'Bendición. Ve ante el altar y haz inclinación profunda.', zona: 'frente', acc: 'Inclinación profunda', porque: 'Antes de retirarse, inclinación profunda ante el altar junto con el sacerdote.', voz: ['Sacerdote', 'La bendición de Dios todopoderoso, Padre, Hijo + y Espíritu Santo, descienda sobre vosotros. — Podéis ir en paz.'], ini: function () { setFieles('pie'); ST.s.mira = 'pueblo'; ST.s.pose = 'bendice'; }, fin: function () { ST.p.bow = 800; ST.s.sigue = true; ST.s.pose = 'normal'; ST.s.mira = null; } }),
     Paso({ fase: 'Ritos de conclusión', obj: 'Procesión de salida: guía al sacerdote hasta la sacristía.', tipo: 'salida', zona: 'puerta', acc: 'Entrar en la sacristía', sigue: true, porque: 'La Misa termina con una misión: «Demos gracias a Dios». Los monaguillos preceden al sacerdote en la salida.', voz: ['Pueblo', 'Demos gracias a Dios.'] })
   ];
 
@@ -113,6 +115,7 @@
     ST.fieles.forEach(function (q) { q.h = q.th = 0; });
     ST.fieles.forEach(function (q) { q.th = 0; q.h = 0; q.est = 'sentado'; });
   }
+  function mirarPueblo(ms) { ST.s.mira = 'pueblo'; ST.s.miraHasta = ST.t + ms; }
   function setFieles(est) {
     ST.fieles.forEach(function (q) { q.est = est; });
   }
@@ -168,7 +171,7 @@
   }
   function actuarRitmo(p) {
     var now = performance.now() - ST.pst.t0, s = ST.pst, ac = null, i;
-    for (i = 0; i < p.cues.length; i++) { var c = p.cues[i]; if (s.lh[i] === undefined && now >= c.t && now <= c.t + c.w) { ac = i; break; } }
+    for (i = 0; i < p.cues.length; i++) { var c = p.cues[i]; if (s.lh[i] === undefined && now >= c.t - 250 && now <= c.t + c.w) { ac = i; break; } }
     if (p.campana) { ST.p.ring = 500; sCampana(); }
     if (ac !== null) { s.lh[ac] = true; puntos(30); toast('✓ ' + p.cues[ac].hit, 'bien'); if (!p.campana) sBien(); if (p.onHit) p.onHit(); }
     else if (now - (s.ult || -9999) > 500) { s.ult = now; var pre = p.cues.some(function (c, k) { return s.lh[k] === undefined && now < c.t; }); puntos(-10); toast(pre ? 'Demasiado pronto: espera al gesto.' : 'Ahora no toca.', 'mal'); sMal(); }
@@ -199,6 +202,7 @@
     } else if (p.tipo === 'comunion') {
       if (s.npcs < 3 && (s.npcs === 0 ? now > 800 : ST.npc.every(function (n) { return n.est === 'vuelve' || n.est === 'fuera'; }) && now - (s.ultSpawn || 0) > 1200)) {
         var f = ST.fieles[[2, 11, 5][s.npcs]]; s.ultSpawn = now;
+        ST.s.destino = [[440, 530, 490][s.npcs], POS.comunion[1]];
         ST.npc.push({ x: f.x, y: 470, tx: [440, 530, 490][s.npcs], ty: 418, est: 'va', c: f.c, pelo: f.pelo, piel: f.piel, w: 0, ori: f.x, t: 0, espera: 0 }); s.npcs++;
         voz('Sacerdote', 'El Cuerpo de Cristo. <i>(Se acerca un fiel: pon la bandeja y pulsa Actuar.)</i>');
       }
@@ -229,7 +233,8 @@
     p.mov = false;
     if (p.lock > 0) { p.lock -= dt; if (p.lock <= 0) { p.lock = 0; if (p.kneel && ST.i !== 13) p.kneel = false; } }
     else if (dx || dy) {
-      var m = Math.hypot(dx, dy), v = 190; p.x = clamp(p.x + dx / m * v * f, 40, 920); p.y = clamp(p.y + dy / m * v * f * 0.8, 318, 450); p.mov = true;
+      var m = Math.hypot(dx, dy), v = 190, ox = p.x; p.x = clamp(p.x + dx / m * v * f, 40, 920); p.y = clamp(p.y + dy / m * v * f * 0.8, 318, 450); p.mov = true;
+      if (cruzaMuro(ox, p.x, p.y)) p.x = ox;
       if (dy < 0 && !dx) p.dir = 'back'; else if (dy > 0 && !dx) p.dir = 'front'; else p.dir = 'back';
       p.face = dx ? (dx > 0 ? 1 : -1) : (p.face || 1);
       p.walk += f * 9; if (Math.floor(p.walk) !== Math.floor(p.walk - f * 9)) sPaso();
@@ -243,6 +248,8 @@
       tx = p.x - hacia * 75; ty = p.y + 8; if (hacia < 0) { tx = p.x + 75; }
       if (Math.abs(tx - s.x) < 8 && Math.abs(ty - s.y) < 8) tx = null;
     } else if (s.destino) { tx = s.destino[0]; ty = s.destino[1]; if (Math.hypot(tx - s.x, ty - s.y) < 4) { s.destino = null; tx = null; } }
+    if (tx !== null && (s.x < MURO) !== (tx < MURO) && Math.abs(s.y - 380) > 10) { tx = s.x < MURO ? MURO - 20 : MURO + 20; ty = 380; }
+    if (s.miraHasta && ST.t > s.miraHasta) { s.mira = null; s.miraHasta = 0; }
     if (tx !== null) { var ddx = tx - s.x, ddy = ty - s.y, dd = Math.hypot(ddx, ddy), sp = s.sigue ? 175 : 110; if (dd > 1) { s.x += ddx / dd * Math.min(sp * f, dd); s.y += ddy / dd * Math.min(sp * f, dd); s.mov = true; s.walk += f * 8; } }
     // fieles
     ST.fieles.forEach(function (q) { q.th = q.est === 'pie' ? 1 : q.est === 'rodillas' ? -0.15 : 0; q.h = lerp(q.h, q.th, Math.min(1, f * 6)); });
@@ -301,7 +308,7 @@
       ctx.fillStyle = gl(x - 22, 0, x + 22, 0, [[0, '#2a1e1a'], [0.4, '#6a5446'], [1, '#1c1412']]); ctx.fillRect(x - 22, 60, 44, 12); ctx.fillRect(x - 22, 318, 44, 14);
       for (var k = -10; k <= 10; k += 7) linea(x + k, 72, x + k, 318, 'rgba(0,0,0,.25)', 1.2);
     });
-    vidriera(220, 92); vidriera(740, 92);
+    vidriera(60, 92); vidriera(740, 92);
     puertaSacristia();
 
     // arco triunfal y ábside
@@ -406,6 +413,9 @@
   }
 
   function puertaSacristia() {
+    ctx.save(); ctx.translate(85, 0); puertaSacristia0(); ctx.restore();
+  }
+  function puertaSacristia0() {
     var x0 = 28, x1 = 122;
     arcoOjival(x0 - 12, x1 + 12, 220, 340); ctx.fillStyle = gl(x0 - 12, 0, x1 + 12, 0, [[0, '#2a1e18'], [0.3, '#6a5646'], [0.7, '#4a3a30'], [1, '#1e1612']]); ctx.fill();
     arcoOjival(x0, x1, 220, 334); ctx.fillStyle = gl(x0, 0, x1, 0, [[0, '#2a160c'], [0.5, '#5a3418'], [1, '#26140a']]); ctx.fill();
@@ -805,13 +815,19 @@
     return dentro(q, p.zona) && (!p.req || q.item === p.req);
   }
   // Etiqueta pequeña con la acción disponible, encima del monaguillo
-  function etiqueta(p, q, ver, t, alto) {
+  function ventana(p) {
+    if (!p || p.tipo !== 'ritmo' || !ST.pst) return false;
+    var now = performance.now() - ST.pst.t0;
+    return p.cues.some(function (c, k) { return ST.pst.lh[k] === undefined && now >= c.t - 250 && now <= c.t + c.w; });
+  }
+  function etiqueta(p, q, ver, t, alto, cx) {
     if (!(p && ver && q.lock < 5000 && !(q.lock > 0 && p.tipo !== 'ritmo'))) return;
-    var lab = p.tipo === 'ritmo' ? p.tecla : p.acc;
+    var lab = p.tipo === 'ritmo' ? p.tecla : p.acc, ahora = ventana(p);
+    if (p.tipo === 'ritmo') lab = ahora ? '¡Ahora! ' + lab : 'Espera el gesto… ' + lab;
     if (p.veces) lab = p.acc2[ST.pst.veces] || lab;
     ctx.font = '600 12px Literata, Georgia, serif'; var tw = ctx.measureText(lab).width, w = tw + 34;
-    var bx = clamp(q.x - w / 2, 4, W - w - 4), by = clamp(alto, 4, H - 30) + Math.sin(t / 260) * 2;
-    ctx.globalAlpha = 0.9; ctx.fillStyle = 'rgba(18,10,12,.78)';
+    var bx = clamp((cx === undefined ? q.x : cx) - w / 2, 4, W - w - 4), by = clamp(alto, 4, H - 30) + Math.sin(t / 260) * 2;
+    ctx.globalAlpha = p.tipo === 'ritmo' && !ahora ? 0.6 : 0.95; ctx.fillStyle = ahora ? 'rgba(120,70,10,.92)' : 'rgba(18,10,12,.78)';
     ctx.beginPath(); if (ctx.roundRect) ctx.roundRect(bx, by, w, 22, 11); else ctx.rect(bx, by, w, 22); ctx.fill();
     ctx.strokeStyle = 'rgba(214,184,108,.8)'; ctx.lineWidth = 1; ctx.stroke();
     ctx.fillStyle = '#d6b86c'; ctx.beginPath(); if (ctx.roundRect) ctx.roundRect(bx + 4, by + 3, 17, 16, 4); else ctx.rect(bx + 4, by + 3, 17, 16); ctx.fill();
@@ -822,10 +838,10 @@
   function dibujar(t) {
     if (r3d) {
       var p3 = (ST.i >= 0 && ST.i < PASOS.length && jugando) ? PASOS[ST.i] : null, v3 = listo(p3, ST.p);
-      r3d.frame(ST, PASOS, ZONAS, t, { ver: v3 });
+      r3d.frame(ST, PASOS, ZONAS, t, { ver: v3, camara: p3 && p3.tipo === 'ritmo' ? 'altar' : null, sacristia: ST.p.x < MURO });
       ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, canvas.width, canvas.height); ctx.setTransform(canvas.width / W, 0, 0, canvas.height / H, 0, 0);
       var pr = r3d.proyectar(ST.p.x, ST.p.y, ST.p.kneel ? 1.25 : 1.6);
-      if (pr) etiqueta(p3, ST.p, v3, t, pr.y - 34);
+      if (pr) etiqueta(p3, ST.p, v3, t, pr.y - 34, pr.x);
       return;
     }
     ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, canvas.width, canvas.height);
@@ -837,7 +853,7 @@
     var lista = [];
     lista.push({ y: 345, f: function () { sedeDraw(255, 345); } });
     lista.push({ y: 350, f: function () { ambonDraw(758, 350); } });
-    lista.push({ y: 362, f: function () { mesaDraw(215, 362, ST.i <= 2); } });
+    lista.push({ y: 362, f: function () { mesaDraw(72, 362, ST.i <= 2); } });
     lista.push({ y: 362, f: function () { credenciaDraw(845, 362); } });
     lista.push({ y: ST.s.y, f: function () { drawSacerdote(ST.s, t); } });
     lista.push({ y: ST.p.y, f: function () { drawMonaguillo(ST.p); } });
