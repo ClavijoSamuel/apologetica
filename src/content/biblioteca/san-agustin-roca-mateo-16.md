@@ -13,6 +13,7 @@ fuente:
   sitio: "Apologética Católica (apologeticacatolica.org)"
   url: https://apologeticacatolica.org/patristica/san-agustin-y-la-roca-de-mateo-1618-2/
   fecha: 2021
+  nota: "Versión propia, resumida y adaptada. Las citas de san Agustín se reproducen literalmente tal como las trae el artículo original, que las toma de las Obras completas de san Agustín de la Biblioteca de Autores Cristianos (BAC); se indica cuando una traducción es propia. Para el texto completo, con todas sus notas, véase el artículo original."
 etiquetas: [Pedro, papado, primado, Mateo 16, san Agustín, Padres de la Iglesia]
 verTambien:
   - texto: "Doctrinas explicadas: el primado de Pedro y el papado"
@@ -33,9 +34,9 @@ José Miguel Arráiz responde a esta pregunta, planteada por un lector, en tres 
 
 Agustín interpreta «esta piedra» de varias maneras a lo largo de su vida. En unos lugares la identifica con Pedro; en otros, con Cristo o con la fe de Pedro. Él mismo lo reconoce al final de su vida, cuando revisa sus obras:
 
-> «En cierto lugar dije del apóstol Pedro que sobre él, como sobre una piedra, fue fundada la Iglesia. […] Pero sé que después expliqué muchísimas veces lo que dijo el Señor, “sobre esta piedra edificaré mi Iglesia”, como dicho de aquel a quien Pedro confesó. […] De estas dos interpretaciones, elija el lector la más probable.» (*Retractaciones* I, 21, 1)
+> «Aquí dije en algún lugar, “a propósito del apóstol Pedro, que en él como en la piedra está fundada la Iglesia”, sentido que muchos cantan con los versos del beatísimo Ambrosio, cuando dice del canto del gallo: “Al cantar el gallo, / él, piedra de la Iglesia, / llora su pecado”. Pero recuerdo haber expuesto después muchísimas veces aquello que dijo el Señor: *Tú eres Pedro, y sobre esta piedra edificaré mi Iglesia*, de manera que se entendiese sobre ese a quien confesó Pedro cuando dijo: *Tú eres el Cristo, el Hijo de Dios vivo* […]. De entre esas dos sentencias, que el lector elija la más probable.» (*Retractaciones* I, 21, 1)
 
-Es su última palabra sobre el tema, y deja la cuestión abierta. Arráiz señala además que el razonamiento de Agustín en los sermones depende en parte de una etimología latina («Pedro viene de *petra*, y no *petra* de Pedro», *Sermón* 76, 1) que no tiene en cuenta el arameo *kefa*, donde el nombre de Pedro y la palabra «roca» coinciden.
+Es su última palabra sobre el tema, y deja la cuestión abierta. Arráiz señala además que el razonamiento de Agustín en los sermones depende en parte de una etimología latina («por eso Pedro viene de piedra, no piedra de Pedro», *Sermón* 76, 1) que no tiene en cuenta el arameo *kefa*, donde el nombre de Pedro y la palabra «roca» coinciden.
 
 Conviene recordar también que la lectura «la roca es la fe de Pedro» no es ajena a la tradición católica: la recogen otros Padres y no excluye que esa fe confesada tenga en Pedro un portador singular.
 
@@ -43,17 +44,21 @@ Conviene recordar también que la lectura «la roca es la fe de Pedro» no es aj
 
 Lo más característico de Agustín no es la identificación de la piedra, sino una idea que repite constantemente: Pedro representa en su persona a toda la Iglesia. Y explica *por qué*:
 
-> «El apóstol Pedro, a causa del primado de su apostolado, representaba a la Iglesia en una figura que la abarcaba toda.» (*Tratados sobre el Evangelio de san Juan* 124, 5)
+> «De esta Iglesia, por la primacía de su apostolado, llevaba Pedro la representación en toda su universalidad. En cuanto a sus propiedades personales, por la naturaleza era un hombre, por la gracia un cristiano, por una gracia mayor un apóstol, y el primero de ellos […]. Lo que propiamente es la Iglesia en Cristo, eso es figurativamente Pedro en la piedra; y en esta figura, Cristo es la piedra, y Pedro es la Iglesia.» (*Sobre el Evangelio de san Juan* 124, 5)
 
-Para Agustín, Pedro puede ser figura de la Iglesia precisamente porque es el primero de los apóstoles. En muchos otros textos lo llama «primero y principal» de los apóstoles y lo presenta como el que responde «en nombre de todos». El primado no es una deducción de Mt 16, 18 leído aislado, sino un dato que Agustín da por supuesto.
+Para Agustín, Pedro puede ser figura de la Iglesia precisamente porque es el primero de los apóstoles. En otro sermón lo llama «primero y principal en el orden de los Apóstoles» (*Sermón* 76, 4), y explica que el Señor «habló primero a Pedro, por ser el primero de los apóstoles» (*Sermón* 295, 4). El primado no es una deducción de Mt 16, 18 leído aislado, sino un dato que Agustín da por supuesto.
 
 ## 3. La sede de Pedro como criterio de comunión
 
 Para valorar su eclesiología, dice Arráiz, hay que leer a Agustín entero, y en particular su larga polémica con los donatistas, que se consideraban la verdadera Iglesia de África. Agustín les opone la comunión con la sede apostólica de Roma.
 
-En una carta enumera la sucesión de los obispos de Roma «desde el mismo Pedro», pasando por Lino y Clemente, hasta Siricio y su sucesor Anastasio, y observa que en esa lista no hay ningún obispo donatista (*Carta* 53, 2). Ante los maniqueos, cuenta entre las razones que lo mantienen en la Iglesia católica:
+En una carta escribe:
 
-> «La sucesión de los obispos desde la cátedra misma del apóstol Pedro, a quien el Señor, después de su resurrección, encomendó apacentar sus ovejas, hasta el episcopado presente.» (*Contra la carta llamada «del Fundamento»* 4, 5)
+> «Si vamos a considerar el orden de los obispos que se van sucediendo, más cierta y consideradamente empezaremos a contar desde Pedro, figura de toda la Iglesia, a quien dijo el Señor: *Sobre esta piedra edificaré mi Iglesia, y las puertas del infierno no la vencerán*. A Pedro sucedieron Lino, Clemente, Anacleto…» (*Carta* 53, 1, 2)
+
+La lista sigue hasta Siricio y Anastasio, y Agustín observa que en ella no hay ningún obispo donatista. Ante los maniqueos, cuenta entre las razones que lo mantienen en la Iglesia católica:
+
+> «Me sujeta la sucesión de sacerdotes desde la misma cátedra del apóstol Pedro a quien el Señor confió, después de su resurrección, el pastoreo de sus ovejas, hasta el episcopado actual.» (*Réplica a la carta llamada «del Fundamento»* 4)
 
 En su *Salmo contra el partido de Donato* invita a contar los obispos desde la sede de Pedro y añade que esa es la piedra que no vencen las soberbias puertas del infierno.
 
@@ -61,7 +66,7 @@ En su *Salmo contra el partido de Donato* invita a contar los obispos desde la s
 
 A Agustín se le atribuye la frase *Roma locuta, causa finita*. No es literal, pero resume un pasaje real. En 417, tras las condenas de Pelagio por los concilios africanos y su confirmación por el papa Inocencio I, predicó:
 
-> «Sobre esta cuestión se enviaron ya las actas de dos concilios a la sede apostólica, y de allí han venido también los rescriptos. La causa ha terminado.» (*Sermón* 131, 10)
+> «Sobre esta cuestión se enviaron ya las actas de dos concilios a la sede apostólica, y de allí han venido también los rescriptos. La causa ha terminado.» (*Sermón* 131, 10; traducción propia, pues el artículo original solo da la referencia)
 
 ## Valoración
 

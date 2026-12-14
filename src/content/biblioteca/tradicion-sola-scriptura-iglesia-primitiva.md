@@ -13,6 +13,7 @@ fuente:
   sitio: "Apologética Católica (apologeticacatolica.org)"
   url: https://apologeticacatolica.org/patristica/la-tradicion-sola-escritura-y-la-iglesia-primitiva/
   fecha: 2021
+  nota: "Versión propia, resumida y adaptada. Las citas de los Padres se reproducen literalmente tal como las trae el artículo original, que toma san Ireneo de la traducción de C. I. González (Conferencia del Episcopado Mexicano, 2000), Tertuliano de Ciudad Nueva y otros textos de W. A. Jurgens y de ediciones españolas. Para el texto completo, con todas sus notas, véase el artículo original."
 etiquetas: [sola Scriptura, Tradición, Padres de la Iglesia, protestantismo, canon]
 verTambien:
   - texto: "Doctrinas explicadas: Escritura, Tradición y canon"
@@ -31,47 +32,67 @@ José Miguel Arráiz examina esa tesis recorriendo a los Padres de los cuatro pr
 
 ## Lo que los Padres sí afirman: la primacía de la Escritura
 
-Hay que conceder de entrada lo que los textos dicen. Los Padres veneran la Escritura como palabra de Dios, la consideran norma suprema de la fe y exigen que la predicación se ajuste a ella. San Cirilo de Jerusalén, por ejemplo, pide a sus catecúmenos que no le crean ni siquiera a él si no muestra la prueba de lo que enseña en las divinas Escrituras (*Catequesis* 4, 17). Textos como este son los que se citan en favor de la *sola Scriptura*, y con razón muestran el enorme peso que la Iglesia antigua daba a la Biblia.
+Hay que conceder de entrada lo que los textos dicen. Los Padres veneran la Escritura como palabra de Dios, la consideran norma suprema de la fe y exigen que la predicación se ajuste a ella. San Cirilo de Jerusalén, por ejemplo, enseña a sus catecúmenos:
 
-El problema, señala Arráiz, es dar el paso siguiente: de «la Escritura es la norma suprema» a «la Escritura es la *única* norma y se interpreta sin la Iglesia». Ese paso no lo dan los Padres. El mismo Cirilo, en la misma obra, entrega a los catecúmenos el Símbolo de la fe como resumen recibido de la Iglesia y les manda guardarlo (*Catequesis* 5, 12).
+> «Pues, acerca de los divinos y santos misterios de la fe, no debe transmitirse nada sin las Sagradas Escrituras, ni deben aducirse de modo temerario cosas simplemente probables y apoyadas en argumentos construidos con palabras artificiosas.» (*Catequesis* 4, 17)
+
+Textos como este son los que se citan en favor de la *sola Scriptura*, y con razón muestran el enorme peso que la Iglesia antigua daba a la Biblia.
+
+El problema, señala Arráiz, es dar el paso siguiente: de «la Escritura es la norma suprema» a «la Escritura es la *única* norma y se interpreta sin la Iglesia». Ese paso no lo dan los Padres. El mismo Cirilo, en la misma obra, entrega a los catecúmenos el Símbolo de la fe:
+
+> «Al aprender y confesar la fe, debes abrazar y guardar como tal sólo la que ahora te es entregada por la Iglesia con la valla de protección de toda la Escritura.» (*Catequesis* 5, 12)
 
 ## San Ireneo: la Escritura no se entiende sin la Tradición
 
 El testimonio central es el de san Ireneo de Lyon (c. 180). Frente a los gnósticos, que citaban la Biblia con interpretaciones propias, Ireneo no responde solo con versículos: apela a la Tradición recibida de los Apóstoles y custodiada por la sucesión de los obispos.
 
-> «Todos los que en cualquier Iglesia quieren ver la verdad pueden contemplar la tradición de los Apóstoles, manifiesta en el mundo entero.» (*Contra las herejías* III, 3, 1)
+> «Para todos aquellos que quieran ver la verdad, la Tradición de los Apóstoles ha sido manifestada al mundo en toda la Iglesia, y podemos enumerar a aquellos que en la Iglesia han sido constituidos obispos y sucesores de los Apóstoles hasta nosotros.» (*Contra las herejías* III, 3, 1)
 
 Y da un argumento que interesa mucho al debate:
 
-> «¿Y qué, si los Apóstoles no nos hubieran dejado escritos? ¿No habría que seguir el orden de la tradición que entregaron a aquellos a quienes confiaron las Iglesias?» (*Contra las herejías* III, 4, 1)
+> «Incluso si los Apóstoles no nos hubiesen dejado sus escritos, ¿no hubiera sido necesario seguir el orden de la Tradición que ellos legaron a aquellos a quienes confiaron las Iglesias?» (*Contra las herejías* III, 4, 1)
 
-Ireneo añade que muchos pueblos bárbaros creen en Cristo «sin papel ni tinta», con la salvación escrita en el corazón por el Espíritu, porque guardan cuidadosamente la tradición antigua (III, 4, 2). Para él, Escritura y Tradición no compiten: proceden de los mismos Apóstoles, y la segunda es la clave de lectura de la primera.
+Y añade:
+
+> «Muchos pueblos bárbaros dan su asentimiento a esta ordenación, y creen en Cristo, sin papel ni tinta; en su corazón tienen escrita la salvación por el Espíritu Santo, los cuales con cuidado guardan la vieja Tradición.» (*Contra las herejías* III, 4, 2) Para él, Escritura y Tradición no compiten: proceden de los mismos Apóstoles, y la segunda es la clave de lectura de la primera.
 
 ## Tertuliano: las Escrituras pertenecen a la Iglesia
 
-Tertuliano, hacia el año 200, lleva el argumento todavía más lejos en *Sobre la prescripción de los herejes*. Antes de discutir con un hereje sobre un pasaje, dice, hay que preguntar a quién pertenece la fe a la que pertenecen las Escrituras, y por quién se transmitió la regla por la que uno es cristiano (cap. 19). Y pone en boca de la Iglesia estas palabras dirigidas a los herejes:
+Tertuliano, hacia el año 200, lleva el argumento todavía más lejos en *Prescripciones contra todas las herejías*:
 
-> «Esta es mi propiedad. […] Soy heredera de los Apóstoles.» (cap. 37)
+> «Por eso los atajamos adoptando esta posición, la mejor: no admitirlos a ninguna discusión sobre las Escrituras. Si éstas son sus fuerzas, para que ellos puedan usarlas, primero debe ser discernido a quién corresponde la posesión de las Escrituras, a fin de que no sea admitido a ellas aquél a quien de ningún modo corresponde.» (*Prescripciones* 15, 2-4; 16, 1)
+
+> «Si las cosas están de forma que la verdad se nos adjudica a nosotros, a cuantos caminamos por esa regla que las iglesias han transmitido de parte de los Apóstoles, los Apóstoles de parte de Cristo, Cristo de parte de Dios, entonces permanece firme la razón de nuestra resolución.» (*Prescripciones* 37, 1)
 
 La Escritura, en esta lógica, no es un texto neutro que cada lector interpreta por su cuenta, sino el libro de la Iglesia, leído dentro de la fe apostólica que ella conserva.
 
 ## San Basilio y san Juan Crisóstomo: tradiciones no escritas
 
-En el siglo IV el lenguaje se hace explícito. San Basilio, en *Sobre el Espíritu Santo*, distingue entre lo que la Iglesia ha recibido por la enseñanza escrita y lo que ha recibido «en misterio» por la tradición de los Apóstoles, y afirma que ambas cosas tienen la misma fuerza para la piedad (27, 66). Pone ejemplos concretos: la señal de la cruz, orar mirando a oriente, las palabras de la epíclesis, la triple inmersión del bautismo.
+En el siglo IV el lenguaje se hace explícito. San Basilio escribe en *Sobre el Espíritu Santo*:
 
-San Juan Crisóstomo, comentando 2 Tes 2, 15 («conservad las tradiciones que habéis aprendido, de palabra o por carta»), concluye que los Apóstoles no lo transmitieron todo por escrito, que también lo no escrito es digno de fe, y que, si algo es tradición, no hay que buscar más (*Homilías sobre 2 Tesalonicenses* 4).
+> «De los dogmas y de los mensajes preservados en la iglesia, algunos los tenemos de la enseñanza escrita y otros recibimos de la tradición de los Apóstoles… Por lo que se refiere a la piedad, ambas tienen la misma fuerza. […] De hecho, si rechazáramos costumbres no escritas como si no tuvieran gran autoridad, podríamos dañar involuntariamente el Evangelio en su vitalidad.» (*El Espíritu Santo* 27, 66)
+
+En el mismo lugar pone ejemplos concretos: la señal de la cruz, orar mirando a oriente, las palabras de la epíclesis, la triple inmersión del bautismo.
+
+San Juan Crisóstomo comenta así 2 Tes 2, 15:
+
+> «De esto está claro que no dejaron todo escrito, sino que hay mucho también que no fue escrito. Como lo que fue escrito, lo que no quedó escrito es también digno de creerse. Así, miremos la tradición de la iglesia también como digna de creencia. ¿Es una tradición? No busquemos más.» (*Homilías sobre 2 Tesalonicenses* 4)
 
 ## San Agustín: la autoridad de la Iglesia y el Evangelio
 
 San Agustín resume la postura en una frase que se ha hecho célebre, dirigida a los maniqueos:
 
-> «Yo no creería en el Evangelio si no me moviera a ello la autoridad de la Iglesia católica.» (*Contra la carta llamada «del Fundamento»* 5, 6)
+> «No creería en el Evangelio, si a ello no me moviera la autoridad de la Iglesia católica.» (*Réplica a la carta llamada «del Fundamento»* 5, 6)
 
-En la misma obra explica qué lo mantiene en la Iglesia: entre otras cosas, la sucesión de los obispos desde la cátedra del apóstol Pedro hasta el episcopado presente (4, 5). Agustín no rebaja la Escritura; al contrario, la comentó como pocos. Pero la recibe de manos de la Iglesia.
+Y en una carta a Jenaro formula un criterio general:
+
+> «…Todo lo que observamos por tradición, aunque no se halle escrito; todo lo que observa la Iglesia en todo el orbe, se sobreentiende que se guarda por recomendación o precepto de los Apóstoles o de los concilios plenarios, cuya autoridad es indiscutible en la Iglesia.» (*Carta* 54, 1)
+
+En la *Réplica* explica también qué lo mantiene en la Iglesia: entre otras cosas, la sucesión de los obispos desde la cátedra del apóstol Pedro hasta el episcopado presente (4, 5). Agustín no rebaja la Escritura; al contrario, la comentó como pocos. Pero la recibe de manos de la Iglesia.
 
 ## Un caso práctico: la controversia pascual
 
-Arráiz llama la atención sobre un episodio poco citado. A finales del siglo II, las Iglesias de Asia celebraban la Pascua el día 14 de nisán, y la de Roma, el domingo. Las dos partes defendían su costumbre como tradición apostólica: Polícrates de Éfeso apelaba a Juan y a Felipe; Roma, a Pedro y Pablo (Eusebio, *Historia eclesiástica* V, 23-24). El asunto llegó a amenazar con un cisma. Ninguna de las dos partes pensó en resolverlo solo con la Biblia, porque se trataba precisamente de saber qué habían transmitido los Apóstoles.
+Arráiz llama la atención sobre un episodio poco citado. A finales del siglo II, las Iglesias de Asia celebraban la Pascua el día 14 de nisán, y la de Roma, el domingo. Las dos partes defendían su costumbre como tradición apostólica: Polícrates de Éfeso apelaba a Juan y a Felipe; Roma, a Pedro y Pablo (Eusebio, *Historia eclesiástica* V, 23-24). El asunto llegó a amenazar con un cisma cuando el papa Víctor quiso excomulgar a las Iglesias de Asia, y lo evitó la mediación de san Ireneo. Ninguna de las dos partes pensó en resolverlo solo con la Biblia, porque se trataba precisamente de saber qué habían transmitido los Apóstoles.
 
 ## El canon, una cuestión que la Escritura no resuelve sola
 

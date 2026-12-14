@@ -13,6 +13,7 @@ fuente:
   sitio: "Apologética Católica (apologeticacatolica.org)"
   url: https://apologeticacatolica.org/salvacion/la-doctrina-de-la-sola-fides-la-iglesia-primitiva-y-los-padres-de-la-iglesia/
   fecha: 2021
+  nota: "Versión propia, resumida y adaptada. Las citas de los Padres se reproducen literalmente tal como las trae el artículo original, que las toma de D. Ruiz Bueno, Padres apostólicos y Padres apologetas griegos (BAC), y de otras ediciones; se indica cuando una traducción es propia. Para el texto completo, con todas sus notas, véase el artículo original."
 etiquetas: [justificación, sola fides, gracia, obras, mérito, Padres de la Iglesia, protestantismo]
 verTambien:
   - texto: "Doctrinas explicadas: la gracia y la justificación"
@@ -46,37 +47,41 @@ Ninguno de estos puntos contradice que la salvación sea por gracia; lo que excl
 
 La carta de Clemente a los corintios es un buen punto de partida, porque contiene una frase que los protestantes citan con razón:
 
-> «También nosotros, llamados por su voluntad en Cristo Jesús, no somos justificados por nosotros mismos, ni por nuestra sabiduría, piedad u obras […], sino por la fe.» (*1 Clemente* 32, 4)
+> «Luego tampoco nosotros, que fuimos por su voluntad llamados en Jesucristo, nos justificamos por nuestros propios méritos, ni por nuestra sabiduría, inteligencia, piedad, o por las obras que hacemos en santidad de corazón, sino por la fe, por la que el Dios omnipotente justificó a todos desde el principio.» (*Carta a los Corintios* XXXII, 3-4)
 
-Pero la frase siguiente de la carta es igual de importante:
+Pero la frase siguiente de la carta (33, 1) es igual de importante: Clemente se pregunta si, entonces, hay que dejar de obrar el bien y abandonar la caridad, y responde que el Señor no lo permita. Para él, la fe que justifica es inseparable de la obediencia:
 
-> «¿Qué haremos, pues, hermanos? ¿Dejaremos de obrar el bien y abandonaremos la caridad? ¡Que el Señor no permita que esto nos suceda!» (*1 Clemente* 33, 1)
+> «Abraham, que fue dicho amigo de Dios, fue encontrado fiel por haber sido obediente a las palabras de Dios.» (*Carta a los Corintios* X, 1)
 
-Para Clemente, la fe que justifica es inseparable de la obediencia: de Abrahán dice que fue hallado fiel «por haber obedecido» (10, 1), y exhorta a perseverar para no caer del favor de Dios.
+Y exhorta a perseverar para no caer del favor de Dios (XXI, 1-4).
 
 ## San Policarpo (c. 110-135)
 
 El obispo de Esmirna cita a san Pablo («por la gracia habéis sido salvados, no por las obras», *A los filipenses* 1) y, a renglón seguido, añade:
 
-> «El que lo resucitó de entre los muertos nos resucitará también a nosotros si hacemos su voluntad y caminamos en sus mandamientos.» (*A los filipenses* 2)
+> «Ahora bien, el que a Él le resucitó de entre los muertos, también nos resucitará a nosotros, con tal que cumplamos su voluntad y caminemos en sus mandamientos y amemos lo que Él amó, apartados de toda iniquidad.» (*Carta a los Filipenses* 2)
 
 ## San Ireneo de Lyon (c. 180)
 
 Contra los gnósticos, que dividían a los hombres en salvados y condenados por naturaleza, Ireneo insiste en la libertad:
 
-> «Porque el hombre posee libre albedrío desde el principio, como Dios lo posee, a cuya semejanza fue hecho…» (*Contra las herejías* IV, 37, 4)
+> «Esta frase: “¡Cuántas veces quise recoger a tus hijos, pero tú no quisiste!” (Mt 23,37), bien descubrió la antigua ley de la libertad humana; pues Dios hizo libre al hombre, el cual, así como desde el principio tuvo alma, también gozó de libertad, a fin de que libremente pudiese acoger la Palabra de Dios, sin que éste lo forzase.» (*Contra las herejías* IV, 37, 1)
 
 De ahí deduce que los buenos son alabados con justicia porque eligieron el bien, y los malos condenados porque lo rechazaron.
 
 ## San Juan Crisóstomo y los Padres del siglo IV
 
-Los Padres del siglo IV repiten la misma enseñanza con insistencia pastoral. Crisóstomo advierte que no basta creer en el Hijo para salvarse si la vida no corresponde a la fe (*Homilías sobre san Juan* 31); Basilio, que no basta abandonar el pecado sin dar frutos de conversión; san Jerónimo, que el bautizado puede caer por su libre elección. El lector protestante encontrará aquí un lenguaje muy cercano al de Santiago 2.
+Los Padres del siglo IV repiten la misma enseñanza con insistencia pastoral. Crisóstomo escribe:
+
+> «Aunque el hombre crea debidamente en el Padre, el Hijo y el Espíritu Santo, si no lleva una vida recta su fe no le valdrá nada para su salvación.» (*Homilías sobre el Evangelio de san Juan* 31, 1)
+
+Basilio, por su parte: «La mera renuncia del pecado no es suficiente para la salvación de los penitentes, sino también los frutos dignos de penitencia, que también se requiere de ellos» (*Las Morales* I, 3). Y san Jerónimo recuerda que los bautizados pueden ser tentados «y caer de su propia libre elección» (*Contra Joviniano* II, 3). El lector protestante encontrará aquí un lenguaje muy cercano al de Santiago 2.
 
 ## San Agustín, el Padre de la gracia
 
 Agustín es el autor más citado por los reformadores, y con motivo: nadie defendió con más fuerza la primacía absoluta de la gracia frente a Pelagio. Pero precisamente en esos escritos antipelagianos sostiene que la vida eterna es premio de las obras buenas, porque esas obras son ellas mismas don de Dios:
 
-> «Si tus méritos buenos son dones de Dios, Dios no corona tus méritos como méritos tuyos, sino como dones suyos.» (*Sobre la gracia y el libre albedrío* 6, 15)
+> «Si tus méritos buenos son dones de Dios, Dios no corona tus méritos como méritos tuyos, sino como dones suyos.» (*Sobre la gracia y el libre albedrío* 6, 15; traducción propia, desde la edición inglesa de [New Advent](https://www.newadvent.org/fathers/1510.htm))
 
 Y escribió un tratado entero, *Sobre la fe y las obras*, para combatir la idea de que bastaba la fe para salvarse aunque se viviera mal.
 
