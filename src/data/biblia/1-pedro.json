@@ -98,7 +98,16 @@
       "objecion": "Muchos evangélicos rechazan el artículo del Credo «descendió a los infiernos» o lo reinterpretan como el sufrimiento de Cristo en la cruz; algunas iglesias lo han quitado de su versión del Credo.",
       "respuesta": "Pedro dice que Cristo, «muerto en la carne, vivificado en el espíritu, fue también a predicar a los espíritus en prisión, los que en otro tiempo fueron desobedientes» (3,19-20), y que «para esto se anunció el evangelio también a los muertos» (4,6). La tradición católica lee aquí el descenso de Cristo al lugar de los muertos (el sheol, el «seno de Abrahán», Lc 16,22) para liberar a los justos que esperaban la redención (CIC 632-635). Muestra que entre la muerte y la resurrección final hay un estado de los muertos distinto del cielo y del infierno de los condenados, lo que hace más comprensible la existencia de un estado intermedio (el purgatorio es distinto, pero se apoya en la misma lógica de una situación de los difuntos que no es definitiva).",
       "apoyo": "Sal 16,10 (Hch 2,27-31); Mt 12,40; 27,52-53; Lc 16,22; 23,43; Rom 10,7; Ef 4,8-10; 1 Pe 3,18-20; 4,6; Ap 1,18; Credo de los Apóstoles; CIC 631-637.",
-      "replica": "«Los \"espíritus en prisión\" son los ángeles caídos de Gén 6, no los muertos». Respuesta: es una interpretación seria, defendida también por exegetas católicos, y por eso la ficha es complementaria. Pero 4,6 habla del evangelio anunciado «a los muertos», y la tradición antigua leyó ambos textos juntos como el descenso a los infiernos."
+      "replica": "«Los \"espíritus en prisión\" son los ángeles caídos de Gén 6, no los muertos». Respuesta: es una interpretación seria, defendida también por exegetas católicos, y por eso la ficha es complementaria. Pero 4,6 habla del evangelio anunciado «a los muertos», y la tradición antigua leyó ambos textos juntos como el descenso a los infiernos.",
+      "padres": [
+        {
+          "autor": "Tertuliano",
+          "obra": "Sobre el alma",
+          "ref": "55,2",
+          "texto": "Cristo descendió a los infiernos para dar a conocer a los patriarcas y a los profetas su misión redentora.",
+          "url": "https://ccel.org/ccel/schaff/anf03"
+        }
+      ]
     }
   ],
   "descartados": [

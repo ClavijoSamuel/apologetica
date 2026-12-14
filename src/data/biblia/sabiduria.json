@@ -16,7 +16,16 @@
       "objecion": "Apologistas protestantes afirman que el Nuevo Testamento no cita ni alude a los deuterocanónicos, prueba de que Jesús y los apóstoles no los consideraban Escritura.",
       "respuesta": "Los impíos dicen: «Acechemos al justo, porque nos resulta incómodo… Se gloría de tener a Dios por padre. Veamos si sus palabras son verdaderas… Si el justo es hijo de Dios, él lo auxiliará y lo librará de las manos de sus enemigos. Sometámoslo a ultraje y tortura… condenémoslo a una muerte infame» (2,12-20). Al pie de la cruz, los sumos sacerdotes dicen de Jesús: «Ha confiado en Dios: que lo libre ahora, si es que lo quiere, pues dijo: \"Soy Hijo de Dios\"» (Mt 27,43). La frase combina Sal 22,9 con Sab 2,18-20: el «si es hijo de Dios, que lo libre» no está en el salmo, sino en Sabiduría. Mateo presenta la Pasión como cumplimiento de este retrato del justo perseguido. Los Padres leyeron Sab 2 como profecía de la Pasión (Agustín, Ciudad de Dios XVII,20).",
       "apoyo": "Sal 22,8-9; Is 53; Mt 27,39-43; Jn 5,18; 10,33-36; Sant 5,6; Agustín, Ciudad de Dios XVII,20; Trento, Ses. IV.",
-      "replica": "«Mt 27,43 cita el Sal 22,9, no Sabiduría». Respuesta: el Sal 22,9 dice «acudió al Señor, que lo libre, que lo salve si tanto lo quiere», pero no menciona la filiación divina. El nexo «si es hijo de Dios… lo librará» es exclusivo de Sab 2,18. Lo más probable es que Mateo combine los dos textos, como hace en otros lugares (Mt 21,5 une Is 62,11 y Zac 9,9). La alusión no prueba por sí sola la canonicidad, pero desmiente el tópico de que el Nuevo Testamento ignora los deuterocanónicos."
+      "replica": "«Mt 27,43 cita el Sal 22,9, no Sabiduría». Respuesta: el Sal 22,9 dice «acudió al Señor, que lo libre, que lo salve si tanto lo quiere», pero no menciona la filiación divina. El nexo «si es hijo de Dios… lo librará» es exclusivo de Sab 2,18. Lo más probable es que Mateo combine los dos textos, como hace en otros lugares (Mt 21,5 une Is 62,11 y Zac 9,9). La alusión no prueba por sí sola la canonicidad, pero desmiente el tópico de que el Nuevo Testamento ignora los deuterocanónicos.",
+      "padres": [
+        {
+          "autor": "San Ambrosio de Milán",
+          "obra": "Comentario a los Salmos",
+          "ref": "35,3 (PL 14, 954)",
+          "texto": "El Señor reprocha a los judíos: «¿Qué mal os he hecho? Por vosotros he sufrido, y vosotros levantasteis contra mí manos impías, diciendo: “Acechemos al justo, porque nos resulta molesto”».",
+          "nota": "Ambrosio pone Sab 2,12 en boca de Cristo, como profecía de la pasión. Versión libre del pasaje."
+        }
+      ]
     },
     {
       "n": 2,
@@ -59,7 +68,16 @@
       "objecion": "Los protestantes rechazan el purgatorio: el justo que muere pasa directamente a la gloria. Adventistas y testigos de Jehová, además, niegan que el alma sobreviva consciente a la muerte.",
       "respuesta": "«Las almas de los justos están en manos de Dios y no los alcanzará el tormento. A los ojos de los insensatos parecían morir… pero ellos están en paz… Dios los probó y los halló dignos de sí; los probó como oro en el crisol y los aceptó como holocausto» (3,1-6). El texto afirma la supervivencia de las almas de los justos y su paz en Dios, contra el materialismo y el «sueño del alma». La imagen del crisol, que purifica el oro, se aplica aquí a las pruebas de esta vida, no a una purificación después de la muerte; pero es la misma imagen que usa la Escritura para el juicio purificador: Mal 3,2-3 (el Señor como «fuego de fundidor»), 1 Pe 1,7 y 1 Cor 3,13-15, donde la obra de cada uno será probada por el fuego y alguno «se salvará, pero como quien pasa a través del fuego». La Iglesia habla de una purificación final distinta del castigo de los condenados (CIC 1030-1032).",
       "apoyo": "Sab 3,1-9; 4,7-17; Mal 3,2-3; Zac 13,9; 1 Cor 3,13-15; 1 Pe 1,6-7; Ap 6,9-11; CIC 366, 1030-1032.",
-      "replica": "«Si dice que \"no los alcanzará el tormento\" (3,1), excluye el purgatorio». Respuesta: el texto contrapone la suerte de los justos con la de los impíos (3,10) y habla de su estado final de paz; la purificación del purgatorio no es un «tormento» de condenados, sino el amor de Dios que acaba de purificar a quienes ya están salvados. Pero por eso la ficha es complementaria: la base del purgatorio es 2 Mac 12 y 1 Cor 3."
+      "replica": "«Si dice que \"no los alcanzará el tormento\" (3,1), excluye el purgatorio». Respuesta: el texto contrapone la suerte de los justos con la de los impíos (3,10) y habla de su estado final de paz; la purificación del purgatorio no es un «tormento» de condenados, sino el amor de Dios que acaba de purificar a quienes ya están salvados. Pero por eso la ficha es complementaria: la base del purgatorio es 2 Mac 12 y 1 Cor 3.",
+      "padres": [
+        {
+          "autor": "Pseudo-Agustín",
+          "obra": "Sermones",
+          "ref": " (PL 39, 2351)",
+          "texto": "¡Qué grande es la constancia de los mártires y la fe de los santos, que aceptaron de buen grado tantos tormentos por el nombre de Cristo! De ellos dijo Salomón: «Aunque a los ojos de los hombres sufrieron castigos, su esperanza estaba llena de inmortalidad».",
+          "nota": "Versión libre del pasaje."
+        }
+      ]
     },
     {
       "n": 5,

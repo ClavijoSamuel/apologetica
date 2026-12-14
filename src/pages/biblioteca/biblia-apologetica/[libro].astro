@@ -70,7 +70,7 @@ const PARTES = [
               {f.padres.map((t) => (
                 <figure>
                   <blockquote>«{t.texto}»</blockquote>
-                  <figcaption>{t.autor}, <cite>{t.obra}</cite> {t.ref} · <a href={t.url} target="_blank" rel="noopener">texto completo</a>{t.nota && <span class="nota-padre"> {t.nota}</span>}</figcaption>
+                  <figcaption>{t.autor}, <cite>{t.obra}</cite> {t.ref}{t.url && <> · <a href={t.url} target="_blank" rel="noopener">texto completo</a></>}{t.nota && <span class="nota-padre"> {t.nota}</span>}</figcaption>
                 </figure>
               ))}
             </section>
@@ -85,14 +85,14 @@ const PARTES = [
     <>
       <Filete />
       <section class="contenedor lectura" id="lectura-patristica">
-        <div class="seccion-titulo"><span class="etiqueta">Lectura patrística</span><h2>Los Padres leen {libro.libro}</h2><p>Cómo comentaron los Padres de la Iglesia algunos pasajes de este libro, más allá de las cuestiones controvertidas. Traducción propia desde la edición enlazada, salvo los textos tomados de la Liturgia de las Horas.</p></div>
+        <div class="seccion-titulo"><span class="etiqueta">Lectura patrística</span><h2>Los Padres leen {libro.libro}</h2><p>Cómo comentaron los Padres de la Iglesia algunos pasajes de este libro, más allá de las cuestiones controvertidas. Traducción propia desde la edición enlazada o citada, salvo los textos tomados de la Liturgia de las Horas.</p></div>
         <ol class="padres lectura-lista">
           {libro.patristica.map((t) => (
             <li>
               <p class="pasaje">{t.pasaje}</p>
               <figure>
                 <blockquote>«{t.texto}»</blockquote>
-                <figcaption>{t.autor}, <cite>{t.obra}</cite> {t.ref} · <a href={t.url} target="_blank" rel="noopener">texto completo</a>{t.nota && <span class="nota-padre"> {t.nota}</span>}</figcaption>
+                <figcaption>{t.autor}, <cite>{t.obra}</cite> {t.ref}{t.url && <> · <a href={t.url} target="_blank" rel="noopener">texto completo</a></>}{t.nota && <span class="nota-padre"> {t.nota}</span>}</figcaption>
               </figure>
             </li>
           ))}

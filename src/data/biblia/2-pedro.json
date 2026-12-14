@@ -36,7 +36,16 @@
       "objecion": "La doctrina de la claridad (perspicuidad) de la Escritura sostiene que lo necesario para la salvación es claro para cualquier lector sincero, sin necesidad de un intérprete autorizado.",
       "respuesta": "Pedro, refiriéndose a las cartas de Pablo, dice: «Hay en ellas cosas difíciles de entender (dysnóetá tina), que los ignorantes y los inestables tergiversan, como hacen con las demás Escrituras, para su propia perdición» (3,16). Tres datos: (1) la Escritura tiene pasajes difíciles; (2) se pueden tergiversar «para perdición», luego afectan a la salvación; (3) las cartas de Pablo ya se cuentan entre «las demás Escrituras». Es una advertencia directa contra la idea de que cada uno puede leer la Biblia solo y sin riesgo. Y lo dice Pedro de Pablo, precisamente sobre los textos de la justificación que más división han causado.",
       "apoyo": "Hch 8,30-31; 2 Pe 1,20-21; 3,15-17; Dei Verbum 10 y 12; CIC 85-87 y 113.",
-      "replica": "«Pedro habla de \"ignorantes e inestables\"; el creyente formado y sincero puede entender». Respuesta: los reformadores eran formados y sinceros, y llegaron a conclusiones contrarias sobre el bautismo, la Eucaristía o la predestinación. Pedro no da la solución de «estudiar más», sino «estar en guardia… para no caer de vuestra firmeza» (3,17)."
+      "replica": "«Pedro habla de \"ignorantes e inestables\"; el creyente formado y sincero puede entender». Respuesta: los reformadores eran formados y sinceros, y llegaron a conclusiones contrarias sobre el bautismo, la Eucaristía o la predestinación. Pedro no da la solución de «estudiar más», sino «estar en guardia… para no caer de vuestra firmeza» (3,17).",
+      "padres": [
+        {
+          "autor": "San Agustín",
+          "obra": "Sobre la fe y las obras",
+          "ref": "14,21 (FC 27, 248)",
+          "texto": "Algunos se servían de los escritos de Pablo para dispensarse de vivir bien, con el pretexto de que estaban seguros de su salvación. Pedro advierte que en ellos hay cosas difíciles de entender, que algunos tuercen para su propia perdición.",
+          "nota": "Versión libre del pasaje."
+        }
+      ]
     },
     {
       "n": 3,
@@ -68,7 +77,23 @@
       "objecion": "La tradición reformada sostiene que la elección es incondicional e inamovible; el creyente no hace nada para «afianzarla».",
       "respuesta": "Pedro escribe: «Por eso, hermanos, poned el mayor empeño en afianzar (bebaían poieîsthai) vuestra vocación y elección; haciendo esto, nunca caeréis» (1,10). La elección tiene un aspecto que depende del esfuerzo del creyente, y se puede caer si no se hace. Más adelante, Pedro habla de falsos maestros que «negaron al Señor que los rescató» (2,1) y de los que, tras «conocer al Señor», vuelven a enredarse en el mundo, y «su situación final es peor que la primera» (2,20-22). La Iglesia enseña que nadie puede saber con certeza absoluta, sin revelación especial, si perseverará (Trento, Ses. VI, cap. 12-13).",
       "apoyo": "Mt 24,13; 1 Cor 9,27; 10,12; Flp 2,12; Heb 3,14; 2 Pe 1,5-11; 2,1.20-22; 3,17; Trento, Ses. VI, caps. 12-13; CIC 2016.",
-      "replica": "«\"Afianzar\" significa confirmarla subjetivamente, tener seguridad de ella». Respuesta: puede incluir eso, pero «haciendo esto, nunca caeréis» supone que si no se hace se puede caer. Junto con 2,20-22, la carta no presupone la perseverancia infalible."
+      "replica": "«\"Afianzar\" significa confirmarla subjetivamente, tener seguridad de ella». Respuesta: puede incluir eso, pero «haciendo esto, nunca caeréis» supone que si no se hace se puede caer. Junto con 2,20-22, la carta no presupone la perseverancia infalible.",
+      "padres": [
+        {
+          "autor": "San Beda el Venerable",
+          "obra": "Comentario a la segunda carta de san Pedro",
+          "ref": "1,10 (PL 93, 71)",
+          "texto": "La llamada de todos los que vienen a la fe es cierta; pero son quienes añaden constantemente buenas obras a los sacramentos de la fe que recibieron los que hacen firme su vocación y su elección.",
+          "nota": "Versión libre del pasaje."
+        },
+        {
+          "autor": "San Hilario de Arlés",
+          "obra": "Comentario introductorio a la segunda carta de Pedro",
+          "ref": "1,10 (PL Supl. 3, 108)",
+          "texto": "Pedro nos dice que no debemos contentarnos con nuestro bautismo, sino seguir adelante y crecer en la fe.",
+          "nota": "Versión libre del pasaje."
+        }
+      ]
     }
   ],
   "descartados": [

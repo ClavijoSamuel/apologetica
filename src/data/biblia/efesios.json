@@ -57,7 +57,23 @@
       "objecion": "Muchos evangélicos sostienen que cada creyente, con la Biblia y el Espíritu, puede discernir la verdadera doctrina, sin necesidad de un ministerio que la defina con autoridad.",
       "respuesta": "Cristo «dio a unos como apóstoles, a otros como profetas, a otros como evangelistas, a otros como pastores y maestros, para la edificación del cuerpo de Cristo, hasta que lleguemos todos a la unidad de la fe… para que ya no seamos niños, zarandeados y llevados a la deriva por todo viento de doctrina» (4,11-14). Los ministerios son don de Cristo, tienen como fin la unidad de la fe y la protección contra el error, y durarán «hasta que lleguemos todos» a la plenitud, es decir, durante todo el tiempo de la Iglesia. La multiplicación de doctrinas contrapuestas entre quienes leen la misma Biblia es exactamente el «viento de doctrina» que estos ministerios deben evitar. La Iglesia enseña que Cristo instituyó un ministerio jerárquico para enseñar, santificar y gobernar (Lumen gentium 18-20; CIC 874-879).",
       "apoyo": "Hch 20,28-30; 1 Cor 12,28; Ef 4,1-16; 1 Tim 3,15; 2 Tim 4,2-4; Tit 1,9; Lumen gentium 18-20; CIC 874-879.",
-      "replica": "«Esos ministerios existen también en las iglesias protestantes». Respuesta: existen pastores y maestros, pero sin unidad entre sí: cada denominación tiene los suyos y enseña cosas distintas. Ef 4 describe ministerios que producen «la unidad de la fe» en un solo cuerpo (4,4-5), no ministerios paralelos."
+      "replica": "«Esos ministerios existen también en las iglesias protestantes». Respuesta: existen pastores y maestros, pero sin unidad entre sí: cada denominación tiene los suyos y enseña cosas distintas. Ef 4 describe ministerios que producen «la unidad de la fe» en un solo cuerpo (4,4-5), no ministerios paralelos.",
+      "padres": [
+        {
+          "autor": "San Jerónimo",
+          "obra": "Comentario a la carta a los Efesios",
+          "ref": "II (4,11-12) (PL 26, 500)",
+          "texto": "No dice «unos pastores, otros maestros», sino «pastores y maestros»: el que es pastor debe ser a la vez maestro. Nadie en la Iglesia, por santo que sea, debe tomar el nombre de pastor si no puede enseñar a quienes apacienta.",
+          "nota": "Versión libre del pasaje."
+        },
+        {
+          "autor": "Ambrosiáster",
+          "obra": "Comentario a la carta a los Efesios",
+          "ref": "4,12 (CSEL 81/3, 100-101)",
+          "texto": "El orden de la Iglesia se estableció para reunir al género humano en la confesión de la unidad, de modo que todos estén en Cristo y lo tengan como única cabeza, es decir, como fuente de vida.",
+          "nota": "Versión libre del pasaje."
+        }
+      ]
     },
     {
       "n": 4,
@@ -68,7 +84,16 @@
       "objecion": "Los protestantes citan 1 Cor 3,11 («nadie puede poner otro fundamento que el ya puesto, que es Jesucristo») para negar que Pedro sea la roca de la Iglesia.",
       "respuesta": "Pablo dice a los efesios que son «conciudadanos de los santos y miembros de la familia de Dios, edificados sobre el fundamento de los apóstoles y profetas, siendo la piedra angular Cristo Jesús» (2,19-20). La Escritura usa la imagen del fundamento de varias maneras: Cristo es el fundamento último y la piedra angular (1 Cor 3,11; 1 Pe 2,6), y los apóstoles son también fundamento, por voluntad de Cristo (Ef 2,20; Ap 21,14: «la muralla de la ciudad tenía doce cimientos, y sobre ellos los nombres de los doce apóstoles»). No hay contradicción: el fundamento de los apóstoles depende de Cristo. Del mismo modo, que Pedro sea la roca (Mt 16,18) no compite con que Cristo sea la piedra angular.",
       "apoyo": "Is 28,16; Mt 16,18; 1 Cor 3,10-11; Ef 2,19-22; 1 Pe 2,4-8; Ap 21,14; CIC 756-757 y 857.",
-      "replica": "«\"Fundamento de los apóstoles\" significa su enseñanza, no sus personas». Respuesta: Ap 21,14 pone sus nombres en los cimientos: son personas. En cualquier caso, si la enseñanza de los apóstoles es fundamento, también lo es la transmitida oralmente (2 Tes 2,15)."
+      "replica": "«\"Fundamento de los apóstoles\" significa su enseñanza, no sus personas». Respuesta: Ap 21,14 pone sus nombres en los cimientos: son personas. En cualquier caso, si la enseñanza de los apóstoles es fundamento, también lo es la transmitida oralmente (2 Tes 2,15).",
+      "padres": [
+        {
+          "autor": "Mario Victorino",
+          "obra": "Comentario a la carta a los Efesios",
+          "ref": "I (2,21-22) (ed. Locher, Teubner 1972, 160)",
+          "texto": "Todas las almas hechas espirituales por Cristo se unen y forman un templo santo, donde habita Dios. Como Cristo está en todos y Dios en Cristo, todos son templo de Dios por medio de Cristo.",
+          "nota": "Versión libre del pasaje."
+        }
+      ]
     }
   ],
   "descartados": [

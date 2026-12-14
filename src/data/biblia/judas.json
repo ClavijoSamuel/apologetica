@@ -36,7 +36,24 @@
       "objecion": "Los protestantes sostienen que los apóstoles solo usaban como autoridad el canon hebreo (el AT protestante); por eso los deuterocanónicos no serían Escritura.",
       "respuesta": "Judas cita como profecía un texto que no está en ningún canon, salvo el de la Iglesia etíope: «Profetizó Henoc, el séptimo después de Adán: \"Mira, el Señor viene con sus santas miríadas…\"» (vv. 14-15), que es 1 Henoc 1,9. Y relata la disputa del arcángel Miguel con el diablo por el cuerpo de Moisés (v. 9), que según los Padres (Orígenes, De principiis III,2,1) procedía de la Asunción de Moisés. El dato prueba que los autores del NT no limitaban sus fuentes al canon hebreo, y que el canon no puede establecerse por el criterio «lo que el NT cita»: el NT cita 1 Henoc y no cita, por ejemplo, Ester, Eclesiastés o Cantar. Solo la Iglesia, por la Tradición, puede discernir qué libros son inspirados. Por otra parte, el uso de 1 Henoc hizo que Jerónimo y otros dudaran de la canonicidad de Judas, que la Iglesia acabó reconociendo.",
       "apoyo": "2 Pe 2,4.11; Jds 6.9.14-15; Orígenes, De principiis III,2,1; Jerónimo, De viris illustribus 4; Decreto gelasiano, atribuido a un concilio de Roma de 382 (atribución discutida) y Cartago (397); Trento, Ses. IV; CIC 120.",
-      "replica": "«Citar un libro no significa considerarlo inspirado; Pablo cita a poetas paganos (Hch 17,28; Tit 1,12)». Respuesta: exactamente; por eso el criterio «el NT los cita» no sirve para decidir el canon, ni a favor ni en contra. Si no sirve para incluir 1 Henoc, tampoco para excluir a los deuterocanónicos."
+      "replica": "«Citar un libro no significa considerarlo inspirado; Pablo cita a poetas paganos (Hch 17,28; Tit 1,12)». Respuesta: exactamente; por eso el criterio «el NT los cita» no sirve para decidir el canon, ni a favor ni en contra. Si no sirve para incluir 1 Henoc, tampoco para excluir a los deuterocanónicos.",
+      "padres": [
+        {
+          "autor": "San Agustín",
+          "obra": "La ciudad de Dios",
+          "ref": "XVIII,38",
+          "texto": "¿No declara abiertamente la carta canónica del apóstol Judas que Enoc habló como profeta? Pero los escritos que se le atribuyen no han sido recibidos como autoridad ni por los judíos ni por los cristianos, porque su excesiva antigüedad hace temer que se presenten como auténticos escritos que pueden ser falsificados.",
+          "url": "https://ccel.org/ccel/schaff/npnf102"
+        },
+        {
+          "autor": "Tertuliano",
+          "obra": "Sobre el adorno de las mujeres",
+          "ref": "I,3",
+          "texto": "Puesto que Enoc, en ese mismo libro, habla también del Señor, no debemos rechazar nada de lo que realmente nos pertenece.",
+          "url": "https://ccel.org/ccel/schaff/anf04",
+          "nota": "Tertuliano defendió el libro de Enoc, que la Iglesia no recibió en el canon: es un testimonio histórico de la discusión, no del canon."
+        }
+      ]
     },
     {
       "n": 3,
@@ -47,7 +64,23 @@
       "objecion": "La perseverancia infalible de los salvados (una vez salvo, siempre salvo).",
       "respuesta": "Judas recuerda: «el Señor, después de salvar al pueblo de la tierra de Egipto, destruyó luego a los que no creyeron» (v. 5), y menciona a los ángeles que «no conservaron su dignidad» (v. 6). La salvación inicial no garantizó la salvación final. Por eso exhorta: «conservaos en el amor de Dios» (v. 21), y la doxología final pide a Dios que «os guarde sin caída» (v. 24): la perseverancia es don de Dios y tarea del creyente (Trento, Ses. VI, cap. 13).",
       "apoyo": "Núm 14; 1 Cor 10,1-12; Heb 3,16-4,2; 6,4-6; Jds 5-6.20-24; Trento, Ses. VI, cap. 13; CIC 2016.",
-      "replica": "«Los que perecieron no eran verdaderos creyentes». Respuesta: fueron «salvados» de Egipto, como dice el texto. Ver Heb 6 y 1 Cor 10, que usan el mismo ejemplo."
+      "replica": "«Los que perecieron no eran verdaderos creyentes». Respuesta: fueron «salvados» de Egipto, como dice el texto. Ver Heb 6 y 1 Cor 10, que usan el mismo ejemplo.",
+      "padres": [
+        {
+          "autor": "Andrés el Presbítero",
+          "obra": "Catena sobre la carta de Judas",
+          "ref": "5 (Cramer, Catenae VIII, 155)",
+          "texto": "Judas muestra que, aunque Dios sacó a su pueblo de Egipto, ellos se apartaron de él, y por eso los entregó a la destrucción al no arrepentirse.",
+          "nota": "Versión libre del pasaje."
+        },
+        {
+          "autor": "Ecumenio",
+          "obra": "Comentario a la carta de Judas",
+          "ref": "5 (PG 119, 709)",
+          "texto": "El autor muestra que el Dios del Antiguo y del Nuevo Testamento es uno y el mismo; no, como afirmaban aquellos herejes, un Dios cruel y vengativo en el Antiguo y otro suave e indulgente en el Nuevo.",
+          "nota": "Ecumenio piensa en los marcionitas y otros grupos gnósticos. Versión libre del pasaje."
+        }
+      ]
     }
   ],
   "descartados": [

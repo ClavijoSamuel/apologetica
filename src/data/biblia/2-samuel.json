@@ -16,7 +16,23 @@
       "objecion": "Los reformados que aplican el principio regulativo (en el culto solo lo mandado) y algunas iglesias (por ejemplo, las Iglesias de Cristo) limitan el culto al canto sin instrumentos y desconfían de la danza, la procesión y los gestos; Zuinglio suprimió la música en Zúrich y Calvino admitió sobre todo los salmos cantados (Salterio de Ginebra, 1562). Los pentecostales, en cambio, practican una adoración muy expresiva.",
       "respuesta": "2 Sam 6 muestra un culto con procesión, música instrumental («con toda clase de instrumentos», 6,5), sacrificios (6,13.17), danza (6,14-16) y alegría desbordante. Dios acepta la ofrenda de David y reprende a Mical por su desdén (6,20-23). Sal 149,3 y 150,4 invitan a alabar con danza e instrumentos. Pero el mismo capítulo enseña reverencia: la muerte de Uzá por tocar el Arca (6,6-7) causa temor a David (6,9) y lo lleva a trasladarla «según la norma» (1 Cr 15,2.12-15). La liturgia católica reúne las dos cosas: gozo y reverencia ante lo sagrado. Además, Lc 1,39-45 reproduce rasgos de este pasaje (ver Éx 25,10-22).",
       "apoyo": "1 Cr 15-16; Sal 95,6; 149,3; 150; Núm 4,15; Ef 5,19; Col 3,16; Sacrosanctum Concilium 112-121; CIC 1156-1158.",
-      "replica": "«Dios no mandó la danza litúrgica». Respuesta: 2 Sam 6 y los Salmos la presentan como aceptable, y el Nuevo Testamento menciona himnos y cantos (Ef 5,19; Col 3,16); además, el principio regulativo no se deduce de la Escritura (Jn 10,22: Jesús acude a una fiesta no prescrita en la Torah)."
+      "replica": "«Dios no mandó la danza litúrgica». Respuesta: 2 Sam 6 y los Salmos la presentan como aceptable, y el Nuevo Testamento menciona himnos y cantos (Ef 5,19; Col 3,16); además, el principio regulativo no se deduce de la Escritura (Jn 10,22: Jesús acude a una fiesta no prescrita en la Torah).",
+      "padres": [
+        {
+          "autor": "Salviano de Marsella",
+          "obra": "Sobre el gobierno de Dios",
+          "ref": " (FC 3, 168-169)",
+          "texto": "Incluso quienes parecen haber obrado con ligereza contra los mandamientos sagrados fueron castigados con gran severidad, para que entendamos que nada de lo que pertenece a Dios debe tratarse a la ligera.",
+          "nota": "Versión libre del pasaje."
+        },
+        {
+          "autor": "San Paciano de Barcelona",
+          "obra": "Exhortación a la penitencia",
+          "ref": " (FC 99, 77)",
+          "texto": "Uza tocó el costado del arca sin haber examinado su conciencia, y murió; y eso que se había acercado no para llevarse nada, sino para sostenerla cuando se inclinaba por los tropiezos de un novillo.",
+          "nota": "Paciano aplica el episodio a quien se acerca a las cosas santas sin examinar su conciencia. Versión libre del pasaje."
+        }
+      ]
     },
     {
       "n": 2,
@@ -48,7 +64,16 @@
       "objecion": "Los reformados sostienen que Cristo pagó toda la pena y que Dios ya no castiga a sus hijos con pena vindicativa sino con disciplina paternal (ver Núm 14). Los protestantes no ven necesaria la confesión ante un ministro: David confesó directamente a Dios (Sal 51; 32,5).",
       "respuesta": "Natán confronta a David y David confiesa: «he pecado contra Yahvé» (12,13). Natán responde: «Yahvé ha perdonado tu pecado; no morirás. Pero… el hijo que te ha nacido morirá» (12,13-14). Aparecen tres elementos: confesión ante un enviado de Dios que declara el perdón, perdón de la culpa y pena temporal que permanece. David además hace penitencia con ayuno, cilicio y oración (12,16-17), y después adora (12,20). En 24,10-25, David reconoce su culpa y pide «perdona la culpa de tu siervo» (24,10), y aun así la peste sigue (24,15); intercede por el pueblo («heridme a mí», 24,17) y ofrece un sacrificio que le cuesta: «no ofreceré a Yahvé holocaustos que no me cuesten nada» (24,24). El perdón de la culpa no suprime la pena, y la penitencia expresa la conversión. La Iglesia enseña que el pecado perdonado puede requerir una purificación o «pena temporal» (CIC 1472-1473) y que el perdón lo declara un ministro (Jn 20,21-23).",
       "apoyo": "Sal 32,5; 51; Núm 14,20-23; Heb 12,5-11; Jn 20,21-23; CIC 1459-1460 y 1472-1473.",
-      "replica": "«Natán era profeta, no sacerdote; David confesó a Dios: “contra ti, contra ti solo he pecado” (Sal 51,6)». Respuesta: es cierto que no prueba la confesión sacramental; muestra la estructura: confesión, declaración del perdón por un enviado de Dios y pena que permanece. La confesión ministerial se funda en Jn 20,23, Mt 18,18 y Stg 5,14-16 (ver Lv 4-5)."
+      "replica": "«Natán era profeta, no sacerdote; David confesó a Dios: “contra ti, contra ti solo he pecado” (Sal 51,6)». Respuesta: es cierto que no prueba la confesión sacramental; muestra la estructura: confesión, declaración del perdón por un enviado de Dios y pena que permanece. La confesión ministerial se funda en Jn 20,23, Mt 18,18 y Stg 5,14-16 (ver Lv 4-5).",
+      "padres": [
+        {
+          "autor": "Afraates",
+          "obra": "Demostraciones",
+          "ref": "10 (NPNF II/13, 383-384)",
+          "texto": "Es buen pastor el que se entrega a sí mismo por sus ovejas. […] Cuando David contó el rebaño, la ira cayó sobre ellos y empezaron a perecer. Entonces David se entregó por sus ovejas, orando: «Señor, yo soy el que ha pecado».",
+          "url": "https://ccel.org/ccel/schaff/npnf213"
+        }
+      ]
     }
   ],
   "descartados": [
