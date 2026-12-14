@@ -71,6 +71,7 @@ Es el texto más citado a favor de la *sola Scriptura*: «Toda Escritura es insp
 |---|---|---|
 | San Ireneo, *Contra las herejías* III, 4, 1–2 | c. 180 | En las controversias hay que recurrir a las Iglesias más antiguas; muchos pueblos bárbaros creen en Cristo «sin papel ni tinta», guardando fielmente la tradición |
 | Tertuliano, *Sobre la corona* 3–4 | c. 211 | Enumera prácticas recibidas por tradición (ofrendas por los difuntos en su aniversario, la señal de la cruz en la frente) y concluye que, si se exige un precepto escrito, no se hallará: su origen es la tradición |
+| San Basilio, *Sobre el Espíritu Santo* 27, 66 | c. 375 | De las doctrinas y prácticas de la Iglesia, unas las tenemos por la enseñanza escrita y otras las hemos recibido de la tradición de los Apóstoles, «y ambas tienen la misma fuerza» para la piedad; pone como ejemplos la señal de la cruz, orar mirando a Oriente, las palabras de la epíclesis y la triple inmersión bautismal |
 | San Atanasio, *Carta festal* 39 | 367 | Ofrece la primera lista conocida que coincide exactamente con los 27 libros del Nuevo Testamento |
 | San Agustín, *Contra la carta llamada «del fundamento»* 5, 6 | 397 | «Yo no creería en el Evangelio si no me moviera a ello la autoridad de la Iglesia católica» |
 | San Vicente de Lerins, *Conmonitorio* 2, 5–6 | 434 | Como la Escritura admite tantas interpretaciones como intérpretes, hay que seguir la interpretación eclesiástica: «lo que se ha creído en todas partes, siempre y por todos» |
@@ -152,6 +153,6 @@ Desde la perspectiva católica, la *sola Scriptura* tiene una dificultad prácti
 - Concilio Vaticano II, constitución *Dei Verbum* (1965), 7–10 y 11–12.
 - *Catecismo de la Iglesia Católica*, 74–100 y 120–130.
 
-**Padres y doctores.** San Ireneo, *Contra las herejías* III, 4, 1–2. Tertuliano, *Sobre la corona* 3–4. San Atanasio, *Carta festal* 39. San Agustín, *Contra la carta llamada «del fundamento»* 5, 6. San Vicente de Lerins, *Conmonitorio* 2, 5–6.
+**Padres y doctores.** San Ireneo, *Contra las herejías* III, 4, 1–2. Tertuliano, *Sobre la corona* 3–4. San Basilio, *Sobre el Espíritu Santo* 27, 66. San Atanasio, *Carta festal* 39. San Agustín, *Contra la carta llamada «del fundamento»* 5, 6. San Vicente de Lerins, *Conmonitorio* 2, 5–6.
 
-?? **Textos en línea consultados.** New Advent, *Fathers of the Church* ([Ireneo](https://www.newadvent.org/fathers/0103304.htm), [Tertuliano](https://www.newadvent.org/fathers/0304.htm), [Atanasio](https://www.newadvent.org/fathers/2806039.htm), [Agustín](https://www.newadvent.org/fathers/1405.htm), [Vicente de Lerins](https://www.newadvent.org/fathers/3506.htm)). Concilios: Denzinger en [clerus.org](https://www.clerus.org/bibliaclerusonline/EN/dwr.htm). Documentos conciliares y Catecismo: vatican.va.
+?? **Textos en línea consultados.** New Advent, *Fathers of the Church* ([Ireneo](https://www.newadvent.org/fathers/0103304.htm), [Tertuliano](https://www.newadvent.org/fathers/0304.htm), [Atanasio](https://www.newadvent.org/fathers/2806039.htm), [Basilio, en CCEL](https://www.ccel.org/ccel/schaff/npnf208.vii.xxviii.html), [Agustín](https://www.newadvent.org/fathers/1405.htm), [Vicente de Lerins](https://www.newadvent.org/fathers/3506.htm)). Concilios: Denzinger en [clerus.org](https://www.clerus.org/bibliaclerusonline/EN/dwr.htm). Documentos conciliares y Catecismo: vatican.va.

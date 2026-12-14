@@ -79,7 +79,7 @@ Pío IX definió en 1854 que la beatísima Virgen María, en el primer instante 
 Los fundamentos son de convergencia, no de un único texto:
 
 1. **«Llena de gracia».** El ángel no la llama por su nombre, sino con un participio perfecto pasivo griego, *kecharitōménē*: la que ha sido y permanece colmada de gracia (Lc 1, 28).
-2. **La nueva Eva.** Desde el siglo II los Padres presentan a María como la nueva Eva. San Ireneo escribe que «el nudo de la desobediencia de Eva fue desatado por la obediencia de María» (*Contra las herejías* III, 22, 4). La enemistad entre la mujer y la serpiente (Gn 3, 15) sugiere una oposición total al mal.
+2. **La nueva Eva.** Desde el siglo II los Padres presentan a María como la nueva Eva. San Justino contrapone a Eva, que siendo virgen concibió la palabra de la serpiente y dio a luz desobediencia y muerte, con la Virgen María, que recibió fe y alegría (*Diálogo con Trifón* 100). San Ireneo escribe que «el nudo de la desobediencia de Eva fue desatado por la obediencia de María» (*Contra las herejías* III, 22, 4). La enemistad entre la mujer y la serpiente (Gn 3, 15) sugiere una oposición total al mal.
 3. **La santidad del arca.** El arca de la alianza, morada de la presencia de Dios, debía ser santa; María es presentada por Lucas con imágenes del arca (Lc 1, 35.39–45; cf. 2 S 6).
 4. **La conciencia de la Iglesia.** San Agustín, que insistía en la universalidad del pecado, hace una excepción: hay que exceptuar a la santa Virgen María, de la que, por el honor del Señor, no quiere que se plantee cuestión alguna cuando se trata de pecados (*Sobre la naturaleza y la gracia* 36, 42).
 
@@ -158,6 +158,6 @@ La oración más antigua conocida dirigida a María, el *Sub tuum praesidium* (�
 - Concilio Vaticano II, constitución dogmática *Lumen gentium* (1964), cap. VIII, 52–69.
 - *Catecismo de la Iglesia Católica*, 487–511 y 963–975.
 
-**Padres y doctores.** San Ireneo, *Contra las herejías* III, 22, 4. San Jerónimo, *Sobre la virginidad perpetua de María, contra Helvidio*. San Agustín, *Sobre la naturaleza y la gracia* 36, 42. Papiro Rylands 470 (*Sub tuum praesidium*).
+**Padres y doctores.** San Justino, *Diálogo con Trifón* 100. San Ireneo, *Contra las herejías* III, 22, 4. San Jerónimo, *Sobre la virginidad perpetua de María, contra Helvidio*. San Agustín, *Sobre la naturaleza y la gracia* 36, 42. Papiro Rylands 470 (*Sub tuum praesidium*).
 
-?? **Textos en línea consultados.** New Advent, *Fathers of the Church* ([Ireneo](https://www.newadvent.org/fathers/0103322.htm), [Agustín](https://www.newadvent.org/fathers/1503.htm), cap. 42 [XXXVI] de esa edición). Definiciones dogmáticas: Denzinger en [clerus.org](https://www.clerus.org/bibliaclerusonline/EN/dxl.htm). Documentos pontificios y Catecismo: vatican.va.
+?? **Textos en línea consultados.** Justino en la [Bibliothek der Kirchenväter](https://bkv.unifr.ch/de/works/cpg-1076/versions/dialogue-of-justin-philosopher-and-martyr-with-trypho-a-jew/divisions/101). New Advent, *Fathers of the Church* ([Ireneo](https://www.newadvent.org/fathers/0103322.htm), [Agustín](https://www.newadvent.org/fathers/1503.htm), cap. 42 [XXXVI] de esa edición). Definiciones dogmáticas: Denzinger en [clerus.org](https://www.clerus.org/bibliaclerusonline/EN/dxl.htm). Documentos pontificios y Catecismo: vatican.va.

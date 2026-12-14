@@ -4,7 +4,7 @@ tituloPortada: La Eucaristía|y la presencia real
 corto: La Eucaristía y la presencia real
 subtitulo: La presencia verdadera, real y sustancial de Cristo,|la transubstanciación y el sacrificio de la Misa
 fecha: Diciembre de 2026
-siglas: **Siglas usadas.** *CCE:* Catecismo de la Iglesia Católica. *DH:* Denzinger–Hünermann, *Enchiridion symbolorum*. *ST:* *Summa Theologiae* de santo Tomás de Aquino. *Ses.:* sesión del concilio de Trento. Las citas de los Padres se dan en traducción propia a partir de los textos enlazados en las referencias; las bíblicas, en traducción propia cotejada con el original.
+siglas: **Siglas usadas.** *CCE:* Catecismo de la Iglesia Católica. *DH:* Denzinger–Hünermann, *Enchiridion symbolorum*. *ST:* *Summa Theologiae* de santo Tomás de Aquino. *Ses.:* sesión del concilio de Trento. Las citas de los Padres se dan en traducción propia a partir de los textos enlazados en las referencias; las bíblicas, en traducción propia cotejada con el original. Las citas más difundidas se han cotejado además con las antologías patrísticas en español de EWTN y Mercaba.
 ---
 
 # Praefatio | Presentación
@@ -90,6 +90,8 @@ En 1 Co 10, 16–21 Pablo compara además la mesa del Señor con los altares del
 |---|---|---|
 | *Didaché* 14 | finales s. I | La reunión del domingo para «partir el pan» se llama **sacrificio** y se identifica con la ofrenda pura de Malaquías 1, 11 |
 | San Ignacio de Antioquía, *A los esmirniotas* 7 | c. 110 | Ciertos herejes se apartan de la Eucaristía porque no confiesan que es la carne del Salvador |
+| San Ignacio de Antioquía, *A los romanos* 7 | c. 110 | «Quiero el pan de Dios, que es la carne de Jesucristo… y como bebida quiero su sangre» |
+| San Ignacio de Antioquía, *A los filadelfios* 4 | c. 110 | «Tened cuidado de celebrar una sola Eucaristía: pues una sola es la carne de nuestro Señor Jesucristo y uno solo el cáliz para unirnos con su sangre» |
 | San Justino, *I Apología* 66 | c. 155 | «No recibimos esto como pan común ni bebida común»: el alimento eucaristizado es «la carne y la sangre de aquel Jesús que se encarnó» |
 | San Ireneo, *Contra las herejías* IV, 18, 5 | c. 180 | «Nuestra doctrina está de acuerdo con la Eucaristía, y la Eucaristía a su vez confirma nuestra doctrina» |
 | San Ireneo, *Contra las herejías* V, 2, 2–3 | c. 180 | El pan y el cáliz, al recibir la palabra de Dios, se hacen Eucaristía, «cuerpo y sangre de Cristo» |
@@ -176,6 +178,6 @@ La ficha [Lv 17, 10–14](https://clavijosamuel.github.io/apologetica/biblioteca
 - Juan Pablo II, encíclica *Ecclesia de Eucharistia* (2003).
 - *Catecismo de la Iglesia Católica*, 1322–1419, especialmente 1362–1367 y 1373–1381.
 
-**Padres y doctores.** *Didaché* 14. San Ignacio de Antioquía, *Carta a los esmirniotas* 7. San Justino, *I Apología* 66. San Ireneo, *Contra las herejías* IV, 18, 5 y V, 2, 2–3. San Cirilo de Jerusalén, *Catequesis mistagógica* IV (Catequesis 22), 1, 3, 6 y 9. San Ambrosio, *Sobre los misterios* 9, 52–54. Santo Tomás de Aquino, *Summa Theologiae* III, qq. 73–83.
+**Padres y doctores.** *Didaché* 14. San Ignacio de Antioquía, *Carta a los esmirniotas* 7; *A los romanos* 7; *A los filadelfios* 4. San Justino, *I Apología* 66. San Ireneo, *Contra las herejías* IV, 18, 5 y V, 2, 2–3. San Cirilo de Jerusalén, *Catequesis mistagógica* IV (Catequesis 22), 1, 3, 6 y 9. San Ambrosio, *Sobre los misterios* 9, 52–54. Santo Tomás de Aquino, *Summa Theologiae* III, qq. 73–83.
 
-?? **Textos en línea consultados.** Padres: New Advent, *Fathers of the Church* ([Didaché](https://www.newadvent.org/fathers/0714.htm), [Ignacio](https://www.newadvent.org/fathers/0109.htm), [Ireneo IV, 18](https://www.newadvent.org/fathers/0103418.htm), [Ireneo V, 2](https://www.newadvent.org/fathers/0103502.htm), [Cirilo](https://www.newadvent.org/fathers/310122.htm), [Ambrosio](https://www.newadvent.org/fathers/3405.htm)); Justino en la [Bibliothek der Kirchenväter](https://bkv.unifr.ch/en/works/cpg-1073a/versions/the-first-apology-of-justin/divisions/67). Concilios: Denzinger en [clerus.org](https://www.clerus.org/bibliaclerusonline/EN/dxa.htm). Documentos pontificios y Catecismo: vatican.va.
+?? **Textos en línea consultados.** Padres: New Advent, *Fathers of the Church* ([Didaché](https://www.newadvent.org/fathers/0714.htm), [Ignacio](https://www.newadvent.org/fathers/0109.htm), [Ignacio, *Rom.*](https://www.newadvent.org/fathers/0107.htm), [Ignacio, *Filad.*](https://www.newadvent.org/fathers/0108.htm), [Ireneo IV, 18](https://www.newadvent.org/fathers/0103418.htm), [Ireneo V, 2](https://www.newadvent.org/fathers/0103502.htm), [Cirilo](https://www.newadvent.org/fathers/310122.htm), [Ambrosio](https://www.newadvent.org/fathers/3405.htm)); Justino en la [Bibliothek der Kirchenväter](https://bkv.unifr.ch/en/works/cpg-1073a/versions/the-first-apology-of-justin/divisions/67). Concilios: Denzinger en [clerus.org](https://www.clerus.org/bibliaclerusonline/EN/dxa.htm). Documentos pontificios y Catecismo: vatican.va.

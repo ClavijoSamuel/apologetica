@@ -96,7 +96,7 @@ El versículo de Filipenses contiene las dos verdades a la vez: el hombre «trab
 
 Aquí reside una de las diferencias de fondo con parte de la tradición protestante clásica. Para Lutero, en su *De servo arbitrio* (1525), la voluntad humana caída es esclava en lo que se refiere a la salvación; para Calvino, la gracia es irresistible para los elegidos. La Iglesia católica sostiene que el pecado original hirió la libertad sin destruirla (ses. VI, c. 1, DH 1521), y que la gracia actúa respetándola.
 
-San Agustín, el gran doctor de la gracia, resolvió la tensión con una fórmula célebre: cuando Dios premia nuestros méritos, corona sus propios dones. En sus palabras: «si tus buenos méritos son dones de Dios, Dios no corona tus méritos como méritos tuyos, sino como dones suyos» (*Sobre la gracia y el libre albedrío* 6, 15).
+San Agustín, el gran doctor de la gracia, resolvió la tensión con una fórmula célebre: cuando Dios premia nuestros méritos, corona sus propios dones. En sus palabras: «si tus buenos méritos son dones de Dios, Dios no corona tus méritos como méritos tuyos, sino como dones suyos» (*Sobre la gracia y el libre albedrío* 6, 15). Y en otro lugar, con una frase que recoge el Catecismo: «Dios, que te creó sin ti, no te salvará sin ti» (*Sermón* 169, 11, 13; CCE 1847).
 
 ?? Fichas relacionadas: [Flp 2, 12–13](https://clavijosamuel.github.io/apologetica/biblioteca/biblia-apologetica/filipenses/#ficha-1), [Lam 5, 21](https://clavijosamuel.github.io/apologetica/biblioteca/biblia-apologetica/lamentaciones/#ficha-1), [Eclo 15, 11–20](https://clavijosamuel.github.io/apologetica/biblioteca/biblia-apologetica/eclesiastico/#ficha-1) y, sobre la posibilidad de perder la gracia, [Ez 18, 20–32](https://clavijosamuel.github.io/apologetica/biblioteca/biblia-apologetica/ezequiel/#ficha-1) y [Jn 15, 1–6](https://clavijosamuel.github.io/apologetica/biblioteca/biblia-apologetica/juan/#ficha-11).
 
@@ -167,6 +167,6 @@ Por eso la Declaración concluye que las condenas doctrinales del siglo XVI rela
 - *Catecismo de la Iglesia Católica*, 1987–2029.
 - Federación Luterana Mundial y Pontificio Consejo para la Promoción de la Unidad de los Cristianos, *Declaración conjunta sobre la doctrina de la justificación* (Augsburgo, 31 de octubre de 1999), con su *Anexo*.
 
-**Padres y otros autores.** San Clemente de Roma, *Carta a los corintios* 32–33. San Agustín, *Sobre la gracia y el libre albedrío* 6, 15. Martín Lutero, *De servo arbitrio* (1525) y *Carta sobre la traducción* (1530).
+**Padres y otros autores.** San Clemente de Roma, *Carta a los corintios* 32–33. San Agustín, *Sobre la gracia y el libre albedrío* 6, 15; *Sermón* 169, 11, 13. Martín Lutero, *De servo arbitrio* (1525) y *Carta sobre la traducción* (1530).
 
 ?? **Textos en línea consultados.** New Advent, *Fathers of the Church* ([Clemente](https://www.newadvent.org/fathers/1010.htm), [Agustín](https://www.newadvent.org/fathers/1510.htm)). Declaración conjunta en [EWTN](https://www.ewtn.com/catholicism/library/joint-declaration-on-the-doctrine-of-justification-28863) y en vatican.va. Catecismo: vatican.va.

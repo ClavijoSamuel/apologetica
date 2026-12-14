@@ -90,6 +90,8 @@ Ninguno de estos textos, aislado, describe el purgatorio. La doctrina nace de su
 | San Juan Crisóstomo, *Homilías sobre 1 Corintios* 41 | c. 392 | «Ayudémosles y hagamos memoria de ellos»; si los hijos de Job fueron purificados por el sacrificio de su padre, ¿por qué dudar de que nuestras ofrendas consuelan a los difuntos? |
 | San Agustín, *Confesiones* IX, 11, 27 y 13, 36–37 | c. 400 | Mónica pide ser recordada en el altar; Agustín ora por ella y pide a sus lectores que la recuerden ante el altar |
 
+Agustín lo formula también de modo doctrinal en el *Enchiridion* (c. 421): las almas de los difuntos son aliviadas por la piedad de sus allegados vivos cuando se ofrece por ellas el sacrificio del Mediador o se dan limosnas en la Iglesia; pero eso aprovecha solo a quienes, mientras vivían, merecieron que pudiera aprovecharles (c. 110).
+
 El ejemplo de san Agustín es elocuente. Su madre, santa Mónica, a punto de morir, no se preocupa por el lugar de su sepultura; solo pide que la recuerden en la Eucaristía. Y Agustín, que la consideraba una mujer santa, no deja por eso de orar por ella.
 
 ?? En la edición de New Advent, el relato de Perpetua sobre Dinócrates figura como cap. 2, 3–4; la homilía de Crisóstomo citada corresponde al n. 8 de la homilía 41.
@@ -139,6 +141,6 @@ Así entendida, la doctrina del purgatorio expresa a la vez la seriedad del peca
 - *Catecismo de la Iglesia Católica*, 958, 1030–1032 y 1471–1479.
 - Benedicto XVI, encíclica *Spe salvi* (2007), 45–48.
 
-**Padres y otros testimonios antiguos.** *Pasión de Perpetua y Felicidad* 7–8. Tertuliano, *Sobre la corona* 3. San Cirilo de Jerusalén, *Catequesis mistagógica* V (Catequesis 23), 9–10. San Juan Crisóstomo, *Homilías sobre 1 Corintios* 41. San Agustín, *Confesiones* IX, 11, 27 y 13, 36–37.
+**Padres y otros testimonios antiguos.** *Pasión de Perpetua y Felicidad* 7–8. Tertuliano, *Sobre la corona* 3. San Cirilo de Jerusalén, *Catequesis mistagógica* V (Catequesis 23), 9–10. San Juan Crisóstomo, *Homilías sobre 1 Corintios* 41. San Agustín, *Confesiones* IX, 11, 27 y 13, 36–37; *Enchiridion* 110.
 
-?? **Textos en línea consultados.** New Advent, *Fathers of the Church* ([Perpetua](https://www.newadvent.org/fathers/0324.htm), [Tertuliano](https://www.newadvent.org/fathers/0304.htm), [Cirilo](https://www.newadvent.org/fathers/310123.htm), [Crisóstomo](https://www.newadvent.org/fathers/220141.htm), [Agustín](https://www.newadvent.org/fathers/110109.htm)). Concilios: Denzinger en [clerus.org](https://www.clerus.org/bibliaclerusonline/EN/dxd.htm). Documentos pontificios y Catecismo: vatican.va.
+?? **Textos en línea consultados.** New Advent, *Fathers of the Church* ([Perpetua](https://www.newadvent.org/fathers/0324.htm), [Tertuliano](https://www.newadvent.org/fathers/0304.htm), [Cirilo](https://www.newadvent.org/fathers/310123.htm), [Crisóstomo](https://www.newadvent.org/fathers/220141.htm), [Agustín](https://www.newadvent.org/fathers/110109.htm)); *Enchiridion* en [CCEL](https://www.ccel.org/ccel/schaff/npnf103.iv.ii.cxii.html). Concilios: Denzinger en [clerus.org](https://www.clerus.org/bibliaclerusonline/EN/dxd.htm). Documentos pontificios y Catecismo: vatican.va.
