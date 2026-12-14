@@ -64,7 +64,16 @@ function cuerpoHtml(cuerpo) {
   const push0 = html.push.bind(html);
   // El título de capítulo va siempre en la misma página que el bloque siguiente.
   html.push = (x) => {
-    if (pegar && !x.startsWith('<header class="cap"')) { const cab = html.pop(); pegar = false; return push0(`<div class="junto">${cab}${x}</div>`); }
+    if (pegar && !x.startsWith('<header class="cap"')) {
+      // Cabecera + epígrafe + párrafo de entrada van juntos.
+      const previo = html.pop();
+      const junto = previo.replace(/<\/div>$/, '') + x + '</div>';
+      pegar = x.startsWith('<blockquote>') ? 'uno' : false;
+      if (pegar === 'uno' && !previo.startsWith('<div class="junto">')) return push0(`<div class="junto">${previo}${x}</div>`);
+      if (!previo.startsWith('<div class="junto">')) return push0(`<div class="junto">${previo}${x}</div>`);
+      pegar = false;
+      return push0(junto);
+    }
     return push0(x);
   };
   const cerrar = () => {
