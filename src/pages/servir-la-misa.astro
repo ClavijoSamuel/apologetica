@@ -4,7 +4,7 @@ import Encabezado from '../components/Encabezado.astro';
 ---
 <Base titulo="Servir la Misa (juego)" descripcion="Videojuego: sirve la Santa Misa como monaguillo, de la sacristía al altar, con campanilla, vinajeras y comunión. Misa ad orientem, forma ordinaria del rito romano.">
   <Encabezado titulo="Servir la Misa" antetitulo="Ludus sacer" latin="Introibo ad altare Dei">
-    <p>Muévete por la iglesia, ve al sitio justo y haz el gesto en el momento exacto. Misa ad orientem, con el sacerdote revestido con casulla de guitarra.</p>
+    <p>En 3D: muévete por la iglesia, ve al sitio justo y haz el gesto en el momento exacto. Misa ad orientem, con el sacerdote revestido con casulla de guitarra.</p>
   </Encabezado>
 
 <div class="pg-game">
@@ -15,6 +15,7 @@ import Encabezado from '../components/Encabezado.astro';
       <ul class="g-ayuda">
         <li><strong>Moverte:</strong> flechas o WASD (o la cruceta táctil).</li>
         <li><strong>Actuar:</strong> tecla E, Espacio o Intro (o el botón «Actuar»). Aparece un globo cuando estás en el sitio correcto.</li>
+        <li><strong>Gráficos:</strong> el juego se ve en 3D; si en tu equipo va lento, usa el botón «Gráficos» para pasar a 2D.</li>
         <li><strong>Fíjate</strong> en lo que hace el sacerdote: la campanilla solo suena bien cuando él hace el gesto.</li>
       </ul>
       <p class="g-nota">Pensado para ordenador y tablet; en el móvil, mejor en horizontal. Después de jugar, el <a href="/apologetica/vivir-la-misa">modo repaso</a> te pone a prueba con preguntas.</p>
@@ -27,6 +28,7 @@ import Encabezado from '../components/Encabezado.astro';
         <div class="g-fase" id="g-fase"></div>
         <div class="g-pts"><span id="g-pts">0</span> puntos</div>
         <button type="button" class="g-mini" id="g-sonido" aria-pressed="true">Sonido: sí</button>
+        <button type="button" class="g-mini" id="g-graficos" title="Si el juego va lento, cambia a la versión 2D">Gráficos: 3D</button>
         <button type="button" class="g-mini" id="g-salir">Salir</button>
       </div>
       <div class="g-escena">
@@ -54,8 +56,10 @@ import Encabezado from '../components/Encabezado.astro';
 
     <div id="g-fin" class="lamina g-inicio" hidden></div>
   </section>
+  <p class="contenedor g-creditos">Rostros de los personajes a partir de «Infinite, 3D Head Scan» de Lee Perry-Smith (Infinite Realities), <a href="https://creativecommons.org/licenses/by/3.0/deed.es">CC BY 3.0</a>. Motor 3D: three.js.</p>
 </div>
 
+<script>import '../scripts/misa3d/index.js';</script>
 <script is:inline src="/apologetica/juego-misa.js" defer></script>
 </Base>
 
@@ -75,6 +79,9 @@ import Encabezado from '../components/Encabezado.astro';
 .pg-game .g-escena { display: grid; grid-template-columns: minmax(0, 1fr) 15.5rem; gap: 0.8rem; align-items: stretch; }
 .pg-game .g-lienzo { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #120a0a; border: 1px solid var(--oro); box-shadow: 0 0 0 3px var(--burdeos-osc, #4a0d17), 0 12px 30px rgba(0, 0, 0, 0.35); overflow: hidden; }
 .pg-game #g-canvas { width: 100%; height: 100%; display: block; touch-action: none; }
+.pg-game .g-lienzo.con-3d #g-canvas { position: absolute; inset: 0; pointer-events: none; }
+.pg-game .g-lienzo .g-3d { position: absolute; inset: 0; width: 100% !important; height: 100% !important; display: block; }
+.pg-game .g-lienzo.con-3d::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse at 50% 45%, transparent 55%, rgba(0, 0, 0, 0.45) 100%); }
 .pg-game .g-panel { display: flex; flex-direction: column; min-width: 0; padding: 0.8rem 0.9rem; background: #1b1113; color: #efe4cc; border: 1px solid #5a4422; }
 .pg-game .g-etq { margin: 0 0 0.35rem; font-family: var(--capitales); font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; color: #c9a85a; }
 .pg-game .g-obj { font-weight: 600; font-size: 0.95rem; line-height: 1.4; padding: 0 0 0.8rem; margin-bottom: 0.8rem; border-bottom: 1px solid rgba(201, 168, 90, 0.3); }
@@ -102,6 +109,7 @@ import Encabezado from '../components/Encabezado.astro';
 .pg-game .g-actuar { touch-action: none; width: 7.5rem; height: 7.5rem; border-radius: 50%; border: 2px solid var(--burdeos); background: var(--burdeos); color: var(--pergamino); font-family: var(--capitales); letter-spacing: 0.08em; font-size: 1rem; cursor: pointer; }
 .pg-game .g-actuar:active, .pg-game .g-cruz button:active { filter: brightness(1.3); }
 @media (hover: none), (max-width: 900px) { .pg-game .g-mando { display: flex; } }
+.pg-game .g-creditos { font-size: 0.78rem; color: var(--tinta-suave); text-align: center; margin-top: 1rem; }
 .pg-game .g-res { padding-left: 1.2em; }
 .pg-game .g-res li { margin-bottom: 0.5rem; }
 .pg-game .g-big { font-family: var(--capitales); font-size: 2rem; color: var(--burdeos); margin: 0.2rem 0; }

@@ -42,7 +42,8 @@
   /* ---------- Estado ---------- */
   var ST = null;          // partida
   var keys = { left: 0, right: 0, up: 0, down: 0 };
-  var raf = 0, ultimo = 0, jugando = false;
+  var raf = 0, ultimo = 0, jugando = false, r3d = null;
+  var pedir2D = /[?&]graficos=2d/.test(location.search);
 
   var ZONAS = {
     frente:     { x0: 380, x1: 580, y0: 385, y1: 452, nom: 'ante el altar' },
@@ -795,7 +796,38 @@
   }
 
   /* ---------- Bucle de dibujo ---------- */
+  function listo(p, q) {
+    if (!p) return false;
+    if (p.tipo === 'ritmo') return true;
+    if (p.tipo === 'comunion') return dentro(q, 'comulgatorio');
+    if (p.tipo === 'salida') return dentro(q, 'puerta') && ST.s.x < 300;
+    if (p.zona === 'sacerdote') return Math.abs(q.x - ST.s.x) < 90 && Math.abs(q.y - ST.s.y) < 60;
+    return dentro(q, p.zona) && (!p.req || q.item === p.req);
+  }
+  // Etiqueta pequeña con la acción disponible, encima del monaguillo
+  function etiqueta(p, q, ver, t, alto) {
+    if (!(p && ver && q.lock < 5000 && !(q.lock > 0 && p.tipo !== 'ritmo'))) return;
+    var lab = p.tipo === 'ritmo' ? p.tecla : p.acc;
+    if (p.veces) lab = p.acc2[ST.pst.veces] || lab;
+    ctx.font = '600 12px Literata, Georgia, serif'; var tw = ctx.measureText(lab).width, w = tw + 34;
+    var bx = clamp(q.x - w / 2, 4, W - w - 4), by = clamp(alto, 4, H - 30) + Math.sin(t / 260) * 2;
+    ctx.globalAlpha = 0.9; ctx.fillStyle = 'rgba(18,10,12,.78)';
+    ctx.beginPath(); if (ctx.roundRect) ctx.roundRect(bx, by, w, 22, 11); else ctx.rect(bx, by, w, 22); ctx.fill();
+    ctx.strokeStyle = 'rgba(214,184,108,.8)'; ctx.lineWidth = 1; ctx.stroke();
+    ctx.fillStyle = '#d6b86c'; ctx.beginPath(); if (ctx.roundRect) ctx.roundRect(bx + 4, by + 3, 17, 16, 4); else ctx.rect(bx + 4, by + 3, 17, 16); ctx.fill();
+    ctx.fillStyle = '#1e1208'; ctx.textAlign = 'center'; ctx.font = '700 11px Literata, Georgia, serif'; ctx.fillText('E', bx + 12.5, by + 15);
+    ctx.fillStyle = '#f4ead2'; ctx.textAlign = 'left'; ctx.font = '600 12px Literata, Georgia, serif'; ctx.fillText(lab, bx + 27, by + 15.5);
+    ctx.globalAlpha = 1;
+  }
   function dibujar(t) {
+    if (r3d) {
+      var p3 = (ST.i >= 0 && ST.i < PASOS.length && jugando) ? PASOS[ST.i] : null, v3 = listo(p3, ST.p);
+      r3d.frame(ST, PASOS, ZONAS, t, { ver: v3 });
+      ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, canvas.width, canvas.height); ctx.setTransform(canvas.width / W, 0, 0, canvas.height / H, 0, 0);
+      var pr = r3d.proyectar(ST.p.x, ST.p.y, ST.p.kneel ? 1.25 : 1.6);
+      if (pr) etiqueta(p3, ST.p, v3, t, pr.y - 34);
+      return;
+    }
     ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, canvas.width, canvas.height);
     if (bg) ctx.drawImage(bg, 0, 0);
     ctx.setTransform(canvas.width / W, 0, 0, canvas.height / H, 0, 0);
@@ -811,13 +843,8 @@
     lista.push({ y: ST.p.y, f: function () { drawMonaguillo(ST.p); } });
     ST.npc.forEach(function (n) { lista.push({ y: n.y, f: function () { drawNPC(n); } }); });
     // indicador de destino: una luz suave en el suelo
-    var p = (ST.i >= 0 && ST.i < PASOS.length && jugando) ? PASOS[ST.i] : null, q = ST.p, ver = false;
+    var p = (ST.i >= 0 && ST.i < PASOS.length && jugando) ? PASOS[ST.i] : null, q = ST.p, ver = listo(p, q);
     if (p) {
-      if (p.tipo === 'ritmo') ver = true;
-      else if (p.tipo === 'comunion') ver = dentro(q, 'comulgatorio');
-      else if (p.tipo === 'salida') ver = dentro(q, 'puerta') && ST.s.x < 300;
-      else if (p.zona === 'sacerdote') ver = Math.abs(q.x - ST.s.x) < 90 && Math.abs(q.y - ST.s.y) < 60;
-      else ver = dentro(q, p.zona) && (!p.req || q.item === p.req);
       var z = p.zona === 'sacerdote' ? { x0: ST.s.x - 40, x1: ST.s.x + 40, y0: ST.s.y - 10, y1: ST.s.y + 10 } : ZONAS[p.zona];
       if (z && p.tipo !== 'ritmo' && !ver) {
         var zx = (z.x0 + z.x1) / 2, zy = (z.y0 + z.y1) / 2 + 8, puls = 0.75 + Math.sin(t / 260) * 0.25;
@@ -837,20 +864,7 @@
     banco(531, 12);
     // velo de luz (viñeta)
     if (velo) { ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.drawImage(velo, 0, 0); ctx.setTransform(canvas.width / W, 0, 0, canvas.height / H, 0, 0); }
-    // indicación de acción: una etiqueta pequeña sobre el monaguillo
-    if (p && ver && q.lock < 5000 && !(q.lock > 0 && p.tipo !== 'ritmo')) {
-      var lab = p.tipo === 'ritmo' ? p.tecla : p.acc;
-      if (p.veces) lab = p.acc2[ST.pst.veces] || lab;
-      ctx.font = '600 12px Literata, Georgia, serif'; var tw = ctx.measureText(lab).width, w = tw + 34, k = escalaY(q.y);
-      var bx = clamp(q.x - w / 2, 4, W - w - 4), by = q.y - (q.kneel ? 66 : 92) * k - 30 + Math.sin(t / 260) * 2;
-      ctx.globalAlpha = 0.9; ctx.fillStyle = 'rgba(18,10,12,.78)';
-      ctx.beginPath(); if (ctx.roundRect) ctx.roundRect(bx, by, w, 22, 11); else ctx.rect(bx, by, w, 22); ctx.fill();
-      ctx.strokeStyle = 'rgba(214,184,108,.8)'; ctx.lineWidth = 1; ctx.stroke();
-      ctx.fillStyle = '#d6b86c'; ctx.beginPath(); if (ctx.roundRect) ctx.roundRect(bx + 4, by + 3, 17, 16, 4); else ctx.rect(bx + 4, by + 3, 17, 16); ctx.fill();
-      ctx.fillStyle = '#1e1208'; ctx.textAlign = 'center'; ctx.font = '700 11px Literata, Georgia, serif'; ctx.fillText('E', bx + 12.5, by + 15);
-      ctx.fillStyle = '#f4ead2'; ctx.textAlign = 'left'; ctx.font = '600 12px Literata, Georgia, serif'; ctx.fillText(lab, bx + 27, by + 15.5);
-      ctx.globalAlpha = 1;
-    }
+    etiqueta(p, q, ver, t, q.y - (q.kneel ? 66 : 92) * escalaY(q.y) - 30);
   }
   function ciclo(ts) {
     if (!jugando) return;
@@ -864,11 +878,15 @@
     var dpr = Math.min(2, window.devicePixelRatio || 1), r = $('g-lienzo').getBoundingClientRect(), w = Math.max(320, Math.round(r.width));
     canvas.width = Math.round(w * dpr); canvas.height = Math.round(w * 9 / 16 * dpr);
     ctx.setTransform(canvas.width / W, 0, 0, canvas.height / H, 0, 0);
-    prepararEscena();
+    if (r3d) r3d.resize(); else prepararEscena();
   }
   function empezar() {
     nuevaPartida(); $('g-inicio').hidden = true; $('g-fin').hidden = true; $('g-juego').hidden = false;
     $('g-pts').textContent = '0'; $('g-voz').innerHTML = ''; $('g-avisos').innerHTML = '';
+    if (!r3d && !pedir2D && window.__render3d && window.__render3d.soportado()) {
+      try { if (window.__render3d.init($('g-lienzo'))) { r3d = window.__render3d; $('g-lienzo').classList.add('con-3d'); } } catch (e) { r3d = null; }
+    }
+    $('g-graficos').textContent = 'Gráficos: ' + (r3d ? '3D' : '2D');
     ajustarCanvas(); jugando = true; ultimo = performance.now(); ac();
     iniciarPaso(0);
     cancelAnimationFrame(raf); raf = requestAnimationFrame(ciclo);
@@ -908,9 +926,10 @@
   });
   $('g-empezar').addEventListener('click', empezar);
   $('g-salir').addEventListener('click', salir);
+  $('g-graficos').addEventListener('click', function () { location.search = pedir2D ? '' : '?graficos=2d'; });
   $('g-sonido').addEventListener('click', function () { sonido = !sonido; this.textContent = 'Sonido: ' + (sonido ? 'sí' : 'no'); this.setAttribute('aria-pressed', sonido); });
   window.addEventListener('resize', function () { if (jugando) ajustarCanvas(); });
 
   // Para pruebas automáticas
-  window.__juego = { get st() { return ST; }, PASOS: PASOS, ZONAS: ZONAS, accion: accion, get jugando() { return jugando; } };
+  window.__juego = { get tresD() { return !!r3d; }, get st() { return ST; }, PASOS: PASOS, ZONAS: ZONAS, accion: accion, get jugando() { return jugando; } };
 })();

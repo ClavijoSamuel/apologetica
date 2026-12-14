@@ -13,7 +13,8 @@
     "@fontsource/cinzel": "^5.3.1",
     "@fontsource/literata": "^5.3.1",
     "astro": "^7.4.14",
-    "breviarium": "^3.2.1"
+    "breviarium": "^3.2.1",
+    "three": "^0.187.0"
   },
   "devDependencies": {
     "pagefind": "^1.6.0"
