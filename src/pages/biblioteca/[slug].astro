@@ -37,7 +37,7 @@ const relacionados = todos
           {d.descarga && <a class="boton" href={url(d.descarga)} download>⤓ Descargar</a>}
           {d.enlace && (
             <a class:list={['boton', { secundario: !!d.descarga }]} href={url(d.enlace)} target={externo(d.enlace) ? '_blank' : undefined} rel={externo(d.enlace) ? 'noopener' : undefined}>
-              {d.tipo === 'infografia' ? 'Abrir infografía' : externo(d.enlace) ? 'Leer en línea ↗' : 'Abrir'}
+              {d.tipo === 'infografia' ? 'Abrir infografía' : d.fuente && d.enlace === d.fuente.url ? 'Leer el original ↗' : externo(d.enlace) ? 'Leer en línea ↗' : 'Abrir'}
             </a>
           )}
         </div>
@@ -48,7 +48,22 @@ const relacionados = todos
     </div>
 
     <Filete />
+    {d.fuente && (
+      <aside class="procedencia" aria-label="Procedencia">
+        <p>
+          Basado en «<a href={d.fuente.url} target="_blank" rel="noopener">{d.fuente.titulo}</a>», de <strong>{d.fuente.autor}</strong>,
+          publicado en <em>{d.fuente.sitio}</em>{d.fuente.fecha && <> ({d.fuente.fecha})</>}.
+        </p>
+        <p class="nota">{d.fuente.nota ?? 'Versión propia, resumida y adaptada: recoge la estructura y los argumentos del original y cita a los Padres en traducción propia. Para el texto completo, con todas sus notas, véase el artículo original.'}</p>
+      </aside>
+    )}
     <div class:list={['prosa', { 'capitular-primera': d.tipo !== 'articulo' }]}><Content /></div>
+    {d.verTambien.length > 0 && (
+      <nav class="ver-tambien" aria-label="Para seguir leyendo">
+        <h2>Para seguir leyendo en esta web</h2>
+        <ul>{d.verTambien.map((v) => <li><a href={url(v.ruta)}>{v.texto}</a></li>)}</ul>
+      </nav>
+    )}
     <p class="anadido">Añadido el {fechaLarga(d.fecha)}</p>
 
     {relacionados.length > 0 && (
@@ -78,6 +93,13 @@ const relacionados = todos
   }
   .anadido { text-align: center; font-style: italic; color: var(--tinta-suave); font-size: 0.95rem; margin-top: 3rem; }
   .relacionados h2 { text-align: center; }
+  .procedencia { max-width: var(--ancho-texto); margin: 0 auto 2.5rem; padding: 1rem 1.3rem; border: 1px solid var(--linea); border-left: 3px solid var(--rubrica); font-size: 1.05rem; }
+  .procedencia p { margin: 0; }
+  .procedencia .nota { margin-top: 0.5rem; font-size: 0.95rem; font-style: italic; color: var(--tinta-suave); }
+  .ver-tambien { max-width: var(--ancho-texto); margin: 3rem auto 0; padding-top: 1.5rem; border-top: 1px solid var(--linea); }
+  .ver-tambien h2 { font-size: 1.3rem; text-align: center; }
+  .ver-tambien ul { padding-left: 1.2rem; }
+  .ver-tambien li { margin: 0.3rem 0; }
   .rejilla { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); gap: 2rem 1.5rem; }
   @media (max-width: 720px) { .cabeza { grid-template-columns: 1fr; } .lado { max-width: 14rem; margin: 0 auto; } }
 </style>
