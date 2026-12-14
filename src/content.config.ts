@@ -45,6 +45,19 @@ const biblioteca = defineCollection({
     enlace: z.string().optional(),
     etiquetas: z.array(z.string()).default([]),
     destacado: z.boolean().default(false),
+    /** Artículo propio basado en otro: autor, título y enlace del original. */
+    fuente: z
+      .object({
+        autor: z.string(),
+        titulo: z.string(),
+        sitio: z.string(),
+        url: z.string(),
+        fecha: z.coerce.string().optional(),
+        nota: z.string().optional(),
+      })
+      .optional(),
+    /** Enlaces internos para seguir leyendo (ruta sin la base, p. ej. /biblioteca/…). */
+    verTambien: z.array(z.object({ texto: z.string(), ruta: z.string() })).default([]),
   }),
 });
 
