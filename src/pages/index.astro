@@ -2,7 +2,6 @@
 import { getCollection, render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Filete from '../components/Filete.astro';
-import Remate from '../components/Remate.astro';
 import VideosInicio from '../components/VideosInicio.astro';
 import Tarjeta from '../components/Tarjeta.astro';
 import { SITE } from '../config';
@@ -41,7 +40,7 @@ const secciones = [
         </div>
       </div>
     </div>
-    <Remate />
+    <span class="remate" aria-hidden="true">⚜</span>
   </section>
 
   <section class="seccion contenedor tablon-y-videos">

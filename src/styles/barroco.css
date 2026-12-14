@@ -100,6 +100,7 @@ html .cabecera.cabecera .sub a[aria-current='page'] { color: #fff; border-bottom
   border-top: 1px solid var(--oro-claro); border-bottom: 1px solid var(--oro-claro); background: #3a0c17;
 }
 .remate {
-  position: absolute; left: 50%; bottom: -1.95rem; transform: translateX(-50%); z-index: 4;
-  display: block; width: 1.5rem; height: 1.5rem; color: var(--oro);
+  /* Caja de alto fijo: en iPhone/Mac el ⚜ sale como emoji y así no baja hasta el marco siguiente */
+  position: absolute; left: 50%; bottom: -2rem; transform: translateX(-50%); z-index: 4;
+  height: 1.5rem; color: var(--oro); font-size: 1.3rem; line-height: 1.5rem;
 }
