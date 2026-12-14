@@ -13,6 +13,7 @@ fuente:
   sitio: "Apologética Católica (apologeticacatolica.org)"
   url: https://apologeticacatolica.org/primado/el-canon-xxviii-del-concilio-de-calcedonia-y-la-historia-alternativa/
   fecha: 2021
+  nota: "Versión propia, resumida y adaptada. Las citas del concilio, de la carta sinodal y de Anatolio se reproducen literalmente tal como las trae el artículo original (que remite a las actas, a PL 54 y a la Historia de los concilios de Hefele-Leclercq). Para el texto completo, con todas sus notas, véase el artículo original."
 etiquetas: [papado, primado, Calcedonia, concilios, León Magno, Constantinopla]
 verTambien:
   - texto: "Doctrinas explicadas: el primado de Pedro y el papado"
@@ -29,29 +30,35 @@ Entre los argumentos históricos contra el primado del papa ocupa un lugar desta
 
 ## Qué dice el canon
 
-Al final del concilio, en una sesión a la que no asistieron los legados del papa, un grupo de obispos aprobó un canon sobre la sede de Constantinopla. En sustancia dice:
+Al final del concilio, en una sesión a la que no asistieron los legados del papa, un grupo de obispos aprobó un canon sobre la sede de Constantinopla. Su parte central dice:
 
-- que los Padres concedieron con razón privilegios al trono de la antigua Roma «porque era la ciudad imperial»;
-- que, por la misma razón, la «nueva Roma» (Constantinopla), sede del emperador y del senado, debe gozar de iguales privilegios en el orden eclesiástico y ser engrandecida como ella, **ocupando el segundo lugar después de ella**;
-- y que el obispo de Constantinopla consagrará a los metropolitanos de las diócesis del Ponto, Asia y Tracia. ([texto en New Advent](https://www.newadvent.org/fathers/3811.htm))
+> «…por la misma razón que los Padres debidamente concedieron los privilegios al trono de la Antigua Roma, porque era la ciudad real. Y la mayoría de los Ciento Cincuenta obispos, actuando por la misma consideración, concedió iguales privilegios (*isa presbeia*) al trono Santo de la Nueva Roma, juzgando justamente que la ciudad que es honrada con la Soberanía y el Senado, disfruta de los mismos privilegios que la antigua Roma imperial, también deberá en las materias eclesiásticas magnificarse como ella, y alinearse detrás de ella…» (Concilio de Calcedonia, canon 28; [texto inglés en New Advent](https://www.newadvent.org/fathers/3811.htm))
 
-El canon desarrollaba el canon 3 del I Concilio de Constantinopla (381), que había dado al obispo de Constantinopla «la prerrogativa de honor después del obispo de Roma» ([texto](https://www.newadvent.org/fathers/3808.htm)).
+El resto del canon da al obispo de Constantinopla la ordenación de los metropolitanos del Ponto, Asia y Tracia. Una traducción alternativa que recoge Arráiz es todavía más clara: la nueva Roma «debe tener las mismas ventajas en el orden eclesiástico y ser la segunda después de ella».
+
+El canon desarrollaba el canon 3 del I Concilio de Constantinopla (381), que decía: «El obispo de Constantinopla, sin embargo, tendrá la prerrogativa de honor después del obispo de Roma; porque Constantinopla es la Nueva Roma» ([texto](https://www.newadvent.org/fathers/3808.htm)).
 
 Dos observaciones se imponen. Primera: el canon mismo coloca a Constantinopla *detrás* de Roma, no a su lado. Segunda: lo que pretendía era jurisdiccional sobre otras Iglesias de Oriente, a costa de las antiguas sedes de Alejandría y Antioquía, cuya precedencia había reconocido el canon 6 de Nicea.
 
 ## El concilio pide al papa que confirme
 
-Las actas muestran algo que no encaja con la tesis de la «igualdad». Durante el concilio, tras la lectura de la carta dogmática del papa León (el *Tomo a Flaviano*), los obispos aclamaron: «¡Pedro ha hablado así por medio de León!». Y, terminado el concilio, escribieron al papa una carta sinodal en la que le dicen que él había presidido a los Padres «como la cabeza a los miembros» y le ruegan:
+Las actas muestran algo que no encaja con la tesis de la «igualdad». Tras la lectura de la carta dogmática del papa León (el *Tomo a Flaviano*), los obispos aclamaron:
 
-> «Te suplicamos que honres nuestra decisión con tu asentimiento.» (Carta sinodal de Calcedonia a León, en León Magno, *Carta* 98, 4)
+> «¡Esta es la fe de los Padres! ¡Esta es la fe de los Apóstoles! […] Pedro nos ha hablado por medio de León… Esta es la verdadera Fe.» (Actas de Calcedonia, sesión 2)
 
-El propio Anatolio de Constantinopla, principal beneficiario del canon, escribió después a León remitiendo a su juicio lo actuado en Calcedonia para que lo aprobara (*Carta* 132, entre las de León).
+Y, terminado el concilio, escribieron al papa una carta sinodal:
+
+> «Nosotros te pedimos que te dignes dar tu confirmación a esta decisión y así como nosotros nos sometemos a ti, que eres la cabeza, tenemos confianza en que la cabeza consentirá a los hijos lo que conviene.» (Carta sinodal a León, entre las de León, *Carta* 98; PL 54, 960)
+
+El propio Anatolio de Constantinopla, principal beneficiario del canon, escribió después a León disculpándose:
+
+> «Fue el clero más reverendo de la Iglesia de Constantinopla quien estaba ávido de eso, y fueron ellos, apoyados igualmente por los sacerdotes de esos lugares quienes estuvieron de acuerdo con eso. Aun así la completa fuerza de confirmación de las actas estaba reservada para la autoridad de Su Beatitud.» (Anatolio a León, *Carta* 132)
 
 ## León rechaza el canon
 
-León aprobó la definición de fe del concilio, pero rechazó el canon 28. En sus cartas a Anatolio y a la emperatriz Pulqueria da varias razones: los cánones de Nicea no pueden modificarse; Alejandría y Antioquía deben conservar su rango; y la importancia política de una ciudad no convierte su sede en apostólica. A Pulqueria le escribe que los consentimientos de los obispos contrarios a los cánones de Nicea los anula «por la autoridad del bienaventurado apóstol Pedro» (*Carta* 105, 3). A Anatolio le recuerda que la dignidad de una sede no depende del rango civil de la ciudad (*Carta* 106, 5).
+León aprobó la definición de fe del concilio, pero rechazó el canon 28. En sus cartas a Anatolio y a la emperatriz Pulqueria da varias razones: los cánones de Nicea no pueden modificarse; Alejandría y Antioquía deben conservar su rango; y la importancia política de una ciudad no convierte su sede en apostólica. A Pulqueria le escribe que anula los consentimientos de los obispos contrarios a los cánones de Nicea por la autoridad del bienaventurado apóstol Pedro (*Carta* 105, 3). A Anatolio le recuerda que la dignidad de una sede no depende del rango civil de la ciudad (*Carta* 106, 5).
 
-Arráiz destaca el contraste: el canon funda los privilegios de Roma en que era capital del imperio; León los funda en Pedro. Y apoya esto con textos romanos anteriores a León (el papa Siricio en 385, Inocencio I en 417, Bonifacio I en 422) y con el discurso del legado Felipe en el Concilio de Éfeso (431), que llamó a Pedro «príncipe y cabeza de los apóstoles».
+Arráiz destaca el contraste: el canon funda los privilegios de Roma en que era capital del imperio; León los funda en Pedro. Y apoya esto con textos romanos anteriores a León (el papa Siricio en 385, Inocencio I en 417, Bonifacio I en 422) y con el discurso del legado Felipe en el Concilio de Éfeso (431), que llamó a Pedro «príncipe y cabeza de los Apóstoles». En la sesión 3 de Calcedonia, además, se habla del «tres veces bienaventurado y todo glorioso Pedro, el Apóstol que es la roca y fundación de la Iglesia Católica».
 
 ## ¿Qué pasó después?
 

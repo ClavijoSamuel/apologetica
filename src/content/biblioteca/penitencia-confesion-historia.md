@@ -13,6 +13,7 @@ fuente:
   sitio: "Apologética Católica (apologeticacatolica.org)"
   url: https://apologeticacatolica.org/patristica/el-sacramento-de-la-penitencia-en-la-historia-2/
   fecha: 2021
+  nota: "Versión propia, resumida y adaptada. Las citas de los Padres se reproducen literalmente tal como las trae el artículo original, que las toma de D. Ruiz Bueno, Padres apostólicos (BAC), de J. Quasten, Patrología (BAC), de W. A. Jurgens y de la Enciclopedia Católica. Para el texto completo, con todas sus notas, véase el artículo original."
 etiquetas: [confesión, penitencia, perdón de los pecados, Padres de la Iglesia, protestantismo]
 verTambien:
   - texto: "Doctrinas explicadas: la confesión y la intercesión de los santos"
@@ -35,33 +36,43 @@ El punto de partida es Jn 20, 21-23: Cristo resucitado sopla sobre los Apóstole
 
 La *Didajé* (finales del siglo I) manda:
 
-> «En la asamblea confesarás tus pecados y no te acercarás a la oración con mala conciencia.» (*Didajé* 4, 14)
+> «En la reunión de los fieles confesarás tus pecados y no te acercarás a la oración con conciencia mala.» (*Didajé* 4, 14)
 
-Y para la Eucaristía del domingo: «reuníos, partid el pan y dad gracias, después de haber confesado vuestros pecados, para que vuestro sacrificio sea puro» (14, 1). El *Pastor de Hermas*, a mediados del siglo II, debate si es posible una nueva penitencia para los pecados graves cometidos después del bautismo y concluye que sí, aunque una sola vez (*Mandato* 4, 3).
+Y para la Eucaristía del domingo pide que los fieles se reúnan a partir el pan y dar gracias después de haber confesado sus pecados, para que su sacrificio sea puro (14, 1). El *Pastor de Hermas*, a mediados del siglo II, debate si es posible una nueva penitencia para los pecados graves cometidos después del bautismo y concluye que sí, aunque una sola vez (*Mandato* 4, 3).
 
 ## Siglo III: la penitencia pública
 
 En el siglo III aparece con claridad la disciplina de la **penitencia pública** para los pecados graves (apostasía, homicidio, adulterio). El pecador confesaba su pecado, era apartado de la comunión durante un tiempo de penitencia y era reconciliado por el obispo.
 
-**Tertuliano**, en su etapa católica, describe esta *exomologesis* como un acto de humildad exterior: el penitente se viste de saco, ayuna, gime y se postra ante los presbíteros pidiendo la oración de los hermanos (*Sobre la penitencia* 9); y reprocha a quienes, por vergüenza, prefieren ocultar su pecado antes que ser curados (10). Más tarde, ya montanista, negará a la Iglesia el poder de perdonar ciertos pecados graves (*Sobre la pudicicia*), lo que indirectamente muestra que la Iglesia de su tiempo sí lo ejercía.
+**Tertuliano**, en su etapa católica, describe esta *exomologesis* como un acto de humildad exterior: el penitente se viste de saco, ayuna, gime y se postra ante los presbíteros pidiendo la oración de los hermanos (*Sobre la penitencia* 9); y reprocha a quienes, por vergüenza, prefieren ocultar su pecado antes que ser curados (10). Habla de una segunda penitencia que Dios «ha colocado en el vestíbulo para abrir la puerta a los que llamen, pero solamente una vez, porque ésta es ya la segunda» (7). Más tarde, ya montanista, negará a la Iglesia el poder de perdonar ciertos pecados graves, y su reproche al obispo que lo ejercía es un testimonio indirecto, pero claro, de la práctica de la Iglesia:
+
+> «Y deseo conocer tu pensamiento, saber qué fuente te autoriza a usurpar este derecho para la Iglesia. Sí, porque el Señor dijo a Pedro: “Sobre esta piedra edificaré mi Iglesia”, “a ti te he dado las llaves del Reino de los Cielos”, o bien: “Todo lo que desatares sobre la tierra, será desatado; todo lo que atares será atado”; tú presumes luego que el poder de atar y desatar ha descendido hasta ti, es decir, a toda Iglesia que está en comunión con Pedro.» (*Sobre la pudicicia* 21)
 
 **San Cipriano**, ante la multitud de cristianos que habían apostatado en la persecución de Decio, exhorta:
 
-> «Os ruego, hermanos amadísimos, que cada uno confiese su pecado mientras todavía está en este mundo, mientras su confesión puede ser recibida y mientras la satisfacción y el perdón concedidos por los sacerdotes son agradables al Señor.» (*Sobre los apóstatas* 29)
+> «Os exhorto, hermanos carísimos, a que cada uno confiese su pecado, mientras el que ha pecado vive todavía en este mundo, o sea, mientras su confesión puede ser aceptada, mientras la satisfacción y el perdón otorgado por los sacerdotes son aún agradables a Dios.» (*Sobre los apóstatas* 28)
 
-**Orígenes** enumera los modos de obtener el perdón y menciona, entre ellos, el del pecador que «no se avergüenza de manifestar su pecado al sacerdote del Señor y pedirle el remedio», citando a continuación Sant 5, 14-15 (*Homilías sobre el Levítico* 2, 4). En otro lugar aconseja escoger con cuidado al médico a quien se confiesan los pecados (*Homilías sobre el Salmo* 37, 2, 6).
+**Orígenes** enumera los modos de obtener el perdón de los pecados cometidos después del bautismo:
 
-**La *Tradición apostólica*** incluye en la oración de ordenación del obispo la petición de que tenga, por el Espíritu del sumo sacerdocio, el poder de perdonar los pecados según el mandato del Señor (cap. 3).
+> «Además de esas tres hay también una séptima [razón] aunque dura y laboriosa: la remisión de pecados por medio de la penitencia, cuando el pecador lava su almohada con lágrimas, cuando sus lágrimas son su sustento día y noche, cuando no se retiene de declarar su pecado al sacerdote del Señor ni de buscar la medicina…» (*Homilías sobre el Levítico* 2, 4)
+
+En otro lugar aconseja escoger con cuidado al confesor:
+
+> «Observa con cuidado a quién confiesas tus pecados; pon a prueba al médico para saber si es débil con los débiles y si llora con los que lloran. Si él creyera necesario que tu mal sea conocido y curado en presencia de la asamblea reunida, sigue el consejo del médico experto.» (*Homilías sobre los Salmos* 37, 2, 5)
+
+**La *Tradición apostólica*** incluye en la oración de ordenación del obispo esta petición:
+
+> «…que en virtud del Espíritu del sacerdocio soberano tenga el poder de “perdonar los pecados” (*facultatem remittendi peccata*) según tu mandamiento; que “distribuya las partes” según tu precepto, y que “desate toda atadura” (*solvendi omne vinculum iniquitatis*), según la autoridad que diste a los Apóstoles.» (*Tradición apostólica* 3)
 
 ## Siglo IV: frente a los novacianos
 
 Los novacianos sostenían que la Iglesia no podía reconciliar a quien había apostatado. Los Padres les responden con textos muy claros. **San Ambrosio** escribe:
 
-> «El Señor quiso que el poder de atar y el de desatar fueran iguales.» (*Sobre la penitencia* I, 2, 7)
+> «La Iglesia Lo obedece en ambos aspectos, al ligar el pecado y al soltarlo; porque el Señor quiso que ambos poderes deban ser iguales.» (*Sobre la penitencia* I, 2, 6)
 
-> «¿Por qué bautizáis, si el hombre no puede perdonar los pecados?» (*Sobre la penitencia* I, 8, 36)
+> «El poder de perdonar se extiende a todos los pecados: Dios no hace distinción; Él prometió misericordia para todos y a Sus sacerdotes les otorgó la autoridad para perdonar sin ninguna excepción.» (*Sobre la penitencia* I, 3, 10)
 
-Su argumento es que, si Dios perdona por medio del ministro en el bautismo, puede hacerlo también en la penitencia. **San Paciano de Barcelona**, en una carta al novaciano Simproniano, responde a la objeción «solo Dios puede hacerlo»: es verdad, contesta, pero lo que Dios hace por medio de sus sacerdotes es también su poder (*Carta* 1, 6).
+En el mismo tratado argumenta que, si Dios perdona por medio del ministro en el bautismo, puede hacerlo también en la penitencia (I, 8, 36). **San Paciano de Barcelona**, en una carta al novaciano Simproniano, responde a la objeción: «Esto, dices tú, sólo Dios lo puede hacer. Bastante cierto: pero cuando lo hace a través de Sus sacerdotes es Su hacer de Su propio poder» (*Carta* 1, 6). Y **san Agustín** resume: «No escuchemos a aquellos que niegan que la Iglesia de Dios tiene poder para perdonar todos los pecados» (*El combate cristiano* 31, 33).
 
 ## Cómo cambió la forma del sacramento
 

@@ -13,6 +13,7 @@ fuente:
   sitio: "Apologética Católica (apologeticacatolica.org)"
   url: https://apologeticacatolica.org/masalla/el-purgatorio-la-iglesia-primitiva-y-los-padres-de-la-iglesia/
   fecha: 2021
+  nota: "Versión propia, resumida y adaptada. Las citas de los Padres se reproducen literalmente tal como las trae el artículo original, que las toma de G. Pons, El más allá en los Padres de la Iglesia (Ciudad Nueva, 2001), de la Biblioteca de Autores Cristianos y de las ediciones inglesas de New Advent y CCEL. Para el texto completo, con todas sus notas, véase el artículo original."
 etiquetas: [purgatorio, oración por los difuntos, Padres de la Iglesia, protestantismo]
 verTambien:
   - texto: "Doctrinas explicadas: el purgatorio y la oración por los difuntos"
@@ -39,37 +40,51 @@ Conviene distinguir, como hacen hoy los historiadores, entre el contenido (una p
 
 ## Siglos II y III: la oración por los difuntos
 
-**El epitafio de Abercio** (finales del siglo II), obispo de Hierápolis en Frigia, conservado hoy en los Museos Vaticanos, termina pidiendo a todo el que lo lea y comparta su fe que rece por él.
+**El epitafio de Abercio** (finales del siglo II), obispo de Hierápolis en Frigia, conservado hoy en los Museos Vaticanos, termina así:
 
-**La pasión de Perpetua y Felicidad** (Cartago, 203) narra cómo la mártir, en prisión, ve en una visión a su hermano pequeño Dinócrates, muerto sin bautizar, sufriendo y sediento. Perpetua reza por él durante días; en una segunda visión lo ve aliviado y entiende que «había sido trasladado del lugar del castigo» (*Pasión* 7-8).
+> «Que cada uno que esté de acuerdo con esto y quien lo entienda ore por Abercio.» (*Epitafio de Abercio*)
 
-**Tertuliano** atestigua la costumbre de ofrecer cada año por los difuntos en el aniversario de su muerte (*Sobre la corona* 3) y, describiendo a una viuda cristiana, dice que reza por el alma de su marido, pide para él alivio y participación en la primera resurrección, y ofrece en el aniversario de su muerte (*Sobre la monogamia* 10).
+**La pasión de Perpetua y Felicidad** (Cartago, 203) narra cómo la mártir, en prisión, ve en una visión a su hermano pequeño Dinócrates, muerto sin bautizar, sufriendo y sediento. Perpetua reza por él día y noche; en una segunda visión lo ve limpio, bien vestido y saciado, y concluye:
 
-**San Cipriano** habla con naturalidad de las ofrendas y sacrificios que se celebran en memoria de los mártires y de los difuntos, y lo da por tan establecido que su privación funciona como sanción: prohíbe que se ofrezca por un difunto que había nombrado tutor a un clérigo contra la disciplina de la Iglesia (*Carta* 1, en la numeración de Oxford; 65 en la de ANF).
+> «Entonces entendí que había sido trasladado del lugar del castigo.» (*La pasión de Perpetua y Felicidad* 7-8)
+
+**Tertuliano** describe así a la viuda cristiana:
+
+> «Ciertamente, ella ruega por el alma de su marido. Pide que durante este intervalo él pueda hallar descanso y participar de la primera resurrección. Ofrece cada año el sacrificio en el aniversario de su dormición.» (*La monogamia* 10)
+
+Y, entre las costumbres de la Iglesia: «Hacemos oblaciones por los difuntos en los días de aniversario de cada año» (*De la corona* 3).
+
+**San Cipriano** habla con naturalidad de las ofrendas por los difuntos: «Ofrecemos por ellos sacrificios, como os acordáis, siempre que en la conmemoración anual celebramos los días de la pasión de los mártires» (*Carta* 33, 3). Lo da por tan establecido que su privación funciona como sanción. De un difunto, Víctor, que había nombrado tutor a un presbítero contra lo dispuesto por un concilio, escribe:
+
+> «…no hay por qué se haga entre vosotros la oblación por su muerte o se rece alguna oración por él en la Iglesia.» (*Carta* 65, 2)
 
 ## Siglo IV: la oración en la liturgia
 
-**San Cirilo de Jerusalén** explica a los recién bautizados la oración eucarística: se reza por los Padres, obispos y todos los que han muerto,
+**San Cirilo de Jerusalén** explica a los recién bautizados la oración eucarística:
 
-> «creyendo que será de gran provecho para las almas por las que se ofrece la súplica mientras está presente el santo y tremendo sacrificio.» (*Catequesis mistagógicas* 5, 9)
-
-Y añade que, aunque fueran pecadores, se ofrece por ellos a Cristo inmolado por nuestros pecados (5, 10).
+> «Después, también por los Santos Padres y obispos difuntos y, en general, por todos cuya vida transcurrió entre nosotros, creyendo que ello será de la mayor ayuda para aquellos por quienes se reza. […] Del mismo modo, también nosotros presentamos súplicas a Dios por los difuntos, aunque sean pecadores. Y no ofrecemos una corona, sino que ofrecemos a Cristo muerto por nuestros pecados, pretendiendo que el Dios misericordioso se compadezca y sea propicio tanto con ellos como con nosotros.» (*Catequesis* XXIII, 9-10)
 
 **San Juan Crisóstomo** exhorta:
 
-> «No nos cansemos de socorrer a los difuntos, ofreciendo por ellos y obteniendo oraciones en su favor.» (*Homilías sobre 1 Corintios* 41, 8)
+> «No nos cansemos de ayudar a los difuntos, ofreciendo en su nombre y orando por ellos.» (*Homilías sobre la primera carta a los Corintios* 41, 8)
+
+Y atribuye la costumbre a los Apóstoles: «No sin razón quedó determinado, mediante leyes establecidas por los Apóstoles, que en la celebración de los sagrados e impresionantes misterios se haga memoria de los que ya han pasado de esta vida» (*Homilías sobre la carta a los Filipenses* 3, 4).
 
 ## San Agustín: la purificación después de la muerte
 
-Agustín es el testigo más claro de una purificación después de la muerte distinta del infierno. En *La ciudad de Dios* afirma que algunos sufren penas temporales solo en esta vida, otros después de la muerte, y otros en ambos momentos, pero todos antes del juicio final (XXI, 13); y, comentando Mt 12, 32, concluye que algunos pecados que no se perdonan en este mundo se perdonan en el venidero (XXI, 24). En sus *Confesiones* recuerda el último deseo de su madre, santa Mónica:
+Agustín es el testigo más claro de una purificación después de la muerte distinta del infierno:
 
-> «Enterrad este cuerpo en cualquier parte […]. Solo os pido que os acordéis de mí ante el altar del Señor, dondequiera que estéis.» (*Confesiones* IX, 11, 27)
+> «Pero hay penas temporales que unos las padecen solamente en esta vida, otros después de la muerte y otros ahora y después. De todas maneras, estas penas se sufren antes de aquel severísimo y definitivo juicio. […] Habrá algunos, en efecto, a quienes se perdonará en el siglo futuro lo que no se les había perdonado en el presente.» (*La ciudad de Dios* XXI, 13)
 
-Y el libro termina con una oración de Agustín por los pecados de su madre (IX, 13).
+Y sobre la oración por los difuntos:
+
+> «No se puede negar que las almas de los difuntos son aliviadas por la piedad de los parientes vivos, cuando se ofrece por ellas el sacrificio del Mediador o cuando se hacen limosnas en la Iglesia.» (*De las ocho preguntas de Dulcicio* 2, 4)
+
+En sus *Confesiones* (IX, 11-13) recuerda además que su madre, santa Mónica, le pidió al morir que se acordara de ella ante el altar del Señor, y termina el libro rezando por sus pecados.
 
 ## Gregorio Magno, heredero y no inventor
 
-Cuando Gregorio Magno escribe, a finales del siglo VI, que hay que creer en un fuego purificador antes del juicio para ciertas faltas leves (*Diálogos* IV, 39), no innova: recoge una enseñanza que, como se ha visto, tiene al menos cuatro siglos detrás.
+Cuando Gregorio Magno escribe, a finales del siglo VI, «se ha de creer que hay un fuego purificador para expiar las culpas leves antes del juicio» (*Diálogos* IV, 39), no innova: recoge una enseñanza que, como se ha visto, tiene al menos cuatro siglos detrás.
 
 ## Valoración
 

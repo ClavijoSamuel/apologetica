@@ -13,6 +13,7 @@ fuente:
   sitio: "Apologética Católica (apologeticacatolica.org), que cita como fuente apologetica.org"
   url: https://apologeticacatolica.org/canon/historia-del-canon-del-antiguo-testamento/
   fecha: 2021
+  nota: "Versión propia, resumida y adaptada. El artículo original describe los testimonios de los Padres sin citarlos literalmente; por eso aquí también se resumen, sin comillas. Para el texto completo, con todas sus notas, véase el artículo original."
 etiquetas: [canon, deuterocanónicos, Septuaginta, Sagrada Escritura, protestantismo]
 verTambien:
   - texto: "Doctrinas explicadas: Escritura, Tradición y canon"
@@ -43,13 +44,13 @@ El Nuevo Testamento cita el Antiguo mayoritariamente según la Septuaginta, la B
 
 Los Padres de los siglos I-III citan los deuterocanónicos con las mismas fórmulas que el resto de la Escritura: Clemente de Roma usa Sabiduría y Judit; Policarpo cita Tobías; Ireneo, Baruc y las adiciones de Daniel; Cipriano, Sabiduría, Eclesiástico, Tobías y Macabeos.
 
-Un testimonio especialmente interesante es el de **Orígenes**. Julio Africano le escribió objetando que la historia de Susana (Dn 13) no estaba en el hebreo. Orígenes le responde que las Iglesias usan ese texto y pregunta si habrá que rechazar los ejemplares que se leen en las Iglesias y pedir a los judíos copias «no adulteradas» (*Carta a Africano* 4). Para él, la Biblia de la Iglesia no depende del canon de la sinagoga.
+Un testimonio especialmente interesante es el de **Orígenes**. Julio Africano le escribió objetando que la historia de Susana (Dn 13) no estaba en el hebreo. Orígenes le responde que las Iglesias usan ese texto y pregunta si habrá que rechazar los ejemplares que se leen en las Iglesias y pedir a los judíos copias sin alterar (*Carta a Africano* 4). Para él, la Biblia de la Iglesia no depende del canon de la sinagoga.
 
 ## 4. Siglos IV-V: un periodo de dudas
 
 En los siglos IV y V algunos Padres, sobre todo los que conocían bien el hebreo o polemizaban con judíos, distinguen entre los libros del canon hebreo y los demás.
 
-**San Atanasio** (*Carta festal* 39, del año 367) da una lista del Antiguo Testamento que sigue el canon hebreo, aunque incluye Baruc y la Carta de Jeremías junto a Jeremías; Sabiduría, Sirácida, Ester, Judit y Tobías los coloca entre los libros «que los Padres mandaron leer» a los catecúmenos, fuera del canon.
+**San Atanasio** (*Carta festal* 39, del año 367) da una lista del Antiguo Testamento que sigue el canon hebreo, aunque incluye Baruc y la Carta de Jeremías junto a Jeremías; Sabiduría, Sirácida, Ester, Judit y Tobías los coloca entre los libros no canónicos que, según los Padres, han de leerse a los catecúmenos, fuera del canon.
 
 **San Jerónimo**, en su prólogo a los libros de Samuel y Reyes (el *Prologus galeatus*), dice que lo que no está en el hebreo debe ponerse entre los apócrifos. Sin embargo, tradujo Tobías y Judit, y en otras obras cita los deuterocanónicos como Escritura.
 
