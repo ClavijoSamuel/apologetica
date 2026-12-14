@@ -92,6 +92,14 @@
           "ref": "XVIII,23",
           "texto": "Se llama católica porque se extiende por todo el mundo, de un extremo a otro de la tierra.",
           "url": "https://www.newadvent.org/fathers/310118.htm"
+        },
+        {
+          "autor": "San Cipriano de Cartago",
+          "obra": "Sobre la unidad de la Iglesia católica",
+          "ref": "12",
+          "texto": "Quiso demostrar que él está más bien con dos o tres que rezan con una sola alma, que con muchos disidentes.",
+          "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_13.htm",
+          "nota": "Sobre «donde dos o tres están reunidos en mi nombre» (Mt 18,19-20). Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
         }
       ]
     },
@@ -359,6 +367,24 @@
       "ref": "28-29",
       "texto": "Dios nos enseñó a orar no sólo con palabras, sino también con los hechos.",
       "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_12.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Mt 18,23-35",
+      "autor": "Orígenes",
+      "obra": "Sobre la oración",
+      "ref": "28-33",
+      "texto": "Todos tenemos, pues, potestad para perdonar los pecados cometidos contra nosotros.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_27.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Mt 5,44",
+      "autor": "San Fulgencio de Ruspe",
+      "obra": "Sermón 5",
+      "ref": "5-6",
+      "texto": "Ved cómo el Señor nos manda envolver en nuestra caridad hasta a los mismos enemigos.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_09.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     }
   ]
