@@ -118,7 +118,17 @@
       "objecion": "Los protestantes confiesan en el Credo «la comunión de los santos», pero la entienden como la comunión de los creyentes vivos; niegan que los santos del cielo y las almas del purgatorio formen parte activa de esa comunión mediante la intercesión.",
       "respuesta": "Pablo describe a la Iglesia como un solo cuerpo con muchos miembros, que no pueden decir unos a otros «no te necesito» (12,21), y en el que «si un miembro sufre, todos sufren con él; si un miembro es honrado, todos se alegran con él» (12,26). ¿Deja de ser miembro del cuerpo de Cristo un cristiano al morir? Pablo dice que ni la muerte puede separarnos del amor de Cristo (Rom 8,38-39), y que vivos y muertos «somos del Señor» (Rom 14,8-9). Si los santos del cielo siguen siendo miembros del cuerpo, siguen preocupándose por los demás miembros y orando por ellos, como muestra Ap 5,8 y 6,9-10. La Iglesia enseña que la unión de los que peregrinan con los que «se durmieron en la paz de Cristo» no se interrumpe, sino que se refuerza por la comunicación de los bienes espirituales (Lumen gentium 49; CIC 954-959).",
       "apoyo": "Rom 8,38-39; 12,4-5; 14,8-9; 1 Cor 12,12-27; Ef 3,14-15 («toda familia en el cielo y en la tierra»); Heb 12,1.22-24; Ap 5,8; 6,9-10; Lumen gentium 49-50; CIC 946-962.",
-      "replica": "«La Escritura no dice que los difuntos sigan actuando como miembros del cuerpo». Respuesta: lo supone cuando habla de una sola familia «en el cielo y en la tierra» (Ef 3,15), de la «nube de testigos» (Heb 12,1) y de los santos que presentan oraciones (Ap 5,8). Por eso la ficha es complementaria: da el marco en el que encajan esos textos."
+      "replica": "«La Escritura no dice que los difuntos sigan actuando como miembros del cuerpo». Respuesta: lo supone cuando habla de una sola familia «en el cielo y en la tierra» (Ef 3,15), de la «nube de testigos» (Heb 12,1) y de los santos que presentan oraciones (Ap 5,8). Por eso la ficha es complementaria: da el marco en el que encajan esos textos.",
+      "padres": [
+        {
+          "autor": "San Juan Crisóstomo",
+          "obra": "Homilías sobre la primera carta a los corintios",
+          "ref": "30,1-2",
+          "texto": "Así es también el cuerpo de Cristo, que es la Iglesia.",
+          "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_07.htm",
+          "nota": "Crisóstomo explica 1 Cor 12,12. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+        }
+      ]
     },
     {
       "n": 8,
@@ -205,6 +215,15 @@
       "ref": "1,1",
       "texto": "[El nombre de la Iglesia] no es un nombre de separación, sino de unidad y concordia.",
       "url": "https://www.newadvent.org/fathers/220101.htm"
+    },
+    {
+      "pasaje": "1 Cor 6,19",
+      "autor": "San Basilio Magno",
+      "obra": "Carta 8",
+      "ref": "11",
+      "texto": "Todo templo es templo de Dios; es así que somos templo del Espíritu Santo, luego el Espíritu Santo es Dios.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_31.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     }
   ]
 }
