@@ -224,7 +224,17 @@
       "objecion": "Para los reformados, la obra de Gén 22 es el fruto y la prueba de una fe que ya había justificado a Abraham en Gén 15,6; el «justificado» de Stg 2,21 significa «declarado justo ante los hombres» (Calvino, comentario a Santiago).",
       "respuesta": "Gén 22,16-18: Dios jura y renueva sus promesas «porque has hecho esto». Heb 11,17: «por la fe ofreció Abraham a Isaac». Santiago pregunta si Abraham no fue justificado por las obras al ofrecer a Isaac (2,21) y concluye que el hombre es justificado «por las obras y no solo por la fe» (2,24). Cita Gén 15,6 como «cumplido» en Gén 22 (2,23): ambos momentos forman un solo proceso. Trento lo llama «aumento de la justificación» (Ses. VI, cap. 10).",
       "apoyo": "Stg 2,14-26; Heb 11,17-19; Gál 5,6; san Clemente Romano, 1 Corintios 10 y 31; CIC 144-146 y 2570-2572.",
-      "replica": "«Santiago usa “justificar” en el sentido de “mostrar”». Respuesta: es una lectura posible, pero Santiago habla de una fe muerta sin obras (2,17.26), y Pablo, en Gál 5,6 y 1 Cor 13,2, dice que la fe sin caridad no basta. Gran parte de la discusión es también de lenguaje: compara Stg 2,24 con Rom 3,28 sin caricaturas."
+      "replica": "«Santiago usa “justificar” en el sentido de “mostrar”». Respuesta: es una lectura posible, pero Santiago habla de una fe muerta sin obras (2,17.26), y Pablo, en Gál 5,6 y 1 Cor 13,2, dice que la fe sin caridad no basta. Gran parte de la discusión es también de lenguaje: compara Stg 2,24 con Rom 3,28 sin caricaturas.",
+      "padres": [
+        {
+          "autor": "Orígenes",
+          "obra": "Homilías sobre el Génesis",
+          "ref": "8,6.8-9",
+          "texto": "Creo que ya hemos dicho antes que Isaac era figura de Cristo, mas también parece serlo este carnero.",
+          "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_09.htm",
+          "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+        }
+      ]
     },
     {
       "n": 15,
@@ -370,6 +380,33 @@
       "ref": "XV,5",
       "texto": "[La disputa entre Caín y Abel] mostró el odio que existe entre las dos ciudades, la de Dios y la de los hombres.",
       "url": "https://www.newadvent.org/fathers/120115.htm"
+    },
+    {
+      "pasaje": "Gén 1,2",
+      "autor": "San Ambrosio de Milán",
+      "obra": "Sobre los misterios",
+      "ref": "9",
+      "texto": "Considera también cuán antiguo sea este misterio, pues fue prefigurado en el mismo origen del mundo.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_17.htm",
+      "nota": "Ambrosio ve en el Espíritu que aleteaba sobre las aguas una figura del bautismo. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Gén 1,26-28",
+      "autor": "San Clemente Romano",
+      "obra": "Carta a los corintios",
+      "ref": "33",
+      "texto": "El mismo Hacedor y Señor de todas las cosas se alegra por sus obras.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_03.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Gén 49,11",
+      "autor": "Orígenes",
+      "obra": "Homilías sobre el Génesis",
+      "ref": "17,8-9",
+      "texto": "Pero nuestra interpretación mística nos introduce en una significación más noble.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_05.htm",
+      "nota": "Sobre la bendición de Judá: «lava su ropa en vino y su túnica en sangre de uvas», que Orígenes aplica a la pasión de Cristo. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     }
   ]
 }

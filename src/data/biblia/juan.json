@@ -181,7 +181,17 @@
       "objecion": "Los protestantes sostienen que la promesa del Espíritu que «guía hasta la verdad completa» se cumplió en los apóstoles al escribir el Nuevo Testamento, y que no se refiere a una Iglesia que defina dogmas a lo largo de los siglos (como la Asunción o la infalibilidad).",
       "respuesta": "Jesús promete: «El Paráclito, el Espíritu Santo que el Padre enviará en mi nombre, os lo enseñará todo y os recordará todo lo que os he dicho» (14,26), y «tengo muchas cosas que deciros, pero no podéis cargar con ellas ahora; cuando venga el Espíritu de la verdad, os guiará hasta la verdad completa» (16,12-13). El Espíritu está con la Iglesia «para siempre» (14,16), no solo durante la vida de los apóstoles. La Iglesia católica no enseña que el Espíritu revele verdades nuevas: la revelación pública terminó con los apóstoles (CIC 66). Pero el Espíritu hace que la Iglesia comprenda cada vez mejor la verdad recibida: es el desarrollo del dogma, que la Iglesia ha vivido siempre (la Trinidad en Nicea, las dos naturalezas en Calcedonia, el canon). Los protestantes aceptan esos desarrollos de los primeros siglos, que no están formulados así en la Escritura.",
       "apoyo": "Jn 14,16-17.25-26; 15,26-27; 16,12-15; Mt 28,20; Hch 15,28; 1 Tim 3,15; Dei Verbum 8; Vicente de Lerins, Conmonitorio 23 (desarrollo sin cambio de sentido); J. H. Newman, Ensayo sobre el desarrollo de la doctrina cristiana (1845); CIC 66 y 94.",
-      "replica": "«Si el Espíritu guía a la Iglesia, ¿por qué hubo tantos escándalos y errores en su historia?». Respuesta: la promesa es que la Iglesia no perderá la verdad, no que sus miembros no pequen. El Espíritu guía a la Iglesia «hasta la verdad completa» incluso a través de crisis."
+      "replica": "«Si el Espíritu guía a la Iglesia, ¿por qué hubo tantos escándalos y errores en su historia?». Respuesta: la promesa es que la Iglesia no perderá la verdad, no que sus miembros no pequen. El Espíritu guía a la Iglesia «hasta la verdad completa» incluso a través de crisis.",
+      "padres": [
+        {
+          "autor": "Tertuliano",
+          "obra": "Prescripción contra los herejes",
+          "ref": "22",
+          "texto": "Con estas palabras demostraba que nada habían de ignorar.",
+          "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_09.htm",
+          "nota": "Tertuliano comenta «Muchas cosas me quedan por deciros» (Jn 16,12-13): el Espíritu guiaría a los apóstoles a la verdad completa. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+        }
+      ]
     },
     {
       "n": 9,
@@ -329,6 +339,24 @@
       "texto": "Lo mismo que si fundimos al fuego dos trozos de cera, de ambos se forma una sola masa.",
       "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_20.htm",
       "nota": "Así explica Cirilo la unión con Cristo que produce la comunión. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Jn 17,19",
+      "autor": "San Cirilo de Alejandría",
+      "obra": "Comentario sobre el evangelio de san Juan",
+      "ref": "IV,2",
+      "texto": "Así Cristo entregó su cuerpo por la vida de todos, y a todos nos devolvió la vida.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/PAS_IMPAR_03.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Jn 15,13",
+      "autor": "San Agustín",
+      "obra": "Tratados sobre el Evangelio de san Juan",
+      "ref": "84,1-2",
+      "texto": "Lo que hemos dicho no hay que entenderlo como si nosotros pudiéramos igualarnos al Señor.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_09.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     }
   ]
 }
