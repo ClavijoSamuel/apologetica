@@ -53,6 +53,7 @@ const relacionados = todos
         <p>
           Basado en «<a href={d.fuente.url} target="_blank" rel="noopener">{d.fuente.titulo}</a>», de <strong>{d.fuente.autor}</strong>,
           publicado en <em>{d.fuente.sitio}</em>{d.fuente.fecha && <> ({d.fuente.fecha})</>}.
+          {d.otrasFuentes.length > 0 && <> Se completa con {d.otrasFuentes.map((o, i) => <>{i > 0 && (i === d.otrasFuentes.length - 1 ? ' y ' : ', ')}«<a href={o.url} target="_blank" rel="noopener">{o.titulo}</a>», de {o.autor} (<em>{o.sitio}</em>)</>)}.</>}
         </p>
         <p class="nota">{d.fuente.nota ?? 'Versión propia, resumida y adaptada: recoge la estructura y los argumentos del original y cita a los Padres en traducción propia. Para el texto completo, con todas sus notas, véase el artículo original.'}</p>
       </aside>

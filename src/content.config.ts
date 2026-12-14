@@ -56,6 +56,8 @@ const biblioteca = defineCollection({
         nota: z.string().optional(),
       })
       .optional(),
+    /** Otras fuentes del mismo artículo, además de la principal. */
+    otrasFuentes: z.array(z.object({ autor: z.string(), titulo: z.string(), sitio: z.string(), url: z.string() })).default([]),
     /** Enlaces internos para seguir leyendo (ruta sin la base, p. ej. /biblioteca/…). */
     verTambien: z.array(z.object({ texto: z.string(), ruta: z.string() })).default([]),
     /** Temas de la Biblia Apologética que trata (claves de TEMAS en src/data/biblia): enlaza desde sus fichas. */
