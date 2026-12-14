@@ -11,6 +11,7 @@ portada: /img/portadas/maria-dogmas-marianos.jpg
 descarga: /descargas/maria-dogmas-marianos.pdf
 enlace: /descargas/maria-dogmas-marianos.pdf
 etiquetas: [María, Madre de Dios, Inmaculada, Asunción, virginidad perpetua, protestantismo]
+temasBiblia: [maria]
 ---
 
 Este tratado de divulgación expone, con la voz de la Tradición y las fuentes a la vista:

@@ -26,6 +26,7 @@ verTambien:
     ruta: /biblioteca/biblia-apologetica/2-macabeos#ficha-1
   - texto: "Biblia apologética: tema «Difuntos y últimas realidades»"
     ruta: /biblioteca/biblia-apologetica/temas/difuntos
+temasBiblia: [difuntos]
 ---
 
 En la literatura evangélica de divulgación se repite que el purgatorio lo «inventó» el papa Gregorio Magno hacia el año 593, o que no fue doctrina de la Iglesia hasta el Concilio de Florencia (1439). José Miguel Arráiz responde con dos tipos de datos: cuándo definió la Iglesia esta doctrina y qué creían los cristianos de los primeros siglos.

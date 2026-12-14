@@ -24,6 +24,7 @@ verTambien:
     ruta: /biblioteca/biblia-apologetica/juan#ficha-4
   - texto: "Biblia apologética: tema «Pedro y el papado»"
     ruta: /biblioteca/biblia-apologetica/temas/pedro
+temasBiblia: [pedro]
 ---
 
 En los debates sobre el papado es habitual encontrar a san Agustín citado contra la interpretación católica de Mt 16, 18. Es verdad: en muchos sermones Agustín explica que la «piedra» sobre la que Cristo edifica su Iglesia no es Pedro, sino Cristo mismo, o la fe que Pedro confesó. ¿Significa eso que Agustín no reconocía un primado de Pedro ni de la sede romana?

@@ -11,6 +11,7 @@ portada: /img/portadas/confesion-intercesion-santos.jpg
 descarga: /descargas/confesion-intercesion-santos.pdf
 enlace: /descargas/confesion-intercesion-santos.pdf
 etiquetas: [confesión, penitencia, santos, intercesión, imágenes, reliquias, protestantismo]
+temasBiblia: [penitencia, santos]
 ---
 
 Este tratado de divulgación expone, con la voz de la Tradición y las fuentes a la vista:

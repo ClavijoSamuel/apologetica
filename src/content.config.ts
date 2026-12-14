@@ -58,6 +58,8 @@ const biblioteca = defineCollection({
       .optional(),
     /** Enlaces internos para seguir leyendo (ruta sin la base, p. ej. /biblioteca/…). */
     verTambien: z.array(z.object({ texto: z.string(), ruta: z.string() })).default([]),
+    /** Temas de la Biblia Apologética que trata (claves de TEMAS en src/data/biblia): enlaza desde sus fichas. */
+    temasBiblia: z.array(z.string()).default([]),
   }),
 });
 

@@ -11,6 +11,7 @@ portada: /img/portadas/eucaristia-presencia-real.jpg
 descarga: /descargas/eucaristia-presencia-real.pdf
 enlace: /descargas/eucaristia-presencia-real.pdf
 etiquetas: [Eucaristía, presencia real, transubstanciación, Misa, Padres de la Iglesia]
+temasBiblia: [eucaristia]
 ---
 
 Este tratado de divulgación expone, con la voz de la Tradición y las fuentes a la vista:

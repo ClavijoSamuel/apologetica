@@ -11,6 +11,7 @@ portada: /img/portadas/iglesia-sucesion-apostolica.jpg
 descarga: /descargas/iglesia-sucesion-apostolica.pdf
 enlace: /descargas/iglesia-sucesion-apostolica.pdf
 etiquetas: [Iglesia, sucesión apostólica, obispos, ecumenismo, Padres de la Iglesia]
+temasBiblia: [iglesia, sacerdocio]
 ---
 
 Este tratado de divulgación expone, con la voz de la Tradición y las fuentes a la vista:

@@ -24,6 +24,7 @@ verTambien:
     ruta: /biblioteca/biblia-apologetica/2-macabeos#ficha-4
   - texto: "Biblia apologética: tema «Escritura, Tradición y canon»"
     ruta: /biblioteca/biblia-apologetica/temas/escritura
+temasBiblia: [escritura]
 ---
 
 Las Biblias católicas y ortodoxas contienen en el Antiguo Testamento libros que las Biblias protestantes no incluyen o relegan a un apéndice de «apócrifos»: Tobías, Judit, 1 y 2 Macabeos, Sabiduría, Eclesiástico (Sirácida) y Baruc, además de partes griegas de Ester y Daniel. La Iglesia católica los llama **deuterocanónicos** («del segundo canon»), no porque tengan menos autoridad, sino porque su canonicidad se discutió en algún momento. Los protestantes, siguiendo a Lutero, adoptaron el canon breve del judaísmo rabínico.

@@ -6,6 +6,7 @@ import Fuerza from '../../../components/Fuerza.astro';
 import { LIBROS, NIVELES, TEMAS, type Libro, type Nivel } from '../../../data/biblia';
 import { url } from '../../../lib/url';
 import { ubicar, slugAutor } from '../../../lib/biblia-notas';
+import { lecturasDeFicha } from '../../../lib/biblia-lecturas';
 
 export function getStaticPaths() {
   return LIBROS.map((libro) => ({ params: { libro: libro.slug }, props: { libro } }));
@@ -87,6 +88,12 @@ const PARTES = [
           )}
           </details>
         </div>
+        {(() => { const ls = lecturasDeFicha(libro.slug, f); return ls.length > 0 && (
+          <nav class="lecturas" aria-label="Para profundizar">
+            <h3>Para profundizar en esta web</h3>
+            <ul>{ls.map((l) => <li><span class="clase">{l.directa ? `${l.clase} sobre este pasaje` : l.clase}</span> <a href={l.href}>{l.titulo}</a></li>)}</ul>
+          </nav>
+        ); })()}
         <p class="pie-ficha">{(() => { const u = ubicar(libro, f.pasaje); return u ? <a href={u.href}>Leer {f.pasaje.split(/ \(|;/)[0]} en la Biblia</a> : null; })()}<a class="arriba" href="#indice">↑ Índice</a></p>
       </article>
     ))}
@@ -188,6 +195,11 @@ const PARTES = [
   .lectura-lista .pasaje { margin: 0 0 0.3rem; font-weight: 600; color: var(--burdeos); letter-spacing: 0.02em; }
   .arriba { display: inline-block; margin-top: 0.8rem; font-size: 0.9rem; }
 
+  .lecturas { margin: 1rem 0 0; padding-top: 0.7rem; border-top: 1px dotted var(--linea); }
+  .lecturas h3 { font-family: var(--capitales); font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--burdeos); margin: 0 0 0.4rem; }
+  .lecturas ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.25rem; }
+  .lecturas li { line-height: 1.45; }
+  .lecturas .clase { font-family: var(--capitales); font-size: 0.62rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--tinta-suave); margin-right: 0.35rem; }
   .tabla { list-style: none; margin: 0 auto; padding: 0; max-width: 56rem; }
   .tabla li { display: grid; grid-template-columns: 16rem 1fr; gap: 1.2rem; padding: 0.7rem 0; border-bottom: 1px solid var(--linea); }
   .tabla strong { font-weight: 600; color: var(--burdeos-osc); }

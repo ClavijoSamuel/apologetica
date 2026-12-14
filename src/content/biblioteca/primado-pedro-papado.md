@@ -11,6 +11,7 @@ portada: /img/portadas/primado-pedro-papado.jpg
 descarga: /descargas/primado-pedro-papado.pdf
 enlace: /descargas/primado-pedro-papado.pdf
 etiquetas: [Pedro, papado, primado, infalibilidad, Vaticano I, protestantismo]
+temasBiblia: [pedro]
 ---
 
 Este tratado de divulgación expone, con la voz de la Tradición y las fuentes a la vista:

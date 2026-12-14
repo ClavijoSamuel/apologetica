@@ -24,6 +24,7 @@ verTambien:
     ruta: /biblioteca/biblia-apologetica/1-corintios#ficha-3
   - texto: "Biblia apologética: tema «Eucaristía y sacrificio»"
     ruta: /biblioteca/biblia-apologetica/temas/eucaristia
+temasBiblia: [eucaristia]
 ---
 
 Una afirmación frecuente en manuales evangélicos de divulgación es que la Iglesia antigua no conocía la presencia real de Cristo en la Eucaristía y que esta doctrina se «inventó» en la Edad Media, con el IV Concilio de Letrán (1215) y la teología de santo Tomás. José Miguel Arráiz responde distinguiendo dos cosas: la **fe** en la presencia real y la conversión del pan y del vino, que es antigua, y la **palabra** técnica con que se la explicó, que sí es medieval.

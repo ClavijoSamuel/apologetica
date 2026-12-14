@@ -24,6 +24,7 @@ verTambien:
     ruta: /biblioteca/biblia-apologetica/hechos#ficha-8
   - texto: "Biblia apologética: tema «Escritura, Tradición y canon»"
     ruta: /biblioteca/biblia-apologetica/temas/escritura
+temasBiblia: [escritura, iglesia]
 ---
 
 La *sola Scriptura* es uno de los dos «principios» de la Reforma: la Escritura sería la única regla de fe, suficiente y clara por sí misma, y toda tradición eclesial quedaría sometida a ella como algo humano y revisable. Los apologistas protestantes suelen añadir un argumento histórico: la Iglesia antigua habría pensado lo mismo, y sería el Concilio de Trento el que, en 1546, «añadió» la Tradición como segunda fuente.

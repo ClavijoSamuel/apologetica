@@ -24,6 +24,7 @@ verTambien:
     ruta: /biblioteca/biblia-apologetica/hechos#ficha-3
   - texto: "Biblia apologética: tema «Bautismo y sacramentos»"
     ruta: /biblioteca/biblia-apologetica/temas/bautismo
+temasBiblia: [bautismo]
 ---
 
 Bautistas, pentecostales y gran parte de las iglesias evangélicas practican solo el «bautismo de creyentes»: el bautismo seguiría a una fe personal consciente y, por tanto, no podría administrarse a niños pequeños. Católicos, ortodoxos, luteranos, reformados, anglicanos y metodistas, en cambio, bautizan a los niños. La cuestión tiene una vertiente bíblica (los bautismos de «toda la casa» en Hch 16, 15.33 y 1 Cor 1, 16; la promesa «para vosotros y para vuestros hijos» de Hch 2, 39) y otra histórica: ¿qué hacía la Iglesia antigua?

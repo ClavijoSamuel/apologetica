@@ -24,6 +24,7 @@ verTambien:
     ruta: /biblioteca/biblia-apologetica/juan#ficha-6
   - texto: "Biblia apologética: tema «La Virgen María»"
     ruta: /biblioteca/biblia-apologetica/temas/maria
+temasBiblia: [maria]
 ---
 
 La virginidad perpetua de María —antes, en y después del parto de Jesús— es uno de los puntos donde católicos y ortodoxos coinciden y donde buena parte del protestantismo actual se ha separado de lo que creían sus propios reformadores. Lutero y Zuinglio, por ejemplo, la mantuvieron. Hoy, en cambio, muchos evangélicos la consideran una tradición tardía, sin apoyo en la Biblia, que habla de los «hermanos» de Jesús.

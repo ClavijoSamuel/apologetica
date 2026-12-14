@@ -24,6 +24,7 @@ verTambien:
     ruta: /biblioteca/biblia-apologetica/romanos#ficha-1
   - texto: "Biblia apologética: tema «Gracia, fe y justificación»"
     ruta: /biblioteca/biblia-apologetica/temas/justificacion
+temasBiblia: [justificacion]
 ---
 
 La justificación por la fe sola (*sola fide*) fue para Lutero el artículo con el que la Iglesia se mantiene en pie o cae. En su forma clásica afirma que el pecador es declarado justo por la sola fe en Cristo, cuya justicia se le imputa, y que las obras buenas son fruto de esa justificación, pero no forman parte de ella ni influyen en la salvación final. ¿Es esto lo que enseñaban los primeros cristianos?
