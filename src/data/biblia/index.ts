@@ -53,6 +53,8 @@ export interface TextoPadre {
   /** Enlace al texto completo (opcional si no hay edición libre en línea). */
   url?: string;
   nota?: string;
+  /** Resumen editorial (no es cita) de lo que el autor dice justo antes, para entender un texto breve. */
+  contexto?: string;
 }
 export interface Ficha {
   n: number; pasaje: string; tema: string; fuerza: string; nivel: Nivel;

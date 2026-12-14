@@ -199,8 +199,8 @@
       "padres": [
         {
           "autor": "San Cesáreo de Arles",
-          "obra": "Sermones",
-          "ref": " (FC 47, 4)",
+          "obra": "Sermón 81",
+          "ref": "1 (FC 47, 4)",
           "texto": "«Sal de tu parentela»: dejamos a nuestros parientes cuando, por la gracia del bautismo, quedamos libres de todos los pecados y vicios; pero solo es verdad si después nos esforzamos por no volver a ellos.",
           "nota": "Versión libre del pasaje."
         }
@@ -633,6 +633,7 @@
       "autor": "San Cirilo de Alejandría",
       "obra": "Comentario sobre el libro del Génesis",
       "ref": "II,7-9",
+      "contexto": "Cirilo comenta el pasaje de Melquisedec, rey de Salem y sacerdote del Dios altísimo, que ofreció pan y vino y bendijo a Abrahán (Gn 14,18-20):",
       "texto": "Estableció, pues, a Melquisedec como imagen y figura de Cristo.",
       "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/CUA_IMPAR_SEMANA_04.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."

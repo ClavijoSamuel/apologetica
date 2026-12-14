@@ -78,7 +78,8 @@ const PARTES = [
               <h3>Testimonio de los Padres</h3>
               {f.padres.map((t) => (
                 <figure>
-                  <blockquote>«{t.texto}»</blockquote>
+                  {t.contexto && <p class="contexto"><span>Contexto, resumido por el editor (no es cita):</span> {t.contexto}</p>}
+<blockquote>«{t.texto}»</blockquote>
                   <figcaption><a class="autor" href={url(`/biblioteca/biblia-apologetica/padres/${slugAutor(t.autor)}`)}>{t.autor}</a>, <cite>{t.obra}</cite> {t.ref}{t.url && <> · <a href={t.url} target="_blank" rel="noopener">texto completo</a></>}{t.nota && <span class="nota-padre"> {t.nota}</span>}</figcaption>
                 </figure>
               ))}
@@ -101,7 +102,8 @@ const PARTES = [
             <li id={`lectura-${i}`}>
               <p class="pasaje">{(() => { const u = ubicar(libro, t.pasaje); return u ? <a href={u.href} title="Leer en la Biblia">{t.pasaje}</a> : t.pasaje; })()}</p>
               <figure>
-                <blockquote>«{t.texto}»</blockquote>
+                {t.contexto && <p class="contexto"><span>Contexto, resumido por el editor (no es cita):</span> {t.contexto}</p>}
+<blockquote>«{t.texto}»</blockquote>
                 <figcaption><a class="autor" href={url(`/biblioteca/biblia-apologetica/padres/${slugAutor(t.autor)}`)}>{t.autor}</a>, <cite>{t.obra}</cite> {t.ref}{t.url && <> · <a href={t.url} target="_blank" rel="noopener">texto completo</a></>}{t.nota && <span class="nota-padre"> {t.nota}</span>}</figcaption>
               </figure>
             </li>
@@ -179,6 +181,8 @@ const PARTES = [
   .padres blockquote { margin: 0; line-height: 1.6; font-style: italic; }
   .padres figcaption { margin-top: 0.25rem; font-size: 0.92rem; color: var(--tinta-suave); }
   .padres .nota-padre { display: block; font-style: italic; }
+  .padres .contexto { font-size: 0.9rem; color: var(--tinta-suave); margin: 0 0 0.35rem; }
+  .padres .contexto span { font-variant: small-caps; letter-spacing: 0.03em; }
   .lectura-lista { list-style: none; padding: 0; max-width: 46rem; margin: 1.2rem auto 0; }
   .lectura-lista li { margin-bottom: 1.4rem; }
   .lectura-lista .pasaje { margin: 0 0 0.3rem; font-weight: 600; color: var(--burdeos); letter-spacing: 0.02em; }

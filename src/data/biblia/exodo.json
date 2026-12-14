@@ -46,8 +46,8 @@
       "padres": [
         {
           "autor": "San Cesáreo de Arles",
-          "obra": "Sermones",
-          "ref": " (FC 47, 100-101)",
+          "obra": "Sermón 101",
+          "ref": "3-4 (FC 47, 100-101)",
           "texto": "Hay que creer con toda seguridad que no fue la violencia de Dios, sino su propia maldad repetida y su soberbia indomable frente a los mandatos de Dios, lo que endureció al faraón. ¿Qué significa «lo haré obstinado», sino que, cuando se le retire mi gracia, su corazón se endurecerá?",
           "nota": "Versión libre del pasaje."
         }
@@ -281,7 +281,7 @@
         {
           "autor": "San Juan Crisóstomo",
           "obra": "Homilías sobre el Génesis",
-          "ref": " (FC 74, 24)",
+          "ref": "1,7 (FC 74, 24)",
           "texto": "El gran Moisés, después de ayunar cuarenta días, pudo recibir las tablas de la ley.",
           "nota": "Versión libre del pasaje."
         }
@@ -463,7 +463,7 @@
       "pasaje": "Éx 33,20-23",
       "autor": "San Gregorio de Nisa",
       "obra": "Vida de Moisés",
-      "ref": "II,239",
+      "ref": "II,233-234",
       "texto": "Dios no se habría mostrado a su siervo si la visión pusiera fin al deseo del que mira. Esta es en verdad la visión de Dios: que quien levanta los ojos hacia Él nunca deje de desearlo.",
       "nota": "Versión libre del pasaje."
     },
