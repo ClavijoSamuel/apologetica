@@ -85,5 +85,5 @@ export const DUDAS: Duda[] = [
   { p: '¿Qué hago con el pecado venial?', r: 'Se perdona con el acto penitencial, la comunión bien hecha y las buenas obras, aunque se recomienda confesarlo.' },
   { p: '¿Cómo recibo la Comunión?', r: 'Puedes recibirla en la boca o en la mano, según lo permita la norma de tu diócesis. Responde «Amén» al «El Cuerpo de Cristo». Si la recibes en la mano, consume la Hostia delante del ministro.' },
   { p: '¿Cuándo me siento, me pongo de pie o me arrodillo?', r: 'Sigue la indicación de cada parte en esta guía. De pie, para escuchar el Evangelio, el Credo y la oración; sentado, para las lecturas y la homilía; de rodillas, en la consagración. Si hay costumbre local distinta, sigue la de tu parroquia.' },
-  { p: '¿Y la forma extraordinaria (misa tradicional)?', r: 'Esta guía sigue la forma ordinaria del rito romano. La forma extraordinaria, en latín, tiene un orden distinto y no está incluida en esta guía.' },
+  { p: '¿Y la forma extraordinaria (Misa tradicional)?', r: 'Usa el selector de arriba: «Forma extraordinaria» muestra el Ordinario del Misal de 1962 en latín y castellano, con las rúbricas y las respuestas del ministro y de los fieles.' },
 ];
