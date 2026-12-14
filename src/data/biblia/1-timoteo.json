@@ -72,7 +72,24 @@
       "objecion": "Muchos protestantes, desde la Reforma, citan 1 Tim 4,1-3 contra el celibato sacerdotal y la abstinencia de carne: serían «doctrinas de demonios» que «prohíben casarse y mandan abstenerse de alimentos».",
       "respuesta": "Pablo describe a herejes que «prohíben casarse y mandan abstenerse de alimentos que Dios creó para que los tomen con acción de gracias… porque todo lo que Dios ha creado es bueno» (4,3-4). Habla de quienes consideraban malos el matrimonio y ciertos alimentos (una tendencia que culminará en los gnósticos, encratitas y maniqueos). La Iglesia católica condenó esas herejías y enseña que el matrimonio es bueno, incluso sacramento, y que todos los alimentos son buenos. No prohíbe casarse a nadie: el celibato es una opción libre que asume quien pide ser ordenado en la Iglesia latina (o quien hace votos), siguiendo el consejo de Jesús y de Pablo (Mt 19,12; 1 Cor 7,32-35). Y la abstinencia de carne en ciertos días no se basa en que la carne sea mala, sino en renunciar a algo bueno como penitencia, como el ayuno que Jesús anunció (Mc 2,20). Pablo mismo, en la misma carta, habla de viudas que han hecho un compromiso de no casarse (5,11-12).",
       "apoyo": "Mt 19,12; Mc 2,20; 1 Cor 7,7.32-38; 1 Tim 4,1-5; 5,9-12; Concilio I de Braga (561), anatematismos contra los priscilianistas, que reprobaban el matrimonio; Trento, Ses. XXIV, can. 10; CIC 1579-1580, 1618-1620 y 2043.",
-      "replica": "«La Iglesia prohíbe casarse a sus sacerdotes». Respuesta: la Iglesia elige como sacerdotes latinos a quienes han recibido y asumido libremente el carisma del celibato; nadie está obligado a ser sacerdote. Las Iglesias católicas orientales ordenan hombres casados, lo que muestra que es una disciplina, no una doctrina sobre la maldad del matrimonio."
+      "replica": "«La Iglesia prohíbe casarse a sus sacerdotes». Respuesta: la Iglesia elige como sacerdotes latinos a quienes han recibido y asumido libremente el carisma del celibato; nadie está obligado a ser sacerdote. Las Iglesias católicas orientales ordenan hombres casados, lo que muestra que es una disciplina, no una doctrina sobre la maldad del matrimonio.",
+      "padres": [
+        {
+          "autor": "Tertuliano",
+          "obra": "Sobre la monogamia",
+          "ref": "15 (ANF 4, 71)",
+          "texto": "El Apóstol señala a quienes querían prohibir por completo el matrimonio y rechazaban los alimentos que Dios creó. Nosotros, en cambio, no suprimimos el matrimonio por no permitir que se repita, ni condenamos las carnes por ayunar con más frecuencia. Una cosa es regular y otra suprimir.",
+          "url": "https://ccel.org/ccel/schaff/anf04",
+          "nota": "Escrito ya en su etapa montanista."
+        },
+        {
+          "autor": "San Jerónimo",
+          "obra": "Cartas",
+          "ref": "48,2 (NPNF II/6, 67)",
+          "texto": "No somos discípulos de Marción ni de Maniqueo, para desacreditar el matrimonio; ni nos engaña el error de Taciano, jefe de los encratitas, que tiene por impura toda unión y condena no solo el matrimonio, sino también los alimentos que Dios creó para nuestro uso.",
+          "url": "https://ccel.org/ccel/schaff/npnf206"
+        }
+      ]
     },
     {
       "n": 4,

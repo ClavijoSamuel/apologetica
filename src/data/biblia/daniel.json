@@ -37,7 +37,23 @@
       "objecion": "Reformados, bautistas y evangélicos consideran las partes griegas de Daniel como añadidos tardíos y legendarios (en especial Bel y el dragón), sin valor canónico. Los anglicanos las leen como «apócrifos» útiles para la vida.",
       "respuesta": "Las tres piezas formaban parte del libro de Daniel en la Biblia griega que usaba la Iglesia apostólica, tanto en la Septuaginta como en la versión de Teodoción, que fue la que se impuso en la Iglesia. Los Padres las usaron desde muy pronto: Hipólito de Roma (hacia 204) comenta la historia de Susana como Escritura (Comentario a Daniel I), y las catacumbas romanas representan a Susana y a los tres jóvenes en el horno. Orígenes, en su Carta a Africano, defendió su canonicidad frente a quien objetaba que no estaban en el hebreo. El cántico de los tres jóvenes (3,52-90, Benedicite) es oración de la Iglesia desde la Antigüedad y se reza en Laudes los domingos. Su contenido es plenamente coherente con el resto de la Biblia: confesión de los pecados del pueblo (3,26-45), alabanza de toda la creación, castidad frente a la calumnia (13) y burla de la idolatría (14).",
       "apoyo": "Hipólito, Comentario a Daniel; Orígenes, Carta a Africano; Concilio de Cartago (397); Trento, Ses. IV; Liturgia de las Horas, Laudes del domingo I y III (Benedicite).",
-      "replica": "«Bel y el dragón tiene rasgos legendarios (Habacuc llevado por los cabellos a Babilonia, 14,33-39)». Respuesta: el género del relato puede ser didáctico, como el de Judit (ver la ficha 1 de Judit); la inspiración no exige que cada relato sea historia en sentido moderno, sino que enseñe sin error lo que Dios quiere comunicar (Dei Verbum 11-12)."
+      "replica": "«Bel y el dragón tiene rasgos legendarios (Habacuc llevado por los cabellos a Babilonia, 14,33-39)». Respuesta: el género del relato puede ser didáctico, como el de Judit (ver la ficha 1 de Judit); la inspiración no exige que cada relato sea historia en sentido moderno, sino que enseñe sin error lo que Dios quiere comunicar (Dei Verbum 11-12).",
+      "padres": [
+        {
+          "autor": "San Hipólito de Roma",
+          "obra": "Comentario a Daniel",
+          "ref": "I,14 (SC 14, 96-97)",
+          "texto": "Los jefes de los judíos quieren suprimir este episodio de las Escrituras, alegando que nada de esto sucedió en Babilonia, porque se avergüenzan de lo que hicieron entonces los ancianos. Pero la Escritura nos lo cuenta todo con franqueza: no solo las acciones justas de quienes se salvaron, sino también la conducta vergonzosa de quienes se perdieron.",
+          "nota": "Hipólito (s. III) comenta la historia de Susana (Dn 13) como parte del libro y atestigua ya la disputa sobre ella. Versión libre del pasaje."
+        },
+        {
+          "autor": "San Hipólito de Roma",
+          "obra": "Comentario a Daniel",
+          "ref": "I,14 (SC 14, 96-98)",
+          "texto": "Susana era figura de la Iglesia, y Joaquín, su esposo, figura de Cristo. El jardín junto a la casa representa la comunión de los santos, plantados como árboles fecundos en medio de la Iglesia. Babilonia es el mundo.",
+          "nota": "Versión libre del pasaje."
+        }
+      ]
     },
     {
       "n": 3,
@@ -79,7 +95,23 @@
       "objecion": "Los protestantes aceptan la existencia de los ángeles, pero rechazan las devociones a los arcángeles, su patronazgo sobre naciones o sobre la Iglesia y la oración a san Miguel.",
       "respuesta": "Un ángel explica a Daniel que «el príncipe del reino de Persia» se le ha opuesto, pero «Miguel, uno de los primeros príncipes, vino en mi ayuda» (10,13), y que nadie le ayuda «sino Miguel, vuestro príncipe» (10,21). Al final: «En aquel tiempo se alzará Miguel, el gran príncipe que protege a los hijos de tu pueblo» (12,1). El texto enseña que Dios confía a ángeles concretos la protección de pueblos y que Miguel es el protector del pueblo de Dios. El Nuevo Testamento lo presenta como arcángel (Jds 9) y como jefe de los ángeles que combaten al dragón (Ap 12,7). De ahí la tradición de san Miguel como protector de la Iglesia, el nuevo pueblo de Dios, y la oración a san Miguel. Pedir la ayuda de un ángel enviado por Dios para protegernos no es adorarlo (CIC 328-336).",
       "apoyo": "Éx 23,20; Sal 91,11; Dan 10,13.21; 12,1; Mt 18,10; Heb 1,14; Jds 9; Ap 12,7-9; CIC 328-336 y 350.",
-      "replica": "«Ap 22,8-9: el ángel rechaza que Juan se postre ante él». Respuesta: Juan se postra para adorar (proskynéo), y el ángel lo corrige: «adora a Dios». La Iglesia no adora a los ángeles. Pedir su protección es lo que Dios ha querido al encargarles protegernos (Sal 91,11; Heb 1,14)."
+      "replica": "«Ap 22,8-9: el ángel rechaza que Juan se postre ante él». Respuesta: Juan se postra para adorar (proskynéo), y el ángel lo corrige: «adora a Dios». La Iglesia no adora a los ángeles. Pedir su protección es lo que Dios ha querido al encargarles protegernos (Sal 91,11; Heb 1,14).",
+      "padres": [
+        {
+          "autor": "Pseudo-Dionisio Areopagita",
+          "obra": "La jerarquía celeste",
+          "ref": "IX,2",
+          "texto": "Miguel es llamado príncipe del pueblo judío, y otros ángeles presiden otras naciones, pues el Altísimo fijó las fronteras de los pueblos según el número de sus ángeles. Esto muestra que una sola Providencia gobierna el universo.",
+          "nota": "Autor anónimo de hacia el año 500. Versión libre del pasaje."
+        },
+        {
+          "autor": "Teodoreto de Ciro",
+          "obra": "Comentario a Daniel",
+          "ref": "10,13 (PG 81, 1497-1500)",
+          "texto": "«Miguel, uno de los primeros príncipes, se unió a mí en la defensa»: el ángel explica que pasó esos días intercediendo para mostrar que los israelitas merecían esa atención.",
+          "nota": "Versión libre del pasaje."
+        }
+      ]
     },
     {
       "n": 6,

@@ -36,7 +36,17 @@
       "objecion": "Reformados y evangélicos sostienen que solo Dios perdona (Mc 2,7) y que el creyente confiesa directamente a Dios (1 Jn 1,9; Heb 4,16). Luteranos y anglicanos conservan la confesión y la absolución privadas (Confesión de Augsburgo, arts. XI y XXV), así que la objeción es sobre todo reformada y evangélica.",
       "respuesta": "En Levítico el pecador debe confesar su culpa (5,5; cf. Núm 5,6-7) y el sacerdote «hará expiación por él, y se le perdonará» (4,20.26.31.35; 5,6.10.13; 19,22): el perdón de Dios llega por un mediador ministerial. El leproso debe presentarse al sacerdote para ser declarado limpio (14,2-4), y Jesús envía a los leprosos sanados a los sacerdotes (Mt 8,4; Lc 17,14); los Padres vieron en la lepra una figura del pecado. En el Nuevo Testamento ese poder pasa a los apóstoles: «a quienes perdonéis los pecados, les quedan perdonados» (Jn 20,21-23); atar y desatar (Mt 16,19; 18,18); «ministerio de la reconciliación» (2 Cor 5,18-20); Stg 5,14-16.",
       "apoyo": "Jn 20,21-23; Mt 18,18; 2 Cor 5,18-20; Stg 5,14-16; Orígenes, Homilías sobre Levítico II,4; Trento, Ses. XIV; CIC 1440-1445 y 1461-1467.",
-      "replica": "Mc 2,7 («¿quién puede perdonar pecados sino solo Dios?») y 1 Jn 1,9. Respuesta: Jesús afirma que el Hijo del hombre tiene poder de perdonar en la tierra y la multitud glorifica a Dios por haber dado tal poder «a los hombres» (Mt 9,6-8); Jn 20,23 lo comunica a los apóstoles, y 1 Jn 1,9 no excluye la confesión ministerial. La forma de la confesión ha cambiado con los siglos (existió la penitencia pública antigua); el poder de perdonar, no."
+      "replica": "Mc 2,7 («¿quién puede perdonar pecados sino solo Dios?») y 1 Jn 1,9. Respuesta: Jesús afirma que el Hijo del hombre tiene poder de perdonar en la tierra y la multitud glorifica a Dios por haber dado tal poder «a los hombres» (Mt 9,6-8); Jn 20,23 lo comunica a los apóstoles, y 1 Jn 1,9 no excluye la confesión ministerial. La forma de la confesión ha cambiado con los siglos (existió la penitencia pública antigua); el poder de perdonar, no.",
+      "padres": [
+        {
+          "autor": "San Cirilo de Jerusalén",
+          "obra": "Catequesis",
+          "ref": "10,11",
+          "texto": "Se le llama con dos nombres, Jesucristo: Jesús porque es salvador; Cristo porque es sacerdote.",
+          "url": "https://ccel.org/ccel/schaff/npnf207",
+          "nota": "Cirilo ve en el sacerdote ungido de la ley una figura de Cristo."
+        }
+      ]
     },
     {
       "n": 3,
@@ -69,7 +79,16 @@
       "objecion": "Los protestantes sostienen que el celibato obligatorio no tiene base bíblica: los apóstoles estaban casados (Mt 8,14; 1 Cor 9,5), el obispo debe ser «marido de una sola mujer» (1 Tim 3,2) y 1 Tim 4,3 condenaría a quienes «prohíben casarse».",
       "respuesta": "Levítico y textos afines prescriben continencia ritual para acercarse a lo sagrado: la impureza tras las relaciones dura hasta la tarde (15,16-18); Éx 19,15 pide no acercarse a mujer antes del Sinaí; y en 1 Sam 21,5-6 el sacerdote da el pan consagrado solo si los jóvenes se han abstenido. Algunos Padres vieron aquí una analogía para la continencia de los ministros del altar. Pero estos textos no prueban el celibato: dicen que los sacerdotes casados se abstenían temporalmente. La Iglesia no lo presenta como dogma: es una disciplina de la Iglesia latina, con excepciones (Iglesias orientales católicas y sacerdotes casados convertidos; CIC 1579-1580). Los textos de fondo son Mt 19,10-12; 1 Cor 7,32-35; Lc 18,29-30.",
       "apoyo": "Mt 19,10-12; 1 Cor 7,7-8.32-35; Lc 18,29-30; Concilio de Elvira (hacia 300), can. 33; Pablo VI, Sacerdotalis caelibatus (1967); CIC 1579-1580.",
-      "replica": "1 Tim 3,2; 4,3; 1 Cor 9,5. Respuesta: 1 Tim 3,2 fija una exigencia mínima (excluye segundas nupcias) y no impide que la Iglesia elija célibes; 1 Tim 4,3 condena a quien declara malo el matrimonio, no a quien elige el celibato por el Reino. La disciplina latina admite excepciones."
+      "replica": "1 Tim 3,2; 4,3; 1 Cor 9,5. Respuesta: 1 Tim 3,2 fija una exigencia mínima (excluye segundas nupcias) y no impide que la Iglesia elija célibes; 1 Tim 4,3 condena a quien declara malo el matrimonio, no a quien elige el celibato por el Reino. La disciplina latina admite excepciones.",
+      "padres": [
+        {
+          "autor": "San Clemente de Alejandría",
+          "obra": "Stromata",
+          "ref": "III,12 (FC 85, 307-308)",
+          "texto": "El Señor suprime como innecesario el lavado después de la unión conyugal, porque ha purificado a los creyentes con un único bautismo para todas esas ocasiones.",
+          "nota": "Versión libre del pasaje."
+        }
+      ]
     },
     {
       "n": 6,
@@ -80,7 +99,16 @@
       "objecion": "Heb 9,7-12 y 10,1-14 comparan el Día de la Expiación (un sacrificio anual repetido) con el sacrificio único de Cristo. Los protestantes concluyen que cualquier ofrenda ritual posterior, como la Misa, lo niega, y que ya no hace falta mediación humana.",
       "respuesta": "Hebreos presenta Lv 16 como figura: el sumo sacerdote entra una vez al año al Santo de los Santos con sangre ajena; Cristo entra una vez con la suya (9,11-12). Eso significa que el sacrificio del Calvario es único e irrepetible. Pero Hebreos añade que Cristo «vive siempre para interceder» (7,25) y que «es necesario que este también tenga algo que ofrecer» (8,3): el sacerdocio de Cristo continúa en el santuario celestial, donde Ap 5,6 ve al Cordero «como degollado». La Misa no repite el Calvario: hace presente el mismo sacrificio de Cristo, sumo sacerdote (CIC 1364-1367).",
       "apoyo": "Heb 7,25; 8,3; 9,7-14.24-28; 10,10-14; Ap 5,6; CIC 662 y 1364-1367.",
-      "replica": "Heb 10,14 («con una sola ofrenda ha perfeccionado para siempre»). Respuesta: la Iglesia lo acepta y no añade nada a esa ofrenda; la Misa es memorial sacramental (anamnesis) del mismo sacrificio."
+      "replica": "Heb 10,14 («con una sola ofrenda ha perfeccionado para siempre»). Respuesta: la Iglesia lo acepta y no añade nada a esa ofrenda; la Misa es memorial sacramental (anamnesis) del mismo sacrificio.",
+      "padres": [
+        {
+          "autor": "Teodoreto de Ciro",
+          "obra": "Eranistes (Diálogos)",
+          "ref": "3 (NPNF II/3, 226)",
+          "texto": "En los dos machos cabríos hay una imagen anticipada de las dos naturalezas del Salvador: en el que se deja ir, la de Dios impasible; en el que se sacrifica, la humanidad pasible.",
+          "url": "https://ccel.org/ccel/schaff/npnf203"
+        }
+      ]
     },
     {
       "n": 7,

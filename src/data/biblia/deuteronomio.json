@@ -90,7 +90,16 @@
       "objecion": "Lutero y Calvino admitieron el divorcio por adulterio (Mt 5,32; 19,9) y por abandono (1 Cor 7,15), y muchos evangélicos amplían las causas. Dt 24,1-4 mostraría que la Ley regula el divorcio y que Dios no lo prohíbe en sí.",
       "respuesta": "Dt 24,1-4 no ordena ni aprueba el divorcio: regula una práctica existente (prohíbe que el primer marido recupere a la mujer repudiada). Cuando los fariseos usan el texto, Jesús responde: «por la dureza de vuestro corazón os permitió Moisés repudiar a vuestras mujeres, pero al principio no fue así» (Mt 19,8) y vuelve a Gén 1,27 y 2,24: «lo que Dios unió no lo separe el hombre» (19,6). Marcos y Lucas recogen la prohibición sin excepción (Mc 10,11-12; Lc 16,18) y Pablo la repite (1 Cor 7,10-11).",
       "apoyo": "Gén 2,24; Mal 2,14-16; Mt 19,3-9; Mc 10,2-12; Lc 16,18; 1 Cor 7,10-11; CIC 1614-1615 y 1649.",
-      "replica": "«Jesús mismo hace una excepción en Mt 19,9». Respuesta: ver las fichas de Lv 18 (uniones ilegítimas) y Gén 2,18-24; los exegetas católicos discuten el sentido de porneia. En cuanto a 1 Cor 7,15, se entiende como permiso de separación y no de nuevas nupcias; la Iglesia aplica en ciertos casos el «privilegio paulino» (Código de Derecho Canónico, c. 1143)."
+      "replica": "«Jesús mismo hace una excepción en Mt 19,9». Respuesta: ver las fichas de Lv 18 (uniones ilegítimas) y Gén 2,18-24; los exegetas católicos discuten el sentido de porneia. En cuanto a 1 Cor 7,15, se entiende como permiso de separación y no de nuevas nupcias; la Iglesia aplica en ciertos casos el «privilegio paulino» (Código de Derecho Canónico, c. 1143).",
+      "padres": [
+        {
+          "autor": "San Agustín",
+          "obra": "Contra Fausto",
+          "ref": "XIX,26 (NPNF I/4, 249-250)",
+          "texto": "El Señor explica la intención de la ley, que exige carta de repudio siempre que se despide a la esposa. Lejos de permitir que el marido la repudie cuando le plazca, la ley exige ese trámite para frenar la ligereza del divorcio.",
+          "url": "https://ccel.org/ccel/schaff/npnf104"
+        }
+      ]
     },
     {
       "n": 7,
@@ -101,7 +110,16 @@
       "objecion": "Calvinistas y luteranos (Lutero, De servo arbitrio, 1525, en respuesta a Erasmo) sostienen que los imperativos de Dt 30,19 («escoge la vida») no prueban capacidad: son mandatos que revelan la impotencia del hombre caído. Además, Dt 30,6 dice que «Yahvé circuncidará tu corazón»: es Dios quien actúa.",
       "respuesta": "Dt 30,11-14 afirma que el mandamiento «no está fuera de tu alcance… muy cerca de ti está la palabra, en tu boca y en tu corazón, para que la cumplas»; Pablo lo cita en Rom 10,6-8 aplicado a la fe. «Pongo delante de ti la vida y la muerte… escoge la vida» (30,19) presupone una elección real; Eclo 15,14-17 lo dice con claridad: Dios «lo dejó en manos de su propio albedrío… lo que escoja le será dado» (libro que los protestantes no admiten como canónico). Esto no niega la gracia: Dt 30,6 muestra que la conversión es obra de Dios y de la libertad (CIC 1993 y 2001). Trento enseña que el libre albedrío, movido por la gracia, puede disponerse a la justificación y cooperar o rechazarla (Ses. VI, cap. 5 y cáns. 4-5).",
       "apoyo": "Dt 11,26-28; Jos 24,15; Eclo 15,14-17; Flp 2,12-13; Ap 3,20; Trento, Ses. VI, cap. 5 y cáns. 4-5; Concilio de Orange II (529); CIC 1730-1742 y 1993.",
-      "replica": "«Dt 30,6 muestra que es Dios quien da el corazón», y Jn 6,44; Flp 2,13. Respuesta: católicos y reformados coinciden en que la gracia precede (Trento, Ses. VI, cap. 5; Orange II). La discusión no es si la gracia es necesaria, sino si la voluntad, movida por ella, puede resistirla y cooperar. Flp 2,12-13 une las dos cosas: «ocupaos de vuestra salvación… pues Dios es quien obra»."
+      "replica": "«Dt 30,6 muestra que es Dios quien da el corazón», y Jn 6,44; Flp 2,13. Respuesta: católicos y reformados coinciden en que la gracia precede (Trento, Ses. VI, cap. 5; Orange II). La discusión no es si la gracia es necesaria, sino si la voluntad, movida por ella, puede resistirla y cooperar. Flp 2,12-13 une las dos cosas: «ocupaos de vuestra salvación… pues Dios es quien obra».",
+      "padres": [
+        {
+          "autor": "San Cesáreo de Arles",
+          "obra": "Sermón 151",
+          "ref": "5 (FC 47, 329-330)",
+          "texto": "El hombre tiene delante el agua y el fuego, la vida y la muerte, el bien y el mal. Por la gracia de Cristo se le da poder para ello: «Extiende tu mano a lo que quieras». «Escoge la vida, para que vivas»: deja el camino ancho que lleva a la muerte y abrázate a la senda estrecha que conduce a la vida.",
+          "nota": "Cesáreo une la libre elección del hombre y la gracia de Cristo que la hace posible. Versión libre del pasaje."
+        }
+      ]
     }
   ],
   "descartados": [

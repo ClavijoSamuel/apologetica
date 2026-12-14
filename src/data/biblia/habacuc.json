@@ -16,7 +16,23 @@
       "objecion": "Es uno de los textos fundacionales de la Reforma. Lutero contó que la comprensión de Rom 1,17 («el justo vivirá por la fe», citando Hab 2,4) le abrió «las puertas del paraíso»: la justicia de Dios es la que él da gratuitamente al que cree. Luteranos y reformados leen el versículo como prueba de la justificación por la sola fe, entendida como confianza en la promesa, sin las obras.",
       "respuesta": "La Iglesia católica también enseña que «el justo vivirá por la fe»: la fe es «el comienzo de la salvación humana, el fundamento y la raíz de toda justificación» (Trento, Ses. VI, cap. 8). La pregunta es qué significa «fe». En Habacuc, la palabra hebrea 'emunah significa ante todo firmeza, fidelidad, lealtad perseverante: el justo vivirá (sobrevivirá a la invasión) por su fidelidad a Dios, mientras el soberbio perece (2,4-5). Hebreos cita el mismo texto en ese sentido: «mi justo vivirá por la fe; pero si se echa atrás, mi alma no se complacerá en él. Nosotros no somos de los que se echan atrás para perdición, sino de los que tienen fe para salvar el alma» (Heb 10,38-39), y el capítulo siguiente (Heb 11) muestra la fe en obras: «por la fe Abrahán obedeció… por la fe ofreció a Isaac». La fe bíblica no es una confianza aislada, sino una adhesión que obedece («la obediencia de la fe», Rom 1,5; 16,26) y actúa por la caridad (Gál 5,6). Por eso la Iglesia rechaza la «sola fe» entendida como fe sin caridad, no la justificación por la fe.",
       "apoyo": "Gén 15,6; Hab 2,4; Rom 1,5.17; 16,26; Gál 3,11; 5,6; Heb 10,36-11,40; Sant 2,14-26; Trento, Ses. VI, caps. 7-8 y cáns. 9, 11-12; Declaración conjunta católico-luterana sobre la justificación (1999), nn. 15-25; CIC 153-155 y 1814-1816.",
-      "replica": "«La Septuaginta y Pablo traducen pistis, \"fe\", no \"fidelidad\"». Respuesta: cierto, y la Iglesia no lo discute; pistis en griego bíblico incluye también la idea de fidelidad (Rom 3,3, «la fidelidad de Dios»; Gál 5,22). Lo importante es que la palabra «sola» no está en Hab 2,4, ni en Rom 1,17, ni en Rom 3,28 (Lutero la añadió en su traducción de este último versículo); la única vez que la Escritura une «fe» y «sola» es para negarlo: «no solo por la fe» (Sant 2,24)."
+      "replica": "«La Septuaginta y Pablo traducen pistis, \"fe\", no \"fidelidad\"». Respuesta: cierto, y la Iglesia no lo discute; pistis en griego bíblico incluye también la idea de fidelidad (Rom 3,3, «la fidelidad de Dios»; Gál 5,22). Lo importante es que la palabra «sola» no está en Hab 2,4, ni en Rom 1,17, ni en Rom 3,28 (Lutero la añadió en su traducción de este último versículo); la única vez que la Escritura une «fe» y «sola» es para negarlo: «no solo por la fe» (Sant 2,24).",
+      "padres": [
+        {
+          "autor": "San Cipriano de Cartago",
+          "obra": "Testimonios a Quirino",
+          "ref": "I,5 (ANF 5, 509-510)",
+          "texto": "El justo vive por la fe. Así Abraham, padre de las naciones, creyó: «Abraham creyó a Dios y le fue reputado como justicia».",
+          "url": "https://ccel.org/ccel/schaff/anf05"
+        },
+        {
+          "autor": "San León Magno",
+          "obra": "Sermón 10",
+          "ref": "4 (NPNF II/12, 121)",
+          "texto": "Esta virtud (la limosna) hace provechosas todas las virtudes, porque da vida a la misma fe por la que «el justo vive» y que, sin obras, se dice que está muerta. Así como la razón de las obras está en la fe, la fuerza de la fe está en las obras.",
+          "url": "https://ccel.org/ccel/schaff/npnf212"
+        }
+      ]
     }
   ],
   "descartados": [

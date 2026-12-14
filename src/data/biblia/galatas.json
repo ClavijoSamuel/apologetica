@@ -37,7 +37,16 @@
       "objecion": "Reformados y muchos evangélicos niegan que un cristiano verdaderamente justificado pueda perder la salvación por un pecado grave, y rechazan la distinción católica entre pecados mortales y veniales: todo pecado merece la muerte (Rom 6,23).",
       "respuesta": "Pablo enumera las obras de la carne («fornicación, impureza… idolatría, hechicería, enemistades… envidias, borracheras, orgías y cosas semejantes») y advierte a los cristianos de Galacia: «os prevengo, como ya os previne, que los que hacen tales cosas no heredarán el Reino de Dios» (5,19-21). Lo mismo en 1 Cor 6,9-10 y Ef 5,5. Pablo se dirige a bautizados («hermanos», 5,13) y les advierte que ciertos pecados excluyen del Reino. No todos los pecados tienen ese efecto: Juan distingue entre el «pecado que lleva a la muerte» y el que no (1 Jn 5,16-17), y Santiago dice que «todos faltamos en muchas cosas» (Sant 3,2) sin perder por ello la gracia. Es la doctrina del pecado mortal y venial (CIC 1854-1864).",
       "apoyo": "Mt 5,22; 1 Cor 6,9-11; Gál 5,19-21; Ef 5,5-6; Sant 3,2; 1 Jn 5,16-17; Ap 21,8; Trento, Ses. VI, cap. 15 y can. 23; CIC 1854-1864.",
-      "replica": "«Pablo describe a los que viven habitualmente en esos pecados (los \"que hacen\", en presente continuo), es decir, a los no creyentes». Respuesta: el presente indica práctica, y es lo que la Iglesia exige para el pecado mortal: materia grave, conocimiento y consentimiento (CIC 1857). Pero Pablo escribe a cristianos y les advierte: si no tuvieran ese riesgo, la advertencia sería inútil."
+      "replica": "«Pablo describe a los que viven habitualmente en esos pecados (los \"que hacen\", en presente continuo), es decir, a los no creyentes». Respuesta: el presente indica práctica, y es lo que la Iglesia exige para el pecado mortal: materia grave, conocimiento y consentimiento (CIC 1857). Pero Pablo escribe a cristianos y les advierte: si no tuvieran ese riesgo, la advertencia sería inútil.",
+      "padres": [
+        {
+          "autor": "San Jerónimo",
+          "obra": "Comentario a la carta a los Gálatas",
+          "ref": "III (5,19-21) (PL 26, 417)",
+          "texto": "Con frecuencia surgen disensiones en la interpretación de la Escritura, y de ahí brotan las herejías, que el Apóstol cuenta entre las obras de la carne.",
+          "nota": "Versión libre del pasaje."
+        }
+      ]
     },
     {
       "n": 3,
@@ -69,7 +78,16 @@
       "objecion": "Los protestantes citan el incidente de Antioquía para negar el primado y la infalibilidad de Pedro: Pablo lo corrige en público porque «era reprensible» (2,11).",
       "respuesta": "En Antioquía, Pedro dejó de comer con los cristianos venidos del paganismo por miedo a los de la circuncisión, y Pablo «le resistió cara a cara» (2,11-14). El reproche es de conducta, no de doctrina: Pablo dice que Pedro y Bernabé «no procedían con rectitud según la verdad del Evangelio» (2,14), es decir, que actuaban contra lo que ellos mismos creían; Pedro había defendido esa misma doctrina (Hch 10-11; 15,7-11). La infalibilidad no garantiza que el Papa no peque ni que no cometa errores de prudencia; solo que no enseñará el error cuando defina solemnemente la fe (CIC 891). Además, el mismo texto muestra la importancia de Pedro: Pablo fue a Jerusalén «para conocer a Cefas» y estuvo con él quince días (1,18); su conducta arrastraba a los demás (2,13); y si Pedro fuera uno más, Pablo no habría dado tanta relevancia al incidente.",
       "apoyo": "Mt 16,18; Lc 22,31-32; Hch 10-11; 15,7-11; Gál 1,18; 2,7-14; Vaticano I, Pastor aeternus, cap. 4; CIC 891.",
-      "replica": "«Si Pedro pudo equivocarse en una cuestión tan importante, puede equivocarse cualquier papa». Respuesta: en la conducta y en las decisiones prácticas, sí; la Iglesia nunca ha dicho otra cosa. La infalibilidad es un carisma muy limitado, no una impecabilidad. Hubo papas que se equivocaron en decisiones prácticas, como Pedro en Antioquía."
+      "replica": "«Si Pedro pudo equivocarse en una cuestión tan importante, puede equivocarse cualquier papa». Respuesta: en la conducta y en las decisiones prácticas, sí; la Iglesia nunca ha dicho otra cosa. La infalibilidad es un carisma muy limitado, no una impecabilidad. Hubo papas que se equivocaron en decisiones prácticas, como Pedro en Antioquía.",
+      "padres": [
+        {
+          "autor": "San Agustín",
+          "obra": "Exposición de la carta a los Gálatas",
+          "ref": "2,14 (PL 35, 2114)",
+          "texto": "Era necesario reprenderlo delante de todos, para que todos se corrigieran con la reprensión. […] Pedro, a quien el Señor había dicho tres veces «¿Me amas? Apacienta mis ovejas», estaba dispuesto a soportar, por la salvación del rebaño, la reprensión de un pastor más joven. El reprendido resultaba más admirable y más difícil de imitar que quien lo reprendía.",
+          "nota": "Versión libre del pasaje."
+        }
+      ]
     },
     {
       "n": 5,

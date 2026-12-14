@@ -16,7 +16,17 @@
       "objecion": "Los protestantes rechazan el dogma de la Inmaculada Concepción (1854) por falta de base bíblica, y consideran que aplicar a María textos del Cantar es una alegoría arbitraria.",
       "respuesta": "El esposo dice a la esposa: «Toda hermosa eres, amada mía, y no hay mancha en ti» (4,7; Vulgata: tota pulchra es, amica mea, et macula non est in te). Pablo usa el mismo lenguaje para la Iglesia, esposa de Cristo, a la que él quiere presentar «sin mancha ni arruga ni nada semejante, sino santa e inmaculada» (Ef 5,27). La tradición vio en María la realización anticipada y perfecta de lo que la Iglesia será al final: por eso la liturgia de la Inmaculada canta el Tota pulchra es, Maria, et macula originalis non est in te. La base bíblica del dogma no es el Cantar, sino el saludo del ángel, «llena de gracia» (Lc 1,28, kecharitoméne), y la enemistad total entre la mujer y la serpiente (Gén 3,15). El Cantar presta el lenguaje.",
       "apoyo": "Gén 3,15; Lc 1,28.42; Ef 5,25-27; Ap 21,2; Pío IX, Ineffabilis Deus (1854); Lumen gentium 65; CIC 490-493 y 773.",
-      "replica": "«Cant 4,7 habla de la amada del poema, no de María». Respuesta: sí, en sentido literal. Pero Ef 5,27 muestra que la Escritura misma lee la relación esposo-esposa como figura de Cristo y la Iglesia; la Iglesia aplica a María lo que dice de sí misma, porque María es su figura y su primer miembro (Lumen gentium 63-65)."
+      "replica": "«Cant 4,7 habla de la amada del poema, no de María». Respuesta: sí, en sentido literal. Pero Ef 5,27 muestra que la Escritura misma lee la relación esposo-esposa como figura de Cristo y la Iglesia; la Iglesia aplica a María lo que dice de sí misma, porque María es su figura y su primer miembro (Lumen gentium 63-65).",
+      "padres": [
+        {
+          "autor": "San Ambrosio de Milán",
+          "obra": "Sobre los misterios",
+          "ref": "7,39",
+          "texto": "Dios Verbo dice a la Iglesia: «Toda hermosa eres, amada mía, y no hay mancha en ti», porque la culpa ha sido lavada.",
+          "url": "https://ccel.org/ccel/schaff/npnf210",
+          "nota": "Ambrosio lo aplica a la Iglesia purificada por el bautismo."
+        }
+      ]
     },
     {
       "n": 2,
@@ -48,7 +58,16 @@
       "objecion": "Los protestantes rechazan la Asunción y la realeza de María, y no aceptan que la mujer de Ap 12 sea María (la interpretan como Israel o la Iglesia).",
       "respuesta": "«¿Quién es esta que surge como la aurora, bella como la luna, refulgente como el sol, terrible como escuadrones en orden?» (6,10). La imagen de la mujer revestida de los astros reaparece en el Apocalipsis: «una mujer vestida del sol, con la luna bajo sus pies y una corona de doce estrellas en la cabeza» (Ap 12,1), que da a luz al Mesías (12,5). La liturgia de la Asunción usa este versículo del Cantar. La mujer de Ap 12 tiene un sentido colectivo (Israel y la Iglesia) y otro personal (la madre del Mesías); la tradición católica sostiene ambos. El Cantar ilustra; la base está en Ap 12 y en la Tradición.",
       "apoyo": "Gén 3,15; Ap 11,19-12,17; Lumen gentium 59 y 68; CIC 966 y 972; Pío XII, Munificentissimus Deus (1950).",
-      "replica": "«La mujer de Ap 12 sufre dolores de parto (12,2), y vosotros decís que María dio a luz sin dolor». Respuesta: los dolores de Ap 12,2 pueden leerse como los dolores del pueblo de Dios que engendra al Mesías y, en María, como los del Calvario (Jn 19,25; Lc 2,35), donde se convierte en madre de los discípulos (Jn 19,26-27; Ap 12,17: «el resto de su descendencia»)."
+      "replica": "«La mujer de Ap 12 sufre dolores de parto (12,2), y vosotros decís que María dio a luz sin dolor». Respuesta: los dolores de Ap 12,2 pueden leerse como los dolores del pueblo de Dios que engendra al Mesías y, en María, como los del Calvario (Jn 19,25; Lc 2,35), donde se convierte en madre de los discípulos (Jn 19,26-27; Ap 12,17: «el resto de su descendencia»).",
+      "padres": [
+        {
+          "autor": "San Agustín",
+          "obra": "Cartas",
+          "ref": "199,39 (FC 30, 387)",
+          "texto": "La Iglesia es el sol, la luna y las estrellas; a ella se le dijo: «Hermosa como la luna, brillante como el sol».",
+          "nota": "Lectura eclesial del versículo, que la tradición posterior aplicará también a María. Versión libre del pasaje."
+        }
+      ]
     }
   ],
   "descartados": [

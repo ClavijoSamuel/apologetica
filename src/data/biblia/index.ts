@@ -10,8 +10,8 @@ export interface TextoPadre {
   autor: string; obra: string; ref: string;
   /** Traducción española del pasaje (a partir de la edición enlazada). */
   texto: string;
-  /** Enlace al texto completo. */
-  url: string;
+  /** Enlace al texto completo (opcional si no hay edición libre en línea). */
+  url?: string;
   nota?: string;
 }
 export interface Ficha {
