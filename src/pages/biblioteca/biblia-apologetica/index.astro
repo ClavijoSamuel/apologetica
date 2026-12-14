@@ -17,6 +17,18 @@ const totalFichas = LIBROS.reduce((n, l) => n + l.fichas.length, 0);
   </Encabezado>
 
   <section class="contenedor">
+    <form class="buscacita lamina" role="search" data-indice={url('/biblioteca/biblia-apologetica/citas.json')} data-biblia={url('/biblia-straubinger/')}>
+      <label for="cita"><span class="etiqueta">Buscar por cita</span></label>
+      <div class="fila">
+        <input id="cita" name="cita" type="search" placeholder="Por ejemplo: Jn 6,53 · Mt 16 · Sal 110,4" autocomplete="off" />
+        <button type="submit" class="boton">Buscar</button>
+      </div>
+      <p class="ayuda" hidden></p>
+      <ol class="resultados"></ol>
+    </form>
+  </section>
+
+  <section class="contenedor">
     <nav class="entradas" aria-label="Formas de consultar la Biblia Apologética">
       <a class="puerta lamina" href="#libros"><span class="etiqueta">Por libro</span><strong>Los 73 libros</strong><span>{totalFichas} fichas, del Génesis al Apocalipsis, con la lectura de los Padres en cada libro.</span></a>
       <a class="puerta lamina" href="#temas"><span class="etiqueta">Por tema</span><strong>{Object.keys(TEMAS).length} temas</strong><span>Eucaristía, María, Pedro, justificación, purgatorio… todas las fichas de un mismo asunto, reunidas.</span></a>
@@ -91,6 +103,14 @@ const totalFichas = LIBROS.reduce((n, l) => n + l.fichas.length, 0);
 </Base>
 
 <style>
+  .buscacita { max-width: 52rem; margin: 0 auto 1.5rem; }
+  .buscacita .fila { display: flex; gap: 0.6rem; margin-top: 0.4rem; }
+  .buscacita input { flex: 1; font: inherit; font-size: 1.1rem; padding: 0.5rem 0.7rem; border: 1px solid var(--linea); background: transparent; color: inherit; }
+  .buscacita .ayuda { margin: 0.6rem 0 0; color: var(--tinta-suave); font-style: italic; }
+  .resultados { list-style: none; padding: 0; margin: 0.6rem 0 0; display: grid; gap: 0.4rem; }
+  .resultados:empty { display: none; }
+  .resultados :global(a) { text-decoration: none; display: grid; gap: 0.05rem; }
+  .resultados :global(.tipo) { font-family: var(--capitales); font-size: 0.62rem; letter-spacing: 0.1em; color: var(--oro); text-transform: uppercase; }
   .entradas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; }
   .puerta { display: grid; gap: 0.35rem; text-decoration: none; color: inherit; }
   .puerta strong { font-family: var(--titulares); font-size: 1.5rem; color: inherit; }
@@ -123,3 +143,42 @@ const totalFichas = LIBROS.reduce((n, l) => n + l.fichas.length, 0);
   @media (max-width: 860px) { .canon { grid-template-columns: 1fr 1fr; } }
   @media (max-width: 560px) { .canon { grid-template-columns: 1fr; } .niveles li { grid-template-columns: 1fr; gap: 0.2rem; } }
 </style>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('.buscacita')!;
+  const input = form.querySelector('input')!;
+  const ayuda = form.querySelector<HTMLElement>('.ayuda')!;
+  const lista = form.querySelector('ol')!;
+  type Datos = { libros: [string, string, string][]; entradas: [string, string, string, 0 | 1][]; refs: number[][] };
+  let datos: Promise<Datos> | undefined;
+  const norm = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[\s.]/g, '');
+  const vulgata = (n: number) => n === 9 ? '9a' : n === 10 ? '9b' : n === 114 ? '113a' : n === 115 ? '113b' : n === 116 ? '114' : n === 147 ? '146' : String(n >= 11 && n <= 146 ? n - 1 : n);
+  const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+  form.addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    datos ??= fetch(form.dataset.indice!).then((r) => r.json());
+    const d = await datos;
+    const m = input.value.trim().match(/^((?:[1-3]\s*)?[a-záéíóúñü.]+(?:\s+de\s+los\s+[a-z]+)?)\s*(\d+)(?:\s*[,:]\s*(\d+))?/i);
+    lista.innerHTML = '';
+    if (!m) { ayuda.hidden = false; ayuda.textContent = 'Escriba un libro y un capítulo, por ejemplo «Jn 6,53» o «Mateo 16».'; return; }
+    const q = norm(m[1]);
+    const i = d.libros.findIndex(([, nombre, abr]) => norm(abr) === q || norm(nombre) === q) ?? -1;
+    const j = i >= 0 ? i : d.libros.findIndex(([, nombre]) => norm(nombre).startsWith(q));
+    if (j < 0) { ayuda.hidden = false; ayuda.textContent = `No reconozco el libro «${m[1]}».`; return; }
+    const [slug, nombre, abr] = d.libros[j];
+    const c = Number(m[2]), v = m[3] ? Number(m[3]) : 0;
+    const vistos = new Set<number>();
+    const hits = d.refs
+      .filter(([l, cc, v1, v2]) => l === j && cc === c && (!v || !v1 || (v >= v1 && v <= v2)))
+      .sort((a, b) => Number(!d.entradas[a[4]][1].startsWith(abr + ' ')) - Number(!d.entradas[b[4]][1].startsWith(abr + ' ')) || Number(!a[2]) - Number(!b[2]) || d.entradas[a[4]][3] - d.entradas[b[4]][3])
+      .filter((r) => !vistos.has(r[4]) && vistos.add(r[4]));
+    const cap = slug === 'salmos' ? vulgata(c) : String(c);
+    const biblia = `${form.dataset.biblia}${slug}/${cap}/${v ? `#${slug}-c${cap}v${v}` : ''}`;
+    ayuda.hidden = false;
+    ayuda.innerHTML = `${hits.length ? `${hits.length} ${hits.length === 1 ? 'resultado' : 'resultados'} para ${esc(nombre)} ${c}${v ? ',' + v : ''}.` : `No hay fichas ni lecturas de los Padres sobre ${esc(nombre)} ${c}${v ? ',' + v : ''}.`} <a href="${biblia}">Leer ${esc(abr)} ${c}${v ? ',' + v : ''} en la Biblia</a>.`;
+    lista.innerHTML = hits.slice(0, 40).map(([, , , , e]) => {
+      const [t, p, h, tipo] = d.entradas[e];
+      return `<li><a href="${h}"><span class="tipo">${tipo ? 'Los Padres' : 'Ficha'} · ${esc(p)}</span><strong>${esc(t)}</strong></a></li>`;
+    }).join('');
+  });
+</script>

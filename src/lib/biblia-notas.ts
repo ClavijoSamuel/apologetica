@@ -83,3 +83,26 @@ for (const l of LIBROS) {
 export const PADRES = [...citas.entries()]
   .map(([nombre, lista]) => ({ nombre, slug: slugAutor(nombre), info: AUTORES[nombre], citas: lista }))
   .sort((a, b) => (a.info?.año ?? 9999) - (b.info?.año ?? 9999) || a.nombre.localeCompare(b.nombre));
+
+// ---- Citas contenidas en un pasaje (para el buscador por cita) ----
+const ABR = new Map(LIBROS.map((l) => [l.abreviatura, l.slug]));
+for (const [alias, slug] of [['Dn', 'daniel'], ['Jer', 'jeremias'], ['Lev', 'levitico']]) ABR.set(alias, slug);
+
+export interface Ref { slug: string; c: number; v1?: number; v2?: number }
+
+/** Todas las referencias de un pasaje: «Mt 16,13-19 (con Is 22,20-22; Jn 1,42)» → Mt 16,13-19; Is 22,20-22; Jn 1,42. */
+export function referencias(pasaje: string, abrInicial: string): Ref[] {
+  const out: Ref[] = [];
+  let actual = ABR.get(abrInicial);
+  const re = /(?:((?:\d )?[A-ZÁÉÍÓÚ][a-záéíóúñ]+)\s+)?(\d+)(?:,(\d+)(?:\s*-\s*(\d+))?)?/g;
+  for (const m of pasaje.matchAll(re)) {
+    const [, abr, c, v1, v2] = m;
+    if (abr) {
+      if (!ABR.has(abr)) { actual = undefined; continue; }
+      actual = ABR.get(abr);
+    }
+    if (!actual) continue;
+    out.push({ slug: actual, c: Number(c), v1: v1 ? Number(v1) : undefined, v2: v2 ? Number(v2) : v1 ? Number(v1) : undefined });
+  }
+  return out;
+}
