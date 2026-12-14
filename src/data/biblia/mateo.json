@@ -104,7 +104,17 @@
       "objecion": "Evangélicos y reformados citan Mt 15,3-9 y Mc 7,8-13 («anuláis el mandamiento de Dios por vuestra tradición… enseñan doctrinas que son preceptos de hombres») contra la Tradición católica: Jesús habría condenado toda tradición que no esté escrita en la Escritura.",
       "respuesta": "En Mt 15 Jesús condena una tradición concreta (el corbán, que permitía no ayudar a los padres consagrando bienes al Templo) porque anulaba el mandamiento de Dios (15,4-6), y una pureza ritual exterior que olvida la interior. No condena toda tradición. De hecho, en Mt 23,2-3 reconoce una autoridad que no está en la Escritura: «en la cátedra de Moisés se han sentado los escribas y los fariseos. Haced y guardad todo lo que os digan, pero no imitéis sus obras». La «cátedra de Moisés» como institución no aparece en el Antiguo Testamento: es una tradición de la sinagoga, y Jesús manda obedecer su enseñanza. Pablo, por su parte, manda guardar las tradiciones apostólicas «de palabra o por carta» (2 Tes 2,15; 1 Cor 11,2). La Iglesia distingue entre tradiciones humanas, que pueden cambiar o ser malas, y la Tradición apostólica, que transmite la palabra de Dios (CIC 83).",
       "apoyo": "Mt 15,1-9; 23,2-3; Mc 7,1-13; 1 Cor 11,2; 15,3; 2 Tes 2,15; 3,6; 2 Tim 2,2; Dei Verbum 8-10; CIC 75-83.",
-      "replica": "«Mt 23,2-3 es irónico: Jesús critica a los fariseos en todo el capítulo». Respuesta: critica su conducta («no imitéis sus obras»), no su función de enseñar («haced y guardad todo lo que os digan»). La distinción es precisamente la que la Iglesia hace entre la autoridad del oficio y la santidad de quien lo ocupa."
+      "replica": "«Mt 23,2-3 es irónico: Jesús critica a los fariseos en todo el capítulo». Respuesta: critica su conducta («no imitéis sus obras»), no su función de enseñar («haced y guardad todo lo que os digan»). La distinción es precisamente la que la Iglesia hace entre la autoridad del oficio y la santidad de quien lo ocupa.",
+      "padres": [
+        {
+          "autor": "San Juan Crisóstomo",
+          "obra": "citado en la Catena Aurea de santo Tomás de Aquino, sobre san Mateo",
+          "ref": "Mt 23,3",
+          "texto": "No hablan cosas propias, sino de Dios, que él enseñó por medio de Moisés en la Ley.",
+          "url": "https://www.ecatholic2000.com/catena/untitled-30.shtml",
+          "nota": "Por eso manda Jesús hacer lo que enseñan, aunque no imitar lo que hacen."
+        }
+      ]
     },
     {
       "n": 6,
@@ -115,7 +125,17 @@
       "objecion": "Es una objeción popular entre evangélicos: Jesús prohíbe llamar «padre» a nadie en la tierra, y los católicos llaman «padre» a los sacerdotes y al Papa («Santo Padre»).",
       "respuesta": "Jesús dice: «No os dejéis llamar \"rabí\", porque uno solo es vuestro maestro… Y a nadie llaméis \"padre\" vuestro en la tierra, porque uno solo es vuestro Padre, el del cielo. Ni os dejéis llamar \"guías\", porque vuestro guía es uno solo, Cristo» (23,8-10). Si la frase fuera una prohibición literal, no se podría llamar «padre» al propio padre, ni «maestro» a un profesor (los protestantes usan «doctor», que significa maestro, y «pastor», que significa guía). Jesús mismo habla de «vuestro padre Abrahán» (Jn 8,56) y del «padre Abrahán» en la parábola (Lc 16,24); Esteban dice «nuestro padre Abrahán» (Hch 7,2); y Pablo se presenta como padre espiritual: «aunque tengáis diez mil pedagogos en Cristo, no tenéis muchos padres: yo os engendré en Cristo Jesús por el Evangelio» (1 Cor 4,15; cf. 1 Tes 2,11; Flm 10). Juan escribe: «os escribo, padres» (1 Jn 2,13). Jesús critica el afán de títulos de los fariseos (23,5-7), que se ponían en lugar de Dios; no prohíbe reconocer una paternidad espiritual que viene de Dios.",
       "apoyo": "Mt 23,1-12; Lc 16,24; Jn 8,56; Hch 7,2; 22,1; Rom 4,16-17; 1 Cor 4,14-15; 1 Tes 2,11; 1 Tim 1,2; Flm 10; 1 Jn 2,13-14; CIC 2214 y 1548.",
-      "replica": "«Una cosa es el padre biológico y otra un título religioso». Respuesta: el texto no distingue, y Pablo usa «padre» en sentido religioso (1 Cor 4,15); Esteban, ante el Sanedrín, llama «padres» a sus autoridades religiosas (Hch 7,2; 22,1). Si se aplica al pie de la letra, se aplica a todo; si no, la objeción cae."
+      "replica": "«Una cosa es el padre biológico y otra un título religioso». Respuesta: el texto no distingue, y Pablo usa «padre» en sentido religioso (1 Cor 4,15); Esteban, ante el Sanedrín, llama «padres» a sus autoridades religiosas (Hch 7,2; 22,1). Si se aplica al pie de la letra, se aplica a todo; si no, la objeción cae.",
+      "padres": [
+        {
+          "autor": "San Jerónimo",
+          "obra": "citado en la Catena Aurea de santo Tomás de Aquino, sobre san Mateo",
+          "ref": "Mt 23,8-10",
+          "texto": "También llamamos «maestro» a los hombres, por semejanza con el verdadero Maestro.",
+          "url": "https://www.ecatholic2000.com/catena/untitled-30.shtml",
+          "nota": "Jerónimo explica que el texto no prohíbe los títulos, sino atribuir a un hombre lo que solo corresponde a Dios."
+        }
+      ]
     },
     {
       "n": 7,
@@ -126,7 +146,24 @@
       "objecion": "Luteranos y reformados sostienen que el creyente no es juzgado para salvación según sus obras, sino absuelto por la justicia de Cristo; las obras solo prueban la fe o determinan recompensas. Algunos evangélicos dicen que Mt 25 se refiere al juicio de las naciones (no de los cristianos) o al trato a Israel.",
       "respuesta": "En la escena del juicio, el Hijo del hombre separa a todos los pueblos «como el pastor separa las ovejas de las cabras», y el criterio es lo que hicieron o dejaron de hacer: «tuve hambre y me disteis de comer… Venid, benditos de mi Padre, heredad el Reino». A los otros: «apartaos de mí… porque tuve hambre y no me disteis de comer». Y concluye: «irán estos al castigo eterno, y los justos a la vida eterna» (25,34-46). El destino eterno se decide en relación con las obras de caridad. Lo mismo dice Jesús en 7,21 («no todo el que me dice \"Señor, Señor\" entrará… sino el que hace la voluntad de mi Padre») y en 16,27 («pagará a cada uno según su conducta»). La Iglesia no enseña que las obras compren la salvación: la gracia es lo primero, y las obras hechas en gracia son fruto de Cristo en nosotros, a las que Dios, por su promesa, da la vida eterna como recompensa (Trento, Ses. VI, cap. 16; CIC 1021-1022 y 2006-2011). Pero el juicio, según Jesús, mira las obras.",
       "apoyo": "Sal 62,13; Mt 7,21-27; 16,27; 25,31-46; Jn 5,28-29; Rom 2,6-10; 2 Cor 5,10; Gál 5,6; Sant 2,14-26; Ap 20,12-13; Trento, Ses. VI, cap. 16 y can. 32; CIC 1021-1022, 1038-1041 y 2006-2011.",
-      "replica": "«Los \"justos\" de Mt 25 son justos por la fe, y sus obras solo lo manifiestan». Respuesta: la Iglesia no separa la fe de las obras; pero el texto no menciona la fe en absoluto, y los justos se sorprenden (25,37-39). El criterio que Jesús nombra es la caridad. Si el juicio fuera solo por la fe, Jesús habría escogido el peor ejemplo posible para explicarlo."
+      "replica": "«Los \"justos\" de Mt 25 son justos por la fe, y sus obras solo lo manifiestan». Respuesta: la Iglesia no separa la fe de las obras; pero el texto no menciona la fe en absoluto, y los justos se sorprenden (25,37-39). El criterio que Jesús nombra es la caridad. Si el juicio fuera solo por la fe, Jesús habría escogido el peor ejemplo posible para explicarlo.",
+      "padres": [
+        {
+          "autor": "San Gregorio Magno",
+          "obra": "citado en la Catena Aurea de santo Tomás de Aquino, sobre san Mateo",
+          "ref": "Mt 25,34-36",
+          "texto": "[Son juzgados entre los elegidos] los que redimen los pecados anteriores con buenas obras posteriores.",
+          "url": "https://www.ecatholic2000.com/catena/untitled-32.shtml",
+          "nota": "Tomado de sus Morales sobre Job."
+        },
+        {
+          "autor": "San Agustín",
+          "obra": "citado en la Catena Aurea de santo Tomás de Aquino, sobre san Mateo",
+          "ref": "Mt 25,46",
+          "texto": "[La limosna sirve para alcanzar misericordia por los pecados pasados,] no para comprar con ella licencia para seguir pecando.",
+          "url": "https://www.ecatholic2000.com/catena/untitled-32.shtml"
+        }
+      ]
     },
     {
       "n": 8,
@@ -137,7 +174,23 @@
       "objecion": "La mayoría de iglesias protestantes admite el divorcio y un nuevo matrimonio en caso de adulterio (por la cláusula de 19,9) o de abandono (1 Cor 7,15), y rechaza el celibato obligatorio del clero y los votos de castidad, considerados contrarios a la naturaleza (Lutero, Calvino).",
       "respuesta": "(1) Matrimonio. Jesús remite al principio: «lo que Dios ha unido, que no lo separe el hombre» (19,6), y explica que Moisés permitió el repudio «por la dureza de vuestro corazón, pero al principio no fue así» (19,8). La cláusula «salvo en caso de porneía» (19,9) se refiere, según la interpretación católica, a uniones ilegítimas (por ejemplo, entre parientes prohibidos, cf. Hch 15,20.29), no al adulterio dentro de un matrimonio válido, para el que Mateo usa otra palabra (moijáo) en el mismo versículo. Marcos, Lucas y Pablo transmiten la enseñanza sin excepción alguna (Mc 10,11-12; Lc 16,18; 1 Cor 7,10-11). La reacción de los discípulos («si así es, no conviene casarse», 19,10) muestra que Jesús era más exigente que cualquier escuela rabínica. (2) Celibato. Jesús responde hablando de quienes «se hacen eunucos por el Reino de los cielos» y añade: «el que pueda entender, que entienda» (19,12). El celibato voluntario por el Reino es un don y una vocación que Jesús alaba; Pablo lo recomienda (1 Cor 7,7.32-35). La Iglesia latina pide el celibato a sus sacerdotes como disciplina, no como dogma (CIC 1579-1580).",
       "apoyo": "Gén 2,24; Mal 2,14-16; Mt 5,31-32; 19,3-12; Mc 10,2-12; Lc 16,18; 1 Cor 7,7-11.32-35; Trento, Ses. XXIV, cáns. 5, 7, 9-10; CIC 1579-1580, 1614-1615, 1618-1620 y 2382-2384.",
-      "replica": "«Porneía incluye el adulterio». Respuesta: en sentido amplio puede incluirlo; pero en este versículo Mateo distingue las dos palabras, y la tradición más antigua de la Iglesia (Hermas, El Pastor, Mandamiento IV,1) permite la separación en caso de adulterio, no un nuevo matrimonio. Por eso la Iglesia admite la separación de los cónyuges en ciertos casos, sin disolver el vínculo (CIC 2383)."
+      "replica": "«Porneía incluye el adulterio». Respuesta: en sentido amplio puede incluirlo; pero en este versículo Mateo distingue las dos palabras, y la tradición más antigua de la Iglesia (Hermas, El Pastor, Mandamiento IV,1) permite la separación en caso de adulterio, no un nuevo matrimonio. Por eso la Iglesia admite la separación de los cónyuges en ciertos casos, sin disolver el vínculo (CIC 2383).",
+      "padres": [
+        {
+          "autor": "San Juan Crisóstomo",
+          "obra": "citado en la Catena Aurea de santo Tomás de Aquino, sobre san Mateo",
+          "ref": "Mt 19,6",
+          "texto": "[Separarlos es ir] contra la naturaleza, porque se divide una sola carne; contra la ley, porque Dios los unió y prohibió separarlos.",
+          "url": "https://www.ecatholic2000.com/catena/untitled-26.shtml"
+        },
+        {
+          "autor": "San Jerónimo",
+          "obra": "citado en la Catena Aurea de santo Tomás de Aquino, sobre san Mateo",
+          "ref": "Mt 19,12",
+          "texto": "Habla de tres clases de eunucos: dos son carnales y uno espiritual.",
+          "url": "https://www.ecatholic2000.com/catena/untitled-26.shtml"
+        }
+      ]
     },
     {
       "n": 9,
@@ -188,7 +241,17 @@
       "objecion": "Muchos evangélicos usan Mt 6,7 («al orar, no uséis vanas repeticiones como los paganos», en la traducción Reina-Valera) contra el rosario, las letanías y las oraciones repetidas.",
       "respuesta": "El verbo griego battalogéo significa «parlotear», «hablar sin sentido», y Jesús explica el motivo: los paganos «creen que por su palabrería serán escuchados» (6,7). Lo que Jesús condena es la idea de que la eficacia de la oración depende de la cantidad de palabras, como una fórmula mágica. No condena la repetición: inmediatamente después enseña una fórmula fija para repetir, el Padrenuestro (6,9-13); en Getsemaní ora tres veces «repitiendo las mismas palabras» (26,44); el Sal 136 repite 26 veces «porque es eterna su misericordia»; y los seres vivientes del cielo «no cesan de repetir día y noche: Santo, santo, santo» (Ap 4,8). Jesús alaba también a la viuda que insiste una y otra vez (Lc 18,1-8). El rosario es una meditación de los misterios de Cristo acompañada de oraciones vocales tomadas en gran parte de la Escritura (Lc 1,28.42).",
       "apoyo": "Sal 136; Mt 6,7-13; 26,39-44; Lc 1,28.42; 11,5-13; 18,1-8; Ap 4,8; CIC 2668, 2678 y 2708; san Juan Pablo II, Rosarium Virginis Mariae (2002).",
-      "replica": "«Pero repetir cincuenta avemarías es palabrería». Respuesta: el problema no es el número, sino la intención: quien cree ser escuchado por la cantidad de palabras cae en la palabrería, recite rosarios o improvise oraciones largas. La Iglesia pide que el rosario se rece meditando, no como fórmula mecánica (Rosarium Virginis Mariae 12-13)."
+      "replica": "«Pero repetir cincuenta avemarías es palabrería». Respuesta: el problema no es el número, sino la intención: quien cree ser escuchado por la cantidad de palabras cae en la palabrería, recite rosarios o improvise oraciones largas. La Iglesia pide que el rosario se rece meditando, no como fórmula mecánica (Rosarium Virginis Mariae 12-13).",
+      "padres": [
+        {
+          "autor": "San Juan Casiano",
+          "obra": "Colaciones",
+          "ref": "X,10",
+          "texto": "Que el pensamiento de este versículo se repita sin cesar en tu corazón.",
+          "url": "https://www.newadvent.org/fathers/350810.htm",
+          "nota": "Se refiere a «Dios mío, ven en mi auxilio; Señor, date prisa en socorrerme» (Sal 70,2), que los monjes repetían como oración continua."
+        }
+      ]
     },
     {
       "n": 12,
