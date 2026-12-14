@@ -2,7 +2,6 @@
 import * as THREE from 'three';
 import * as TX from './texturas.js';
 import { M } from './iglesia.js';
-import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 
 // Cabeza escaneada (Lee Perry-Smith, CC BY 3.0): se carga una vez y sustituye a la cabeza simple
 const CABEZAS = []; let ESCANEO = null; const CORTE = 0.42;
@@ -10,10 +9,14 @@ export function cargarCabeza(base) {
   const tl = new THREE.TextureLoader();
   const color = tl.load(base + 'cabeza-color.jpg'); color.colorSpace = THREE.SRGBColorSpace; color.flipY = false;
   const normal = tl.load(base + 'cabeza-normal.jpg'); normal.flipY = false;
-  new GLTFLoader().load(base + 'cabeza.glb', g => {
-    let geo = null; g.scene.traverse(o => { if (o.isMesh && !geo) geo = o.geometry; });
-    if (!geo) return;
-    geo = geo.clone(); geo.computeBoundingBox();
+  const arr = (b64, T) => { const bin = atob(b64), u = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i); return new T(u.buffer); };
+  fetch(base + 'cabeza.json').then(r => r.json()).then(d => {
+    let geo = new THREE.BufferGeometry();
+    geo.setAttribute('position', new THREE.BufferAttribute(arr(d.pos, Float32Array), 3));
+    geo.setAttribute('normal', new THREE.BufferAttribute(arr(d.nor, Float32Array), 3));
+    geo.setAttribute('uv', new THREE.BufferAttribute(arr(d.uv, Float32Array), 2));
+    geo.setIndex(new THREE.BufferAttribute(arr(d.idx, d.idx_tipo === 5125 ? Uint32Array : Uint16Array), 1));
+    geo.computeBoundingBox();
     // quitar hombros: solo cabeza y cuello (triángulos por encima del corte)
     const b = geo.boundingBox, alto = b.max.y - b.min.y, corte = b.min.y + alto * CORTE;
     const pos = geo.attributes.position, ix = geo.index.array, nuevo = [];
@@ -31,7 +34,7 @@ export function cargarCabeza(base) {
     };
     ESCANEO = { geo, color, normal, pelo: { corto: pelo('corto'), largo: pelo('largo'), calvo: pelo('calvo') } };
     CABEZAS.forEach(ponerEscaneo);
-  });
+  }).catch(() => {});
 }
 function ponerEscaneo(cab) {
   if (!ESCANEO || cab.userData.escaneo) return;
