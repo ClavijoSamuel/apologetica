@@ -20,6 +20,7 @@ const totalFichas = LIBROS.reduce((n, l) => n + l.fichas.length, 0);
     <nav class="entradas" aria-label="Formas de consultar la Biblia Apologética">
       <a class="puerta lamina" href="#libros"><span class="etiqueta">Por libro</span><strong>Los 73 libros</strong><span>{totalFichas} fichas, del Génesis al Apocalipsis, con la lectura de los Padres en cada libro.</span></a>
       <a class="puerta lamina" href="#temas"><span class="etiqueta">Por tema</span><strong>{Object.keys(TEMAS).length} temas</strong><span>Eucaristía, María, Pedro, justificación, purgatorio… todas las fichas de un mismo asunto, reunidas.</span></a>
+      <a class="puerta lamina" href={url('/biblioteca/biblia-apologetica/padres')}><span class="etiqueta">Por autor</span><strong>Los Padres</strong><span>Más de noventa Padres y escritos antiguos, por orden cronológico, con todo lo que se cita de cada uno.</span></a>
       <a class="puerta lamina" href="#preguntas"><span class="etiqueta">Por pregunta</span><strong>Preguntas frecuentes</strong><span>Las dudas más habituales, con acceso directo a la ficha que las responde.</span></a>
     </nav>
   </section>
@@ -90,7 +91,7 @@ const totalFichas = LIBROS.reduce((n, l) => n + l.fichas.length, 0);
 </Base>
 
 <style>
-  .entradas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
+  .entradas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; }
   .puerta { display: grid; gap: 0.35rem; text-decoration: none; color: inherit; }
   .puerta strong { font-family: var(--titulares); font-size: 1.5rem; color: inherit; }
   .puerta span:last-child { color: var(--tinta-suave); font-size: 1rem; }

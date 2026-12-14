@@ -64,3 +64,22 @@ export function marcar(html: string, slug: string, cap: string, notas: Nota[]) {
   }
   return html;
 }
+
+// ---- Índice de Padres ----
+import { AUTORES } from '../data/biblia/padres';
+import { normalizar } from './url';
+
+export interface Cita { libro: LibroApo; pasaje: string; texto: TextoPadre; enlace: string; ficha?: Ficha }
+export const slugAutor = (a: string) => normalizar(a).replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+const citas = new Map<string, Cita[]>();
+for (const l of LIBROS) {
+  const poner = (c: Cita) => { if (!citas.has(c.texto.autor)) citas.set(c.texto.autor, []); citas.get(c.texto.autor)!.push(c); };
+  for (const f of l.fichas) for (const t of f.padres ?? []) poner({ libro: l, pasaje: f.pasaje, texto: t, ficha: f, enlace: url(`/biblioteca/biblia-apologetica/${l.slug}#ficha-${f.n}`) });
+  (l.patristica ?? []).forEach((t, i) => poner({ libro: l, pasaje: t.pasaje, texto: t, enlace: url(`/biblioteca/biblia-apologetica/${l.slug}#lectura-${i}`) }));
+}
+
+/** Autores en orden cronológico, con sus citas. */
+export const PADRES = [...citas.entries()]
+  .map(([nombre, lista]) => ({ nombre, slug: slugAutor(nombre), info: AUTORES[nombre], citas: lista }))
+  .sort((a, b) => (a.info?.año ?? 9999) - (b.info?.año ?? 9999) || a.nombre.localeCompare(b.nombre));

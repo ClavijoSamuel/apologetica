@@ -5,7 +5,7 @@ import Filete from '../../../components/Filete.astro';
 import Fuerza from '../../../components/Fuerza.astro';
 import { LIBROS, NIVELES, TEMAS, type Libro, type Nivel } from '../../../data/biblia';
 import { url } from '../../../lib/url';
-import { ubicar } from '../../../lib/biblia-notas';
+import { ubicar, slugAutor } from '../../../lib/biblia-notas';
 
 export function getStaticPaths() {
   return LIBROS.map((libro) => ({ params: { libro: libro.slug }, props: { libro } }));
@@ -72,7 +72,7 @@ const PARTES = [
               {f.padres.map((t) => (
                 <figure>
                   <blockquote>«{t.texto}»</blockquote>
-                  <figcaption>{t.autor}, <cite>{t.obra}</cite> {t.ref}{t.url && <> · <a href={t.url} target="_blank" rel="noopener">texto completo</a></>}{t.nota && <span class="nota-padre"> {t.nota}</span>}</figcaption>
+                  <figcaption><a class="autor" href={url(`/biblioteca/biblia-apologetica/padres/${slugAutor(t.autor)}`)}>{t.autor}</a>, <cite>{t.obra}</cite> {t.ref}{t.url && <> · <a href={t.url} target="_blank" rel="noopener">texto completo</a></>}{t.nota && <span class="nota-padre"> {t.nota}</span>}</figcaption>
                 </figure>
               ))}
             </section>
@@ -94,7 +94,7 @@ const PARTES = [
               <p class="pasaje">{(() => { const u = ubicar(libro, t.pasaje); return u ? <a href={u.href} title="Leer en la Biblia">{t.pasaje}</a> : t.pasaje; })()}</p>
               <figure>
                 <blockquote>«{t.texto}»</blockquote>
-                <figcaption>{t.autor}, <cite>{t.obra}</cite> {t.ref}{t.url && <> · <a href={t.url} target="_blank" rel="noopener">texto completo</a></>}{t.nota && <span class="nota-padre"> {t.nota}</span>}</figcaption>
+                <figcaption><a class="autor" href={url(`/biblioteca/biblia-apologetica/padres/${slugAutor(t.autor)}`)}>{t.autor}</a>, <cite>{t.obra}</cite> {t.ref}{t.url && <> · <a href={t.url} target="_blank" rel="noopener">texto completo</a></>}{t.nota && <span class="nota-padre"> {t.nota}</span>}</figcaption>
               </figure>
             </li>
           ))}
@@ -128,6 +128,7 @@ const PARTES = [
 </Base>
 
 <style>
+  .autor { color: inherit; text-decoration-color: var(--linea); }
   .pie-ficha { display: flex; justify-content: space-between; gap: 1rem; margin: 0.8rem 0 0; font-size: 0.95rem; }
   .pie-ficha .arriba { margin-left: auto; }
   .temas-ficha { margin: 0.5rem 0 0; display: flex; flex-wrap: wrap; gap: 0.3rem 0.5rem; }

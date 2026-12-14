@@ -1,0 +1,47 @@
+---
+import Base from '../../../../layouts/Base.astro';
+import Encabezado from '../../../../components/Encabezado.astro';
+import { PADRES } from '../../../../lib/biblia-notas';
+import { url } from '../../../../lib/url';
+
+export function getStaticPaths() {
+  return PADRES.map((p) => ({ params: { autor: p.slug }, props: { p } }));
+}
+const { p } = Astro.props as { p: (typeof PADRES)[number] };
+const porLibro = new Map<string, typeof p.citas>();
+for (const c of p.citas) { if (!porLibro.has(c.libro.libro)) porLibro.set(c.libro.libro, []); porLibro.get(c.libro.libro)!.push(c); }
+---
+<Base titulo={`${p.nombre} · Biblia Apologética`} descripcion={`Textos de ${p.nombre} sobre la Sagrada Escritura recogidos en la Biblia Apologética.`}>
+  <Encabezado titulo={p.nombre} antetitulo="Los Padres de la Iglesia" latin={p.info?.fechas}>
+    {p.info && <p>{p.info.nota}</p>}
+    <p><a href={url('/biblioteca/biblia-apologetica/padres')}>← Todos los Padres</a> · {p.citas.length} {p.citas.length === 1 ? 'texto' : 'textos'}</p>
+  </Encabezado>
+  <section class="contenedor">
+    <div class="lamina citas">
+      {[...porLibro.entries()].map(([libro, lista]) => (
+        <section>
+          <h2>{libro}</h2>
+          <ol>
+            {lista.map((c) => (
+              <li>
+                <p class="pas"><a href={c.enlace}>{c.pasaje}</a>{c.ficha && <> · <span class="tem">{c.ficha.tema}</span></>}</p>
+                <blockquote>«{c.texto.texto}»</blockquote>
+                <p class="ref"><cite>{c.texto.obra}</cite> {c.texto.ref}{c.texto.url && <> · <a href={c.texto.url} target="_blank" rel="noopener">texto completo</a></>}{c.texto.nota && <span> {c.texto.nota}</span>}</p>
+              </li>
+            ))}
+          </ol>
+        </section>
+      ))}
+    </div>
+  </section>
+</Base>
+<style>
+  .citas { max-width: 52rem; margin: 0 auto; display: grid; gap: 1.6rem; }
+  .citas h2 { font-size: 1.4rem; margin: 0 0 0.6rem; border-bottom: 1px solid var(--linea); padding-bottom: 0.3rem; }
+  .citas ol { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
+  .pas { margin: 0; font-family: var(--capitales); font-size: 0.8rem; letter-spacing: 0.05em; }
+  .pas a { color: var(--oro); }
+  .tem { font-family: inherit; color: var(--tinta-suave); }
+  blockquote { margin: 0.3rem 0; font-style: italic; }
+  .ref { margin: 0; font-size: 0.9rem; color: var(--tinta-suave); }
+</style>
