@@ -4,19 +4,28 @@ import Encabezado from '../components/Encabezado.astro';
 import Filete from '../components/Filete.astro';
 import { url } from '../lib/url';
 import { MISA, POSTURAS, DUDAS } from '../data/misa';
+import { MISA_1962, DUDAS_1962 } from '../data/misa-1962';
 
-const partes = [...new Set(MISA.map((m) => m.parte))];
-const datos = { MISA, POSTURAS };
+const formas = [
+  { id: 'ordinaria', lista: MISA, dudas: DUDAS },
+  { id: 'extraordinaria', lista: MISA_1962, dudas: DUDAS_1962 },
+];
+const gruposDe = (lista: { parte: string }[]) => [...new Set(lista.map((m) => m.parte))];
+const datos = { MISA, MISA_1962, POSTURAS };
 ---
-<Base titulo="La Santa Misa" descripcion="Guía interactiva para seguir la Misa: cada parte, la postura, lo que ocurre, las respuestas del pueblo y consejos para participar con fruto.">
+<Base titulo="La Santa Misa" descripcion="Guía interactiva para seguir la Misa en la forma ordinaria o en la extraordinaria (Misal de 1962, en latín y castellano): cada parte, la postura, lo que ocurre, las respuestas del pueblo y consejos para participar con fruto.">
   <Encabezado titulo="La Santa Misa" antetitulo="Sacrificium laudis" latin="Introibo ad altare Dei">
-    <p>Sigue la Misa parte por parte: qué ocurre, en qué postura estar y qué responde el pueblo. Pensada para prepararte antes de ir, o para seguirla desde el móvil.</p>
+    <p>Sigue la Misa parte por parte: qué ocurre, en qué postura estar y qué responde el pueblo. Pensada para prepararte antes de ir, o para seguirla desde el móvil, en la forma ordinaria o en la extraordinaria del rito romano.</p>
   </Encabezado>
 <div class="pg-misa">
 
   <section class="contenedor" id="seguir">
-    <div class="seccion-titulo"><span class="etiqueta">Forma ordinaria</span><h2>Seguir la Misa</h2><p>Avanza con los botones o con las flechas del teclado.</p></div>
+    <div class="seccion-titulo"><span class="etiqueta" id="m-etiqueta">Forma ordinaria</span><h2>Seguir la Misa</h2><p>Elige la forma del rito y avanza con los botones o con las flechas del teclado.</p></div>
     <div class="caja">
+      <div class="formas" role="group" aria-label="Forma del rito romano">
+        <button type="button" data-forma="ordinaria" aria-pressed="true">Forma ordinaria<small>Misal de Pablo VI · en castellano</small></button>
+        <button type="button" data-forma="extraordinaria" aria-pressed="false">Forma extraordinaria<small>Misal de 1962 · latín y castellano</small></button>
+      </div>
       <div class="mbarra"><div id="m-prog"></div></div>
       <div class="partes" id="m-partes" role="group" aria-label="Partes de la Misa"></div>
       <article class="parte lamina" id="m-parte" aria-live="polite" tabindex="-1"></article>
@@ -25,7 +34,9 @@ const datos = { MISA, POSTURAS };
         <span id="m-cont"></span>
         <button type="button" class="boton" id="m-sig">Siguiente →</button>
       </div>
-      <p class="leyenda"><span class="resp-ej">Respuestas del pueblo</span> en rojo; lo que dice el sacerdote, en letra corriente.</p>
+      <p class="leyenda" data-forma="ordinaria"><span class="resp-ej">Respuestas del pueblo</span> en rojo; lo que dice el sacerdote, en letra corriente.</p>
+      <p class="leyenda" data-forma="extraordinaria" hidden><span class="rub-ej">Rúbricas</span> en rojo y cursiva; <span class="resp-ej">℟. respuestas</span> del ministro y de los fieles; ℣. y letra corriente, lo que dice el sacerdote. Lo propio de cada día (Introito, oraciones, lecturas, antífonas) está en el misal de los fieles.</p>
+      <p class="fuente-eo" data-forma="extraordinaria" hidden>Texto latino: <em>Ordo Missæ</em> del <em>Missale Romanum</em> (ed. típica de 1962, con san José en el Canon según el decreto de 13-XI-1962), cotejado con la transcripción de <a href="https://github.com/DivinumOfficium/divinum-officium">Divinum Officium</a>. Traducción castellana propia; las rúbricas se resumen, no se traducen literalmente.</p>
     </div>
   </section>
 
@@ -33,26 +44,32 @@ const datos = { MISA, POSTURAS };
 
   <section class="contenedor texto" id="esquema">
     <div class="seccion-titulo"><span class="etiqueta">De un vistazo</span><h2>Estructura de la Misa</h2></div>
-    <div class="esquema">
-      {partes.map((p) => (
-        <div class="lamina bloque">
-          <h3>{p}</h3>
-          <ol>
-            {MISA.filter((m) => m.parte === p).map((m) => (
-              <li><button type="button" class="ir" data-id={m.id}>{m.titulo}</button><span class={`pos ${m.postura}`}>{POSTURAS[m.postura]}</span></li>
-            ))}
-          </ol>
-        </div>
-      ))}
-    </div>
+    {formas.map((f) => (
+      <div class="esquema" data-forma={f.id} hidden={f.id !== 'ordinaria'}>
+        {gruposDe(f.lista).map((p) => (
+          <div class="lamina bloque">
+            <h3>{p}</h3>
+            <ol>
+              {f.lista.filter((m) => m.parte === p).map((m) => (
+                <li><button type="button" class="ir" data-id={m.id}>{m.titulo}</button><span class={`pos ${m.postura}`}>{POSTURAS[m.postura]}</span></li>
+              ))}
+            </ol>
+          </div>
+        ))}
+      </div>
+    ))}
   </section>
 
   <Filete />
 
   <section class="contenedor texto" id="dudas">
     <div class="seccion-titulo"><span class="etiqueta">Para participar con fruto</span><h2>Preguntas frecuentes</h2></div>
-    {DUDAS.map((d) => (
-      <details class="faq"><summary>{d.p}</summary><p>{d.r}</p></details>
+    {formas.map((f) => (
+      <div data-forma={f.id} hidden={f.id !== 'ordinaria'}>
+        {f.dudas.map((d) => (
+          <details class="faq"><summary>{d.p}</summary><p>{d.r}</p></details>
+        ))}
+      </div>
     ))}
     <p class="enlaces">¿Eres monaguillo o quieres serlo? Mira la <a href={url('/monaguillos')}>guía de monaguillos</a>. Para rezar el Credo y otras oraciones, el <a href={url('/devocionario')}>devocionario</a>.</p>
   </section>
@@ -68,7 +85,28 @@ const datos = { MISA, POSTURAS };
 .pg-misa .partes { display: flex; flex-wrap: wrap; gap: 0.35rem; justify-content: center; margin: 0.9rem 0 1.2rem; }
 .pg-misa .partes button { width: 2rem; height: 2rem; border-radius: 50%; border: 1px solid var(--oro); background: var(--papel); color: var(--tinta); font-family: var(--serif); font-size: 0.85rem; cursor: pointer; padding: 0; }
 .pg-misa .partes button[aria-current='step'] { background: var(--burdeos); color: var(--pergamino); border-color: var(--burdeos); }
+.pg-misa .formas { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; margin: 0 0 1.1rem; }
+.pg-misa .formas button { background: transparent; color: var(--tinta); border: 1px solid var(--linea); border-radius: 2px; padding: 0.65rem 0.8rem; font-family: var(--serif); font-size: 1.05rem; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 0.15rem; }
+.pg-misa .formas button small { font-size: 0.8rem; color: var(--tinta-suave); }
+.pg-misa .formas button:hover { border-color: var(--burdeos); }
+.pg-misa .formas button[aria-pressed='true'] { background: var(--burdeos); color: var(--pergamino); border-color: var(--burdeos); }
+.pg-misa .formas button[aria-pressed='true'] small { color: var(--pergamino); opacity: 0.85; }
 .pg-misa .parte { padding: 1.6rem 1.8rem; outline: none; }
+.pg-misa .parte .lat-tit { margin: -0.3rem 0 0.6rem; font-style: italic; color: var(--rubrica); }
+.pg-misa .bil { margin: 1.1rem 0 0; }
+.pg-misa .bil-cab, .pg-misa .bil .fila { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6rem; }
+.pg-misa .bil-cab span { font-family: var(--capitales); font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--rubrica); border-bottom: 1px solid var(--linea); padding-bottom: 0.3rem; }
+.pg-misa .bil .fila { padding: 0.45rem 0; }
+.pg-misa .bil .fila p { margin: 0; }
+.pg-misa .bil .fila .la { color: var(--tinta-suave); }
+.pg-misa .bil .rub { margin: 0.7rem 0 0.2rem; font-style: italic; font-size: 0.92em; color: var(--rubrica); }
+.pg-misa .bil .sg { color: var(--rubrica); font-family: var(--capitales); margin-right: 0.15em; }
+.pg-misa .bil .cz { color: var(--rubrica); }
+.pg-misa .bil .fila.r p { color: var(--rubrica); font-weight: 600; }
+.pg-misa .bil .fila.c p { font-weight: 700; letter-spacing: 0.04em; color: var(--tinta); }
+.pg-misa .bil .fila.c { padding: 0.8rem 0; }
+.pg-misa .rub-ej { color: var(--rubrica); font-style: italic; }
+.pg-misa .fuente-eo { text-align: center; font-size: 0.85rem; font-style: italic; color: var(--tinta-suave); margin: 0.6rem 0 0; }
 .pg-misa .parte .fase { font-family: var(--capitales); font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--rubrica); }
 .pg-misa .parte h3 { margin: 0.2rem 0 0.6rem; font-size: 1.55rem; }
 .pg-misa .parte .que { margin: 0.8rem 0; }
@@ -96,6 +134,9 @@ const datos = { MISA, POSTURAS };
 .pg-misa .enlaces { text-align: center; margin-top: 2rem; color: var(--tinta-suave); }
 @media (max-width: 800px) {
 .pg-misa .esquema { grid-template-columns: 1fr; }
+.pg-misa .bil-cab { display: none; }
+.pg-misa .bil .fila { grid-template-columns: 1fr; gap: 0.25rem; }
+.pg-misa .formas button { font-size: 0.95rem; }
 .pg-misa .parte { padding: 1.2rem; }
  }
 </style>
@@ -105,33 +146,72 @@ const datos = { MISA, POSTURAS };
   const D = el ? JSON.parse(el.textContent || '{}') : null;
   const $ = (id: string) => document.getElementById(id) as HTMLElement;
   const esc = (s: string) => s.replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c] as string));
+  // Cruces de bendición y signos ℣ ℟ en rojo, como en los misales.
+  const cruz = (s: string) => esc(s).replace(/✠/g, '<span class="cz">✠</span>').replace(/℟/g, '<span class="cz">℟</span>');
+  const SG: Record<string, string> = { v: '℣.', r: '℟.' };
+  const ETIQUETA: Record<string, string> = { ordinaria: 'Forma ordinaria', extraordinaria: 'Forma extraordinaria · Misal de 1962' };
+  const CLAVE = 'misa-forma';
   if (D) {
-    let i = 0;
-    const total = D.MISA.length;
-    const pintar = (enfocar = false) => {
-      $('m-partes').innerHTML = D.MISA.map((m: any, k: number) => `<button type="button" data-i="${k}" aria-label="${k + 1}. ${esc(m.titulo)}" ${k === i ? 'aria-current="step"' : ''}>${k + 1}</button>`).join('');
-      $('m-partes').querySelectorAll('button').forEach((b) => b.addEventListener('click', () => { i = Number((b as HTMLElement).dataset.i); pintar(); }));
-      const m = D.MISA[i];
+    const listas: Record<string, any[]> = { ordinaria: D.MISA, extraordinaria: D.MISA_1962 };
+    const pos: Record<string, number> = { ordinaria: 0, extraordinaria: 0 };
+    let forma = 'ordinaria';
+    const lista = () => listas[forma];
+    const linea = (l: any) => {
+      if (l.r) return `<p class="rub">${cruz(l.r)}</p>`;
+      const sg = l.q && SG[l.q] ? `<span class="sg">${SG[l.q]}</span> ` : '';
+      return `<div class="fila${l.q ? ' ' + l.q : ''}"><p class="la" lang="la">${sg}${cruz(l.la)}</p><p>${sg}${cruz(l.es)}</p></div>`;
+    };
+    const cuerpo = (m: any) => {
+      if (forma === 'extraordinaria') {
+        const bil = m.textos && m.textos.length ? `<div class="bil"><div class="bil-cab" aria-hidden="true"><span>Latine</span><span>En castellano</span></div>${m.textos.map(linea).join('')}</div>` : '';
+        return `<span class="fase">${esc(m.parte)}</span><h3>${esc(m.titulo)}</h3><p class="lat-tit" lang="la">${esc(m.latin)}</p><span class="pos ${m.postura}">${esc(D.POSTURAS[m.postura])}</span><p class="que">${esc(m.que)}</p>${bil}${m.consejo ? `<p class="consejo">${esc(m.consejo)}</p>` : ''}`;
+      }
       const dia = m.dialogo ? `<div class="dialogo">${m.dialogo.map((d: any) => `<p class="s">${esc(d.s)}</p>${d.p ? `<p class="p">${esc(d.p)}</p>` : ''}`).join('')}</div>` : '';
-      $('m-parte').innerHTML = `<span class="fase">${esc(m.parte)}</span><h3>${esc(m.titulo)}</h3><span class="pos ${m.postura}">${esc(D.POSTURAS[m.postura])}</span><p class="que">${esc(m.que)}</p>${dia}${m.consejo ? `<p class="consejo">${esc(m.consejo)}</p>` : ''}`;
+      return `<span class="fase">${esc(m.parte)}</span><h3>${esc(m.titulo)}</h3><span class="pos ${m.postura}">${esc(D.POSTURAS[m.postura])}</span><p class="que">${esc(m.que)}</p>${dia}${m.consejo ? `<p class="consejo">${esc(m.consejo)}</p>` : ''}`;
+    };
+    const pintar = (enfocar = false) => {
+      const L = lista();
+      const i = pos[forma];
+      const total = L.length;
+      $('m-partes').innerHTML = L.map((m: any, k: number) => `<button type="button" data-i="${k}" aria-label="${k + 1}. ${esc(m.titulo)}" ${k === i ? 'aria-current="step"' : ''}>${k + 1}</button>`).join('');
+      $('m-partes').querySelectorAll('button').forEach((b) => b.addEventListener('click', () => { pos[forma] = Number((b as HTMLElement).dataset.i); pintar(); }));
+      $('m-parte').innerHTML = cuerpo(L[i]);
       $('m-prog').style.width = `${((i + 1) / total) * 100}%`;
       $('m-cont').textContent = `${i + 1} de ${total}`;
       ($('m-ant') as HTMLButtonElement).disabled = i === 0;
       ($('m-sig') as HTMLButtonElement).disabled = i === total - 1;
       if (enfocar) $('m-parte').focus({ preventScroll: true });
     };
-    $('m-ant').addEventListener('click', () => { if (i > 0) { i--; pintar(); } });
-    $('m-sig').addEventListener('click', () => { if (i < total - 1) { i++; pintar(); } });
+    const mover = (d: number) => { const k = pos[forma] + d; if (k >= 0 && k < lista().length) { pos[forma] = k; pintar(); } };
+    const ponerForma = (f: string, guardar = true) => {
+      if (!listas[f]) return;
+      forma = f;
+      document.querySelectorAll<HTMLButtonElement>('.formas button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.forma === f)));
+      document.querySelectorAll<HTMLElement>('.pg-misa [data-forma]:not(button)').forEach((n) => { n.hidden = n.dataset.forma !== f; });
+      $('m-etiqueta').textContent = ETIQUETA[f];
+      if (guardar) {
+        try { localStorage.setItem(CLAVE, f); } catch (e) {}
+        const u = new URL(location.href);
+        if (f === 'extraordinaria') u.searchParams.set('forma', f); else u.searchParams.delete('forma');
+        history.replaceState(null, '', u);
+      }
+      pintar();
+    };
+    document.querySelectorAll<HTMLButtonElement>('.formas button').forEach((b) => b.addEventListener('click', () => ponerForma(b.dataset.forma || 'ordinaria')));
+    $('m-ant').addEventListener('click', () => mover(-1));
+    $('m-sig').addEventListener('click', () => mover(1));
     document.addEventListener('keydown', (e) => {
       const t = e.target as HTMLElement;
       if (/INPUT|TEXTAREA|SELECT/.test(t.tagName) || e.metaKey || e.ctrlKey || e.altKey) return;
-      if (e.key === 'ArrowRight' && i < total - 1) { i++; pintar(); }
-      if (e.key === 'ArrowLeft' && i > 0) { i--; pintar(); }
+      if (e.key === 'ArrowRight') mover(1);
+      if (e.key === 'ArrowLeft') mover(-1);
     });
     document.querySelectorAll<HTMLButtonElement>('.ir').forEach((b) => b.addEventListener('click', () => {
-      const k = D.MISA.findIndex((m: any) => m.id === b.dataset.id);
-      if (k >= 0) { i = k; pintar(true); document.getElementById('seguir')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+      const k = lista().findIndex((m: any) => m.id === b.dataset.id);
+      if (k >= 0) { pos[forma] = k; pintar(true); document.getElementById('seguir')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
     }));
-    pintar();
+    let inicial = new URL(location.href).searchParams.get('forma');
+    if (!inicial) { try { inicial = localStorage.getItem(CLAVE); } catch (e) {} }
+    if (inicial === 'extraordinaria') ponerForma('extraordinaria', false); else pintar();
   }
 </script>
