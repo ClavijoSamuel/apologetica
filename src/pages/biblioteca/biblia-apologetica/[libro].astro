@@ -12,10 +12,10 @@ export function getStaticPaths() {
 const { libro } = Astro.props as { libro: Libro };
 const cuenta = (n: Nivel) => libro.fichas.filter((f) => f.nivel === n).length;
 const PARTES = [
-  ['objecion', 'Objeción protestante'],
+  ['objecion', 'Objeción'],
   ['respuesta', 'Respuesta católica'],
-  ['apoyo', 'Apoyo (Escritura, Padres, Magisterio)'],
-  ['replica', 'Réplica previsible y respuesta'],
+  ['apoyo', 'Fuentes (Escritura, Padres, Magisterio)'],
+  ['replica', 'Debate: réplica y respuesta'],
 ] as const;
 ---
 <Base titulo={`${libro.libro} · Biblia Apologética`} descripcion={`${libro.titulo}. ${libro.subtitulo}.`}>
@@ -27,7 +27,7 @@ const PARTES = [
     <nav class="indice lamina" id="indice" aria-label="Índice de fichas">
       <div class="indice-cab">
         <h2>Índice de fichas</h2>
-        <div class="filtros" role="group" aria-label="Filtrar por fuerza del argumento">
+        <div class="filtros" role="group" aria-label="Filtrar por alcance del argumento">
           <button type="button" data-nivel="" aria-pressed="true">Todas <span>{libro.fichas.length}</span></button>
           {(Object.keys(NIVELES) as Nivel[]).map((k) => (
             <button type="button" data-nivel={k} aria-pressed="false" title={NIVELES[k].explicacion}>{NIVELES[k].nombre} <span>{cuenta(k)}</span></button>
@@ -74,7 +74,7 @@ const PARTES = [
     <>
       <Filete />
       <section class="contenedor">
-        <div class="seccion-titulo"><span class="etiqueta">En resumen</span><h2>{libro.solidosTitulo ?? 'Los pasajes más sólidos'}</h2></div>
+        <div class="seccion-titulo"><span class="etiqueta">En resumen</span><h2>{libro.solidosTitulo ?? 'Los pasajes de apoyo más directo'}</h2></div>
         <ul class="tabla">
           {libro.solidos.map((s) => (
             <li><strong>{s.ficha ? <a href={`#ficha-${s.ficha}`}>{s.pasaje}</a> : s.pasaje}</strong><span>{s.porque}</span></li>
@@ -86,7 +86,7 @@ const PARTES = [
 
   {libro.descartados?.length && (
     <section class="contenedor seccion">
-      <div class="seccion-titulo"><span class="etiqueta">Con cautela</span><h2>Pasajes descartados o reubicados</h2><p>Se usan con frecuencia en apologética, pero no sostienen bien la tesis que se les atribuye o no responden a una objeción protestante real.</p></div>
+      <div class="seccion-titulo"><span class="etiqueta">Notas</span><h2>Otros pasajes citados con frecuencia</h2><p>Textos que aparecen a menudo en el debate, pero que no sostienen por sí solos la tesis que se les atribuye o no corresponden a una objeción protestante habitual.</p></div>
       <ul class="tabla">
         {libro.descartados.map((d) => <li><strong>{d.pasaje}</strong><span>{d.motivo}</span></li>)}
       </ul>

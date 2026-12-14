@@ -21,9 +21,9 @@ export interface Libro {
 
 
 export const NIVELES: Record<Nivel, { nombre: string; explicacion: string }> = {
-  solido: { nombre: 'Sólido', explicacion: 'El texto afirma directamente lo que se sostiene.' },
-  complementario: { nombre: 'Complementario', explicacion: 'El texto aporta una base que necesita otros pasajes o la Tradición para sostener la doctrina.' },
-  fragil: { nombre: 'Frágil', explicacion: 'El texto, por sí solo, no demuestra la tesis; conviene usarlo con cautela o sustituirlo por mejores textos.' },
+  solido: { nombre: 'Apoyo directo', explicacion: 'El texto afirma de forma directa lo que se sostiene.' },
+  complementario: { nombre: 'Apoyo convergente', explicacion: 'El texto aporta una base que se completa con otros pasajes o con la Tradición.' },
+  fragil: { nombre: 'Apoyo indirecto', explicacion: 'El texto, por sí solo, no basta para probar la tesis; se recoge por su uso en la tradición o en el debate.' },
 };
 
 // Orden canónico de los libros (para la portada de la sección)
