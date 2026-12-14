@@ -28,6 +28,7 @@ const PARTES = [
     <nav class="indice lamina" id="indice" aria-label="Índice de fichas">
       <div class="indice-cab">
         <h2>Índice de fichas</h2>
+        <button type="button" class="todas" aria-pressed="false">Desplegar todas las fichas</button>
         <div class="filtros" role="group" aria-label="Filtrar por alcance del argumento">
           <button type="button" data-nivel="" aria-pressed="true">Todas <span>{libro.fichas.length}</span></button>
           {(Object.keys(NIVELES) as Nivel[]).map((k) => (
@@ -60,7 +61,13 @@ const PARTES = [
           </div>
         </header>
         <div class="partes">
-          {PARTES.map(([k, titulo]) => (
+          <section class="parte objecion">
+            <h3>Objeción</h3>
+            <p>{f.objecion}</p>
+          </section>
+          <details class="mas">
+          <summary>Respuesta católica, fuentes{f.padres?.length ? ', Padres' : ''} y debate</summary>
+          {PARTES.filter(([k]) => k !== 'objecion').map(([k, titulo]) => (
             <section class:list={['parte', k]}>
               <h3>{titulo}</h3>
               <p>{f[k]}</p>
@@ -77,6 +84,7 @@ const PARTES = [
               ))}
             </section>
           )}
+          </details>
         </div>
         <p class="pie-ficha">{(() => { const u = ubicar(libro, f.pasaje); return u ? <a href={u.href}>Leer {f.pasaje.split(/ \(|;/)[0]} en la Biblia</a> : null; })()}<a class="arriba" href="#indice">↑ Índice</a></p>
       </article>
@@ -128,6 +136,11 @@ const PARTES = [
 </Base>
 
 <style>
+  .mas > summary { cursor: pointer; font-family: var(--capitales); font-size: 0.8rem; letter-spacing: 0.08em; color: var(--rubrica); margin: 0.6rem 0; list-style: none; }
+  .mas > summary::before { content: '▸ '; }
+  .mas[open] > summary::before { content: '▾ '; }
+  .mas[open] > summary { margin-bottom: 1rem; }
+  .todas { font-size: 0.85rem; }
   .autor { color: inherit; text-decoration-color: var(--linea); }
   .pie-ficha { display: flex; justify-content: space-between; gap: 1rem; margin: 0.8rem 0 0; font-size: 0.95rem; }
   .pie-ficha .arriba { margin-left: auto; }
@@ -183,6 +196,23 @@ const PARTES = [
 </style>
 
 <script>
+  const detalles = () => [...document.querySelectorAll<HTMLDetailsElement>('.ficha details.mas')];
+  const abrirHash = () => {
+    const el = location.hash && document.querySelector(location.hash);
+    const d = el?.closest('.ficha')?.querySelector<HTMLDetailsElement>('details.mas');
+    if (d) d.open = true;
+  };
+  abrirHash();
+  addEventListener('hashchange', abrirHash);
+  addEventListener('beforeprint', () => detalles().forEach((d) => (d.open = true)));
+  const todas = document.querySelector<HTMLButtonElement>('.todas');
+  todas?.addEventListener('click', () => {
+    const abrir = todas.getAttribute('aria-pressed') !== 'true';
+    detalles().forEach((d) => (d.open = abrir));
+    todas.setAttribute('aria-pressed', String(abrir));
+    todas.textContent = abrir ? 'Plegar todas las fichas' : 'Desplegar todas las fichas';
+  });
+
   const botones = [...document.querySelectorAll<HTMLButtonElement>('.filtros button')];
   botones.forEach((b) =>
     b.addEventListener('click', () => {
