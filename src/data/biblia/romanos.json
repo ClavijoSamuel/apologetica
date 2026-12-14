@@ -99,6 +99,14 @@
           "texto": "Así que el bautismo de Cristo es nuestra sepultura: en él morimos al pecado.",
           "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_21.htm",
           "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+        },
+        {
+          "autor": "Orígenes",
+          "obra": "Comentario sobre la carta a los Romanos",
+          "ref": "V,8 (PG 14, 1041-1042)",
+          "texto": "Así como ningún vivo puede ser enterrado con un muerto, así ninguno que todavía vive para el pecado puede ser sepultado […]",
+          "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_08.htm",
+          "nota": "Sobre la sepultura con Cristo en el bautismo (Rom 6,4). Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
         }
       ]
     },
@@ -258,6 +266,33 @@
       "ref": "III,20,2-3",
       "texto": "Dando a entender que el bien de nuestra salvación no proviene de nosotros, sino de Dios.",
       "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/adv_ferias_privilegiadas.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Rom 14,10",
+      "autor": "San Agustín",
+      "obra": "Comentario sobre el salmo 32",
+      "ref": "II, sermón 2, 29 (CCL 38, 272-273)",
+      "texto": "Esos, pues, que dicen: «No sois hermanos nuestros», nos llaman paganos.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_16.htm",
+      "nota": "Agustín insiste en que los donatistas, aunque separados, siguen siendo hermanos. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Rom 8,26",
+      "autor": "Orígenes",
+      "obra": "Sobre la oración",
+      "ref": "1-2 (PG 11, 415-418)",
+      "texto": "Ahora bien, es necesario no sólo orar, sino además orar como conviene, y pedir lo que conviene.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_26.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Rom 8,26",
+      "autor": "San Juan Crisóstomo (atribuido)",
+      "obra": "Homilía 6 sobre la oración",
+      "ref": "PG 64, 462-463.466",
+      "texto": "La oración es luz del alma, verdadero conocimiento de Dios, mediadora entre Dios y los hombres.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_26.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     }
   ]
