@@ -4,14 +4,14 @@
   "abreviatura": "Lam",
   "seccion": "Proféticos",
   "titulo": "Estudio Apologético de Lamentaciones",
-  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
-  "autor": "Samuel Clavijo",
+  "subtitulo": "Fichas por pasaje: objeción, respuesta católica, fuentes y alcance del argumento",
+  "autor": "Edición: Samuel Clavijo",
   "fichas": [
     {
       "n": 1,
       "pasaje": "Lam 5,21 (con Zac 1,3; Flp 2,12-13)",
       "tema": "«Conviértenos, Señor, y nos convertiremos»: gracia y libertad",
-      "fuerza": "SÓLIDO",
+      "fuerza": "Apoyo directo",
       "nivel": "solido",
       "objecion": "Las tradiciones luterana y reformada sostienen que en la conversión el hombre es puramente pasivo: la gracia actúa sola (monergismo) y la voluntad no coopera. La Fórmula de Concordia luterana (1577, art. II) rechaza la cooperación de la voluntad en la conversión; el calvinismo habla de gracia irresistible. Arminianos y muchos evangélicos admiten una respuesta libre.",
       "respuesta": "El libro termina con una súplica: «Conviértenos a ti, Señor, y nos convertiremos; renueva nuestros días como antaño» (5,21). El texto contiene a la vez la primacía de la gracia (sin que Dios nos convierta, no nos convertiremos) y la realidad del acto humano (nos convertiremos nosotros). El Concilio de Trento cita precisamente este versículo, junto con Zac 1,3 («volved a mí y yo volveré a vosotros»), para explicar la doctrina católica: en Zac 1,3 se nos recuerda nuestra libertad; en Lam 5,21, que la gracia de Dios nos previene. Así, el hombre ni queda totalmente inactivo al recibir la inspiración de la gracia, pues puede rechazarla, ni puede moverse hacia la justicia sin ella (Ses. VI, cap. 5). Es la misma lógica de Flp 2,12-13: «trabajad por vuestra salvación… pues Dios es quien obra en vosotros el querer y el obrar».",
@@ -22,7 +22,7 @@
       "n": 2,
       "pasaje": "Lam 1,12 (con Lc 2,35; Jn 19,25-27)",
       "tema": "«Mirad si hay dolor semejante a mi dolor»: la Dolorosa",
-      "fuerza": "COMPLEMENTARIO (uso litúrgico)",
+      "fuerza": "Apoyo convergente (uso litúrgico)",
       "nivel": "complementario",
       "objecion": "Los protestantes no niegan el sufrimiento de María en la cruz, pero rechazan la devoción a la «Dolorosa» y la idea de que María se asocie de modo especial a la obra redentora de su Hijo (corredención), porque ven en ello una competencia con Cristo.",
       "respuesta": "Jerusalén, personificada como mujer, dice: «Vosotros, todos los que pasáis por el camino, mirad y ved si hay dolor semejante al dolor que me atormenta» (1,12). La liturgia de la Iglesia aplicó este versículo a Cristo en la Pasión y, sobre todo, a María al pie de la cruz (memoria de la Virgen de los Dolores, 15 de septiembre; secuencia Stabat Mater). Es una aplicación espiritual. El fundamento está en el Evangelio: Simeón anuncia a María que «una espada te atravesará el alma» (Lc 2,35), y Juan la sitúa junto a la cruz, donde Jesús la entrega como madre al discípulo amado (Jn 19,25-27). La Iglesia enseña que María «se asoció con entrañas de madre a su sacrificio» y cooperó de manera singular a la obra del Salvador, siempre de forma subordinada y dependiente de él (Lumen gentium 58 y 61-62; CIC 964 y 968-970).",
@@ -41,7 +41,7 @@
     },
     {
       "pasaje": "Lam 4,20 («el ungido del Señor, aliento de nuestra vida»)",
-      "motivo": "Algunos Padres lo aplicaron a Cristo; FRÁGIL."
+      "motivo": "Algunos Padres lo aplicaron a Cristo; es una aplicación espiritual."
     }
   ],
   "solidos": [

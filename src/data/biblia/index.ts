@@ -5,9 +5,19 @@
 const ARCHIVOS = import.meta.glob<{ default: unknown }>('./*.json', { eager: true });
 
 export type Nivel = 'solido' | 'complementario' | 'fragil';
+/** Texto breve de un Padre de la Iglesia, cotejado con una edición publicada. */
+export interface TextoPadre {
+  autor: string; obra: string; ref: string;
+  /** Traducción española del pasaje (a partir de la edición enlazada). */
+  texto: string;
+  /** Enlace al texto completo. */
+  url: string;
+  nota?: string;
+}
 export interface Ficha {
   n: number; pasaje: string; tema: string; fuerza: string; nivel: Nivel;
   objecion: string; respuesta: string; apoyo: string; replica: string;
+  padres?: TextoPadre[];
 }
 export interface Libro {
   slug: string; libro: string; abreviatura: string; seccion: string;
@@ -17,13 +27,15 @@ export interface Libro {
   solidos?: { pasaje: string; porque: string; ficha?: number }[];
   /** Título del bloque de «solidos» (por defecto, «Los pasajes más sólidos»). */
   solidosTitulo?: string;
+  /** Lectura patrística del libro: textos de los Padres sobre pasajes no necesariamente polémicos. */
+  patristica?: (TextoPadre & { pasaje: string })[];
 }
 
 
 export const NIVELES: Record<Nivel, { nombre: string; explicacion: string }> = {
-  solido: { nombre: 'Sólido', explicacion: 'El texto afirma directamente lo que se sostiene.' },
-  complementario: { nombre: 'Complementario', explicacion: 'El texto aporta una base que necesita otros pasajes o la Tradición para sostener la doctrina.' },
-  fragil: { nombre: 'Frágil', explicacion: 'El texto, por sí solo, no demuestra la tesis; conviene usarlo con cautela o sustituirlo por mejores textos.' },
+  solido: { nombre: 'Apoyo directo', explicacion: 'El texto afirma de forma directa lo que se sostiene.' },
+  complementario: { nombre: 'Apoyo convergente', explicacion: 'El texto aporta una base que se completa con otros pasajes o con la Tradición.' },
+  fragil: { nombre: 'Apoyo indirecto', explicacion: 'El texto, por sí solo, no basta para probar la tesis; se recoge por su uso en la tradición o en el debate.' },
 };
 
 // Orden canónico de los libros (para la portada de la sección)

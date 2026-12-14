@@ -4,14 +4,14 @@
   "abreviatura": "Ez",
   "seccion": "Proféticos",
   "titulo": "Estudio Apologético de Ezequiel",
-  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
-  "autor": "Samuel Clavijo",
+  "subtitulo": "Fichas por pasaje: objeción, respuesta católica, fuentes y alcance del argumento",
+  "autor": "Edición: Samuel Clavijo",
   "fichas": [
     {
       "n": 1,
       "pasaje": "Ez 18,20-32; 33,12-20 (con Heb 6,4-6; 10,26-29; 2 Pe 2,20-22)",
       "tema": "«Si el justo se aparta de su justicia… morirá»: se puede perder la gracia",
-      "fuerza": "SÓLIDO",
+      "fuerza": "Apoyo directo",
       "nivel": "solido",
       "objecion": "Reformados y bautistas (y muchos evangélicos, bajo la fórmula «una vez salvo, siempre salvo») sostienen la perseverancia de los santos: quien ha sido verdaderamente justificado no puede perder la salvación; si alguien apostata, es que nunca fue un verdadero creyente (1 Jn 2,19). Luteranos, metodistas y arminianos, en cambio, admiten que la gracia se puede perder.",
       "respuesta": "Ezequiel plantea el caso con toda claridad: «Si el justo se aparta de su justicia y comete el mal, imitando las abominaciones del malvado, ¿vivirá? No se tendrá en cuenta ninguna de las obras justas que hizo; por la infidelidad que cometió y por el pecado en que incurrió, morirá» (18,24; 33,12-13.18). Y al revés: «si el malvado se convierte… vivirá, no morirá» (18,21-23.27). El texto habla de un justo real, no de un justo aparente: Dios mismo reconoce sus «obras justas». La misma enseñanza aparece en el Nuevo Testamento: «es imposible que los que una vez fueron iluminados, gustaron el don celestial y fueron hechos partícipes del Espíritu Santo… y cayeron, sean renovados otra vez» (Heb 6,4-6); «más les valdría no haber conocido el camino de la justicia» (2 Pe 2,20-21); y Pablo teme «ser descalificado» (1 Cor 9,27). La Iglesia enseña que la gracia de la justificación se pierde por el pecado mortal y se recupera por el sacramento de la penitencia (Trento, Ses. VI, caps. 14-15 y can. 23; CIC 1861 y 1446).",
@@ -22,7 +22,7 @@
       "n": 2,
       "pasaje": "Ez 36,25-27 (con Jn 3,5; Tit 3,5; Hch 2,38)",
       "tema": "«Derramaré sobre vosotros un agua pura y quedaréis purificados»",
-      "fuerza": "SÓLIDO (con Jn 3,5) · COMPLEMENTARIO",
+      "fuerza": "Apoyo directo (con Jn 3,5) · Apoyo convergente",
       "nivel": "solido",
       "objecion": "Bautistas, pentecostales y la mayoría de evangélicos sostienen que el bautismo es un símbolo exterior de una regeneración ya ocurrida por la fe, no un medio por el que Dios regenera. Luteranos y anglicanos, en cambio, admiten la regeneración bautismal, así que la objeción es sobre todo evangélica y bautista.",
       "respuesta": "Dios promete: «Derramaré sobre vosotros un agua pura y quedaréis purificados de todas vuestras impurezas… os daré un corazón nuevo y os infundiré un espíritu nuevo… infundiré mi espíritu en vosotros» (36,25-27). En la promesa, el agua, la purificación del pecado, el corazón nuevo y el don del Espíritu van unidos. Jesús reprocha a Nicodemo, «maestro de Israel», que no entienda que hay que «nacer del agua y del Espíritu» (Jn 3,5.10): el maestro de Israel debería conocer Ez 36. Pablo habla del «baño de regeneración y de renovación del Espíritu Santo» (Tit 3,5), y Pedro: «bautizaos… para el perdón de vuestros pecados, y recibiréis el don del Espíritu Santo» (Hch 2,38). El bautismo no es solo un símbolo: es el agua por la que Dios cumple su promesa de purificar y dar el Espíritu (CIC 1213; 1262-1266).",
@@ -33,7 +33,7 @@
       "n": 3,
       "pasaje": "Ez 34,1-24 (con Jn 10,11-16; 21,15-17; 1 Pe 5,1-4)",
       "tema": "El Señor pastor y los pastores que él pone",
-      "fuerza": "COMPLEMENTARIO",
+      "fuerza": "Apoyo convergente",
       "nivel": "complementario",
       "objecion": "Muchos evangélicos sostienen que Cristo, único Pastor, gobierna directamente a cada creyente y a cada comunidad, sin una jerarquía visible y universal; atribuir a Pedro o al Papa el oficio de pastor universal sería usurpar el lugar de Cristo.",
       "respuesta": "Dios condena a los pastores de Israel que se apacientan a sí mismos (34,1-10) y anuncia: «Yo mismo buscaré mis ovejas y las cuidaré… Yo mismo apacentaré mis ovejas» (34,11.15), y a la vez: «suscitaré para ellas un solo pastor que las apaciente, mi siervo David» (34,23). Dios apacienta su rebaño por medio de un pastor que él suscita. Jesús se presenta como el buen Pastor que cumple esta profecía (Jn 10,11-16), y, resucitado, confía a Pedro su rebaño: «apacienta mis corderos… pastorea mis ovejas» (Jn 21,15-17). El rebaño sigue siendo de Cristo («mis ovejas»), pero él lo pastorea por medio de Pedro y de los demás pastores, que deben hacerlo «no como dominadores», hasta que vuelva el «Pastor supremo» (1 Pe 5,1-4). La jerarquía no sustituye a Cristo: es su instrumento (Lumen gentium 18 y 27; CIC 553 y 881).",
@@ -44,22 +44,22 @@
       "n": 4,
       "pasaje": "Ez 44,1-3 (con Lc 1,34-35)",
       "tema": "«Esta puerta permanecerá cerrada»: la virginidad perpetua",
-      "fuerza": "COMPLEMENTARIO (tipología)",
+      "fuerza": "Apoyo convergente (tipología)",
       "nivel": "complementario",
       "objecion": "La mayoría de protestantes actuales rechaza la virginidad perpetua de María y sostiene que tuvo otros hijos después de Jesús (Mc 6,3).",
-      "respuesta": "El profeta ve la puerta oriental del santuario cerrada, y el Señor le dice: «Esta puerta permanecerá cerrada. No se abrirá, ni nadie entrará por ella, porque el Señor, Dios de Israel, ha entrado por ella; quedará cerrada» (44,2). San Ambrosio y san Jerónimo vieron en esta puerta una figura de María, por la que entró en el mundo el Señor y que permanece virgen (Ambrosio, De institutione virginis 8,52; Jerónimo, Carta 49,21; verificar). Es una lectura tipológica, como la del «huerto cerrado» del Cantar (4,12): expresa la fe, pero no la prueba. Los argumentos bíblicos son Lc 1,34, Jn 19,26-27 y el uso de «hermanos» para parientes (Mc 15,40; Gén 13,8).",
-      "apoyo": "Cant 4,12; Lc 1,34-35; Jn 19,25-27; Mc 6,3; 15,40; Ambrosio, De institutione virginis 8,52 (verificar); CIC 499-501.",
+      "respuesta": "El profeta ve la puerta oriental del santuario cerrada, y el Señor le dice: «Esta puerta permanecerá cerrada. No se abrirá, ni nadie entrará por ella, porque el Señor, Dios de Israel, ha entrado por ella; quedará cerrada» (44,2). San Ambrosio y san Jerónimo vieron en esta puerta una figura de María, por la que entró en el mundo el Señor y que permanece virgen (Ambrosio, De institutione virginis 8,52; Jerónimo, Carta 49,21). Es una lectura tipológica, como la del «huerto cerrado» del Cantar (4,12): expresa la fe, pero no la prueba. Los argumentos bíblicos son Lc 1,34, Jn 19,26-27 y el uso de «hermanos» para parientes (Mc 15,40; Gén 13,8).",
+      "apoyo": "Cant 4,12; Lc 1,34-35; Jn 19,25-27; Mc 6,3; 15,40; Ambrosio, De institutione virginis 8,52; CIC 499-501.",
       "replica": "«Ezequiel habla de la puerta del Templo y de la gloria de Dios que vuelve, no de María». Respuesta: en sentido literal, sí. La ficha no lo presenta como prueba: muestra de dónde viene la imagen de María como «puerta del cielo» (porta caeli, Ianua caeli en las letanías)."
     },
     {
       "n": 5,
       "pasaje": "Ez 9,4-6 (con Ap 7,2-3; 2 Cor 1,21-22)",
       "tema": "La señal de la tau en la frente",
-      "fuerza": "COMPLEMENTARIO",
+      "fuerza": "Apoyo convergente",
       "nivel": "complementario",
       "objecion": "Muchos evangélicos ven en la señal de la cruz, la ceniza en la frente o la unción de la confirmación gestos ritualistas sin base bíblica.",
-      "respuesta": "Antes del castigo de Jerusalén, Dios manda a un hombre vestido de lino: «pasa por la ciudad y marca con una señal (tau) la frente de los hombres que gimen y lloran por todas las abominaciones», y a los ejecutores: «no toquéis a ninguno que lleve la señal» (9,4-6). La tau era la última letra del alfabeto hebreo, que en la escritura antigua tenía forma de cruz (X o +). El Apocalipsis retoma la escena: los siervos de Dios son marcados con el sello en la frente (Ap 7,2-3; 14,1). Pablo habla de Dios que «nos ungió y nos marcó con su sello, dándonos en arras el Espíritu» (2 Cor 1,21-22). Los Padres vieron aquí la señal de la cruz en la frente, que los cristianos hacían ya en el siglo II (Tertuliano, Sobre la corona 3: «en todos nuestros actos, marcamos la frente con la señal»; verificar), y el sello de la confirmación (CIC 1295-1296).",
-      "apoyo": "Éx 12,7.13; Ez 9,4-6; 2 Cor 1,21-22; Ef 1,13; 4,30; Ap 7,2-3; 9,4; 14,1; Tertuliano, Sobre la corona 3 (verificar); CIC 1235, 1295-1296 y 1668.",
+      "respuesta": "Antes del castigo de Jerusalén, Dios manda a un hombre vestido de lino: «pasa por la ciudad y marca con una señal (tau) la frente de los hombres que gimen y lloran por todas las abominaciones», y a los ejecutores: «no toquéis a ninguno que lleve la señal» (9,4-6). La tau era la última letra del alfabeto hebreo, que en la escritura antigua tenía forma de cruz (X o +). El Apocalipsis retoma la escena: los siervos de Dios son marcados con el sello en la frente (Ap 7,2-3; 14,1). Pablo habla de Dios que «nos ungió y nos marcó con su sello, dándonos en arras el Espíritu» (2 Cor 1,21-22). Los Padres vieron aquí la señal de la cruz en la frente, que los cristianos hacían ya en el siglo II (Tertuliano, Sobre la corona 3: «en todos nuestros actos, marcamos la frente con la señal»), y el sello de la confirmación (CIC 1295-1296).",
+      "apoyo": "Éx 12,7.13; Ez 9,4-6; 2 Cor 1,21-22; Ef 1,13; 4,30; Ap 7,2-3; 9,4; 14,1; Tertuliano, Sobre la corona 3; CIC 1235, 1295-1296 y 1668.",
       "replica": "«La señal del Apocalipsis es espiritual, no un gesto con la mano». Respuesta: es espiritual en su efecto, pero la Biblia expresa lo espiritual con signos visibles (la sangre en las puertas, Éx 12). La señal de la cruz no pretende sustituir al sello del Espíritu, sino expresarlo; los cristianos la usan desde el siglo II."
     }
   ],
@@ -102,5 +102,16 @@
       "ficha": 3
     }
   ],
-  "solidosTitulo": "Los pasajes más sólidos"
+  "solidosTitulo": "Los pasajes más sólidos",
+  "patristica": [
+    {
+      "pasaje": "Ez 1; 40–48",
+      "autor": "San Jerónimo",
+      "obra": "Carta 53, a Paulino",
+      "ref": "8",
+      "texto": "El principio y el final de Ezequiel, el tercero de los cuatro [profetas mayores], están envueltos en tan gran oscuridad […]",
+      "url": "https://www.newadvent.org/fathers/3001053.htm",
+      "nota": "Jerónimo añade que, como el comienzo del Génesis, los hebreos no estudiaban estas partes antes de los treinta años."
+    }
+  ]
 }

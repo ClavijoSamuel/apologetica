@@ -4,14 +4,14 @@
   "abreviatura": "Flp",
   "seccion": "Cartas y Apocalipsis",
   "titulo": "Estudio Apologético de la Carta a los Filipenses",
-  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
-  "autor": "Samuel Clavijo",
+  "subtitulo": "Fichas por pasaje: objeción, respuesta católica, fuentes y alcance del argumento",
+  "autor": "Edición: Samuel Clavijo",
   "fichas": [
     {
       "n": 1,
       "pasaje": "Flp 2,12-13 (con Lam 5,21; 1 Cor 15,10)",
       "tema": "«Trabajad por vuestra salvación con temor y temblor, pues Dios es quien obra en vosotros el querer y el obrar»",
-      "fuerza": "SÓLIDO",
+      "fuerza": "Apoyo directo",
       "nivel": "solido",
       "objecion": "Luteranos y reformados sostienen que la salvación es obra exclusiva de Dios y que el hombre no coopera en ella; la santificación es fruto de la justificación, no parte de la salvación. Hablar de «trabajar por la salvación» les parece semipelagiano.",
       "respuesta": "Pablo escribe: «con temor y temblor, trabajad (katergázesthe) por vuestra salvación, pues Dios es quien obra en vosotros el querer y el obrar, según su beneplácito» (2,12-13). El texto une las dos verdades que la Iglesia mantiene juntas: la acción de Dios, que es primera y lo hace todo («el querer y el obrar»), y la acción del hombre, que coopera de verdad («trabajad»). No se reparten la obra a medias: Dios obra en el hombre y el hombre obra con Dios. Pablo dice de sí mismo: «he trabajado más que todos ellos; pero no yo, sino la gracia de Dios conmigo» (1 Cor 15,10). Y el «temor y temblor» excluye la seguridad absoluta de la salvación. Es la doctrina de la cooperación con la gracia (Trento, Ses. VI, cap. 5 y can. 4; CIC 2001-2002).",
@@ -22,7 +22,7 @@
       "n": 2,
       "pasaje": "Flp 3,8-14 (con 1 Cor 9,27; 2 Tim 4,7-8)",
       "tema": "«No es que ya lo haya conseguido… corro hacia la meta»",
-      "fuerza": "COMPLEMENTARIO",
+      "fuerza": "Apoyo convergente",
       "nivel": "complementario",
       "objecion": "Muchos evangélicos enseñan la seguridad absoluta de la salvación desde el momento de la conversión. Luteranos y reformados citan además Flp 3,9 («no con mi justicia, la que viene de la ley, sino la que viene por la fe en Cristo») a favor de la justicia ajena imputada.",
       "respuesta": "Pablo renuncia a su justicia «que viene de la ley» para tener «la justicia que viene de Dios, apoyada en la fe» (3,9); la Iglesia lo afirma: la justicia es don de Dios, no conquista propia. Pero esa justicia es la de «conocerlo a él, el poder de su resurrección y la comunión en sus padecimientos… para ver si alcanzo la resurrección de entre los muertos» (3,10-11). Y añade: «No es que ya lo haya conseguido o que ya sea perfecto, sino que sigo corriendo para ver si lo alcanzo… corro hacia la meta, para alcanzar el premio» (3,12-14). Pablo, ya justificado, habla de su salvación final como un premio que aún persigue, con esperanza firme pero sin presunción. Solo al final de su vida dirá: «he terminado la carrera… me está reservada la corona de justicia» (2 Tim 4,7-8).",
@@ -33,7 +33,7 @@
       "n": 3,
       "pasaje": "Flp 2,17; 4,18 (con Rom 12,1; Col 1,24)",
       "tema": "«Aunque mi sangre se derrame como libación sobre el sacrificio de vuestra fe»",
-      "fuerza": "COMPLEMENTARIO",
+      "fuerza": "Apoyo convergente",
       "nivel": "complementario",
       "objecion": "Los protestantes rechazan que la vida de los cristianos se una al sacrificio de Cristo en la Eucaristía («por Cristo, con él y en él»): solo hay un sacrificio, el de la cruz, y el culto cristiano es solo de alabanza.",
       "respuesta": "Pablo describe su vida y su posible martirio con lenguaje sacrificial: «aunque mi sangre se derrame como libación (spéndomai) sobre el sacrificio y la ofrenda (thysía kaì leitourgía) de vuestra fe, me alegro» (2,17); y llama a la ayuda de los filipenses «perfume de suave olor, sacrificio aceptable y agradable a Dios» (4,18). La vida cristiana es ofrenda unida a la de Cristo, que se entregó «como ofrenda y sacrificio a Dios en olor de suavidad» (Ef 5,2). La misa es el lugar en que la Iglesia une su propia ofrenda a la de Cristo: «la Iglesia, que es el Cuerpo de Cristo, participa en la ofrenda de su Cabeza» (CIC 1368).",
@@ -71,5 +71,15 @@
       "ficha": 2
     }
   ],
-  "solidosTitulo": "Los pasajes más útiles"
+  "solidosTitulo": "Los pasajes más útiles",
+  "patristica": [
+    {
+      "pasaje": "Flp 1,1",
+      "autor": "San Juan Crisóstomo",
+      "obra": "Homilías sobre la carta a los filipenses",
+      "ref": "1 (sobre 1,1)",
+      "texto": "[Pablo] no pone su rango de maestro, sino otro, y grande: [el de siervo].",
+      "url": "https://www.newadvent.org/fathers/230201.htm"
+    }
+  ]
 }

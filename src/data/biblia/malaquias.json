@@ -4,25 +4,34 @@
   "abreviatura": "Mal",
   "seccion": "Proféticos",
   "titulo": "Estudio Apologético de Malaquías",
-  "subtitulo": "Fichas por pasaje: objeción protestante, respuesta católica y fuerza del argumento",
-  "autor": "Samuel Clavijo",
+  "subtitulo": "Fichas por pasaje: objeción, respuesta católica, fuentes y alcance del argumento",
+  "autor": "Edición: Samuel Clavijo",
   "fichas": [
     {
       "n": 1,
       "pasaje": "Mal 1,10-11 (con Didaché 14; 1 Cor 10,16-21)",
       "tema": "«En todo lugar se ofrece a mi nombre una ofrenda pura»",
-      "fuerza": "SÓLIDO",
+      "fuerza": "Apoyo directo",
       "nivel": "solido",
       "objecion": "Todas las corrientes protestantes rechazan que la misa sea un sacrificio. Para reformados y evangélicos, la Cena es un memorial y una comunión; para luteranos, un sacramento en el que Cristo se da, pero no un sacrificio ofrecido a Dios. Hebreos dice que Cristo se ofreció una sola vez (Heb 9,25-28; 10,10-18), y no queda lugar para otro sacrificio.",
       "respuesta": "Dios rechaza los sacrificios defectuosos de los sacerdotes de Jerusalén (1,6-10) y anuncia: «Desde la salida del sol hasta el ocaso, grande es mi nombre entre las naciones, y en todo lugar se ofrece incienso a mi nombre y una ofrenda pura (minjá tehorá), porque grande es mi nombre entre las naciones» (1,11). La profecía anuncia: (1) un culto entre los gentiles, «en todo lugar», no solo en el Templo; (2) una minjá, que en la Ley es la ofrenda de flor de harina (Lv 2), es decir, de pan; (3) una ofrenda «pura», a diferencia de las rechazadas. La Iglesia la vio cumplida en la Eucaristía desde el siglo I: la Didaché manda reunirse el domingo, «partir el pan y dar gracias» tras confesar los pecados, «para que vuestro sacrificio sea puro», y cita Mal 1,11 (Didaché 14,1-3). También la citan Justino (Diálogo con Trifón 41) e Ireneo (Contra las herejías IV,17,5). Trento la invoca al definir el sacrificio de la misa (Ses. XXII, cap. 1). No es un sacrificio distinto del de la cruz: es el mismo, hecho presente sacramentalmente (CIC 1366-1367).",
       "apoyo": "Lv 2; Mal 1,11; Lc 22,19-20; 1 Cor 10,16-21 (la mesa del Señor frente a la mesa de los demonios, lenguaje de sacrificio); Heb 13,10; Didaché 14,1-3; Justino, Diálogo 41; Ireneo, Contra las herejías IV,17,5-18,1; Trento, Ses. XXII, cap. 1 y can. 1; CIC 1350 y 1366-1367.",
-      "replica": "«La ofrenda pura de Malaquías es la oración y la alabanza de los creyentes (Heb 13,15; Rom 12,1)». Respuesta: es la interpretación protestante clásica. Pero Malaquías habla de minjá, una ofrenda material de pan, en paralelo con el incienso; y los primeros cristianos, antes de cualquier controversia, la aplicaron a la Eucaristía (Didaché, Justino, Ireneo). Sobre Heb 9-10: la misa no repite la cruz ni le añade nada, sino que hace presente su único sacrificio, como el memorial (anámnesis) de la Pascua hacía presente la salvación (CIC 1363-1367)."
+      "replica": "«La ofrenda pura de Malaquías es la oración y la alabanza de los creyentes (Heb 13,15; Rom 12,1)». Respuesta: es la interpretación protestante clásica. Pero Malaquías habla de minjá, una ofrenda material de pan, en paralelo con el incienso; y los primeros cristianos, antes de cualquier controversia, la aplicaron a la Eucaristía (Didaché, Justino, Ireneo). Sobre Heb 9-10: la misa no repite la cruz ni le añade nada, sino que hace presente su único sacrificio, como el memorial (anámnesis) de la Pascua hacía presente la salvación (CIC 1363-1367).",
+      "padres": [
+        {
+          "autor": "Didaché",
+          "obra": "Doctrina de los doce apóstoles",
+          "ref": "14,1-3",
+          "texto": "El día del Señor reuníos, partid el pan y dad gracias, después de haber confesado vuestros pecados […]. Porque esto es lo que dijo el Señor: «En todo lugar y en todo tiempo ofrecedme un sacrificio puro».",
+          "url": "https://www.newadvent.org/fathers/0714.htm"
+        }
+      ]
     },
     {
       "n": 2,
       "pasaje": "Mal 2,7 (con Ag 2,11; Dt 17,8-12; Lc 10,16)",
       "tema": "«Los labios del sacerdote guardan la ciencia, y de su boca se busca la ley»",
-      "fuerza": "COMPLEMENTARIO",
+      "fuerza": "Apoyo convergente",
       "nivel": "complementario",
       "objecion": "Los protestantes rechazan que haya en la Iglesia una autoridad de enseñanza a la que se deba buscar para conocer la interpretación auténtica de la Palabra de Dios.",
       "respuesta": "Dios recuerda su alianza con Leví: «La ley verdadera estaba en su boca… Porque los labios del sacerdote guardan la ciencia, y de su boca se busca la ley, pues es mensajero del Señor de los ejércitos» (2,6-7). La enseñanza autorizada de la ley es parte de la misión del sacerdote, que es «mensajero» (mal'aj) de Dios. Malaquías critica a los sacerdotes infieles (2,8-9), pero no la función. En la nueva alianza, Cristo envía a los apóstoles a enseñar (Mt 28,19-20) y les dice: «quien a vosotros escucha, a mí me escucha» (Lc 10,16). Pablo pide a Timoteo que guarde el depósito y lo transmita a hombres fieles capaces de enseñar a otros (2 Tim 1,13-14; 2,2). El Magisterio de la Iglesia no está por encima de la Palabra de Dios, sino a su servicio (Dei Verbum 10; CIC 85-87).",
@@ -33,10 +42,10 @@
       "n": 3,
       "pasaje": "Mal 2,14-16 (con Mt 19,3-9; Mc 10,11-12)",
       "tema": "«Odio el divorcio, dice el Señor»",
-      "fuerza": "SÓLIDO",
+      "fuerza": "Apoyo directo",
       "nivel": "solido",
       "objecion": "La mayoría de las iglesias protestantes admite el divorcio y un nuevo matrimonio en ciertos casos: por adulterio (apoyándose en la «cláusula» de Mt 19,9) y por abandono (1 Cor 7,15), según la Confesión de Westminster (XXIV,5-6); muchas iglesias actuales son aún más permisivas. Además, para la mayoría de protestantes el matrimonio no es un sacramento.",
-      "respuesta": "Malaquías reprocha a los judíos que repudien a «la mujer de su juventud», «tu compañera y la mujer de tu alianza», porque el Señor «fue testigo» entre ellos: «Pues yo odio el repudio, dice el Señor, Dios de Israel» (2,14-16; el hebreo del v. 16 es difícil y algunas traducciones recientes lo vierten de otro modo; verificar en tu edición). El matrimonio es una «alianza» de la que Dios es testigo. Jesús lleva esta enseñanza a su plenitud: «lo que Dios ha unido, que no lo separe el hombre», y «quien repudia a su mujer y se casa con otra comete adulterio contra la primera» (Mt 19,6; Mc 10,11-12; Lc 16,18; 1 Cor 7,10-11). La Iglesia enseña que el matrimonio sacramental, válido y consumado, es indisoluble (CIC 1614-1615; 1640; 2382-2384). La llamada «cláusula» de Mt 19,9 («salvo en caso de porneía») se refiere, según la interpretación católica, a uniones ilegítimas (incestuosas o no válidas) y no a un adulterio dentro de un matrimonio válido (ver estudio de Mateo).",
+      "respuesta": "Malaquías reprocha a los judíos que repudien a «la mujer de su juventud», «tu compañera y la mujer de tu alianza», porque el Señor «fue testigo» entre ellos: «Pues yo odio el repudio, dice el Señor, Dios de Israel» (2,14-16; el hebreo del v. 16 es difícil y algunas traducciones recientes lo vierten de otro modo). El matrimonio es una «alianza» de la que Dios es testigo. Jesús lleva esta enseñanza a su plenitud: «lo que Dios ha unido, que no lo separe el hombre», y «quien repudia a su mujer y se casa con otra comete adulterio contra la primera» (Mt 19,6; Mc 10,11-12; Lc 16,18; 1 Cor 7,10-11). La Iglesia enseña que el matrimonio sacramental, válido y consumado, es indisoluble (CIC 1614-1615; 1640; 2382-2384). La llamada «cláusula» de Mt 19,9 («salvo en caso de porneía») se refiere, según la interpretación católica, a uniones ilegítimas (incestuosas o no válidas) y no a un adulterio dentro de un matrimonio válido (ver estudio de Mateo).",
       "apoyo": "Gén 2,24; Mal 2,14-16; Mt 5,31-32; 19,3-9; Mc 10,2-12; Lc 16,18; 1 Cor 7,10-11.39; Ef 5,25-32; Trento, Ses. XXIV, cáns. 5 y 7; CIC 1614-1615, 1640 y 2382-2384.",
       "replica": "«Mt 19,9 permite el divorcio en caso de adulterio». Respuesta: la palabra es porneía (fornicación, uniones ilícitas), no moijeía (adulterio), que Mateo usa en el mismo versículo para otra cosa. Además, Marcos, Lucas y Pablo transmiten la enseñanza sin excepciones. Y los discípulos reaccionan diciendo que, si es así, «no conviene casarse» (Mt 19,10): no habrían reaccionado así si Jesús hubiera permitido divorciarse por adulterio, como ya enseñaba la escuela rabínica de Shammai."
     },
@@ -44,11 +53,11 @@
       "n": 4,
       "pasaje": "Mal 3,1-4 (con 1 Cor 3,12-15)",
       "tema": "«Purificará a los hijos de Leví como el oro y la plata»",
-      "fuerza": "COMPLEMENTARIO",
+      "fuerza": "Apoyo convergente",
       "nivel": "complementario",
       "objecion": "Los protestantes rechazan el purgatorio: los salvados entran inmediatamente en la gloria, porque la sangre de Cristo ya los ha purificado de todo pecado (1 Jn 1,7).",
-      "respuesta": "Malaquías anuncia la venida del Señor a su Templo: «¿Quién podrá resistir el día de su venida?… Será como fuego de fundidor… Se sentará como fundidor y purificador de plata: purificará a los hijos de Leví, los refinará como oro y plata, y así ofrecerán al Señor ofrendas con justicia» (3,2-3). La purificación no destruye a los que la sufren: los deja aptos para el culto. Es la misma estructura que Pablo describe para el juicio: el fuego «probará la obra de cada uno»; si la obra se quema, el que la hizo «sufrirá daño, pero él se salvará, aunque como quien pasa a través del fuego» (1 Cor 3,13-15). Los Padres usaron ambos textos para hablar de una purificación de los salvados (Agustín, Ciudad de Dios XX,25, comentando Mal 3; verificar). La Iglesia llama purgatorio a esta purificación final de los elegidos, «totalmente distinta del castigo de los condenados» (CIC 1031).",
-      "apoyo": "Is 4,4; 6,6-7; Zac 13,9; Mal 3,1-4; 1 Cor 3,12-15; 1 Pe 1,7; Ap 21,27; 2 Mac 12,43-46; Agustín, Ciudad de Dios XX,25 (verificar); CIC 1030-1032.",
+      "respuesta": "Malaquías anuncia la venida del Señor a su Templo: «¿Quién podrá resistir el día de su venida?… Será como fuego de fundidor… Se sentará como fundidor y purificador de plata: purificará a los hijos de Leví, los refinará como oro y plata, y así ofrecerán al Señor ofrendas con justicia» (3,2-3). La purificación no destruye a los que la sufren: los deja aptos para el culto. Es la misma estructura que Pablo describe para el juicio: el fuego «probará la obra de cada uno»; si la obra se quema, el que la hizo «sufrirá daño, pero él se salvará, aunque como quien pasa a través del fuego» (1 Cor 3,13-15). Los Padres usaron ambos textos para hablar de una purificación de los salvados (Agustín, Ciudad de Dios XX,25, comentando Mal 3). La Iglesia llama purgatorio a esta purificación final de los elegidos, «totalmente distinta del castigo de los condenados» (CIC 1031).",
+      "apoyo": "Is 4,4; 6,6-7; Zac 13,9; Mal 3,1-4; 1 Cor 3,12-15; 1 Pe 1,7; Ap 21,27; 2 Mac 12,43-46; Agustín, Ciudad de Dios XX,25; CIC 1030-1032.",
       "replica": "«Malaquías habla de la primera venida de Cristo y de la purificación del sacerdocio, no de los difuntos». Respuesta: es una lectura legítima del sentido literal, y por eso la ficha es complementaria. Pero el texto, como 1 Cor 3, describe una purificación por el fuego en el «día» del Señor que salva a quien la atraviesa; la tradición lo aplicó a la purificación final. El argumento completo del purgatorio se apoya en 2 Mac 12, 1 Cor 3 y Mt 12,32."
     }
   ],
@@ -83,5 +92,15 @@
       "ficha": 2
     }
   ],
-  "solidosTitulo": "Los pasajes más sólidos"
+  "solidosTitulo": "Los pasajes más sólidos",
+  "patristica": [
+    {
+      "pasaje": "Mal 1,10-11",
+      "autor": "San Jerónimo",
+      "obra": "Carta 53, a Paulino",
+      "ref": "8",
+      "texto": "Malaquías, el último de todos los profetas, habla abiertamente del rechazo de Israel y de la llamada de las naciones.",
+      "url": "https://www.newadvent.org/fathers/3001053.htm"
+    }
+  ]
 }

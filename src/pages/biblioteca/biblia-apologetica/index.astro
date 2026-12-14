@@ -4,22 +4,37 @@ import Encabezado from '../../../components/Encabezado.astro';
 import Fuerza from '../../../components/Fuerza.astro';
 import { LIBROS, CANON, NIVELES, type Nivel } from '../../../data/biblia';
 import { url } from '../../../lib/url';
+import { SITE } from '../../../config';
 
 const disponible = new Map(LIBROS.map((l) => [l.libro, l]));
 ---
-<Base titulo="Biblia Apologética" descripcion="La Sagrada Escritura explicada apologéticamente, libro a libro: objeciones protestantes, respuesta católica y fuerza de cada argumento.">
+<Base titulo="Biblia Apologética" descripcion="La Sagrada Escritura explicada apologéticamente, libro a libro: objeciones, respuesta católica, fuentes patrísticas y magisteriales, y alcance de cada argumento.">
   <Encabezado titulo="Biblia Apologética" antetitulo="Biblioteca" latin="Scrutamini Scripturas">
-    <p>La Sagrada Escritura leída en la Iglesia, libro a libro y pasaje a pasaje: la objeción protestante tal como la sostienen sus defensores, la respuesta católica, el apoyo en la Escritura, los Padres y el Magisterio, y la fuerza real de cada argumento.</p>
+    <p>Un recurso abierto de estudio: los pasajes de la Escritura que se discuten entre católicos y protestantes, libro a libro, con la objeción tal como la formulan sus defensores, la respuesta católica, las fuentes (Escritura, Padres de la Iglesia y Magisterio) y el alcance real de cada argumento.</p>
   </Encabezado>
 
   <section class="contenedor">
     <div class="como lamina">
       <h2>Cómo leer las fichas</h2>
-      <p>Cada pasaje sigue la misma estructura: <strong>objeción protestante</strong> (indicando qué corriente la defiende), <strong>respuesta católica</strong>, <strong>apoyo</strong> en la Escritura, los Padres y el Magisterio, y <strong>réplica previsible</strong> con su respuesta. Cada ficha indica además la fuerza del argumento:</p>
+      <p>Cada pasaje sigue la misma estructura: <strong>objeción</strong> (indicando qué corriente la sostiene), <strong>respuesta católica</strong>, <strong>fuentes</strong> en la Escritura, los Padres y el Magisterio, y <strong>debate</strong>, con la réplica habitual y su respuesta. Cada ficha indica además el alcance del argumento:</p>
       <ul class="niveles">
         {(Object.keys(NIVELES) as Nivel[]).map((k) => <li><Fuerza nivel={k} /> {NIVELES[k].explicacion}</li>)}
       </ul>
       <p class="reglas">Dos reglas guían todo el estudio: distinguir entre corrientes protestantes (luteranos, anglicanos, reformados, bautistas y evangélicos no piensan igual) y no presentar la doctrina católica de la justificación como «salvación por obras»: Trento enseña que la justificación es gratuita y que ninguna obra previa la merece (Ses. VI, cap. 8 y cánones 1-3).</p>
+    </div>
+  </section>
+
+
+  <section class="contenedor seccion">
+    <div class="como lamina">
+      <h2>Criterios y método</h2>
+      <ul class="criterios">
+        <li><strong>Para todos.</strong> Estas fichas exponen la lectura católica de la Escritura, pero están pensadas también para lectores protestantes, ortodoxos, de otras religiones o sin religión. Las objeciones se presentan en su forma más sólida, atribuidas a la tradición que las sostiene, y se reconocen los puntos en que la otra parte tiene razón o el texto no basta.</li>
+        <li><strong>Fuentes verificables.</strong> Cada referencia a los Padres de la Iglesia, a los concilios, al Magisterio o a autores protestantes remite a la obra y al pasaje concretos, para que pueda comprobarse en cualquier edición. Las citas bíblicas se dan por referencia, con los nombres de los libros y la numeración de las Biblias católicas actuales (Biblia de Jerusalén, Biblia de la Conferencia Episcopal Española): los salmos van en numeración hebrea, con la de la Vulgata entre paréntesis cuando ayuda, y donde las Biblias protestantes numeran distinto (por ejemplo, Jl 3,1 = 2,28) se indica.</li>
+        <li><strong>Testimonio de los Padres.</strong> Muchas fichas recogen textos breves de los Padres de la Iglesia, y cada libro puede incluir además una sección «Los Padres leen…» con su lectura de pasajes no controvertidos. Se traducen al español a partir de la edición enlazada (normalmente la traducción inglesa clásica de los Padres antenicenos y postnicenos) y se cotejan con ella; los cortes se señalan con […] y las aclaraciones del editor van entre corchetes.</li>
+        <li><strong>Alcance del argumento.</strong> La etiqueta de cada ficha no mide la verdad de la doctrina, sino cuánto prueba ese pasaje por sí solo. Muchas doctrinas se apoyan en la convergencia de varios textos y en la Tradición.</li>
+        <li><strong>Correcciones.</strong> Si encuentra un error en una cita o una objeción mal expuesta, puede escribir a <a href={`mailto:${SITE.contacto.email}`}>{SITE.contacto.email}</a>.</li>
+      </ul>
     </div>
   </section>
 
@@ -47,7 +62,9 @@ const disponible = new Map(LIBROS.map((l) => [l.libro, l]));
   .como { max-width: 50rem; margin: 0 auto; }
   .como h2 { margin-top: 0.4rem; font-size: 1.8rem; }
   .niveles { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; gap: 0.5rem; }
-  .niveles li { display: grid; grid-template-columns: 9.5rem 1fr; gap: 0.8rem; align-items: baseline; font-size: 1.05rem; }
+  .niveles li { display: grid; grid-template-columns: 11.5rem 1fr; gap: 0.8rem; align-items: baseline; font-size: 1.05rem; }
+  .niveles li :global(.fuerza) { justify-self: start; }
+  .criterios { margin: 0; padding-left: 1.2rem; display: grid; gap: 0.6rem; font-size: 1.02rem; }
   .reglas { font-size: 1.02rem; color: var(--tinta-suave); font-style: italic; margin: 0; }
   .canon { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem 2.5rem; }
   .grupo h3 { font-family: var(--titulares); font-size: 1.4rem; letter-spacing: 0; border-bottom: 1px solid var(--linea); padding-bottom: 0.3rem; margin: 0 0 0.6rem; }

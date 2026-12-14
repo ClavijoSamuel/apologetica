@@ -12,22 +12,22 @@ export function getStaticPaths() {
 const { libro } = Astro.props as { libro: Libro };
 const cuenta = (n: Nivel) => libro.fichas.filter((f) => f.nivel === n).length;
 const PARTES = [
-  ['objecion', 'Objeción protestante'],
+  ['objecion', 'Objeción'],
   ['respuesta', 'Respuesta católica'],
-  ['apoyo', 'Apoyo (Escritura, Padres, Magisterio)'],
-  ['replica', 'Réplica previsible y respuesta'],
+  ['apoyo', 'Fuentes (Escritura, Padres, Magisterio)'],
+  ['replica', 'Debate: réplica y respuesta'],
 ] as const;
 ---
 <Base titulo={`${libro.libro} · Biblia Apologética`} descripcion={`${libro.titulo}. ${libro.subtitulo}.`}>
   <Encabezado titulo={libro.libro} antetitulo="Biblia Apologética" latin={libro.subtitulo}>
-    <p><a href={url('/biblioteca/biblia-apologetica')}>← Todos los libros</a> · {libro.fichas.length} {libro.fichas.length === 1 ? "ficha" : "fichas"} · {libro.autor}</p>
+    <p><a href={url('/biblioteca/biblia-apologetica')}>← Todos los libros</a> · {libro.fichas.length} {libro.fichas.length === 1 ? "ficha" : "fichas"}{libro.patristica?.length ? <> · <a href="#lectura-patristica">Los Padres leen {libro.libro}</a></> : ''} · {libro.autor}</p>
   </Encabezado>
 
   <section class="contenedor">
     <nav class="indice lamina" id="indice" aria-label="Índice de fichas">
       <div class="indice-cab">
         <h2>Índice de fichas</h2>
-        <div class="filtros" role="group" aria-label="Filtrar por fuerza del argumento">
+        <div class="filtros" role="group" aria-label="Filtrar por alcance del argumento">
           <button type="button" data-nivel="" aria-pressed="true">Todas <span>{libro.fichas.length}</span></button>
           {(Object.keys(NIVELES) as Nivel[]).map((k) => (
             <button type="button" data-nivel={k} aria-pressed="false" title={NIVELES[k].explicacion}>{NIVELES[k].nombre} <span>{cuenta(k)}</span></button>
@@ -42,7 +42,7 @@ const PARTES = [
           </li>
         ))}
       </ol>
-      <p class="nota">Las citas bíblicas se dan por referencia: búsquelas en su Biblia (Biblia de Jerusalén, Nácar-Colunga, Torres Amat…). Las marcadas con «verificar» están pendientes de cotejar con la edición citada.</p>
+      <p class="nota">Las citas bíblicas se dan por referencia: búsquelas en su Biblia (Biblia de Jerusalén, Nácar-Colunga, Torres Amat…). Las referencias a Padres de la Iglesia, concilios y otros autores remiten a la obra y al pasaje concretos para que puedan consultarse en cualquier edición.</p>
     </nav>
   </section>
 
@@ -64,17 +64,48 @@ const PARTES = [
               <p>{f[k]}</p>
             </section>
           ))}
+          {f.padres?.length && (
+            <section class="parte padres">
+              <h3>Testimonio de los Padres</h3>
+              {f.padres.map((t) => (
+                <figure>
+                  <blockquote>«{t.texto}»</blockquote>
+                  <figcaption>{t.autor}, <cite>{t.obra}</cite> {t.ref} · <a href={t.url} target="_blank" rel="noopener">texto completo</a>{t.nota && <span class="nota-padre"> {t.nota}</span>}</figcaption>
+                </figure>
+              ))}
+            </section>
+          )}
         </div>
         <a class="arriba" href="#indice">↑ Índice</a>
       </article>
     ))}
   </section>
 
+  {libro.patristica?.length && (
+    <>
+      <Filete />
+      <section class="contenedor lectura" id="lectura-patristica">
+        <div class="seccion-titulo"><span class="etiqueta">Lectura patrística</span><h2>Los Padres leen {libro.libro}</h2><p>Cómo comentaron los Padres de la Iglesia algunos pasajes de este libro, más allá de las cuestiones controvertidas. Traducción propia desde la edición enlazada.</p></div>
+        <ol class="padres lectura-lista">
+          {libro.patristica.map((t) => (
+            <li>
+              <p class="pasaje">{t.pasaje}</p>
+              <figure>
+                <blockquote>«{t.texto}»</blockquote>
+                <figcaption>{t.autor}, <cite>{t.obra}</cite> {t.ref} · <a href={t.url} target="_blank" rel="noopener">texto completo</a>{t.nota && <span class="nota-padre"> {t.nota}</span>}</figcaption>
+              </figure>
+            </li>
+          ))}
+        </ol>
+      </section>
+    </>
+  )}
+
   {libro.solidos?.length && (
     <>
       <Filete />
       <section class="contenedor">
-        <div class="seccion-titulo"><span class="etiqueta">En resumen</span><h2>{libro.solidosTitulo ?? 'Los pasajes más sólidos'}</h2></div>
+        <div class="seccion-titulo"><span class="etiqueta">En resumen</span><h2>{libro.solidosTitulo ?? 'Los pasajes de apoyo más directo'}</h2></div>
         <ul class="tabla">
           {libro.solidos.map((s) => (
             <li><strong>{s.ficha ? <a href={`#ficha-${s.ficha}`}>{s.pasaje}</a> : s.pasaje}</strong><span>{s.porque}</span></li>
@@ -86,7 +117,7 @@ const PARTES = [
 
   {libro.descartados?.length && (
     <section class="contenedor seccion">
-      <div class="seccion-titulo"><span class="etiqueta">Con cautela</span><h2>Pasajes descartados o reubicados</h2><p>Se usan con frecuencia en apologética, pero no sostienen bien la tesis que se les atribuye o no responden a una objeción protestante real.</p></div>
+      <div class="seccion-titulo"><span class="etiqueta">Notas</span><h2>Otros pasajes citados con frecuencia</h2><p>Textos que aparecen a menudo en el debate, pero que no sostienen por sí solos la tesis que se les atribuye o no corresponden a una objeción protestante habitual.</p></div>
       <ul class="tabla">
         {libro.descartados.map((d) => <li><strong>{d.pasaje}</strong><span>{d.motivo}</span></li>)}
       </ul>
@@ -124,6 +155,13 @@ const PARTES = [
   .parte.objecion p { padding-left: 0.9rem; border-left: 2px solid var(--linea); color: var(--tinta-suave); }
   .parte.respuesta p { padding-left: 0.9rem; border-left: 2px solid var(--oro); }
   .parte.apoyo p { font-size: 1.02rem; font-style: italic; }
+  .padres figure { margin: 0 0 0.9rem; padding: 0.2rem 0 0 0.9rem; border-left: 2px solid var(--burdeos); }
+  .padres blockquote { margin: 0; line-height: 1.6; font-style: italic; }
+  .padres figcaption { margin-top: 0.25rem; font-size: 0.92rem; color: var(--tinta-suave); }
+  .padres .nota-padre { display: block; font-style: italic; }
+  .lectura-lista { list-style: none; padding: 0; max-width: 46rem; margin: 1.2rem auto 0; }
+  .lectura-lista li { margin-bottom: 1.4rem; }
+  .lectura-lista .pasaje { margin: 0 0 0.3rem; font-weight: 600; color: var(--burdeos); letter-spacing: 0.02em; }
   .arriba { display: inline-block; margin-top: 0.8rem; font-size: 0.9rem; }
 
   .tabla { list-style: none; margin: 0 auto; padding: 0; max-width: 56rem; }
