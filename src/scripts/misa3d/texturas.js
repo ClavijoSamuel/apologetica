@@ -27,11 +27,22 @@ function normalDe(c, fuerza = 2) {
   nx.putImageData(out, 0, 0); return n;
 }
 
+// Motas claras y oscuras sobre el lienzo. Se escribe directamente en los píxeles (decenas de veces
+// más rápido que miles de fillRect), con la misma secuencia de números aleatorios que antes.
 function ruido(x, w, h, a, escala = 1) {
+  const tr = x.getTransform(), ox = Math.round(tr.e), oy = Math.round(tr.f); // respeta un translate() previo
+  const img = x.getImageData(ox, oy, w, h), d = img.data;
   for (let i = 0; i < w * h * 0.06 * escala; i++) {
-    x.fillStyle = `rgba(${rnd() > 0.5 ? '255,255,255' : '0,0,0'},${rnd() * a})`;
-    x.fillRect(rnd() * w, rnd() * h, 1 + rnd() * 2, 1 + rnd() * 2);
+    const v = rnd() > 0.5 ? 255 : 0, al = rnd() * a;
+    const x0 = rnd() * w, y0 = rnd() * h, x1 = x0 + 1 + rnd() * 2, y1 = y0 + 1 + rnd() * 2;
+    const xa = Math.round(x0), xb = Math.min(w, Math.round(x1)), ya = Math.round(y0), yb = Math.min(h, Math.round(y1));
+    for (let yy = ya; yy < yb; yy++) for (let xx = xa; xx < xb; xx++) {
+      const k = (yy * w + xx) * 4;
+      d[k] += (v - d[k]) * al; d[k + 1] += (v - d[k + 1]) * al; d[k + 2] += (v - d[k + 2]) * al;
+      d[k + 3] += (255 - d[k + 3]) * al;
+    }
   }
+  x.putImageData(img, ox, oy);
 }
 
 function vetas(x, w, h, color, n, grosor) {

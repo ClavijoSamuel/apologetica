@@ -949,12 +949,32 @@
     ctx.setTransform(canvas.width / W, 0, 0, canvas.height / H, 0, 0);
     if (r3d) r3d.resize(); else prepararEscena();
   }
+  // El motor 3D (three.js) se descarga y prepara solo al pulsar «Comenzar» (o antes, en segundo plano,
+  // cuando la página está tranquila): así la página abre ligera y el 2D no lo necesita nunca.
+  var preparando = false;
+  function preparar3D() {
+    if (r3d || pedir2D || !window.__cargar3d) return Promise.resolve(false);
+    preparando = true;
+    $('g-inicio').hidden = true; $('g-fin').hidden = true; $('g-juego').hidden = false; $('g-preparando').hidden = false;
+    return window.__cargar3d().then(function () {
+      var R3 = window.__render3d;
+      if (!R3 || !R3.soportado()) return false;
+      return R3.initAsync($('g-lienzo')).then(function (ok) {
+        if (ok) { r3d = R3; $('g-lienzo').classList.add('con-3d'); }
+        return ok;
+      });
+    }).catch(function () { return false; }).then(function (ok) {
+      preparando = false; $('g-preparando').hidden = true; return ok;
+    });
+  }
   function empezar() {
+    if (preparando) return;
+    if (!r3d && !pedir2D && window.__cargar3d) { preparar3D().then(arrancar); return; }
+    arrancar();
+  }
+  function arrancar() {
     nuevaPartida(); $('g-inicio').hidden = true; $('g-fin').hidden = true; $('g-juego').hidden = false;
     $('g-pts').textContent = '0'; $('g-voz').innerHTML = ''; $('g-avisos').innerHTML = '';
-    if (!r3d && !pedir2D && window.__render3d && window.__render3d.soportado()) {
-      try { if (window.__render3d.init($('g-lienzo'))) { r3d = window.__render3d; $('g-lienzo').classList.add('con-3d'); } } catch (e) { r3d = null; }
-    }
     $('g-graficos').textContent = 'Gráficos: ' + (r3d ? '3D' : '2D');
     ajustarCanvas(); jugando = true; ultimo = performance.now(); ac();
     iniciarPaso(0);
