@@ -78,6 +78,19 @@ html[data-tema='oscuro'] .cabecera.cabecera .op-nox { border-bottom-color: var(-
 html .cabecera.cabecera .menu-movil summary { color: var(--oro-claro); }
 html .cabecera.cabecera .sub, html .cabecera.cabecera .menu-movil ul { background: #4d1121; border-color: rgba(201, 169, 90, 0.4); border-top-color: var(--oro-claro); }
 html .cabecera.cabecera .sub a, html .cabecera.cabecera .menu-movil a { color: #f4e8cc; }
+/* Menú desplegable (móvil y tableta), igual en modo claro y oscuro porque el fondo es siempre granate:
+   todos los apartados principales en dorado y con el mismo tamaño, sean grupo («Orar») o enlace («El canal»);
+   las páginas de cada grupo, en marfil; la página actual, en blanco con filete dorado. */
+html .cabecera.cabecera .menu-movil.menu-movil .titulo-grupo.titulo-grupo > span,
+html .cabecera.cabecera .menu-movil > ul > li > a {
+  font-family: var(--capitales); font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--oro-claro);
+}
+html .cabecera.cabecera .menu-movil > ul > li + li { margin-top: 0.35rem; }
+html .cabecera.cabecera .menu-movil.menu-movil .titulo-grupo.titulo-grupo ul { margin-top: 0.15rem; border-left: 1px solid rgba(201, 169, 90, 0.35); padding-left: 0.9rem; margin-left: 0.15rem; }
+html .cabecera.cabecera .menu-movil .titulo-grupo ul a { color: #f4e8cc; }
+html .cabecera.cabecera .menu-movil a:hover, html .cabecera.cabecera .menu-movil a:focus-visible { color: #fff; }
+html .cabecera.cabecera .menu-movil a[aria-current='page'],
+html .cabecera.cabecera .sub a[aria-current='page'] { color: #fff; border-bottom-color: var(--oro-claro); }
 .franja { border-top: 0; }
 
 /* Remate inferior: doble filete dorado con flor de lis centrada (como una cornisa) */
