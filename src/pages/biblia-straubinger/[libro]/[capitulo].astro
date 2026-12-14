@@ -5,6 +5,8 @@ import ControlTexto from '../../../components/ControlTexto.astro';
 import Pasaje from '../../../components/Pasaje.astro';
 import { libros, pasaje, type Libro } from '../../../lib/biblia';
 import { url } from '../../../lib/url';
+import { notasDe, marcar } from '../../../lib/biblia-notas';
+import { NIVELES } from '../../../data/biblia';
 
 export function getStaticPaths() {
   const todos = libros.flatMap((l) => l.capitulos.map((c) => ({ l, c })));
@@ -16,6 +18,10 @@ export function getStaticPaths() {
 interface Paso { l: Libro; c: Libro['capitulos'][number] }
 const { l, c, antes, despues } = Astro.props as Paso & { antes?: Paso; despues?: Paso };
 const p = pasaje({ slug: l.slug, cap: c.id });
+const notasBA = notasDe(l.slug, c.id);
+const html = notasBA.length ? marcar(p.html, l.slug, c.id, notasBA) : p.html;
+const fichasBA = notasBA.filter((n) => n.tipo === 'ficha');
+const padresBA = notasBA.filter((n) => n.tipo === 'padre');
 const titulo = l.slug === 'salmos' && c.id !== 'introduccion' ? c.etiqueta : `${l.nombre}${c.id === 'introduccion' ? '' : ` ${c.id}`}`;
 const ruta = (x: Paso) => url(`/biblia-straubinger/${x.l.slug}/${x.c.id}/`);
 const nombre = (x: Paso) => `${x.l.nombre} ${x.c.id === 'introduccion' ? '(introducción)' : x.c.id.toUpperCase()}`;
@@ -25,13 +31,55 @@ const nombre = (x: Paso) => `${x.l.nombre} ${x.c.id === 'introduccion' ? '(intro
   <section class="contenedor biblia-pagina">
     <p><a href={url(`/biblia-straubinger/${l.slug}/`)}>Capítulos de {l.nombre}</a> | <a href={url('/biblia-straubinger/')}>Todos los libros y buscador</a></p>
     <ControlTexto />
-    <Pasaje html={p.html} notas={p.notas} />
+    <Pasaje html={html} notas={p.notas} />
+    {notasBA.length > 0 && (
+      <aside class="ba lamina" aria-label="Biblia Apologética">
+        <h2>En la Biblia Apologética</h2>
+        {fichasBA.length > 0 && (
+          <>
+            <h3>Cuestiones discutidas</h3>
+            <ul class="ba-fichas">
+              {fichasBA.map((n) => (
+                <li id={n.id}><a href={n.enlace}><span class="ba-pas">{n.pasaje}</span> <strong>{n.titulo}</strong></a> <span class="ba-nivel">{NIVELES[n.ficha!.nivel].nombre}</span></li>
+              ))}
+            </ul>
+          </>
+        )}
+        {padresBA.length > 0 && (
+          <>
+            <h3>Los Padres comentan</h3>
+            <ul class="ba-padres">
+              {padresBA.map((n) => (
+                <li id={n.id}>
+                  <p class="ba-pas">{n.pasaje}</p>
+                  <blockquote>«{n.padre!.texto}»</blockquote>
+                  <p class="ba-autor">{n.padre!.autor}, <cite>{n.padre!.obra}</cite> {n.padre!.ref}</p>
+                </li>
+              ))}
+            </ul>
+          </>
+        )}
+      </aside>
+    )}
     <nav class="paso" aria-label="Capítulos">
       {antes ? <a class="boton secundario" href={ruta(antes)}>← {nombre(antes)}</a> : <span />}
       {despues && <a class="boton secundario" href={ruta(despues)}>{nombre(despues)} →</a>}
     </nav>
   </section>
 </Base>
+
+<style>
+  .ba { margin: 2rem 0; }
+  .ba h2 { margin: 0 0 0.6rem; font-size: 1.5rem; }
+  .ba h3 { font-size: 1.1rem; margin: 1rem 0 0.5rem; }
+  .ba ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.6rem; }
+  .ba-pas { font-family: var(--capitales); font-size: 0.78rem; letter-spacing: 0.05em; color: var(--oro); margin: 0; }
+  .ba-nivel { font-size: 0.85rem; color: var(--tinta-suave); }
+  .ba-padres blockquote { margin: 0.2rem 0; font-style: italic; }
+  .ba-autor { margin: 0; font-size: 0.9rem; color: var(--tinta-suave); }
+  .ba li:target { background: color-mix(in srgb, var(--oro) 12%, transparent); }
+  :global(.ba-marca) { font-size: 0.75em; vertical-align: super; text-decoration: none; color: var(--rubrica); margin: 0 0.15em; }
+</style>
 
 <script>
   const CLAVE = 'biblia-straubinger-posicion';

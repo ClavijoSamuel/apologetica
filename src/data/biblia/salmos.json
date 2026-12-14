@@ -13,6 +13,9 @@
       "tema": "«Tienen boca y no hablan»: ídolos e imágenes sagradas",
       "fuerza": "Apoyo directo (respuesta)",
       "nivel": "solido",
+      "temas": [
+        "culto"
+      ],
       "objecion": "Reformados, bautistas, pentecostales y la mayoría de evangélicos citan estos salmos («sus ídolos son plata y oro, obra de manos humanas: tienen boca y no hablan…») contra las imágenes católicas: los católicos se inclinan ante estatuas que no ven ni oyen. Luteranos y anglicanos conservan imágenes y no suelen usar esta objeción.",
       "respuesta": "El salmo contrapone al Dios vivo con los dioses falsos de las naciones: «nuestro Dios está en el cielo… sus ídolos…» (115,3-4). El problema del ídolo no es que sea una figura, sino que representa a un dios falso y se le atribuye divinidad: se le adora como si fuera dios. Ningún católico cree que una imagen vea, oiga o tenga poder; la Iglesia enseña que el honor tributado a la imagen «se dirige al original» que representa (II Concilio de Nicea, 787; CIC 2131-2132). El mismo Dios que prohíbe los ídolos manda hacer querubines de oro sobre el arca (Éx 25,18-22), la serpiente de bronce (Núm 21,8-9) y figuras en el Templo (1 Re 6,23-35). Cuando la serpiente de bronce se convirtió en objeto de culto idolátrico, Ezequías la destruyó (2 Re 18,4): se condena el abuso, no la imagen.",
       "apoyo": "Éx 20,4-5; 25,18-22; Núm 21,8-9; 1 Re 6,23-35; 2 Re 18,4; Jn 3,14; Col 1,15; II Concilio de Nicea (787), definición; Trento, Ses. XXV, decreto sobre las imágenes; CIC 1159-1162 y 2129-2132.",
@@ -24,6 +27,10 @@
       "tema": "«Sacerdote eterno según el orden de Melquisedec»",
       "fuerza": "Apoyo convergente",
       "nivel": "complementario",
+      "temas": [
+        "sacerdocio",
+        "eucaristia"
+      ],
       "objecion": "Los protestantes, sobre todo reformados y evangélicos, sostienen que el sacerdocio de Cristo según Melquisedec es único e intransferible: se ejerce en el cielo (Heb 7,24-25), no tiene sucesores y excluye cualquier sacerdocio ministerial o sacrificio en la Iglesia. La misa, como sacrificio, sería una repetición de la cruz.",
       "respuesta": "Dios jura al Mesías: «Tú eres sacerdote eterno según el orden de Melquisedec» (110,4). Hebreos aplica el salmo a Cristo (5,6; 6,20; 7,17.21). ¿Qué distingue el «orden de Melquisedec»? El único dato de su culto es que «sacó pan y vino», y era «sacerdote del Dios altísimo» (Gén 14,18). La tradición patrística, desde Cipriano, vio en esto la figura de la Eucaristía: Cristo es sacerdote eterno porque sigue ofreciendo, bajo signos de pan y vino, el único sacrificio de la cruz (Cipriano, Carta 63,4). La misa no repite ni añade nada a la cruz: la hace presente (Trento, Ses. XXII, cap. 1-2; CIC 1366-1367). Y Cristo ejerce su sacerdocio en la Iglesia por medio de ministros a los que manda «haced esto» (Lc 22,19).",
       "apoyo": "Gén 14,18-20; Heb 5,5-10; 7,1-28; Mal 1,11; Lc 22,19; 1 Cor 11,23-26; Cipriano, Carta 63,4; Trento, Ses. XXII, caps. 1-2; CIC 1330, 1350, 1366-1367 y 1544-1545.",
@@ -53,6 +60,9 @@
       "tema": "«De pie a tu derecha está la reina»: María, reina",
       "fuerza": "Apoyo convergente (tipología)",
       "nivel": "complementario",
+      "temas": [
+        "maria"
+      ],
       "objecion": "Los protestantes rechazan que María sea «Reina del cielo» o «Reina de los santos»: les parece un título que la Escritura no da y que eleva a una criatura a un rango divino. Algunos lo relacionan con la «reina del cielo» de Jr 44.",
       "respuesta": "El Sal 45 es un canto de bodas del rey. Hebreos aplica sus versos 7-8 directamente a Cristo: «Tu trono, oh Dios, permanece para siempre» (Heb 1,8-9). Si el rey del salmo es Cristo, la reina que «está de pie a tu derecha, enjoyada con oro de Ofir» (45,10) tiene un lugar junto a él. La tradición la leyó como la Iglesia esposa y, de modo eminente, como María, primera de la Iglesia (la liturgia usa este salmo en las fiestas marianas, sobre todo en la Asunción). El título de reina se apoya, además, en la figura de la reina madre (guebirá): en Judá, la madre del rey se sentaba a su derecha e intercedía (1 Re 2,19-20; Jr 13,18). María es reina por ser madre del Rey cuyo reino no tendrá fin (Lc 1,32-33), y Ap 12,1 la presenta coronada de estrellas (CIC 966; Lumen gentium 59).",
       "apoyo": "Heb 1,8-9; 1 Re 2,19-20; Jr 13,18; Lc 1,32-33.43; Ap 12,1-5; Lumen gentium 59; CIC 966; Pío XII, Ad caeli Reginam (1954).",
@@ -82,6 +92,9 @@
       "tema": "«Levántate, Señor, ven a tu reposo, tú y el arca de tu poder»",
       "fuerza": "Apoyo indirecto (como prueba) · Apoyo convergente (tipología)",
       "nivel": "fragil",
+      "temas": [
+        "maria"
+      ],
       "objecion": "Los protestantes rechazan el dogma de la Asunción (1950) por no tener base bíblica explícita, y rechazan las lecturas tipológicas que lo apoyan como alegorías arbitrarias.",
       "respuesta": "El salmo canta el traslado del arca a Jerusalén (2 Sam 6): «Levántate, Señor, ven a tu lugar de reposo, tú y el arca de tu poder» (132,8; cf. 2 Cr 6,41). Los Padres y la liturgia lo aplicaron a la Asunción: si María es el arca de la nueva alianza (Lc 1,39-56 con 2 Sam 6), el arca «sube» con el Señor a su reposo. Pío XII menciona este tipo de lecturas en Munificentissimus Deus (n. 26). Es una aplicación espiritual: no prueba la Asunción, que la Iglesia define apoyándose en la Tradición y en la unión de María con su Hijo, en su maternidad divina y su victoria sobre el pecado (Gén 3,15; 1 Cor 15,21-26.54-57; Ap 12).",
       "apoyo": "2 Sam 6,2-16; 2 Cr 6,41; Lc 1,39-56; Ap 11,19-12,1; Pío XII, Munificentissimus Deus (1950), nn. 26-44; CIC 966 y 974.",
@@ -93,13 +106,16 @@
       "tema": "«Suba mi oración como incienso»: el incienso en la liturgia",
       "fuerza": "Apoyo convergente",
       "nivel": "complementario",
+      "temas": [
+        "culto"
+      ],
       "objecion": "Reformados y evangélicos ven el incienso, las velas y la liturgia solemne como restos del culto del Antiguo Testamento, abolido en Cristo (Heb 9-10; Jn 4,23-24: «en espíritu y en verdad»).",
       "respuesta": "El salmista pide: «Suba mi oración como incienso en tu presencia, el alzar de mis manos como ofrenda de la tarde» (141,2). El incienso es signo de la oración que sube a Dios. El Nuevo Testamento no lo abole, sino que lo traslada al culto celestial: los ancianos tienen «copas de oro llenas de perfumes, que son las oraciones de los santos» (Ap 5,8), y un ángel ofrece «mucho incienso para añadirlo a las oraciones de todos los santos» sobre el altar de oro (Ap 8,3-4). Malaquías anunció que entre las naciones «se ofrecerá incienso a mi nombre y una ofrenda pura» (Mal 1,11). La liturgia de la Iglesia imita la liturgia del cielo (Sacrosanctum Concilium 8; CIC 1137-1139). «En espíritu y en verdad» (Jn 4,23) no excluye signos visibles: Jesús lo dice a propósito del lugar del culto, no de los gestos.",
       "apoyo": "Éx 30,1-10; Lc 1,9-11; Mal 1,11; Ap 5,8; 8,3-5; Sacrosanctum Concilium 8; CIC 1137-1139 y 1145-1152.",
       "replica": "«El Apocalipsis es simbólico: el incienso representa las oraciones, no hay que quemarlo». Respuesta: justamente, el signo representa la oración; la Iglesia usa el signo para expresar la oración, como el propio salmista. Nadie dice que el incienso sea obligatorio para orar; se dice que no es contrario al culto cristiano, y que la Escritura lo sitúa en el culto del cielo.",
       "padres": [
         {
-          "autor": "Juan Casiano",
+          "autor": "San Juan Casiano",
           "obra": "Instituciones",
           "ref": "III,3 (NPNF II/11, 214)",
           "texto": "El verdadero sacrificio vespertino puede entenderse, en sentido más espiritual, como el que el Señor entregó por la tarde a los apóstoles en la Cena, cuando instituyó los sagrados misterios de la Iglesia, y el que al día siguiente ofreció al Padre, con la elevación de sus manos, por la salvación del mundo entero.",
@@ -120,6 +136,9 @@
       "tema": "«Bendecid al Señor, ángeles suyos»: dirigirse a las criaturas en la oración",
       "fuerza": "Apoyo convergente",
       "nivel": "complementario",
+      "temas": [
+        "santos"
+      ],
       "objecion": "Muchos evangélicos sostienen que dirigir la palabra en la oración a alguien que no sea Dios (un santo o un ángel) es ya idolatría o, al menos, algo sin precedente bíblico: la oración se dirige solo a Dios.",
       "respuesta": "Los salmistas, en plena oración, se dirigen directamente a los ángeles y a las criaturas: «Bendecid al Señor, ángeles suyos, poderosos ejecutores de sus órdenes… bendecid al Señor, ejércitos suyos» (103,20-21); «Alabad al Señor desde el cielo… alabadlo, todos sus ángeles» (148,1-2). El cántico de los tres jóvenes (Dan 3,57-90) hace lo mismo, e incluso se dirige a «espíritus y almas de los justos» (3,86), aunque está en la parte griega de Daniel. Hablar a una criatura dentro de la oración, pidiéndole que alabe a Dios con nosotros, no es adorarla: es reconocerla como parte de la gran asamblea que adora a Dios. Pedir a un santo «ruega por nosotros» sigue la misma lógica: no se le adora, se le pide que se una a nuestra oración ante Dios (CIC 2683; 2692).",
       "apoyo": "Sal 29,1-2; 103,20-22; 148,1-5; Dan 3,57-90; Heb 12,22-24; Ap 5,11-14; CIC 335, 2683 y 2692.",
@@ -148,6 +167,9 @@
       "tema": "«Lámpara es tu palabra para mis pasos»: ¿sola Escritura?",
       "fuerza": "Apoyo convergente (respuesta)",
       "nivel": "complementario",
+      "temas": [
+        "escritura"
+      ],
       "objecion": "Evangélicos y reformados citan Sal 119 (y 19,8-12) como texto de la suficiencia de la Escritura: la Palabra de Dios es lámpara, guía y luz por sí misma; no hace falta una Tradición ni un Magisterio que la interprete.",
       "respuesta": "El Sal 119 es un gran elogio de la Ley de Dios, y la Iglesia lo hace suyo: lo reza a diario en la Liturgia de las Horas. Pero el salmo no dice que la Palabra escrita sea la única regla, ni que se entienda por sí sola: el salmista pide una y otra vez que Dios le dé inteligencia para comprenderla: «ábreme los ojos y contemplaré las maravillas de tu ley» (119,18); «dame inteligencia» (119,34.73.125.144). Además, para el israelita la «palabra» de Dios incluía la enseñanza oral de sacerdotes y levitas (Dt 17,8-12; Mal 2,7; Neh 8,7-8: los levitas «explicaban la ley al pueblo»). En el Nuevo Testamento la Palabra de Dios se transmite «de palabra o por carta» (2 Tes 2,15), y el eunuco etíope reconoce: «¿cómo voy a entender si nadie me guía?» (Hch 8,30-31). La Iglesia enseña que Tradición y Escritura forman «un único depósito sagrado de la palabra de Dios» y que el Magisterio no está por encima de ella, sino a su servicio (Dei Verbum 10; CIC 80-86).",
       "apoyo": "Dt 17,8-12; Neh 8,7-8; Mal 2,7; Lc 24,27.45; Hch 8,30-31; 2 Tes 2,15; 2 Pe 1,20; 3,16; Dei Verbum 9-10; CIC 80-86.",
@@ -159,6 +181,9 @@
       "tema": "«Tú pagas a cada uno según sus obras»",
       "fuerza": "Apoyo directo",
       "nivel": "solido",
+      "temas": [
+        "justificacion"
+      ],
       "objecion": "Luteranos y reformados sostienen que el juicio final no se basa en las obras del creyente, porque está cubierto por la justicia de Cristo; las obras solo muestran la fe y, en todo caso, determinan diferentes recompensas, no la salvación. Muchos evangélicos dicen que el creyente «no vendrá a juicio» (Jn 5,24).",
       "respuesta": "El salmo termina: «Tuyo, Señor, es el amor, pues tú pagas a cada uno según sus obras» (62,13; cf. Prov 24,12). Es uno de los principios más repetidos de toda la Biblia: Jesús lo retoma («el Hijo del hombre… pagará a cada uno según su conducta», Mt 16,27), Pablo lo cita literalmente al describir el juicio («Dios dará a cada uno según sus obras: vida eterna a los que, perseverando en el bien obrar, buscan gloria…», Rom 2,6-7), y el Apocalipsis lo repite (Ap 20,12-13; 22,12). Llama la atención que el salmo una «amor» y «retribución según las obras»: la retribución es fruto de la misericordia de Dios, no un salario debido. Es la doctrina católica del mérito: Dios corona sus propios dones (Agustín, Carta 194,19); las obras hechas en gracia merecen la vida eterna por la promesa de Dios (Trento, Ses. VI, cap. 16 y can. 32; CIC 2006-2011).",
       "apoyo": "Prov 24,12; Jr 17,10; Mt 16,27; 25,31-46; Jn 5,28-29; Rom 2,6-10; 2 Cor 5,10; Ap 20,12-13; 22,12; Trento, Ses. VI, cap. 16; CIC 1021 y 2006-2011.",
@@ -179,6 +204,9 @@
       "tema": "«No quieres sacrificios»: ¿contra la misa?",
       "fuerza": "Apoyo convergente (respuesta)",
       "nivel": "complementario",
+      "temas": [
+        "eucaristia"
+      ],
       "objecion": "Algunos evangélicos citan Sal 40,7; 50,8-13 y 51,18 («no te complaces en sacrificios… el sacrificio que Dios quiere es un espíritu quebrantado») para decir que Dios no quiere sacrificios rituales y que el culto cristiano es solo interior, de alabanza. Por tanto, el «sacrificio de la misa» sería volver al ritualismo que los profetas ya habían superado.",
       "respuesta": "Estos salmos no rechazan el sacrificio, sino el sacrificio sin conversión. El propio Sal 51, tras decir que Dios no quiere holocaustos sino un corazón contrito (51,18-19), termina: «entonces aceptarás los sacrificios rituales, ofrendas y holocaustos; entonces se ofrecerán novillos sobre tu altar» (51,21). El Sal 50 critica a quien cree alimentar a Dios con carne de toros (50,13) y pide un «sacrificio de alabanza» (50,14.23), en griego thysía aineséos, expresión que la tradición unió a la Eucaristía (eucharistía significa acción de gracias). El Sal 40,7-9, según Heb 10,5-10, se cumple en Cristo, que ofrece su cuerpo: no se suprime el sacrificio, se cumple en el de Cristo, que la misa hace presente. Y Malaquías anuncia un sacrificio puro entre las naciones (Mal 1,11), que los Padres identificaron con la Eucaristía desde la Didaché (14,3).",
       "apoyo": "Sal 40,7-9 con Heb 10,5-10; Sal 50,14.23; 51,18-21; Mal 1,11; Didaché 14,1-3; Ireneo, Contra las herejías IV,17,5; Trento, Ses. XXII; CIC 1330, 1350 y 1366-1367.",
@@ -263,243 +291,12 @@
       "url": "https://www.newadvent.org/fathers/3001053.htm"
     },
     {
-      "pasaje": "Sal 1,1",
-      "autor": "San Agustín",
-      "obra": "Comentarios a los Salmos",
-      "ref": "1,1",
-      "texto": "[“Dichoso el hombre”] se ha de entender de nuestro Señor Jesucristo, el Hombre Señor.",
-      "url": "https://www.newadvent.org/fathers/1801001.htm"
-    },
-    {
-      "pasaje": "Sal 22,2 (Vg 21)",
-      "autor": "San Agustín",
-      "obra": "Comentarios a los Salmos",
-      "ref": "21 (22),1",
-      "texto": "Lo que sigue se dice en la persona del Crucificado. […] Nuestro hombre viejo fue clavado con él en la cruz.",
-      "url": "https://www.newadvent.org/fathers/1801022.htm"
-    },
-    {
-      "pasaje": "Sal 51,3 (Vg 50)",
-      "autor": "San Agustín",
-      "obra": "Comentarios a los Salmos",
-      "ref": "50 (51),5-6",
-      "texto": "El pecado con desesperación es muerte segura. […] Quien implora gran misericordia confiesa una gran miseria.",
-      "url": "https://www.newadvent.org/fathers/1801051.htm"
-    },
-    {
-      "pasaje": "Sal 44,25 (Vg 43)",
-      "autor": "San Ambrosio de Milán",
-      "obra": "Comentario sobre el salmo 43",
-      "ref": "89-90",
-      "texto": "Cuando estamos afligidos por algún motivo nos imaginamos que Dios nos esconde su rostro.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_07.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
       "pasaje": "Sal 1",
       "autor": "San Ambrosio de Milán",
       "obra": "Comentario sobre el salmo 1",
       "ref": "9-12",
       "texto": "Nos enseña, pues, el salmista que nuestro canto, nuestra salmodia, debe ser interior.",
       "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_07.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Sal 127,1 (Vg 126)",
-      "autor": "San Agustín",
-      "obra": "Comentario sobre el salmo 126",
-      "ref": "2-3",
-      "texto": "Es él quien edifica, quien amonesta, quien amedrenta, quien abre el entendimiento, quien os conduce a la fe.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_11.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Sal 147,2 (Vg 146)",
-      "autor": "San Agustín",
-      "obra": "Comentario sobre el salmo 146",
-      "ref": "4-5",
-      "texto": "Existe una Jerusalén eterna en los cielos, en la que también los ángeles son ciudadanos.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_11.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Sal 119,50 (Vg 118)",
-      "autor": "San Ambrosio de Milán",
-      "obra": "Comentario sobre el salmo 118",
-      "ref": "Sermón 7,7-8",
-      "texto": "No hay cosa que pueda hacer vivir al alma dotada de razón como la palabra de Dios.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_31.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Sal 103,5 (Vg 102)",
-      "autor": "San Máximo de Turín",
-      "obra": "Sermón 55",
-      "ref": "1-2",
-      "texto": "Esta profecía del salmista se refiere, pues, a la gracia del bautismo.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/PAS_PAR_06.htm",
-      "nota": "Sobre «como un águila se renueva tu juventud». Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Sal 8,5",
-      "autor": "San Gregorio Nacianceno",
-      "obra": "Sermón 7, en honor de su hermano Cesáreo",
-      "ref": "23-24",
-      "texto": "Un gran misterio me envuelve y me penetra.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_09.htm",
-      "nota": "Sobre «¿Qué es el hombre para que te acuerdes de él?». Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Sal 42,2 (Vg 41)",
-      "autor": "San Jerónimo",
-      "obra": "Homilía a los recién bautizados, sobre el salmo 41",
-      "ref": "(CCL 78, 542-544)",
-      "texto": "No es un tenue deseo el que tiene de ver a Dios, sino que lo desea con un ardor parecido al de la sed.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_15.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Sal 51,19 (Vg 50)",
-      "autor": "San Agustín",
-      "obra": "Sermón 19",
-      "ref": "2-3",
-      "texto": "Busca en tu corazón la ofrenda grata a Dios. El corazón es lo que hay que quebrantar.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_15.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Sal 16,5 (Vg 15)",
-      "autor": "San Hilario de Poitiers",
-      "obra": "Tratado sobre el salmo 15",
-      "ref": "3.7.11",
-      "texto": "Por eso afirma que el Señor es el lote de su heredad y su copa.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_30.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Sal 128,1 (Vg 127)",
-      "autor": "San Hilario de Poitiers",
-      "obra": "Tratado sobre el salmo 127",
-      "ref": "1-3",
-      "texto": "El temor de Dios tiene que ser aprendido, puesto que se enseña.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/CUA_PAR_SEMANA_02.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Sal 119,89 (Vg 118)",
-      "autor": "San Ambrosio de Milán",
-      "obra": "Comentario sobre el salmo 118",
-      "ref": "Sermón 12,3-6",
-      "texto": "Conserva, pues, la palabra de Dios, consérvala en tu corazón, y consérvala de modo que no se te olvide.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_30.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Sal 48,10 (Vg 47)",
-      "autor": "San Ambrosio de Milán",
-      "obra": "Comentario sobre el salmo 47",
-      "ref": "16-17",
-      "texto": "Templo de Dios es realmente el cuerpo de Cristo, en el que se llevó a cabo la purificación de nuestros pecados.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_13.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Sal 149,2",
-      "autor": "San Agustín",
-      "obra": "Comentario sobre el salmo 149",
-      "ref": "6",
-      "texto": "El que nos hizo es el mismo que nos gobierna; de aquí que se nos llame cristianos, porque él es Cristo.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_13.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Sal 32,5 (Vg 31)",
-      "autor": "San Cirilo de Jerusalén",
-      "obra": "Catequesis",
-      "ref": "II,5-8",
-      "texto": "Basta que te confíes plenamente a él, basta con que confieses al médico tu enfermedad.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_13.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Sal 133,1 (Vg 132)",
-      "autor": "San Hilario de Poitiers",
-      "obra": "Tratado sobre el salmo 132",
-      "ref": "(PLS 1, 244-245)",
-      "texto": "Se los llama hermanos porque la caridad los hace concordes en un solo querer.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_06.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Sal 47,8 (Vg 46)",
-      "autor": "Nicetas de Remesiana",
-      "obra": "Tratado sobre el bien de la salmodia",
-      "ref": "13-14",
-      "texto": "Así pues, en la salmodia, todos deben salmodiar; cuando se ora, todos deben orar.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_21.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Sal 148",
-      "autor": "San Agustín",
-      "obra": "Comentario sobre el salmo 148",
-      "ref": "1-2",
-      "texto": "Toda nuestra vida presente debe discurrir en la alabanza de Dios.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/PAS_IMPAR_05.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Sal 118,24 (Vg 117)",
-      "autor": "San Gregorio de Nisa",
-      "obra": "Sermón 1 sobre la resurrección de Cristo",
-      "ref": "(PG 46, 603-627)",
-      "texto": "Este día es el principio de una nueva creación.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/PAS_IMPAR_05.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Sal 119,81 (Vg 118)",
-      "autor": "San Agustín",
-      "obra": "Comentario sobre el salmo 118",
-      "ref": "Sermón 20,1",
-      "texto": "Bueno es este consumirse, pues indica deseo del bien que aún no se ha conseguido.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/adv_semana_3_IMPAR.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Sal 61,7 (Vg 60)",
-      "autor": "San Hilario de Poitiers",
-      "obra": "Tratado sobre el salmo 60",
-      "ref": "5-6",
-      "texto": "La heredad del santo es esta: la vida, la incorrupción, el reino y la coeterna comunión con Dios.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/adv_semana_3_IMPAR.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Sal 85,12 (Vg 84)",
-      "autor": "San Agustín",
-      "obra": "Sermón 185",
-      "ref": "(PL 38, 997-999)",
-      "texto": "Nunca hubieras vuelto a la vida, si él no hubiera venido al encuentro de tu muerte.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/adv_ferias_privilegiadas.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Sal 67,2 (Vg 66)",
-      "autor": "San Hilario de Poitiers",
-      "obra": "Tratado sobre el salmo 66",
-      "ref": "3-5",
-      "texto": "Pero el Señor es la luz verdadera que ilumina a apóstoles y profetas para que también ellos puedan ser luz.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/epifania_PAR.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Sal 118,26 (Vg 117)",
-      "autor": "San Proclo de Constantinopla",
-      "obra": "Sermón 7, en la santa Teofanía",
-      "ref": "1-3",
-      "texto": "Bendito el que viene en todo momento: pues no es ahora la primera vez.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/epifania_impar.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
@@ -512,21 +309,112 @@
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
-      "pasaje": "Sal 128 (Vg 127)",
+      "pasaje": "Sal 1,1",
+      "autor": "San Agustín",
+      "obra": "Comentarios a los Salmos",
+      "ref": "1,1",
+      "texto": "[“Dichoso el hombre”] se ha de entender de nuestro Señor Jesucristo, el Hombre Señor.",
+      "url": "https://www.newadvent.org/fathers/1801001.htm"
+    },
+    {
+      "pasaje": "Sal 2,7",
+      "autor": "San Cirilo de Alejandría",
+      "obra": "Comentario a los Salmos",
+      "ref": "2,7 (PG 69, 721)",
+      "texto": "El «hoy» indica el tiempo en que se hizo carne Aquel que por naturaleza era Señor de todo.",
+      "nota": "Versión libre del pasaje."
+    },
+    {
+      "pasaje": "Sal 2,7",
+      "autor": "San Metodio de Olimpo",
+      "obra": "El banquete de las diez vírgenes",
+      "ref": "VIII,9 (ANF 6, 338)",
+      "texto": "Quiso que el que existía en el cielo antes de los siglos fuera engendrado en la tierra, es decir, que naciera en el conocimiento y la comprensión de los que se convertían y creían.",
+      "url": "https://ccel.org/ccel/schaff/anf06"
+    },
+    {
+      "pasaje": "Sal 8,5",
+      "autor": "San Gregorio Nacianceno",
+      "obra": "Sermón 7, en honor de su hermano Cesáreo",
+      "ref": "23-24",
+      "texto": "Un gran misterio me envuelve y me penetra.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_09.htm",
+      "nota": "Sobre «¿Qué es el hombre para que te acuerdes de él?». Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Sal 16,5 (Vg 15)",
       "autor": "San Hilario de Poitiers",
-      "obra": "Tratado sobre el salmo 127",
-      "ref": "",
-      "texto": "El temor, efectivamente, no tiene como base el miedo, sino la obediencia: y la prueba del temor es la complacencia.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_10.htm",
+      "obra": "Tratado sobre el salmo 15",
+      "ref": "3.7.11",
+      "texto": "Por eso afirma que el Señor es el lote de su heredad y su copa.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_30.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
-      "pasaje": "Sal 48 (Vg 47)",
+      "pasaje": "Sal 22 (Vg 21)",
+      "autor": "San León Magno",
+      "obra": "Sermón 67",
+      "ref": "1-2 (FC 93, 291)",
+      "texto": "Lo que los oídos humanos aún no sabían que iba a suceder, el Espíritu Santo lo anunciaba como ya cumplido. El rey David, de cuya descendencia nació Cristo, cantó la pasión como si la viera.",
+      "nota": "Versión libre del pasaje."
+    },
+    {
+      "pasaje": "Sal 22,2 (Vg 21)",
       "autor": "San Agustín",
-      "obra": "Comentario sobre el salmo 47",
-      "ref": "",
-      "texto": "Dios ha prometido la unidad: los reyes se alían, no se dividen en facciones.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_27.htm",
+      "obra": "Comentarios a los Salmos",
+      "ref": "21 (22),1",
+      "texto": "Lo que sigue se dice en la persona del Crucificado. […] Nuestro hombre viejo fue clavado con él en la cruz.",
+      "url": "https://www.newadvent.org/fathers/1801022.htm"
+    },
+    {
+      "pasaje": "Sal 22,2 (Vg 21)",
+      "autor": "San Gregorio Nacianceno",
+      "obra": "Discurso 30 (Cuarto teológico)",
+      "ref": "5 (NPNF II/7, 311)",
+      "texto": "No fue Él el abandonado, ni por el Padre ni por su propia divinidad, como algunos pensaron. En su persona nos representaba a nosotros: éramos nosotros los abandonados y despreciados, y ahora, por los sufrimientos del que no podía sufrir, hemos sido acogidos y salvados.",
+      "url": "https://ccel.org/ccel/schaff/npnf207"
+    },
+    {
+      "pasaje": "Sal 22,2 (Vg 21)",
+      "autor": "San Ambrosio de Milán",
+      "obra": "Sobre la fe",
+      "ref": "II,7,56 (NPNF II/10, 230)",
+      "texto": "Como hombre habla, llevando consigo mis temores, porque cuando estamos en peligro nos creemos abandonados por Dios. Como hombre se angustia, como hombre llora, como hombre es crucificado.",
+      "url": "https://ccel.org/ccel/schaff/npnf210"
+    },
+    {
+      "pasaje": "Sal 22,17-19 (Vg 21)",
+      "autor": "San Agustín",
+      "obra": "Sermón 22",
+      "ref": "1",
+      "texto": "Todo se escribió como ya ocurrido, mientras se anuncia de antemano el suceso futuro.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/CUA_IMPAR_SEMANA_05.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Sal 23 (Vg 22)",
+      "autor": "Arnobio el Joven",
+      "obra": "Comentario a los Salmos",
+      "ref": "23 (CCL 25, 29-30)",
+      "texto": "En el salmo anterior escuchamos la aflicción de la pasión; en este recibimos la alegría de la resurrección.",
+      "nota": "Versión libre del pasaje."
+    },
+    {
+      "pasaje": "Sal 24,3-6 (Vg 23)",
+      "autor": "San Gregorio de Nisa",
+      "obra": "Sermón sobre la ascensión de Cristo",
+      "ref": "PG 46, 690-691",
+      "texto": "Por tanto nada tiene de insólito ni de absurdo que el Señor venga a su propia casa.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_25.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Sal 32,5 (Vg 31)",
+      "autor": "San Cirilo de Jerusalén",
+      "obra": "Catequesis",
+      "ref": "II,5-8",
+      "texto": "Basta que te confíes plenamente a él, basta con que confieses al médico tu enfermedad.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_13.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
@@ -539,13 +427,13 @@
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
-      "pasaje": "Sal 145,3 (Vg 144)",
-      "autor": "San Agustín",
-      "obra": "Confesiones",
-      "ref": "I,1,1 (CSEL 33, 1)",
-      "texto": "[…] nuestro corazón no halla sosiego hasta que descansa en ti.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_17.htm",
-      "nota": "Las Confesiones se abren con este versículo: «Grande eres, Señor, y muy digno de alabanza». Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+      "pasaje": "Sal 42,2 (Vg 41)",
+      "autor": "San Jerónimo",
+      "obra": "Homilía a los recién bautizados, sobre el salmo 41",
+      "ref": "(CCL 78, 542-544)",
+      "texto": "No es un tenue deseo el que tiene de ver a Dios, sino que lo desea con un ardor parecido al de la sed.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_15.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
       "pasaje": "Sal 44,23 (Vg 43)",
@@ -557,21 +445,82 @@
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
-      "pasaje": "Sal 148",
-      "autor": "San Agustín",
-      "obra": "Comentario sobre el salmo 148",
-      "ref": "1-2 (CCL 40, 2165-2166)",
-      "texto": "Dejas de alabar a Dios cuando te apartas de la justicia y de lo que a él le place.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_14.htm",
+      "pasaje": "Sal 44,25 (Vg 43)",
+      "autor": "San Ambrosio de Milán",
+      "obra": "Comentario sobre el salmo 43",
+      "ref": "89-90",
+      "texto": "Cuando estamos afligidos por algún motivo nos imaginamos que Dios nos esconde su rostro.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_07.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
-      "pasaje": "Sal 24,3-6 (Vg 23)",
-      "autor": "San Gregorio de Nisa",
-      "obra": "Sermón sobre la ascensión de Cristo",
-      "ref": "PG 46, 690-691",
-      "texto": "Por tanto nada tiene de insólito ni de absurdo que el Señor venga a su propia casa.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_25.htm",
+      "pasaje": "Sal 47,8 (Vg 46)",
+      "autor": "Nicetas de Remesiana",
+      "obra": "Tratado sobre el bien de la salmodia",
+      "ref": "13-14",
+      "texto": "Así pues, en la salmodia, todos deben salmodiar; cuando se ora, todos deben orar.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_21.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Sal 48 (Vg 47)",
+      "autor": "San Agustín",
+      "obra": "Comentario sobre el salmo 47",
+      "ref": "",
+      "texto": "Dios ha prometido la unidad: los reyes se alían, no se dividen en facciones.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_27.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Sal 48,10 (Vg 47)",
+      "autor": "San Ambrosio de Milán",
+      "obra": "Comentario sobre el salmo 47",
+      "ref": "16-17",
+      "texto": "Templo de Dios es realmente el cuerpo de Cristo, en el que se llevó a cabo la purificación de nuestros pecados.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_13.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Sal 51,3 (Vg 50)",
+      "autor": "San Agustín",
+      "obra": "Comentarios a los Salmos",
+      "ref": "50 (51),5-6",
+      "texto": "El pecado con desesperación es muerte segura. […] Quien implora gran misericordia confiesa una gran miseria.",
+      "url": "https://www.newadvent.org/fathers/1801051.htm"
+    },
+    {
+      "pasaje": "Sal 51,12 (Vg 50)",
+      "autor": "San Juan Crisóstomo",
+      "obra": "Homilías sobre la carta a los Hebreos",
+      "ref": "12,7 (NPNF I/14, 426)",
+      "texto": "Más valdría mancharse de barro que de pecado: el barro se lava enseguida, pero quien cae en el pozo del pecado necesita tiempo, penitencia, lágrimas y gemidos para quedar limpio.",
+      "url": "https://ccel.org/ccel/schaff/npnf114"
+    },
+    {
+      "pasaje": "Sal 51,19 (Vg 50)",
+      "autor": "San Agustín",
+      "obra": "Sermón 19",
+      "ref": "2-3",
+      "texto": "Busca en tu corazón la ofrenda grata a Dios. El corazón es lo que hay que quebrantar.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_15.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Sal 61,7 (Vg 60)",
+      "autor": "San Hilario de Poitiers",
+      "obra": "Tratado sobre el salmo 60",
+      "ref": "5-6",
+      "texto": "La heredad del santo es esta: la vida, la incorrupción, el reino y la coeterna comunión con Dios.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/adv_semana_3_IMPAR.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Sal 67,2 (Vg 66)",
+      "autor": "San Hilario de Poitiers",
+      "obra": "Tratado sobre el salmo 66",
+      "ref": "3-5",
+      "texto": "Pero el Señor es la luz verdadera que ilumina a apóstoles y profetas para que también ellos puedan ser luz.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/epifania_PAR.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
@@ -584,12 +533,12 @@
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
-      "pasaje": "Sal 119,151 (Vg 118)",
-      "autor": "San Ambrosio de Milán",
-      "obra": "Comentario sobre el salmo 118",
-      "ref": "Sermón 19, 36-40 (PL 15, 1480-1482)",
-      "texto": "Dios todo lo escudriña, todo lo ve, asiste a cada uno, diciendo: Yo soy un Dios de cerca.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_30.htm",
+      "pasaje": "Sal 85,12 (Vg 84)",
+      "autor": "San Agustín",
+      "obra": "Sermón 185",
+      "ref": "(PL 38, 997-999)",
+      "texto": "Nunca hubieras vuelto a la vida, si él no hubiera venido al encuentro de tu muerte.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/adv_ferias_privilegiadas.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
@@ -602,6 +551,157 @@
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
+      "pasaje": "Sal 103,5 (Vg 102)",
+      "autor": "San Máximo de Turín",
+      "obra": "Sermón 55",
+      "ref": "1-2",
+      "texto": "Esta profecía del salmista se refiere, pues, a la gracia del bautismo.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/PAS_PAR_06.htm",
+      "nota": "Sobre «como un águila se renueva tu juventud». Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Sal 110,1 (Vg 109)",
+      "autor": "San Atanasio de Alejandría",
+      "obra": "Discursos contra los arrianos",
+      "ref": "II,14 (NPNF II/4, 355-356)",
+      "texto": "Cristo, siendo por naturaleza Señor y Rey eterno, no se hace más Señor cuando es enviado, ni empieza entonces a serlo: se manifiesta como Señor y Rey de todos cuando redime todas las cosas por la cruz.",
+      "url": "https://ccel.org/ccel/schaff/npnf204"
+    },
+    {
+      "pasaje": "Sal 110,3 (Vg 109)",
+      "autor": "San Atanasio de Alejandría",
+      "obra": "Discursos contra los arrianos",
+      "ref": "IV,27 (NPNF II/4, 444)",
+      "texto": "Algunos refieren «del seno, antes de la aurora, te engendré» a su nacimiento de María. Pero el «seno» designa aquí la generación eterna del Hijo, propia del Padre.",
+      "url": "https://ccel.org/ccel/schaff/npnf204"
+    },
+    {
+      "pasaje": "Sal 118,24 (Vg 117)",
+      "autor": "San Gregorio de Nisa",
+      "obra": "Sermón 1 sobre la resurrección de Cristo",
+      "ref": "(PG 46, 603-627)",
+      "texto": "Este día es el principio de una nueva creación.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/PAS_IMPAR_05.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Sal 118,26 (Vg 117)",
+      "autor": "San Proclo de Constantinopla",
+      "obra": "Sermón 7, en la santa Teofanía",
+      "ref": "1-3",
+      "texto": "Bendito el que viene en todo momento: pues no es ahora la primera vez.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/epifania_impar.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Sal 119,50 (Vg 118)",
+      "autor": "San Ambrosio de Milán",
+      "obra": "Comentario sobre el salmo 118",
+      "ref": "Sermón 7,7-8",
+      "texto": "No hay cosa que pueda hacer vivir al alma dotada de razón como la palabra de Dios.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_31.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Sal 119,81 (Vg 118)",
+      "autor": "San Agustín",
+      "obra": "Comentario sobre el salmo 118",
+      "ref": "Sermón 20,1",
+      "texto": "Bueno es este consumirse, pues indica deseo del bien que aún no se ha conseguido.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/adv_semana_3_IMPAR.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Sal 119,89 (Vg 118)",
+      "autor": "San Ambrosio de Milán",
+      "obra": "Comentario sobre el salmo 118",
+      "ref": "Sermón 12,3-6",
+      "texto": "Conserva, pues, la palabra de Dios, consérvala en tu corazón, y consérvala de modo que no se te olvide.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_30.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Sal 119,151 (Vg 118)",
+      "autor": "San Ambrosio de Milán",
+      "obra": "Comentario sobre el salmo 118",
+      "ref": "Sermón 19, 36-40 (PL 15, 1480-1482)",
+      "texto": "Dios todo lo escudriña, todo lo ve, asiste a cada uno, diciendo: Yo soy un Dios de cerca.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_30.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Sal 127,1 (Vg 126)",
+      "autor": "San Agustín",
+      "obra": "Comentario sobre el salmo 126",
+      "ref": "2-3",
+      "texto": "Es él quien edifica, quien amonesta, quien amedrenta, quien abre el entendimiento, quien os conduce a la fe.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_11.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Sal 128 (Vg 127)",
+      "autor": "San Hilario de Poitiers",
+      "obra": "Tratado sobre el salmo 127",
+      "ref": "",
+      "texto": "El temor, efectivamente, no tiene como base el miedo, sino la obediencia: y la prueba del temor es la complacencia.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_10.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Sal 128,1 (Vg 127)",
+      "autor": "San Hilario de Poitiers",
+      "obra": "Tratado sobre el salmo 127",
+      "ref": "1-3",
+      "texto": "El temor de Dios tiene que ser aprendido, puesto que se enseña.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/CUA_PAR_SEMANA_02.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Sal 133,1 (Vg 132)",
+      "autor": "San Hilario de Poitiers",
+      "obra": "Tratado sobre el salmo 132",
+      "ref": "(PLS 1, 244-245)",
+      "texto": "Se los llama hermanos porque la caridad los hace concordes en un solo querer.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_06.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Sal 145,3 (Vg 144)",
+      "autor": "San Agustín",
+      "obra": "Confesiones",
+      "ref": "I,1,1 (CSEL 33, 1)",
+      "texto": "[…] nuestro corazón no halla sosiego hasta que descansa en ti.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_17.htm",
+      "nota": "Las Confesiones se abren con este versículo: «Grande eres, Señor, y muy digno de alabanza». Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Sal 147,2 (Vg 146)",
+      "autor": "San Agustín",
+      "obra": "Comentario sobre el salmo 146",
+      "ref": "4-5",
+      "texto": "Existe una Jerusalén eterna en los cielos, en la que también los ángeles son ciudadanos.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_11.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Sal 148",
+      "autor": "San Agustín",
+      "obra": "Comentario sobre el salmo 148",
+      "ref": "1-2",
+      "texto": "Toda nuestra vida presente debe discurrir en la alabanza de Dios.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/PAS_IMPAR_05.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Sal 148",
+      "autor": "San Agustín",
+      "obra": "Comentario sobre el salmo 148",
+      "ref": "1-2 (CCL 40, 2165-2166)",
+      "texto": "Dejas de alabar a Dios cuando te apartas de la justicia y de lo que a él le place.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_14.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
       "pasaje": "Sal 149,1",
       "autor": "San Agustín",
       "obra": "Sermón 34",
@@ -611,12 +711,12 @@
       "nota": "Sermón sobre «Cantad al Señor un cántico nuevo». Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
-      "pasaje": "Sal 22,17-19 (Vg 21)",
+      "pasaje": "Sal 149,2",
       "autor": "San Agustín",
-      "obra": "Sermón 22",
-      "ref": "1",
-      "texto": "Todo se escribió como ya ocurrido, mientras se anuncia de antemano el suceso futuro.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/CUA_IMPAR_SEMANA_05.htm",
+      "obra": "Comentario sobre el salmo 149",
+      "ref": "6",
+      "texto": "El que nos hizo es el mismo que nos gobierna; de aquí que se nos llame cristianos, porque él es Cristo.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_13.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     }
   ]

@@ -13,6 +13,9 @@
       "tema": "El ángel Rafael: acompañante e intercesor",
       "fuerza": "Apoyo convergente",
       "nivel": "complementario",
+      "temas": [
+        "santos"
+      ],
       "objecion": "Los protestantes aceptan que los ángeles son «espíritus servidores» (Heb 1,14), pero rechazan que se les pida ayuda o que se hable de su intercesión: la Biblia manda orar solo a Dios y Col 2,18 condena el «culto a los ángeles». Además, Tobías no es canónico para ellos.",
       "respuesta": "En el relato, el arcángel Rafael, bajo aspecto humano, acompaña a Tobías y lo protege durante el viaje (5,4-22; «un buen ángel lo acompañará», 5,22), y al final se revela: «cuando tú y Sara orabais, yo presentaba el memorial de vuestra oración ante la gloria del Señor… Yo soy Rafael, uno de los siete ángeles que están siempre presentes y tienen entrada ante la gloria del Señor» (12,12.15). Es un testimonio, anterior a Cristo, de la creencia de que los ángeles presentan a Dios las oraciones de los hombres. Hay paralelos en libros canónicos: el ángel que ofrece con incienso «las oraciones de todos los santos» ante Dios (Ap 8,3-4), el ángel de Yahvé que intercede (Zac 1,12) y los ángeles que «ven continuamente el rostro de mi Padre» (Mt 18,10); y Heb 1,14 los llama «espíritus servidores enviados para servir a los que van a heredar la salvación». De ahí la doctrina de los ángeles custodios (CIC 336). Pedir su ayuda es oración de petición dirigida a quien Dios envía, no adoración (CIC 328-336).",
       "apoyo": "Zac 1,12; Sal 91,11-12; Mt 18,10; Hch 12,15; Heb 1,14; Ap 5,8; 8,3-4; CIC 328-336.",
@@ -34,6 +37,9 @@
       "tema": "Oración, ayuno y limosna",
       "fuerza": "Apoyo convergente",
       "nivel": "complementario",
+      "temas": [
+        "penitencia"
+      ],
       "objecion": "Los protestantes aceptan la limosna como fruto de la fe, pero rechazan que «libre de la muerte» y «purifique de todo pecado» (Tob 4,10; 12,9): sería atribuirle un valor expiatorio contrario a la suficiencia del sacrificio de Cristo. Tobías no es canónico para ellos.",
       "respuesta": "Tobit exhorta a su hijo: «haz limosna con tus bienes… la limosna libra de la muerte y no deja caer en las tinieblas» (4,7-11), y Rafael dice: «mejor es la oración con ayuno y la limosna con justicia… la limosna libra de la muerte y purifica de todo pecado» (12,8-9). Aquí aparece la tríada de oración, ayuno y limosna que Jesús toma como las tres obras de piedad (Mt 6,1-18) y que la Iglesia propone en Cuaresma. Hay paralelos canónicos: «con amor y fidelidad se expía la culpa» (Prov 16,6), «redime tus pecados con obras de justicia» (Dan 4,24), «dad limosna y todo será puro para vosotros» (Lc 11,41), «el amor cubre multitud de pecados» (1 Pe 4,8), y el tesoro en el cielo (Mt 6,19-21; cf. Tob 4,9). La Iglesia no atribuye a la limosna un valor independiente de Cristo: es participación en su obra, expresión de caridad y práctica de penitencia (CIC 1434, 1438 y 2447). Policarpo ya cita Tob 4,10 («la limosna libra de la muerte») en su carta a los filipenses (10,2).",
       "apoyo": "Mt 6,1-18; Lc 11,41; Dan 4,24; Prov 16,6; 1 Pe 4,8; san Policarpo, Filipenses 10,2; CIC 1434, 1438 y 2447.",
@@ -48,7 +54,7 @@
           "nota": "La frase final es Tob 4,10 y 12,9: Policarpo cita Tobías hacia el año 110-140."
         },
         {
-          "autor": "Homilía antigua (llamada Segunda carta de Clemente)",
+          "autor": "Homilía de un autor del siglo II (llamada Segunda carta de Clemente)",
           "obra": "A los corintios",
           "ref": "16,4",
           "texto": "Buena es, pues, la limosna como penitencia del pecado; mejor es el ayuno que la oración, y la limosna mejor que ambos. «La caridad cubre la multitud de los pecados».",
@@ -63,6 +69,10 @@
       "tema": "Enterrar a los muertos: una obra de misericordia",
       "fuerza": "Apoyo convergente",
       "nivel": "complementario",
+      "temas": [
+        "moral",
+        "difuntos"
+      ],
       "objecion": "Los protestantes preguntan por qué la Iglesia enumera «enterrar a los muertos» entre las obras de misericordia corporales si Mt 25,31-46 no lo menciona, y citan Mt 8,22 («deja que los muertos entierren a sus muertos»).",
       "respuesta": "Tobit arriesga su vida para enterrar a los israelitas ejecutados por el rey, contra el edicto (1,16-20; 2,3-8), y Dios lo premia: «cuando enterrabas a los muertos, yo estaba contigo» (12,12-13). Fuera de Tobías, la Biblia presenta el entierro como obra piadosa: Abraham compra la cueva de Macpela (Gén 23), José honra a su padre (Gén 50,1-14), José de Arimatea y Nicodemo entierran a Jesús (Mt 27,57-61; Jn 19,38-42) y «unos hombres piadosos» entierran a Esteban y lo lloran (Hch 8,2). La tradición cristiana formó la lista de las obras de misericordia corporales a partir de Mt 25,35-36 y le añadió esta (CIC 2300 y 2447). Mt 8,22 no condena el entierro: Jesús, él mismo enterrado con honor, subraya la urgencia del seguimiento.",
       "apoyo": "Gén 23; 50,1-14; Mt 27,57-61; Jn 19,38-42; Hch 8,2; CIC 2300 y 2447.",

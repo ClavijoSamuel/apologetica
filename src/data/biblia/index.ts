@@ -5,6 +5,46 @@
 const ARCHIVOS = import.meta.glob<{ default: unknown }>('./*.json', { eager: true });
 
 export type Nivel = 'solido' | 'complementario' | 'fragil';
+export type Tema =
+  | 'escritura' | 'iglesia' | 'pedro' | 'sacerdocio' | 'eucaristia' | 'bautismo' | 'penitencia'
+  | 'matrimonio' | 'justificacion' | 'maria' | 'santos' | 'culto' | 'difuntos' | 'cristo' | 'moral';
+
+/** Temas doctrinales, en el orden en que se presentan. */
+export const TEMAS: Record<Tema, { nombre: string; descripcion: string }> = {
+  cristo: { nombre: 'Cristo y la Trinidad', descripcion: 'La divinidad del Hijo, la encarnación y la lectura cristológica del Antiguo Testamento.' },
+  escritura: { nombre: 'Escritura, Tradición y canon', descripcion: 'Sola Scriptura, la Tradición apostólica, la interpretación de la Biblia y los libros deuterocanónicos.' },
+  iglesia: { nombre: 'La Iglesia y su autoridad', descripcion: 'Una Iglesia visible, su unidad, la sucesión apostólica y la autoridad para enseñar.' },
+  pedro: { nombre: 'Pedro y el papado', descripcion: 'El primado de Pedro y su continuidad en la Iglesia.' },
+  sacerdocio: { nombre: 'Sacerdocio y ministerio', descripcion: 'Sacerdocio común y ministerial, obispos, presbíteros y diáconos, celibato.' },
+  eucaristia: { nombre: 'Eucaristía y sacrificio', descripcion: 'La presencia real de Cristo y la misa como sacrificio.' },
+  bautismo: { nombre: 'Bautismo y sacramentos', descripcion: 'Bautismo, bautismo de niños, confirmación, unción de los enfermos y signos sacramentales.' },
+  penitencia: { nombre: 'Penitencia y perdón', descripcion: 'La confesión, la pena temporal, las indulgencias, el ayuno y la limosna.' },
+  justificacion: { nombre: 'Gracia, fe y justificación', descripcion: 'Fe y obras, mérito, libertad humana, perseverancia y salvación.' },
+  maria: { nombre: 'La Virgen María', descripcion: 'Madre de Dios, virginidad perpetua, Inmaculada, Asunción y realeza.' },
+  santos: { nombre: 'Santos, ángeles e intercesión', descripcion: 'La comunión de los santos, su intercesión, los ángeles y las reliquias.' },
+  culto: { nombre: 'Culto, imágenes y liturgia', descripcion: 'Imágenes sagradas, adoración y veneración, liturgia, fiestas y gestos del culto.' },
+  difuntos: { nombre: 'Difuntos y últimas realidades', descripcion: 'El purgatorio, la oración por los difuntos, el juicio y la resurrección.' },
+  matrimonio: { nombre: 'Matrimonio y sexualidad', descripcion: 'Indisolubilidad, divorcio, virginidad consagrada y moral sexual.' },
+  moral: { nombre: 'Moral y vida cristiana', descripcion: 'La ley moral, los mandamientos, los votos y la vida del creyente.' },
+};
+
+/** Preguntas frecuentes que llevan directamente a una ficha. */
+export const PREGUNTAS: { pregunta: string; libro: string; ficha: number }[] = [
+  { pregunta: '¿Fundó Cristo su Iglesia sobre Pedro?', libro: 'mateo', ficha: 1 },
+  { pregunta: '¿Es la Eucaristía el cuerpo de Cristo o un símbolo?', libro: 'juan', ficha: 1 },
+  { pregunta: '¿Repite la misa el sacrificio de la cruz?', libro: 'hebreos', ficha: 1 },
+  { pregunta: '¿Nos salva solo la fe?', libro: 'santiago', ficha: 1 },
+  { pregunta: '¿Basta la Biblia sola?', libro: '2-tesalonicenses', ficha: 1 },
+  { pregunta: '¿Por qué la Biblia católica tiene más libros?', libro: '2-cronicas', ficha: 3 },
+  { pregunta: '¿Por qué confesarse con un sacerdote?', libro: 'juan', ficha: 3 },
+  { pregunta: '¿Está el purgatorio en la Biblia?', libro: '1-corintios', ficha: 1 },
+  { pregunta: '¿Se puede pedir la intercesión de los santos?', libro: 'apocalipsis', ficha: 1 },
+  { pregunta: '¿Tuvo María otros hijos?', libro: 'mateo', ficha: 3 },
+  { pregunta: '¿Prohíbe la Biblia las imágenes?', libro: 'exodo', ficha: 9 },
+  { pregunta: '¿Hay que bautizar a los niños?', libro: 'hechos', ficha: 3 },
+  { pregunta: '¿Por qué llamar «padre» a un sacerdote?', libro: 'mateo', ficha: 6 },
+  { pregunta: '¿Permite Jesús el divorcio?', libro: 'mateo', ficha: 8 },
+];
 /** Texto breve de un Padre de la Iglesia, cotejado con una edición publicada. */
 export interface TextoPadre {
   autor: string; obra: string; ref: string;
@@ -17,6 +57,8 @@ export interface TextoPadre {
 export interface Ficha {
   n: number; pasaje: string; tema: string; fuerza: string; nivel: Nivel;
   objecion: string; respuesta: string; apoyo: string; replica: string;
+  /** Temas doctrinales de la ficha (véase TEMAS), para el índice por temas. */
+  temas?: Tema[];
   padres?: TextoPadre[];
 }
 export interface Libro {

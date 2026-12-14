@@ -3,8 +3,9 @@ import Base from '../../../layouts/Base.astro';
 import Encabezado from '../../../components/Encabezado.astro';
 import Filete from '../../../components/Filete.astro';
 import Fuerza from '../../../components/Fuerza.astro';
-import { LIBROS, NIVELES, type Libro, type Nivel } from '../../../data/biblia';
+import { LIBROS, NIVELES, TEMAS, type Libro, type Nivel } from '../../../data/biblia';
 import { url } from '../../../lib/url';
+import { ubicar, slugAutor } from '../../../lib/biblia-notas';
 
 export function getStaticPaths() {
   return LIBROS.map((libro) => ({ params: { libro: libro.slug }, props: { libro } }));
@@ -27,6 +28,7 @@ const PARTES = [
     <nav class="indice lamina" id="indice" aria-label="Índice de fichas">
       <div class="indice-cab">
         <h2>Índice de fichas</h2>
+        <button type="button" class="todas" aria-pressed="false">Desplegar todas las fichas</button>
         <div class="filtros" role="group" aria-label="Filtrar por alcance del argumento">
           <button type="button" data-nivel="" aria-pressed="true">Todas <span>{libro.fichas.length}</span></button>
           {(Object.keys(NIVELES) as Nivel[]).map((k) => (
@@ -55,10 +57,17 @@ const PARTES = [
             <p class="pasaje">{f.pasaje}</p>
             <h2>{f.tema}</h2>
             <Fuerza nivel={f.nivel} texto={f.fuerza} />
+            {f.temas?.length && <p class="temas-ficha">{f.temas.map((t) => <a href={url(`/biblioteca/biblia-apologetica/temas/${t}`)}>{TEMAS[t].nombre}</a>)}</p>}
           </div>
         </header>
         <div class="partes">
-          {PARTES.map(([k, titulo]) => (
+          <section class="parte objecion">
+            <h3>Objeción</h3>
+            <p>{f.objecion}</p>
+          </section>
+          <details class="mas">
+          <summary>Respuesta católica, fuentes{f.padres?.length ? ', Padres' : ''} y debate</summary>
+          {PARTES.filter(([k]) => k !== 'objecion').map(([k, titulo]) => (
             <section class:list={['parte', k]}>
               <h3>{titulo}</h3>
               <p>{f[k]}</p>
@@ -70,13 +79,14 @@ const PARTES = [
               {f.padres.map((t) => (
                 <figure>
                   <blockquote>«{t.texto}»</blockquote>
-                  <figcaption>{t.autor}, <cite>{t.obra}</cite> {t.ref}{t.url && <> · <a href={t.url} target="_blank" rel="noopener">texto completo</a></>}{t.nota && <span class="nota-padre"> {t.nota}</span>}</figcaption>
+                  <figcaption><a class="autor" href={url(`/biblioteca/biblia-apologetica/padres/${slugAutor(t.autor)}`)}>{t.autor}</a>, <cite>{t.obra}</cite> {t.ref}{t.url && <> · <a href={t.url} target="_blank" rel="noopener">texto completo</a></>}{t.nota && <span class="nota-padre"> {t.nota}</span>}</figcaption>
                 </figure>
               ))}
             </section>
           )}
+          </details>
         </div>
-        <a class="arriba" href="#indice">↑ Índice</a>
+        <p class="pie-ficha">{(() => { const u = ubicar(libro, f.pasaje); return u ? <a href={u.href}>Leer {f.pasaje.split(/ \(|;/)[0]} en la Biblia</a> : null; })()}<a class="arriba" href="#indice">↑ Índice</a></p>
       </article>
     ))}
   </section>
@@ -87,12 +97,12 @@ const PARTES = [
       <section class="contenedor lectura" id="lectura-patristica">
         <div class="seccion-titulo"><span class="etiqueta">Lectura patrística</span><h2>Los Padres leen {libro.libro}</h2><p>Cómo comentaron los Padres de la Iglesia algunos pasajes de este libro, más allá de las cuestiones controvertidas. Traducción propia desde la edición enlazada o citada, salvo los textos tomados de la Liturgia de las Horas.</p></div>
         <ol class="padres lectura-lista">
-          {libro.patristica.map((t) => (
-            <li>
-              <p class="pasaje">{t.pasaje}</p>
+          {libro.patristica.map((t, i) => (
+            <li id={`lectura-${i}`}>
+              <p class="pasaje">{(() => { const u = ubicar(libro, t.pasaje); return u ? <a href={u.href} title="Leer en la Biblia">{t.pasaje}</a> : t.pasaje; })()}</p>
               <figure>
                 <blockquote>«{t.texto}»</blockquote>
-                <figcaption>{t.autor}, <cite>{t.obra}</cite> {t.ref}{t.url && <> · <a href={t.url} target="_blank" rel="noopener">texto completo</a></>}{t.nota && <span class="nota-padre"> {t.nota}</span>}</figcaption>
+                <figcaption><a class="autor" href={url(`/biblioteca/biblia-apologetica/padres/${slugAutor(t.autor)}`)}>{t.autor}</a>, <cite>{t.obra}</cite> {t.ref}{t.url && <> · <a href={t.url} target="_blank" rel="noopener">texto completo</a></>}{t.nota && <span class="nota-padre"> {t.nota}</span>}</figcaption>
               </figure>
             </li>
           ))}
@@ -126,6 +136,16 @@ const PARTES = [
 </Base>
 
 <style>
+  .mas > summary { cursor: pointer; font-family: var(--capitales); font-size: 0.8rem; letter-spacing: 0.08em; color: var(--rubrica); margin: 0.6rem 0; list-style: none; }
+  .mas > summary::before { content: '▸ '; }
+  .mas[open] > summary::before { content: '▾ '; }
+  .mas[open] > summary { margin-bottom: 1rem; }
+  .todas { font-size: 0.85rem; }
+  .autor { color: inherit; text-decoration-color: var(--linea); }
+  .pie-ficha { display: flex; justify-content: space-between; gap: 1rem; margin: 0.8rem 0 0; font-size: 0.95rem; }
+  .pie-ficha .arriba { margin-left: auto; }
+  .temas-ficha { margin: 0.5rem 0 0; display: flex; flex-wrap: wrap; gap: 0.3rem 0.5rem; }
+  .temas-ficha a { font-family: var(--capitales); font-size: 0.64rem; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; border: 1px solid var(--linea); padding: 0.1rem 0.45rem; border-radius: 2px; }
   .indice { max-width: 56rem; margin: 0 auto; }
   .indice-cab { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.8rem; margin-bottom: 0.8rem; }
   .indice h2 { margin: 0; font-size: 1.7rem; }
@@ -176,6 +196,23 @@ const PARTES = [
 </style>
 
 <script>
+  const detalles = () => [...document.querySelectorAll<HTMLDetailsElement>('.ficha details.mas')];
+  const abrirHash = () => {
+    const el = location.hash && document.querySelector(location.hash);
+    const d = el?.closest('.ficha')?.querySelector<HTMLDetailsElement>('details.mas');
+    if (d) d.open = true;
+  };
+  abrirHash();
+  addEventListener('hashchange', abrirHash);
+  addEventListener('beforeprint', () => detalles().forEach((d) => (d.open = true)));
+  const todas = document.querySelector<HTMLButtonElement>('.todas');
+  todas?.addEventListener('click', () => {
+    const abrir = todas.getAttribute('aria-pressed') !== 'true';
+    detalles().forEach((d) => (d.open = abrir));
+    todas.setAttribute('aria-pressed', String(abrir));
+    todas.textContent = abrir ? 'Plegar todas las fichas' : 'Desplegar todas las fichas';
+  });
+
   const botones = [...document.querySelectorAll<HTMLButtonElement>('.filtros button')];
   botones.forEach((b) =>
     b.addEventListener('click', () => {

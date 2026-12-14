@@ -13,6 +13,9 @@
       "tema": "«Toda hermosa eres, amada mía, no hay mancha en ti»",
       "fuerza": "Apoyo convergente (tipología)",
       "nivel": "complementario",
+      "temas": [
+        "maria"
+      ],
       "objecion": "Los protestantes rechazan el dogma de la Inmaculada Concepción (1854) por falta de base bíblica, y consideran que aplicar a María textos del Cantar es una alegoría arbitraria.",
       "respuesta": "El esposo dice a la esposa: «Toda hermosa eres, amada mía, y no hay mancha en ti» (4,7; Vulgata: tota pulchra es, amica mea, et macula non est in te). Pablo usa el mismo lenguaje para la Iglesia, esposa de Cristo, a la que él quiere presentar «sin mancha ni arruga ni nada semejante, sino santa e inmaculada» (Ef 5,27). La tradición vio en María la realización anticipada y perfecta de lo que la Iglesia será al final: por eso la liturgia de la Inmaculada canta el Tota pulchra es, Maria, et macula originalis non est in te. La base bíblica del dogma no es el Cantar, sino el saludo del ángel, «llena de gracia» (Lc 1,28, kecharitoméne), y la enemistad total entre la mujer y la serpiente (Gén 3,15). El Cantar presta el lenguaje.",
       "apoyo": "Gén 3,15; Lc 1,28.42; Ef 5,25-27; Ap 21,2; Pío IX, Ineffabilis Deus (1854); Lumen gentium 65; CIC 490-493 y 773.",
@@ -34,6 +37,9 @@
       "tema": "«Huerto cerrado, fuente sellada»: la virginidad de María",
       "fuerza": "Apoyo convergente (tipología)",
       "nivel": "complementario",
+      "temas": [
+        "maria"
+      ],
       "objecion": "Casi todos los protestantes actuales rechazan la virginidad perpetua de María (aunque Lutero y Zuinglio la afirmaron, y Calvino negó que Mt 1,25 permitiera deducir lo contrario), y sostienen que tuvo otros hijos con José, los «hermanos de Jesús» (Mc 6,3).",
       "respuesta": "«Eres huerto cerrado, hermana mía, esposa; huerto cerrado, fuente sellada» (4,12). San Ambrosio y san Jerónimo aplicaron estas imágenes a la virginidad perpetua de María (Ambrosio, Sobre la formación de la virgen 8,52-57, sobre la puerta cerrada, y 9,58, sobre el huerto cerrado; Jerónimo, Contra Joviniano I,31: «lo que está cerrado y sellado nos recuerda a la madre del Señor, madre y virgen»), junto con la puerta cerrada del Templo por la que solo pasa el Señor (Ez 44,1-2). Es una lectura tipológica que expresa la fe de la Iglesia, no su fundamento. Los fundamentos son: la pregunta de María, «¿cómo será esto, pues no conozco varón?» (Lc 1,34), que no tiene sentido si pensaba tener relaciones con José; que Jesús confíe su madre a Juan desde la cruz (Jn 19,26-27), lo que no se explicaría si tuviera otros hijos; y que los «hermanos» son parientes, como muestra que Santiago y José son hijos de otra María (Mc 15,40; Mt 27,56).",
       "apoyo": "Ez 44,1-2; Mt 1,25; Mc 6,3; 15,40; Lc 1,34; Jn 19,25-27; Gál 1,19; Ambrosio, Sobre la formación de la virgen 8,52-57; Jerónimo, Contra Joviniano I,31; Concilio de Letrán (649), can. 3; CIC 499-501 y 510.",
@@ -55,6 +61,10 @@
       "tema": "«¿Quién es esta que surge como la aurora, bella como la luna, brillante como el sol?»",
       "fuerza": "Apoyo convergente (tipología)",
       "nivel": "complementario",
+      "temas": [
+        "maria",
+        "iglesia"
+      ],
       "objecion": "Los protestantes rechazan la Asunción y la realeza de María, y no aceptan que la mujer de Ap 12 sea María (la interpretan como Israel o la Iglesia).",
       "respuesta": "«¿Quién es esta que surge como la aurora, bella como la luna, refulgente como el sol, terrible como escuadrones en orden?» (6,10). La imagen de la mujer revestida de los astros reaparece en el Apocalipsis: «una mujer vestida del sol, con la luna bajo sus pies y una corona de doce estrellas en la cabeza» (Ap 12,1), que da a luz al Mesías (12,5). La liturgia de la Asunción usa este versículo del Cantar. La mujer de Ap 12 tiene un sentido colectivo (Israel y la Iglesia) y otro personal (la madre del Mesías); la tradición católica sostiene ambos. El Cantar ilustra; la base está en Ap 12 y en la Tradición.",
       "apoyo": "Gén 3,15; Ap 11,19-12,17; Lumen gentium 59 y 68; CIC 966 y 972; Pío XII, Munificentissimus Deus (1950).",
@@ -108,15 +118,6 @@
       "nota": "Las tres acciones corresponden a Proverbios, Eclesiastés y Cantar de los Cantares."
     },
     {
-      "pasaje": "Cant 1,7",
-      "autor": "San Gregorio de Nisa",
-      "obra": "Comentario sobre el Cantar de los Cantares",
-      "ref": "2",
-      "texto": "Te nombro de este modo, porque tu nombre supera cualquier otro nombre y cualquier inteligencia.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_19.htm",
-      "nota": "Sobre «Avísame, amor de mi alma, dónde pastoreas». Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
       "pasaje": "Cant 1,3-4",
       "autor": "San Gregorio de Nisa",
       "obra": "Comentario sobre el Cantar de los Cantares",
@@ -126,6 +127,15 @@
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     },
     {
+      "pasaje": "Cant 1,7",
+      "autor": "San Gregorio de Nisa",
+      "obra": "Comentario sobre el Cantar de los Cantares",
+      "ref": "2",
+      "texto": "Te nombro de este modo, porque tu nombre supera cualquier otro nombre y cualquier inteligencia.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_19.htm",
+      "nota": "Sobre «Avísame, amor de mi alma, dónde pastoreas». Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
       "pasaje": "Cant 2,9",
       "autor": "San Gregorio de Nisa",
       "obra": "Comentario sobre el Cantar de los Cantares",
@@ -133,6 +143,14 @@
       "texto": "De modo que en las «ventanas» vemos prefigurados a los profetas que dan paso a la luz.",
       "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/navidad_par.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Cant 2,10-12",
+      "autor": "San Jerónimo",
+      "obra": "Contra Joviniano",
+      "ref": "I,30 (NPNF II/6, 368)",
+      "texto": "El esposo responde a la esposa y le enseña que ha pasado la sombra de la ley antigua y ha llegado la verdad del Evangelio: «Levántate, amada mía, y ven, que el invierno ha pasado». La tórtola, la más casta de las aves, que habita en lo alto, es figura del Salvador.",
+      "url": "https://ccel.org/ccel/schaff/npnf206"
     },
     {
       "pasaje": "Cant 5,2",

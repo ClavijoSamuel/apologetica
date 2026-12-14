@@ -13,6 +13,9 @@
       "tema": "La sucesión sacerdotal se comprueba",
       "fuerza": "Apoyo convergente",
       "nivel": "complementario",
+      "temas": [
+        "sacerdocio"
+      ],
       "objecion": "Los protestantes sostienen que el ministerio del Nuevo Testamento no se transmite por linaje (el sacerdocio aarónico fue sustituido por el de Cristo: Heb 7,11-12.18) y que la «sucesión apostólica» es de doctrina, no una cadena de personas; esta última sería una construcción posterior.",
       "respuesta": "Israel exigía que el servicio sagrado lo ejerciera quien pudiera demostrar su llamada: los sacerdotes repatriados que no hallaron su registro genealógico fueron excluidos del sacerdocio y de las ofrendas hasta que hubiera un sacerdote que consultara a Dios (Esd 2,59-63; Neh 7,63-65). El principio es que la legitimidad del ministerio no se improvisa: se recibe y se verifica (ver Núm 16-18; Heb 5,4). El Nuevo Testamento no la basa en la sangre, sino en el envío y la imposición de manos: los apóstoles establecen presbíteros (Hch 14,23; Tit 1,5), Pablo recuerda a Timoteo el don recibido por la imposición de sus manos (2 Tim 1,6) y le manda confiar lo recibido «a hombres fieles, capaces de enseñar a otros» (2 Tim 2,2). Los Padres apelan a la sucesión de los obispos desde los apóstoles como criterio de legitimidad (san Clemente Romano, 1 Corintios 42-44; san Ireneo, Contra los herejes III,3,1-3; Tertuliano, Prescripción de los herejes 32). La Iglesia no exige linaje carnal, sino sucesión ministerial (CIC 861-862).",
       "apoyo": "Núm 16-18; 27,15-23; Hch 14,23; 2 Tim 1,6; 2,2; Tit 1,5; san Clemente Romano, 1 Corintios 42-44; san Ireneo, Contra los herejes III,3,1-3; Tertuliano, Prescripción de los herejes 32; Lumen gentium 20; CIC 861-862.",
@@ -33,6 +36,10 @@
       "tema": "La confesión comunitaria y el acto penitencial",
       "fuerza": "Apoyo convergente",
       "nivel": "complementario",
+      "temas": [
+        "penitencia",
+        "culto"
+      ],
       "objecion": "Muchos evangélicos entienden la confesión como un acto personal y directo ante Dios; las fórmulas comunitarias (el acto penitencial, el Confiteor) serían un rito repetitivo. Les extraña, además, confesar los pecados de otros o de los padres (Ez 18,20: el hijo no carga con la culpa del padre).",
       "respuesta": "Esdras, «postrado ante el Templo, confesando y llorando» (10,1), reza en plural: «Dios mío, estoy confuso y avergonzado… nuestras culpas se han acumulado… desde los días de nuestros padres» (9,6-7). La misma forma aparece en Neh 9 (confesión comunitaria dirigida por los levitas), en Dn 9,4-19 («hemos pecado, hemos cometido iniquidad») y en el Sal 106,6 («hemos pecado con nuestros padres»). Es una oración penitencial litúrgica, en la que un solo orante habla en nombre de todos. El acto penitencial de la Misa se inscribe en esa tradición: reconocer la propia culpa y la de la comunidad ante Dios, pidiendo misericordia. Ez 18,20 se refiere a la responsabilidad penal personal; no excluye la solidaridad en la oración (Esd 9; Dn 9) ni en el pecado (Jos 7).",
       "apoyo": "Neh 9; Dn 9,4-19; Sal 106,6; Stg 5,16; 1 Jn 1,9; Misal Romano, acto penitencial; CIC 1430-1439.",
@@ -53,6 +60,9 @@
       "tema": "Matrimonios mixtos y su disolución: un texto difícil",
       "fuerza": "Apoyo indirecto (como argumento a favor de la nulidad)",
       "nivel": "fragil",
+      "temas": [
+        "matrimonio"
+      ],
       "objecion": "Algunos protestantes y críticos citan Esd 10 como prueba de que la Biblia permite, e incluso ordena, disolver matrimonios válidos, en contra de la doctrina católica de la indisolubilidad; y presentan la «nulidad» católica como un divorcio con otro nombre.",
       "respuesta": "Es un texto difícil que no se propone como modelo. Esdras y el pueblo deciden despedir a las mujeres extranjeras y a sus hijos (10,3.44) en aplicación de Dt 7,1-4 (prohibición de casarse con los pueblos cananeos por el riesgo de idolatría) y por el peligro de apostasía de los repatriados. El texto narra la decisión de la comunidad: no dice que Dios la ordenara. En el mismo periodo, Mal 2,14-16 condena la repudiación de la esposa, y el Nuevo Testamento enseña lo contrario: Pablo manda que el creyente no se separe del cónyuge no creyente que consienta en vivir con él (1 Cor 7,12-14). La Iglesia reconoce la validez del matrimonio entre no bautizados y permite el matrimonio con un no bautizado con dispensa (CIC 1633-1637). Algunos ven en Esd 10 una analogía con las uniones prohibidas de Lv 18, pero es débil: las mujeres de Esd 10 estaban casadas legítimamente según su cultura.",
       "apoyo": "Dt 7,1-4; Mal 2,14-16; Mt 19,3-9; 1 Cor 7,12-16; CIC 1633-1637 y 1638-1640.",

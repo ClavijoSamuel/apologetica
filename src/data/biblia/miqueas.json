@@ -13,6 +13,9 @@
       "tema": "«Hasta el tiempo en que dé a luz la que ha de dar a luz»",
       "fuerza": "Apoyo convergente",
       "nivel": "complementario",
+      "temas": [
+        "maria"
+      ],
       "objecion": "Muchos protestantes consideran que la Escritura apenas habla de María y que la devoción católica la ha convertido en una figura central que la Biblia no conoce.",
       "respuesta": "Miqueas anuncia que de Belén saldrá el que ha de gobernar Israel, «cuyos orígenes son de antaño, de tiempos antiguos», y añade: «por eso los abandonará hasta el tiempo en que dé a luz la que ha de dar a luz; entonces el resto de sus hermanos volverá a los hijos de Israel» (5,1-2). Mateo cita el texto de Belén (Mt 2,6). En la profecía del Mesías aparece, de nuevo, la figura de la madre que da a luz, como en Is 7,14 («la virgen concebirá y dará a luz»), en Gén 3,15 (la descendencia de la mujer) y en Ap 12,2.5 (la mujer que da a luz al Mesías). La madre del Mesías forma parte de la profecía mesiánica: no es una añadidura posterior de la piedad (Lumen gentium 55; CIC 489). San Ireneo cita Miq 5,1 y lo relaciona con la Virgen que dio a luz a Cristo, de la estirpe de David (Demostración de la predicación apostólica 63).",
       "apoyo": "Gén 3,15; Is 7,14; 9,5; Miq 5,1-4; Mt 1,23; 2,6; Lc 2,4-7; Gál 4,4; Ap 12,1-5; Lumen gentium 55; CIC 489.",
@@ -33,6 +36,10 @@
       "tema": "«¿Qué pide el Señor de ti? Practicar la justicia, amar la misericordia y caminar humildemente con tu Dios»",
       "fuerza": "Apoyo directo (respuesta)",
       "nivel": "solido",
+      "temas": [
+        "justificacion",
+        "moral"
+      ],
       "objecion": "Este texto se usa en dos direcciones: algunos evangélicos lo citan contra el sacrificio y el culto ritual («¿me presentaré con holocaustos?»); y algunos católicos lo usan como si bastaran las buenas obras éticas para agradar a Dios, cosa que los protestantes critican con razón.",
       "respuesta": "El texto hace una pregunta retórica: «¿Con qué me presentaré ante el Señor?… ¿Con holocaustos, con becerros de un año?… ¿Daré a mi primogénito por mi delito?» (6,6-7). La respuesta: «Hombre, se te ha hecho saber lo que es bueno, lo que el Señor pide de ti: practicar la justicia, amar la misericordia y caminar humildemente con tu Dios» (6,8). Como en Os 6,6, no se suprime el culto, sino que se rechaza la idea de comprar a Dios con ofrendas (y, en el extremo, con el sacrificio de un hijo, práctica pagana). El texto, además, une justicia, misericordia y humildad ante Dios: la vida moral y la relación con Dios no se separan. Jesús lo retoma: «descuidáis lo más importante de la Ley: la justicia, la misericordia y la fe; esto había que practicar, sin descuidar aquello» (Mt 23,23). La última frase («sin descuidar aquello») muestra que Jesús no opone lo uno a lo otro.",
       "apoyo": "1 Sam 15,22; Os 6,6; Miq 6,6-8; Mt 22,37-40; 23,23; Sant 1,27; 2,14-17; CIC 2099-2100 y 2447.",
@@ -77,12 +84,29 @@
   "solidosTitulo": "Los pasajes más útiles",
   "patristica": [
     {
+      "pasaje": "Miq 4,1",
+      "autor": "San Cirilo de Alejandría",
+      "obra": "Comentario sobre el libro del profeta Miqueas",
+      "ref": "3,35-41 (PG 71, 689-705)",
+      "texto": "A nosotros nos interesa Cristo y hemos de considerar sus oráculos como el camino recto.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_12.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
       "pasaje": "Miq 5,1",
-      "autor": "San Justino",
+      "autor": "San Justino Mártir",
       "obra": "Primera Apología",
       "ref": "34",
       "texto": "[Belén es una aldea de Judea] en la que nació Jesucristo, como podéis comprobar también por los registros del censo hecho bajo Cirino.",
       "url": "https://www.newadvent.org/fathers/0126.htm"
+    },
+    {
+      "pasaje": "Miq 5,1 (5,2 en algunas Biblias)",
+      "autor": "San Cirilo de Jerusalén",
+      "obra": "Catequesis",
+      "ref": "11,20 (FC 61, 222)",
+      "texto": "Basta a la piedad saber que Dios tiene un Hijo único, engendrado por naturaleza, que no comenzó a existir al nacer en Belén, sino que es anterior a todos los siglos. Escucha a Miqueas: «Sus orígenes son desde el principio, desde los días de la eternidad».",
+      "nota": "Versión libre del pasaje."
     },
     {
       "pasaje": "Miq 7,18-20",
@@ -91,15 +115,6 @@
       "ref": "7,72",
       "texto": "Fuimos arrojados en Adán, pero recibidos en Cristo.",
       "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/adv_semana_3_IMPAR.htm",
-      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
-    },
-    {
-      "pasaje": "Miq 4,1",
-      "autor": "San Cirilo de Alejandría",
-      "obra": "Comentario sobre el libro del profeta Miqueas",
-      "ref": "3,35-41 (PG 71, 689-705)",
-      "texto": "A nosotros nos interesa Cristo y hemos de considerar sus oráculos como el camino recto.",
-      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_12.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     }
   ]
