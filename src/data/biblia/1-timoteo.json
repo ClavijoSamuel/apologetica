@@ -16,7 +16,23 @@
       "objecion": "Los protestantes sostienen que solo la Escritura es fundamento infalible de la verdad; la Iglesia es la comunidad que la recibe y proclama, pero puede errar.",
       "respuesta": "Pablo escribe a Timoteo para que sepa «cómo hay que comportarse en la casa de Dios, que es la Iglesia del Dios vivo, columna y fundamento (hedráioma) de la verdad» (3,15). En un texto que habla de la Escritura, uno esperaría que fuera ella la «columna de la verdad»; Pablo se lo atribuye a la Iglesia, la comunidad concreta («la casa de Dios») con sus obispos y diáconos, de los que acaba de hablar (3,1-13). La Iglesia sostiene la verdad como una columna sostiene un edificio: la conserva, la proclama y la defiende. Si la Iglesia pudiera perder la verdad del Evangelio, dejaría de ser su columna. Es el fundamento de la indefectibilidad de la Iglesia y de su Magisterio (CIC 171; 2032).",
       "apoyo": "Is 59,21; Mt 16,18; 28,20; Jn 14,16; 16,13; 1 Tim 3,1-15; 6,20; 2 Tim 1,14; Ireneo, Contra las herejías III,4,1 (los apóstoles depositaron en la Iglesia, «como en un rico depósito», todo lo que pertenece a la verdad); Dei Verbum 10; CIC 171, 865-870 y 2032.",
-      "replica": "«La Iglesia es columna de la verdad en cuanto predica la Escritura, que es la verdad». Respuesta: la Iglesia predica la Escritura, sin duda; pero Pablo no dice que sea un altavoz, sino una «columna y fundamento», algo que sostiene y no cae. Y los «fundamentos» de que habla son la casa visible con sus ministros."
+      "replica": "«La Iglesia es columna de la verdad en cuanto predica la Escritura, que es la verdad». Respuesta: la Iglesia predica la Escritura, sin duda; pero Pablo no dice que sea un altavoz, sino una «columna y fundamento», algo que sostiene y no cae. Y los «fundamentos» de que habla son la casa visible con sus ministros.",
+      "padres": [
+        {
+          "autor": "San Ireneo de Lyon",
+          "obra": "Contra las herejías",
+          "ref": "III,4,1",
+          "texto": "Los apóstoles, como un rico en un banco, depositaron en ella [la Iglesia] con toda plenitud todo lo que pertenece a la verdad.",
+          "url": "https://www.newadvent.org/fathers/0103304.htm"
+        },
+        {
+          "autor": "San Ireneo de Lyon",
+          "obra": "Contra las herejías",
+          "ref": "III,24,1",
+          "texto": "Donde está la Iglesia, allí está el Espíritu de Dios; y donde está el Espíritu de Dios, allí está la Iglesia y toda gracia.",
+          "url": "https://www.newadvent.org/fathers/0103324.htm"
+        }
+      ]
     },
     {
       "n": 2,
@@ -49,7 +65,16 @@
       "objecion": "Muchas iglesias evangélicas y congregacionalistas sostienen que en el Nuevo Testamento «obispo» y «presbítero» son la misma cosa, y que no hay una jerarquía de tres grados (obispo, presbítero, diácono), que sería una evolución posterior. Algunos citan 3,2 («el obispo, marido de una sola mujer») contra el celibato.",
       "respuesta": "Las cartas pastorales muestran una estructura ministerial definida: requisitos para el «obispo» (epískopos, 3,1-7) y los diáconos (3,8-13); presbíteros que «presiden» y «se afanan en la predicación y la enseñanza», con derecho a sustento (5,17-18); Timoteo, que juzga acusaciones contra presbíteros (5,19-20) y que no debe «imponer las manos a la ligera» (5,22). Timoteo y Tito ejercen una autoridad sobre los presbíteros de varias comunidades: establecen presbíteros «en cada ciudad» (Tit 1,5). Es cierto que el vocabulario aún no está fijado, y que epískopos y presbýteros a veces se usan para las mismas personas (Tit 1,5-7). Pero ya a comienzos del siglo II, Ignacio de Antioquía describe en todas las Iglesias de Asia un obispo, presbíteros y diáconos (Esmirniotas 8; Magnesios 6). En cuanto a 3,2: exige que el candidato no haya estado casado más de una vez; no obliga a casarse, como muestran Pablo y Timoteo, célibes.",
       "apoyo": "Hch 14,23; 20,17.28; Flp 1,1; 1 Tim 3,1-13; 4,14; 5,17-22; Tit 1,5-9; 1 Clemente 42-44; Ignacio, Esmirniotas 8; Magnesios 6; Tralianos 3; Lumen gentium 20 y 28-29; CIC 1554 y 1577-1580.",
-      "replica": "«Ignacio refleja una evolución posterior, no la estructura apostólica». Respuesta: Ignacio escribe unos 40 años después de las pastorales, a Iglesias fundadas por apóstoles, y presenta el episcopado como algo establecido en todas partes, no como una novedad. Las pastorales ya muestran a Timoteo y Tito con funciones que luego se llamarán episcopales."
+      "replica": "«Ignacio refleja una evolución posterior, no la estructura apostólica». Respuesta: Ignacio escribe unos 40 años después de las pastorales, a Iglesias fundadas por apóstoles, y presenta el episcopado como algo establecido en todas partes, no como una novedad. Las pastorales ya muestran a Timoteo y Tito con funciones que luego se llamarán episcopales.",
+      "padres": [
+        {
+          "autor": "San Clemente Romano",
+          "obra": "Carta a los corintios",
+          "ref": "42,1.4",
+          "texto": "Los apóstoles nos predicaron el Evangelio de parte del Señor Jesucristo […]. Predicando por regiones y ciudades, establecían a sus primicias, después de probarlas por el Espíritu, como obispos y diáconos de los que habían de creer.",
+          "url": "https://www.newadvent.org/fathers/1010.htm"
+        }
+      ]
     }
   ],
   "descartados": [

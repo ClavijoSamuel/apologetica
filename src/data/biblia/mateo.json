@@ -57,7 +57,16 @@
       "objecion": "La mayoría de protestantes actuales (no así Lutero y Zuinglio, que la afirmaron; Calvino negó que Mt 1,25 obligara a deducir lo contrario) rechaza la virginidad perpetua de María: Mt 1,25 («no la conoció hasta que dio a luz») implicaría relaciones después, y Mt 13,55-56 nombra a los «hermanos» de Jesús: Santiago, José, Simón y Judas, y a sus «hermanas».",
       "respuesta": "(1) «Hasta que» (héos hou) indica lo que ocurrió hasta un momento, sin afirmar nada sobre lo que siguió: «Mical no tuvo hijos hasta el día de su muerte» (2 Sam 6,23) no significa que los tuviera después; «yo estoy con vosotros hasta el fin del mundo» (Mt 28,20) tampoco. Mateo quiere subrayar que Jesús no fue concebido por José. (2) «Hermano» en la Biblia designa a parientes cercanos: Lot es llamado «hermano» de Abrahán, aunque era su sobrino (Gén 13,8; 14,14). El arameo y el hebreo no tienen una palabra propia para «primo». (3) Mateo mismo muestra que dos de los «hermanos», Santiago y José, son hijos de otra María, presente en la cruz (Mt 27,56; Mc 15,40). (4) Jesús, al morir, confía su madre al discípulo amado (Jn 19,26-27), cosa incomprensible si tuviera otros hijos que la cuidaran. (5) Nunca se llama a nadie «hijo de María» salvo a Jesús (Mc 6,3: «el hijo de María»).",
       "apoyo": "Gén 13,8; 14,14; 29,15; 2 Sam 6,23; Mt 1,25; 13,55; 27,56; 28,20; Mc 6,3; 15,40; Lc 1,34; Jn 19,25-27; Gál 1,19; Jerónimo, Contra Helvidio (383); Concilio de Letrán (649), can. 3; CIC 499-501 y 510.",
-      "replica": "«Lc 2,7 llama a Jesús \"primogénito\", lo que implica otros hijos». Respuesta: «primogénito» era el título legal del primer hijo, que debía ser consagrado (Éx 13,2), lo hubiera o no después; una inscripción funeraria judía de Tel el-Yahudiya (5 a. C.) habla de una madre que murió al dar a luz a su «primogénito» (inscripción de Arsínoe, Corpus Inscriptionum Iudaicarum II, 1510). Ver la ficha de Éx 13 en el estudio del Éxodo."
+      "replica": "«Lc 2,7 llama a Jesús \"primogénito\", lo que implica otros hijos». Respuesta: «primogénito» era el título legal del primer hijo, que debía ser consagrado (Éx 13,2), lo hubiera o no después; una inscripción funeraria judía de Tel el-Yahudiya (5 a. C.) habla de una madre que murió al dar a luz a su «primogénito» (inscripción de Arsínoe, Corpus Inscriptionum Iudaicarum II, 1510). Ver la ficha de Éx 13 en el estudio del Éxodo.",
+      "padres": [
+        {
+          "autor": "San Jerónimo",
+          "obra": "Sobre la virginidad perpetua de María, contra Helvidio",
+          "ref": "21",
+          "texto": "Creemos que Dios nació de la Virgen, porque lo leemos. Que María se casara después del parto no lo creemos, porque no lo leemos.",
+          "url": "https://www.newadvent.org/fathers/3007.htm"
+        }
+      ]
     },
     {
       "n": 4,
@@ -123,7 +132,16 @@
       "objecion": "Los protestantes rechazan el purgatorio y niegan que exista algún perdón o purificación de pecados después de la muerte.",
       "respuesta": "Jesús dice que la blasfemia contra el Espíritu Santo «no se le perdonará ni en este mundo ni en el venidero» (12,32). La frase supone, de forma implícita, que algunos pecados pueden perdonarse «en el mundo venidero»; si no, la precisión sería superflua. Así lo entendieron Agustín (Ciudad de Dios XXI,24) y Gregorio Magno (Diálogos IV,39), que citan el versículo a propósito de la purificación tras la muerte. Jesús dice también, en una parábola sobre el juicio: «no saldrás de allí hasta que hayas pagado el último céntimo» (5,26), que la tradición leyó en el mismo sentido. Con 1 Cor 3,15 y 2 Mac 12,43-46, estos textos forman la base bíblica de la doctrina de la purificación final (CIC 1031).",
       "apoyo": "Mt 5,25-26; 12,31-32; Lc 12,58-59; 1 Cor 3,12-15; 2 Tim 1,16-18; 2 Mac 12,43-46; Agustín, Ciudad de Dios XXI,24; Gregorio Magno, Diálogos IV,39; CIC 1030-1032.",
-      "replica": "«\"Ni en este mundo ni en el venidero\" es una forma semítica de decir \"nunca\"». Respuesta: es una lectura posible (Mc 3,29 dice «nunca tendrá perdón»), y por eso la ficha es complementaria. Pero la tradición más antigua vio en la frase una indicación de perdón ultraterreno, y la expresión de Mateo, que añade «en el venidero», no tendría por qué existir si no hubiera ninguna posibilidad."
+      "replica": "«\"Ni en este mundo ni en el venidero\" es una forma semítica de decir \"nunca\"». Respuesta: es una lectura posible (Mc 3,29 dice «nunca tendrá perdón»), y por eso la ficha es complementaria. Pero la tradición más antigua vio en la frase una indicación de perdón ultraterreno, y la expresión de Mateo, que añade «en el venidero», no tendría por qué existir si no hubiera ninguna posibilidad.",
+      "padres": [
+        {
+          "autor": "San Agustín",
+          "obra": "La ciudad de Dios",
+          "ref": "XXI,13",
+          "texto": "Unos sufren penas temporales solo en esta vida, otros después de la muerte, otros ahora y entonces.",
+          "url": "https://www.newadvent.org/fathers/120121.htm"
+        }
+      ]
     },
     {
       "n": 10,
@@ -134,7 +152,16 @@
       "objecion": "Casi todos los protestantes rechazan que un sacerdote pueda perdonar pecados: «¿quién puede perdonar pecados sino solo Dios?» (Mc 2,7). El ministro solo puede anunciar el perdón de Dios.",
       "respuesta": "Jesús perdona los pecados al paralítico y los escribas piensan que blasfema (9,2-3). Jesús prueba su poder curándolo: «para que sepáis que el Hijo del hombre tiene poder en la tierra para perdonar pecados…». Y Mateo concluye, con un detalle que no está en Marcos ni en Lucas: «al ver esto, la gente se llenó de temor y glorificaba a Dios, que había dado tal poder a los hombres» (9,8). El plural «a los hombres» es significativo: la comunidad de Mateo ve en el poder de Jesús de perdonar algo que Dios ha dado a la humanidad, es decir, a la Iglesia. Lo confirma Jn 20,21-23: «como el Padre me envió, así os envío yo… a quienes perdonéis los pecados, les quedan perdonados». La objeción de los escribas («solo Dios perdona») es verdadera, y la Iglesia la mantiene: el sacerdote perdona en nombre de Cristo y por su poder (CIC 1441-1442; 1461).",
       "apoyo": "Mt 9,1-8; 16,19; 18,18; Mc 2,1-12; Jn 20,21-23; 2 Cor 2,10; 5,18-20; Sant 5,14-16; Trento, Ses. XIV, cap. 1 y can. 3; CIC 1441-1442 y 1461.",
-      "replica": "«\"A los hombres\" significa que Dios dio ese poder a Jesús, que es hombre». Respuesta: es posible, y por eso la ficha es complementaria; pero Mateo escribe para una comunidad que ya conocía el poder de atar y desatar dado a los apóstoles (16,19; 18,18). El texto clave es Jn 20,23."
+      "replica": "«\"A los hombres\" significa que Dios dio ese poder a Jesús, que es hombre». Respuesta: es posible, y por eso la ficha es complementaria; pero Mateo escribe para una comunidad que ya conocía el poder de atar y desatar dado a los apóstoles (16,19; 18,18). El texto clave es Jn 20,23.",
+      "padres": [
+        {
+          "autor": "San Cipriano de Cartago",
+          "obra": "Sobre los apóstatas (De lapsis)",
+          "ref": "28-29",
+          "texto": "[Algunos], con dolor y sencillez, confiesan esto mismo a los sacerdotes de Dios […]. Que cada uno confiese su pecado mientras aún está en este mundo, mientras su confesión puede ser recibida, mientras la satisfacción y el perdón dados por los sacerdotes son agradables al Señor.",
+          "url": "https://www.newadvent.org/fathers/050703.htm"
+        }
+      ]
     },
     {
       "n": 11,

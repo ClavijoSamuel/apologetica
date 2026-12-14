@@ -16,7 +16,16 @@
       "objecion": "Los protestantes rechazan el dogma de la Inmaculada Concepción (1854): la Biblia no dice que María fuera concebida sin pecado; Rom 3,23 dice que «todos pecaron», y la propia María llama a Dios «mi Salvador» (Lc 1,47). «Llena de gracia» sería una mala traducción de la Vulgata (gratia plena); el griego significaría solo «muy favorecida».",
       "respuesta": "El ángel no llama a María por su nombre, sino con un título: kecharitoméne (1,28), participio perfecto pasivo del verbo charitóo, «colmar de gracia». El perfecto griego indica una acción pasada cuyos efectos permanecen: María ha sido (y sigue estando) colmada de gracia por Dios; es como su nombre propio ante Dios. El verbo solo aparece otra vez en el Nuevo Testamento en Ef 1,6, para la gracia con que Dios nos ha agraciado en el Amado, es decir, la gracia que salva y santifica. La Iglesia no deduce el dogma solo de esta palabra, sino de ella unida a Gén 3,15 (enemistad total entre la mujer y la serpiente) y a la fe constante de la Tradición (Pío IX, Ineffabilis Deus). Y responde a Lc 1,47: María fue redimida, de un modo más sublime, preservándola del pecado en previsión de los méritos de Cristo (CIC 491-492): Dios es su Salvador porque la preservó, como es salvador del que evita caer al pozo tanto como del que saca de él.",
       "apoyo": "Gén 3,15; Lc 1,28.30.42.47; Ef 1,6; Pío IX, Ineffabilis Deus (1854); Lumen gentium 56; CIC 490-493.",
-      "replica": "«Kecharitoméne no prueba la ausencia de pecado desde la concepción». Respuesta: es cierto que la palabra sola no lo dice; por eso la ficha es complementaria. Muestra una plenitud de gracia singular, ya realizada antes de la Anunciación, que la Tradición entendió desde el principio (Eva-María en Justino e Ireneo) y que la Iglesia definió. Sobre Rom 3,23, ver la ficha de Ecl 7,20."
+      "replica": "«Kecharitoméne no prueba la ausencia de pecado desde la concepción». Respuesta: es cierto que la palabra sola no lo dice; por eso la ficha es complementaria. Muestra una plenitud de gracia singular, ya realizada antes de la Anunciación, que la Tradición entendió desde el principio (Eva-María en Justino e Ireneo) y que la Iglesia definió. Sobre Rom 3,23, ver la ficha de Ecl 7,20.",
+      "padres": [
+        {
+          "autor": "San Agustín",
+          "obra": "Sobre la naturaleza y la gracia",
+          "ref": "36,42",
+          "texto": "Hay que exceptuar a la santa Virgen María, sobre la cual, por el honor debido al Señor, no quiero que se plantee ninguna cuestión cuando se trata de pecados.",
+          "url": "https://www.newadvent.org/fathers/1503.htm"
+        }
+      ]
     },
     {
       "n": 2,
@@ -49,7 +58,17 @@
       "objecion": "Reformados y evangélicos leen «en memoria mía» como un simple recuerdo mental de la muerte de Cristo; la Cena sería un memorial simbólico, sin sacrificio ni presencia real, y sin sacerdocio ministerial que la celebre.",
       "respuesta": "«Esto es mi cuerpo, que se entrega por vosotros; haced esto en memoria mía… Esta copa es la nueva alianza en mi sangre, que se derrama por vosotros» (22,19-20). (1) Las palabras «que se entrega» y «que se derrama» están en presente, en un contexto sacrificial: cuerpo entregado y sangre derramada de la alianza (Éx 24,8). (2) «Memoria» (anámnesis) en sentido bíblico no es un mero recuerdo: en la Pascua judía, el memorial (zikkarón, Éx 12,14) hacía presente para cada generación la liberación de Egipto (cf. Dt 16,3). La Eucaristía hace presente el sacrificio de Cristo (CIC 1362-1366). (3) «Haced esto» se dirige a los apóstoles en la Cena: Trento enseña que con estas palabras Cristo los instituyó sacerdotes de la nueva alianza (Ses. XXII, can. 2). El mismo verbo «hacer» (poiéo) se usa en la Septuaginta para «ofrecer» un sacrificio (Éx 29,39; Lv 9,7), aunque esto no es concluyente por sí solo.",
       "apoyo": "Éx 12,14; 24,8; Dt 16,3; Mal 1,11; Lc 22,14-20; 1 Cor 10,16-21; 11,23-29; Heb 13,10; Didaché 14; Trento, Ses. XXII, cap. 1 y cáns. 1-2; CIC 1337, 1341, 1362-1367 y 1566.",
-      "replica": "«\"En memoria mía\" significa \"para acordaros de mí\"». Respuesta: también eso, pero no solo. El trasfondo pascual (Lc 22,15: «he deseado comer esta Pascua con vosotros») da a anámnesis su sentido pleno: un memorial litúrgico que actualiza el acontecimiento. Ver la ficha de Mal 1,11 para el carácter sacrificial y la de Mt 26 para la presencia real."
+      "replica": "«\"En memoria mía\" significa \"para acordaros de mí\"». Respuesta: también eso, pero no solo. El trasfondo pascual (Lc 22,15: «he deseado comer esta Pascua con vosotros») da a anámnesis su sentido pleno: un memorial litúrgico que actualiza el acontecimiento. Ver la ficha de Mal 1,11 para el carácter sacrificial y la de Mt 26 para la presencia real.",
+      "padres": [
+        {
+          "autor": "San Ireneo de Lyon",
+          "obra": "Contra las herejías",
+          "ref": "IV,17,5",
+          "texto": "Tomó el pan […] y dijo: «Esto es mi cuerpo» […], y enseñó la nueva oblación de la nueva alianza, que la Iglesia, recibiéndola de los apóstoles, ofrece a Dios en todo el mundo.",
+          "url": "https://www.newadvent.org/fathers/0103417.htm",
+          "nota": "Ireneo cita a continuación Mal 1,10-11."
+        }
+      ]
     },
     {
       "n": 5,
@@ -60,7 +79,16 @@
       "objecion": "Los protestantes rechazan el primado y, sobre todo, la infalibilidad del Papa: Pedro negó a Jesús, y la historia muestra papas indignos o equivocados.",
       "respuesta": "En la Última Cena Jesús dice: «Simón, Simón, mira que Satanás os ha reclamado para cribaros como trigo (hymâs, a todos vosotros); pero yo he rogado por ti (soû, singular) para que tu fe no desfallezca; y tú, cuando te hayas convertido, confirma a tus hermanos» (22,31-32). El contraste entre el plural y el singular es claro: la prueba es para todos, pero Jesús ora por Pedro en particular, para que su fe no falle, y le encarga sostener la fe de los demás. Jesús sabe que Pedro lo negará (22,34), y aun así le confía la misión: el primado no depende de la santidad de Pedro, sino de la oración de Cristo. El Vaticano I cita este texto al definir la infalibilidad del Papa cuando enseña ex cathedra: es un carisma de «fe que no desfallece» para confirmar a la Iglesia, no una garantía de santidad personal (Pastor aeternus, cap. 4; CIC 891).",
       "apoyo": "Mt 16,18-19; Lc 22,31-34; Jn 21,15-17; Hch 1,15; 2,14; 15,7; Vaticano I, Pastor aeternus, caps. 1 y 4; Lumen gentium 18 y 25; CIC 552-553, 881-882 y 891.",
-      "replica": "«Jesús ora por la fe personal de Pedro, para que no apostate tras la negación». Respuesta: el texto incluye eso, pero va más allá: la fe de Pedro sostenida por Cristo tiene una finalidad para los demás («confirma a tus hermanos»). Y es el único apóstol por el que Jesús declara haber rogado de este modo."
+      "replica": "«Jesús ora por la fe personal de Pedro, para que no apostate tras la negación». Respuesta: el texto incluye eso, pero va más allá: la fe de Pedro sostenida por Cristo tiene una finalidad para los demás («confirma a tus hermanos»). Y es el único apóstol por el que Jesús declara haber rogado de este modo.",
+      "padres": [
+        {
+          "autor": "San Cipriano de Cartago",
+          "obra": "Carta 59 a Cornelio (54 en la edición inglesa)",
+          "ref": "14",
+          "texto": "Se atreven a navegar […] hasta la cátedra de Pedro y la Iglesia principal, de donde nació la unidad sacerdotal.",
+          "url": "https://www.newadvent.org/fathers/050654.htm"
+        }
+      ]
     },
     {
       "n": 6,
@@ -71,7 +99,16 @@
       "objecion": "Los protestantes sostienen que solo la Escritura es palabra de Dios con autoridad vinculante; la enseñanza de los pastores de la Iglesia es palabra humana, que debe juzgarse por la Escritura.",
       "respuesta": "Jesús envía a los setenta y dos y les dice: «Quien a vosotros escucha, a mí me escucha; quien a vosotros rechaza, a mí me rechaza; y quien me rechaza a mí, rechaza al que me envió» (10,16). La palabra de los enviados de Cristo es palabra de Cristo. Pablo lo entiende así: los tesalonicenses acogieron su predicación oral «no como palabra de hombres, sino como lo que es en verdad, palabra de Dios» (1 Tes 2,13). La Iglesia enseña que el Magisterio de los obispos, sucesores de los apóstoles, enseña con la autoridad de Cristo, sin estar por encima de la Palabra de Dios, sino a su servicio (Dei Verbum 10; Lumen gentium 20 y 25; CIC 85-87).",
       "apoyo": "Mt 10,40; 28,18-20; Lc 10,16; Jn 13,20; 20,21; Hch 15,28; 1 Tes 2,13; Dei Verbum 10; Lumen gentium 20 y 25; CIC 85-87 y 862.",
-      "replica": "«La promesa se refería a aquellos discípulos concretos, mientras predicaban el Evangelio de Jesús». Respuesta: la promesa se hace a enviados, y el envío continúa: los apóstoles envían a otros (Hch 13,3; 2 Tim 2,2). Lumen gentium 20 cita este versículo para los obispos como sucesores. Si la promesa hubiera terminado con los apóstoles, la Iglesia habría quedado sin voz autorizada en las controversias del siglo II, cuando el canon aún no estaba fijado."
+      "replica": "«La promesa se refería a aquellos discípulos concretos, mientras predicaban el Evangelio de Jesús». Respuesta: la promesa se hace a enviados, y el envío continúa: los apóstoles envían a otros (Hch 13,3; 2 Tim 2,2). Lumen gentium 20 cita este versículo para los obispos como sucesores. Si la promesa hubiera terminado con los apóstoles, la Iglesia habría quedado sin voz autorizada en las controversias del siglo II, cuando el canon aún no estaba fijado.",
+      "padres": [
+        {
+          "autor": "San Ignacio de Antioquía",
+          "obra": "Carta a los efesios",
+          "ref": "6,1",
+          "texto": "Es claro que debemos mirar al obispo como al Señor mismo.",
+          "url": "https://www.newadvent.org/fathers/0104.htm"
+        }
+      ]
     },
     {
       "n": 7,

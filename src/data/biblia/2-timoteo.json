@@ -49,7 +49,16 @@
       "objecion": "Los protestantes niegan que el Nuevo Testamento contenga ningún ejemplo de oración por los difuntos.",
       "respuesta": "Pablo escribe: «Que el Señor conceda misericordia a la familia de Onesíforo, porque muchas veces me reconfortó y no se avergonzó de mis cadenas… Que el Señor le conceda hallar misericordia ante el Señor en aquel día» (1,16-18). Y al final de la carta saluda «a la familia de Onesíforo» (4,19), no a Onesíforo. Muchos exegetas, también no católicos, consideran probable que Onesíforo hubiera muerto (así, J. N. D. Kelly, A Commentary on the Pastoral Epistles, 1963, a propósito de 2 Tim 1,16-18): Pablo habla de él en pasado, pide misericordia para su familia en el presente y para él «en aquel día», el del juicio. Si es así, Pablo ora por un difunto para que encuentre misericordia en el juicio, como hacía la piedad judía (2 Mac 12,43-46). La Iglesia ora por los difuntos desde los primeros siglos (inscripciones de las catacumbas, Tertuliano, Agustín; CIC 958; 1032).",
       "apoyo": "2 Mac 12,43-46; Mt 12,32; 1 Cor 3,15; 2 Tim 1,16-18; 4,19; Tertuliano, Sobre la corona 3; Agustín, Confesiones IX,13; CIC 958 y 1032.",
-      "replica": "«El texto no dice que Onesíforo hubiera muerto; pudo estar de viaje». Respuesta: es cierto, y por eso la ficha es complementaria. Pero es la lectura más coherente con los tiempos verbales y con el saludo solo a la familia. En cualquier caso, Pablo pide misericordia para él «en aquel día», el del juicio."
+      "replica": "«El texto no dice que Onesíforo hubiera muerto; pudo estar de viaje». Respuesta: es cierto, y por eso la ficha es complementaria. Pero es la lectura más coherente con los tiempos verbales y con el saludo solo a la familia. En cualquier caso, Pablo pide misericordia para él «en aquel día», el del juicio.",
+      "padres": [
+        {
+          "autor": "San Cirilo de Jerusalén",
+          "obra": "Catequesis mistagógicas",
+          "ref": "V,9 (Catequesis 23)",
+          "texto": "[Oramos] también por los santos padres y obispos que se durmieron antes que nosotros, y en general por todos los que entre nosotros han muerto, creyendo que será de grandísimo provecho para las almas.",
+          "url": "https://www.newadvent.org/fathers/310123.htm"
+        }
+      ]
     }
   ],
   "descartados": [
