@@ -118,5 +118,16 @@
       "ficha": 1
     }
   ],
-  "solidosTitulo": "Los pasajes más útiles"
+  "solidosTitulo": "Los pasajes más útiles",
+  "patristica": [
+    {
+      "pasaje": "2 Re 6,1-7",
+      "autor": "San Ireneo de Lyon",
+      "obra": "Contra las herejías",
+      "ref": "V,17,4",
+      "texto": "Como la perdimos por medio de un árbol, por medio de un árbol volvió a manifestarse a todos.",
+      "url": "https://www.newadvent.org/fathers/0103517.htm",
+      "nota": "Ireneo ve en el hierro del hacha que Eliseo hace flotar echando un madero en el Jordán una figura de la Palabra de Dios recuperada por la cruz."
+    }
+  ]
 }

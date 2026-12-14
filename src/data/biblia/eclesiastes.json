@@ -67,5 +67,16 @@
       "ficha": 3
     }
   ],
-  "solidosTitulo": "Los pasajes más útiles"
+  "solidosTitulo": "Los pasajes más útiles",
+  "patristica": [
+    {
+      "pasaje": "Ecl 1–12",
+      "autor": "San Jerónimo",
+      "obra": "Carta 53, a Paulino",
+      "ref": "8",
+      "texto": "Salomón, amante de la paz y del Señor, corrige las costumbres, enseña la naturaleza, une a Cristo y la Iglesia […].",
+      "url": "https://www.newadvent.org/fathers/3001053.htm",
+      "nota": "«Enseña la naturaleza» se refiere al Eclesiastés, que muestra la vanidad de lo creado frente a Dios."
+    }
+  ]
 }

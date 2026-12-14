@@ -60,5 +60,16 @@
       "ficha": 2
     }
   ],
-  "solidosTitulo": "Los pasajes más útiles"
+  "solidosTitulo": "Los pasajes más útiles",
+  "patristica": [
+    {
+      "pasaje": "Os 2,1 (con Rom 9,25-26)",
+      "autor": "San Agustín",
+      "obra": "La ciudad de Dios",
+      "ref": "XVIII,28",
+      "texto": "[Oseas] habla con tanta profundidad que cuesta trabajo penetrar su sentido.",
+      "url": "https://www.newadvent.org/fathers/120118.htm",
+      "nota": "Agustín destaca Os 2,1: «En el lugar donde se les dijo \"no sois mi pueblo\", serán llamados hijos del Dios vivo», como anuncio de la llamada de los gentiles."
+    }
+  ]
 }

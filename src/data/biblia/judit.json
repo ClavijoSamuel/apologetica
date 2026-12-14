@@ -97,5 +97,16 @@
       "ficha": 3
     }
   ],
-  "solidosTitulo": "Los pasajes más útiles"
+  "solidosTitulo": "Los pasajes más útiles",
+  "patristica": [
+    {
+      "pasaje": "Jdt 8; 13",
+      "autor": "San Jerónimo",
+      "obra": "Carta 54, a Furia",
+      "ref": "16",
+      "texto": "En el libro de Judit (si alguno opina que debe recibirse como canónico) leemos de una viuda […]. Reconozco la cabeza de Holofernes, que ella se llevó del campamento enemigo.",
+      "url": "https://www.newadvent.org/fathers/3001054.htm",
+      "nota": "Jerónimo deja abierta la cuestión de su canonicidad, que los concilios de Hipona (393) y Cartago (397) resolvieron incluyéndolo en la lista de los libros sagrados."
+    }
+  ]
 }

@@ -113,5 +113,16 @@
       "ficha": 4
     }
   ],
-  "solidosTitulo": "Los pasajes más útiles"
+  "solidosTitulo": "Los pasajes más útiles",
+  "patristica": [
+    {
+      "pasaje": "Jr 31,31-34",
+      "autor": "San Justino",
+      "obra": "Diálogo con Trifón",
+      "ref": "11",
+      "texto": "[Cristo] es la nueva ley y la nueva alianza.",
+      "url": "https://www.newadvent.org/fathers/01282.htm",
+      "nota": "Justino cita a continuación la promesa de Jr 31,31: «Mirad que llegan días, dice el Señor, en que haré una alianza nueva con la casa de Israel»."
+    }
+  ]
 }

@@ -52,5 +52,16 @@
       "ficha": 2
     }
   ],
-  "solidosTitulo": "Los pasajes más útiles"
+  "solidosTitulo": "Los pasajes más útiles",
+  "patristica": [
+    {
+      "pasaje": "2 Jn 1-13",
+      "autor": "Eusebio de Cesarea",
+      "obra": "Historia eclesiástica",
+      "ref": "III,25,3",
+      "texto": "Entre los escritos discutidos, que sin embargo son reconocidos por muchos, están la llamada carta de Santiago, la de Judas, la segunda de Pedro y las llamadas segunda y tercera de Juan.",
+      "url": "https://www.newadvent.org/fathers/250103.htm",
+      "nota": "Hacia el año 325, algunos libros del Nuevo Testamento seguían siendo discutidos en ciertas Iglesias: el canon se fija por la recepción de la Iglesia."
+    }
+  ]
 }

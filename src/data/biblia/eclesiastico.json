@@ -114,5 +114,16 @@
       "ficha": 4
     }
   ],
-  "solidosTitulo": "Los pasajes más sólidos"
+  "solidosTitulo": "Los pasajes más sólidos",
+  "patristica": [
+    {
+      "pasaje": "Eclo 3,30",
+      "autor": "San Cipriano de Cartago",
+      "obra": "Sobre las buenas obras y la limosna",
+      "ref": "2",
+      "texto": "El Espíritu Santo habla en las Sagradas Escrituras y dice: «Con la limosna y la fe se purifican los pecados».",
+      "url": "https://www.newadvent.org/fathers/050708.htm",
+      "nota": "Hacia el año 250, Cipriano cita el Sirácida como palabra del Espíritu Santo en la Escritura."
+    }
+  ]
 }

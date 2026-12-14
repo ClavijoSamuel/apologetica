@@ -114,5 +114,16 @@
       "ficha": 3
     }
   ],
-  "solidosTitulo": "Los pasajes más sólidos"
+  "solidosTitulo": "Los pasajes más sólidos",
+  "patristica": [
+    {
+      "pasaje": "2 Tim 1,2",
+      "autor": "San Juan Crisóstomo",
+      "obra": "Homilías sobre la segunda carta a Timoteo",
+      "ref": "1 (sobre 1,2)",
+      "texto": "Donde el amor no nace de la naturaleza, ha de nacer del mérito de quien es amado.",
+      "url": "https://www.newadvent.org/fathers/230701.htm",
+      "nota": "Sobre el título de «hijo querido» que Pablo da a Timoteo."
+    }
+  ]
 }

@@ -141,5 +141,16 @@
       "ficha": 6
     }
   ],
-  "solidosTitulo": "Los pasajes más útiles"
+  "solidosTitulo": "Los pasajes más útiles",
+  "patristica": [
+    {
+      "pasaje": "Dan 2,34-35.44-45",
+      "autor": "San Hipólito de Roma",
+      "obra": "Sobre Cristo y el Anticristo",
+      "ref": "28",
+      "texto": "La piedra que hiere la tierra y trae el juicio sobre el mundo era Cristo.",
+      "url": "https://www.newadvent.org/fathers/0516.htm",
+      "nota": "Hipólito identifica la cabeza de oro de la estatua con el imperio babilónico."
+    }
+  ]
 }

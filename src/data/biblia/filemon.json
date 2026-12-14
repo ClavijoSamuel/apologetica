@@ -32,5 +32,16 @@
       "ficha": 1
     }
   ],
-  "solidosTitulo": "El pasaje más útil"
+  "solidosTitulo": "El pasaje más útil",
+  "patristica": [
+    {
+      "pasaje": "Flm 10",
+      "autor": "San Ignacio de Antioquía",
+      "obra": "Carta a los efesios",
+      "ref": "1,3",
+      "texto": "[Os he recibido] por medio de Onésimo, hombre de amor inefable y vuestro obispo en la carne.",
+      "url": "https://www.newadvent.org/fathers/0104.htm",
+      "nota": "Algunos estudiosos han propuesto identificar a este Onésimo, obispo de Éfeso hacia el año 110, con el esclavo de Filemón; es una hipótesis, no un dato seguro."
+    }
+  ]
 }

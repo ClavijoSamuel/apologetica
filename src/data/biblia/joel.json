@@ -52,5 +52,24 @@
       "ficha": 2
     }
   ],
-  "solidosTitulo": "Los pasajes más útiles"
+  "solidosTitulo": "Los pasajes más útiles",
+  "patristica": [
+    {
+      "pasaje": "Jl 3,1-5 (2,28-32 en algunas Biblias)",
+      "autor": "San Agustín",
+      "obra": "La ciudad de Dios",
+      "ref": "XVIII,30",
+      "texto": "Tendría que emplear muchas palabras para explicar todo lo que profetiza Joel.",
+      "url": "https://www.newadvent.org/fathers/120118.htm",
+      "nota": "Agustín destaca la promesa «Derramaré mi Espíritu sobre toda carne», que los apóstoles citaron cuando descendió el Espíritu Santo (Hch 2,16-21)."
+    },
+    {
+      "pasaje": "Jl 3,1-2",
+      "autor": "San Jerónimo",
+      "obra": "Carta 53, a Paulino",
+      "ref": "8",
+      "texto": "[Joel anuncia que] el Espíritu Santo se derramará sobre los siervos y las siervas de Dios.",
+      "url": "https://www.newadvent.org/fathers/3001053.htm"
+    }
+  ]
 }

@@ -65,5 +65,15 @@
       "ficha": 2
     }
   ],
-  "solidosTitulo": "Los pasajes más útiles"
+  "solidosTitulo": "Los pasajes más útiles",
+  "patristica": [
+    {
+      "pasaje": "Miq 5,1",
+      "autor": "San Justino",
+      "obra": "Primera Apología",
+      "ref": "34",
+      "texto": "[Belén es una aldea de Judea] en la que nació Jesucristo, como podéis comprobar también por los registros del censo hecho bajo Cirino.",
+      "url": "https://www.newadvent.org/fathers/0126.htm"
+    }
+  ]
 }

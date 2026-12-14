@@ -47,5 +47,16 @@
       "ficha": 1
     }
   ],
-  "solidosTitulo": "Los pasajes más útiles"
+  "solidosTitulo": "Los pasajes más útiles",
+  "patristica": [
+    {
+      "pasaje": "Am 1–2",
+      "autor": "San Jerónimo",
+      "obra": "Carta 53, a Paulino",
+      "ref": "8",
+      "texto": "¿Quién puede hablar adecuadamente de los tres crímenes y los cuatro de Damasco […]?",
+      "url": "https://www.newadvent.org/fathers/3001053.htm",
+      "nota": "Jerónimo subraya la hondura de un profeta que era solo «pastor y cultivador de sicómoros» (Am 7,14)."
+    }
+  ]
 }
