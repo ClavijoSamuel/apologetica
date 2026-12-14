@@ -49,7 +49,17 @@
       "objecion": "Los protestantes responden que los reformadores también acusaron a Roma de haberse convertido en un «Jeroboam» o un Acab, y que la Reforma buscó restaurar el culto verdadero, como Elías. Además, la división del reino «vino de parte de Dios» (12,15.24), como juicio sobre Salomón y Roboam.",
       "respuesta": "Jeroboam, por miedo a perder el reino, rompe la comunión con Jerusalén: erige dos becerros de oro en Betel y Dan (12,28-29), establece santuarios y nombra sacerdotes que no eran levitas (12,31), e instituye una fiesta en un mes «que él había inventado» (12,32-33). Un profeta lo condena (13,1-5), y la expresión «el pecado de Jeroboam» se repite como estribillo de los reyes de Israel (14,16; 15,26; 2 Re 17,21-23). El texto muestra los riesgos de separar el culto de la comunidad central, de improvisar un sacerdocio y de alterar el calendario litúrgico. En clave católica, es una advertencia sobre la unidad (Jn 17,20-23; Ef 4,3-6). Pero la analogía corta en ambos sentidos: los reformadores aplicaron el mismo texto a Roma, y la separación de las tribus fue, según el relato, juicio de Dios. Es una analogía de principio, no una prueba.",
       "apoyo": "1 Re 13,1-5; 14,16; 2 Re 17,21-23; Jn 17,20-23; Ef 4,3-6; san Cipriano, Sobre la unidad de la Iglesia 17-19; Unitatis redintegratio 3; CIC 817-819.",
-      "replica": "«La Reforma buscó purificar, como Elías contra el culto de Acab». Respuesta: Elías no fundó una comunidad nueva: actuó dentro de Israel y llamó a volver (18,21). La discusión real es dónde estaba la fidelidad. La Iglesia reconoce que las divisiones tuvieron culpas de todos (Unitatis redintegratio 3) y que hay verdadera comunión parcial con los hermanos separados."
+      "replica": "«La Reforma buscó purificar, como Elías contra el culto de Acab». Respuesta: Elías no fundó una comunidad nueva: actuó dentro de Israel y llamó a volver (18,21). La discusión real es dónde estaba la fidelidad. La Iglesia reconoce que las divisiones tuvieron culpas de todos (Unitatis redintegratio 3) y que hay verdadera comunión parcial con los hermanos separados.",
+      "padres": [
+        {
+          "autor": "San Agustín",
+          "obra": "La ciudad de Dios",
+          "ref": "XVII,22",
+          "texto": "[Jeroboán] estableció la idolatría en su reino y, con horrible impiedad, sedujo al pueblo, enredándolo con él en el culto a los ídolos.",
+          "url": "https://ccel.org/ccel/schaff/npnf102.iv.XVII.22.html",
+          "nota": "Lo hizo por temor a que el pueblo, al seguir subiendo al templo de Jerusalén, volviera a la casa de David."
+        }
+      ]
     },
     {
       "n": 5,
@@ -116,5 +126,16 @@
       "ficha": 5
     }
   ],
-  "solidosTitulo": "Los pasajes más útiles"
+  "solidosTitulo": "Los pasajes más útiles",
+  "patristica": [
+    {
+      "pasaje": "1 Re 19,9-18",
+      "autor": "San Agustín",
+      "obra": "La ciudad de Dios",
+      "ref": "XVII,22",
+      "texto": "Dios no dejó del todo de reprenderlos por medio de los profetas.",
+      "url": "https://ccel.org/ccel/schaff/npnf102.iv.XVII.22.html",
+      "nota": "Agustín recuerda que, en el reino del norte, Elías y Eliseo siguieron predicando, y que siete mil hombres «no doblaron la rodilla ante Baal»."
+    }
+  ]
 }

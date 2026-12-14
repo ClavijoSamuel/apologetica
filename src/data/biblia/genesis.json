@@ -109,7 +109,17 @@
       "objecion": "No hay una objeción protestante específica: en la defensa de la vida humana, católicos y la mayoría de los evangélicos coinciden. El debate real es con el secularismo (aborto, eutanasia). Atención: Gén 9,6 es también el texto principal de quienes defienden la pena de muerte.",
       "respuesta": "El fundamento de la prohibición del homicidio es la dignidad del hombre «a imagen de Dios» (9,6), la misma de 1,26-27. Se aplica a toda vida humana inocente: Éx 20,13; 23,7; Sal 139,13-16; Jer 1,5; Lc 1,41-44.",
       "apoyo": "CIC 2258 y 2270-2275; san Juan Pablo II, Evangelium vitae (1995). Sobre la pena de muerte, CIC 2267 (redacción de 2018: «inadmisible»).",
-      "replica": "«Gén 9,6 autoriza la pena de muerte». Respuesta: la Iglesia no niega el derecho histórico del Estado, pero enseña hoy que la pena de muerte es inadmisible (CIC 2267, revisado en 2018). Es un dato necesario para leer bien el pasaje."
+      "replica": "«Gén 9,6 autoriza la pena de muerte». Respuesta: la Iglesia no niega el derecho histórico del Estado, pero enseña hoy que la pena de muerte es inadmisible (CIC 2267, revisado en 2018). Es un dato necesario para leer bien el pasaje.",
+      "padres": [
+        {
+          "autor": "Atenágoras de Atenas",
+          "obra": "Súplica en favor de los cristianos",
+          "ref": "35",
+          "texto": "Decimos que las mujeres que usan fármacos para provocar el aborto cometen homicidio y tendrán que dar cuenta a Dios […]; [consideramos] al feto en el seno materno como un ser creado y, por tanto, objeto del cuidado de Dios.",
+          "url": "https://ccel.org/ccel/schaff/anf02.v.ii.xxxv.html",
+          "nota": "Apologista griego, hacia el año 177."
+        }
+      ]
     },
     {
       "n": 8,
@@ -278,6 +288,14 @@
           "texto": "[En una y otra práctica] se venera a los mártires, y por eso la misma ceremonia ha de permitirse.",
           "url": "https://www.newadvent.org/fathers/3010.htm",
           "nota": "Jerónimo rechaza la acusación de idolatría: no se da culto de adoración a las reliquias, sino que se honra a los mártires."
+        },
+        {
+          "autor": "Martirio de Policarpo",
+          "obra": "Carta de la Iglesia de Esmirna",
+          "ref": "17,3; 18,2",
+          "texto": "A él [Cristo], como Hijo de Dios, lo adoramos; a los mártires, como discípulos e imitadores del Señor, los amamos dignamente. […] Recogimos sus huesos, más preciosos que las piedras más finas, [y] el Señor nos concederá celebrar el aniversario de su martirio.",
+          "url": "https://www.newadvent.org/fathers/0102.htm",
+          "nota": "Escrito hacia el año 156: es el testimonio más antiguo de la veneración de reliquias y del culto a los mártires."
         }
       ]
     }

@@ -16,7 +16,17 @@
       "objecion": "Los protestantes no reconocen la unción de los enfermos como sacramento. Muchos evangélicos y pentecostales practican la oración por los enfermos y a veces la unción con aceite, pero como gesto de fe, sin eficacia sacramental; luteranos y reformados la consideraron un rito de la Iglesia antigua ligado al don extraordinario de curación, ya extinguido.",
       "respuesta": "Jesús envía a los Doce de dos en dos, y ellos «predicaban que se convirtieran, expulsaban muchos demonios, ungían con aceite a muchos enfermos y los curaban» (6,12-13). La unción con aceite forma parte de la misión que Jesús confía a los apóstoles. Santiago muestra que la práctica continúa en la Iglesia como un rito ordinario confiado a los presbíteros: «¿Está enfermo alguno de vosotros? Llame a los presbíteros de la Iglesia, que oren sobre él y lo unjan con óleo en el nombre del Señor; la oración de la fe salvará al enfermo, el Señor lo levantará, y si ha cometido pecados, le serán perdonados» (Sant 5,14-15). El rito tiene un ministro (los presbíteros, no cualquier fiel), una materia (el aceite), una palabra (la oración) y un efecto espiritual (perdón de los pecados), además del alivio corporal. Trento enseña que este sacramento fue «insinuado» por Cristo en Mc 6,13 y «promulgado» por Santiago (Ses. XIV, doctrina sobre la extremaunción, cap. 1; CIC 1510-1513).",
       "apoyo": "Mc 6,7-13; 16,18; Lc 10,34; Sant 5,14-15; Hipólito, Tradición apostólica 5 (bendición del óleo); Inocencio I, Carta a Decencio (416), 8; Trento, Ses. XIV, caps. 1-3 sobre la extremaunción y cáns. 1-4; CIC 1499 y 1510-1523.",
-      "replica": "«La unción era una práctica médica (el aceite como medicina, Lc 10,34) o vinculada a los carismas de curación del principio». Respuesta: en Sant 5 la unción se hace «en el nombre del Señor», la hacen los presbíteros (no los que tienen el carisma de curación) y obtiene el perdón de los pecados, cosa que ninguna medicina logra. Es un rito, no una terapia."
+      "replica": "«La unción era una práctica médica (el aceite como medicina, Lc 10,34) o vinculada a los carismas de curación del principio». Respuesta: en Sant 5 la unción se hace «en el nombre del Señor», la hacen los presbíteros (no los que tienen el carisma de curación) y obtiene el perdón de los pecados, cosa que ninguna medicina logra. Es un rito, no una terapia.",
+      "padres": [
+        {
+          "autor": "San Beda el Venerable",
+          "obra": "citado en la Catena Aurea de santo Tomás de Aquino, sobre san Marcos",
+          "ref": "Mc 6,13",
+          "texto": "Es costumbre antigua de la santa Iglesia que los posesos o afligidos por cualquier enfermedad sean ungidos con óleo consagrado por la bendición sacerdotal.",
+          "url": "https://www.ecatholic2000.com/catena/untitled-46.shtml",
+          "nota": "Beda relaciona el pasaje con Sant 5,14-15."
+        }
+      ]
     },
     {
       "n": 2,
@@ -75,7 +85,17 @@
       "objecion": "Reformados y evangélicos ven en las reliquias, los sacramentales (agua bendita, medallas, escapularios) y en tocar imágenes una superstición: Dios actúa directamente por la fe, no a través de objetos.",
       "respuesta": "La mujer con flujos de sangre piensa: «si logro tocar aunque solo sea su manto, quedaré curada», y al tocarlo, se cura; Jesús siente que «había salido de él una fuerza» (5,28-30). Y la gente le traía enfermos para que «les dejara tocar al menos la orla de su manto, y todos los que lo tocaban quedaban curados» (6,56). Dios obra a través de lo material, también de objetos que han estado en contacto con Cristo; y Jesús alaba la fe de la mujer (5,34), no le reprocha la superstición. Lo mismo ocurre con los apóstoles: la sombra de Pedro (Hch 5,15) y los pañuelos y delantales de Pablo, con los que se curaban los enfermos (Hch 19,11-12). Es el fundamento de los sacramentales y de la veneración de reliquias: no tienen poder propio, sino que disponen a recibir la gracia por la oración de la Iglesia y la fe de quien los usa (CIC 1667-1670; 1674).",
       "apoyo": "2 Re 13,20-21; Mc 5,25-34; 6,56; Hch 5,15; 19,11-12; Martirio de Policarpo 18; Trento, Ses. XXV; CIC 1667-1676.",
-      "replica": "«La curación vino de su fe, no del manto (\"tu fe te ha salvado\", 5,34)». Respuesta: la Iglesia no separa la fe del objeto: el objeto es la ocasión querida por Dios para ejercer la fe y recibir la gracia. El poder salió de Jesús, no del manto; pero Jesús quiso actuar al contacto del manto. Lo mismo enseña la Iglesia de las reliquias."
+      "replica": "«La curación vino de su fe, no del manto (\"tu fe te ha salvado\", 5,34)». Respuesta: la Iglesia no separa la fe del objeto: el objeto es la ocasión querida por Dios para ejercer la fe y recibir la gracia. El poder salió de Jesús, no del manto; pero Jesús quiso actuar al contacto del manto. Lo mismo enseña la Iglesia de las reliquias.",
+      "padres": [
+        {
+          "autor": "San Juan Crisóstomo",
+          "obra": "citado en la Catena Aurea de santo Tomás de Aquino, sobre san Marcos",
+          "ref": "Mc 5,34",
+          "texto": "No fue la orla del vestido, sino su disposición interior, lo que la curó.",
+          "url": "https://www.ecatholic2000.com/catena/untitled-45.shtml",
+          "nota": "Los Padres subrayan que el contacto con lo material actúa unido a la fe: el signo no sustituye a la fe ni la fe desprecia el signo."
+        }
+      ]
     }
   ],
   "descartados": [

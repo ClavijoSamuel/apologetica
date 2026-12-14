@@ -71,5 +71,15 @@
       "ficha": 2
     }
   ],
-  "solidosTitulo": "Los pasajes más útiles"
+  "solidosTitulo": "Los pasajes más útiles",
+  "patristica": [
+    {
+      "pasaje": "1 Mac 1–16",
+      "autor": "San Agustín",
+      "obra": "La ciudad de Dios",
+      "ref": "XVIII,36",
+      "texto": "[Los libros de los Macabeos] son tenidos por canónicos, no por los judíos, sino por la Iglesia, a causa de los extremos y admirables padecimientos de algunos mártires.",
+      "url": "https://ccel.org/ccel/schaff/npnf102.iv.XVIII.36.html"
+    }
+  ]
 }
