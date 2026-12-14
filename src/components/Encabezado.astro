@@ -1,12 +1,15 @@
 ---
 /** Encabezado solemne para cada página interior. */
-import corazones from '../assets/sagrados-corazones.webp';
+import { getImage } from 'astro:assets';
+import original from '../assets/sagrados-corazones.webp';
+// La imagen original mide 639 px y se muestra a menos de 160: se sirve reducida (doble densidad)
+const corazones = await getImage({ src: original, width: 300, format: 'webp', quality: 82 });
 interface Props { titulo: string; antetitulo?: string; latin?: string }
 const { titulo, antetitulo, latin } = Astro.props;
 ---
 <section class="encabezado franja">
   <div class="contenedor">
-    <img class="corazones" src={corazones.src} width={corazones.width} height={corazones.height} alt="" />
+    <img class="corazones" src={corazones.src} width={corazones.attributes.width} height={corazones.attributes.height} alt="" />
     {antetitulo && <span class="etiqueta">{antetitulo}</span>}
     <h1>{titulo}</h1>
     {latin && <p class="latin">{latin}</p>}

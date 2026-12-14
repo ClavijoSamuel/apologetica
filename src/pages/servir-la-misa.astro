@@ -34,6 +34,7 @@ import Encabezado from '../components/Encabezado.astro';
       <div class="g-escena">
         <div class="g-lienzo" id="g-lienzo">
           <canvas id="g-canvas" aria-label="Escena de la iglesia: el altar, el sacerdote y tú, el monaguillo"></canvas>
+          <div class="g-preparando" id="g-preparando" role="status" hidden>Preparando la iglesia…</div>
         </div>
         <aside class="g-panel" aria-label="Objetivo y avisos">
           <p class="g-etq">Ahora</p>
@@ -59,7 +60,17 @@ import Encabezado from '../components/Encabezado.astro';
   <p class="contenedor g-creditos">Rostros de los personajes a partir de «Infinite, 3D Head Scan» de Lee Perry-Smith (Infinite Realities), <a href="https://creativecommons.org/licenses/by/3.0/deed.es">CC BY 3.0</a>. Motor 3D: three.js.</p>
 </div>
 
-<script>import '../scripts/misa3d/index.js';</script>
+<script>
+  // El motor 3D pesa (three.js): se descarga aparte, en segundo plano cuando la página ya está quieta,
+  // o al pulsar «Comenzar» si aún no había llegado. Con ?graficos=2d no se descarga.
+  let carga: Promise<unknown> | null = null;
+  const cargar3d = () => (carga ||= import('../scripts/misa3d/index.js'));
+  (window as any).__cargar3d = cargar3d;
+  if (!/[?&]graficos=2d/.test(location.search)) {
+    const ocioso = (window as any).requestIdleCallback || ((f: () => void) => setTimeout(f, 1500));
+    addEventListener('load', () => ocioso(() => { cargar3d(); }, { timeout: 4000 }));
+  }
+</script>
 <script is:inline src="/apologetica/juego-misa.js" defer></script>
 </Base>
 
@@ -77,6 +88,8 @@ import Encabezado from '../components/Encabezado.astro';
 .pg-game .g-pts { font-family: var(--capitales); letter-spacing: 0.08em; color: var(--burdeos); }
 .pg-game .g-mini { font: inherit; font-size: 0.85rem; padding: 0.25rem 0.8rem; border: 1px solid var(--oro); background: var(--papel); color: var(--tinta); cursor: pointer; }
 .pg-game .g-escena { display: grid; grid-template-columns: minmax(0, 1fr) 15.5rem; gap: 0.8rem; align-items: stretch; }
+.pg-game .g-preparando { position: absolute; inset: 0; display: grid; place-items: center; color: #f3e3b4; font-family: var(--capitales); letter-spacing: 0.12em; background: #120a0a; z-index: 3; }
+.pg-game .g-preparando[hidden] { display: none; }
 .pg-game .g-lienzo { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #120a0a; border: 1px solid var(--oro); box-shadow: 0 0 0 3px var(--burdeos-osc, #4a0d17), 0 12px 30px rgba(0, 0, 0, 0.35); overflow: hidden; }
 .pg-game #g-canvas { width: 100%; height: 100%; display: block; touch-action: none; }
 .pg-game .g-lienzo.con-3d #g-canvas { position: absolute; inset: 0; pointer-events: none; }

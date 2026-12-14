@@ -6,7 +6,10 @@ import VideosInicio from '../components/VideosInicio.astro';
 import Tarjeta from '../components/Tarjeta.astro';
 import { SITE } from '../config';
 import { url, fechaLarga } from '../lib/url';
-import corazones from '../assets/sagrados-corazones.webp';
+import { getImage } from 'astro:assets';
+import original from '../assets/sagrados-corazones.webp';
+// La imagen original mide 639 px y se muestra a menos de 160: se sirve reducida (doble densidad)
+const corazones = await getImage({ src: original, width: 320, format: 'webp', quality: 82 });
 
 const hoy = new Date();
 const mes = (d: Date) => d.toLocaleDateString('es-ES', { month: 'short', timeZone: 'UTC' }).replace('.', '').toUpperCase();
@@ -29,7 +32,7 @@ const secciones = [
 <Base>
   <section class="portico franja">
     <div class="contenedor">
-      <img class="corazones" src={corazones.src} width={corazones.width} height={corazones.height} alt="Sagrado Corazón de Jesús e Inmaculado Corazón de María" />
+      <img class="corazones" src={corazones.src} width={corazones.attributes.width} height={corazones.attributes.height} alt="Sagrado Corazón de Jesús e Inmaculado Corazón de María" />
       <div class="hornacina">
         <p class="etiqueta">Apologética católica</p>
         <h1>Dar razón de la esperanza</h1>

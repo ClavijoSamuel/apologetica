@@ -4,13 +4,17 @@ import Encabezado from '../components/Encabezado.astro';
 import Filete from '../components/Filete.astro';
 import Contacto from '../components/Contacto.astro';
 import { SITE } from '../config';
+import { getImage } from 'astro:assets';
+import original from '../assets/samuel.jpg';
+// Se muestra a unos 256 px de ancho: basta una copia de 600 px
+const foto = await getImage({ src: original, width: 600, format: 'jpg', quality: 80 });
 ---
 <Base titulo="Acerca de mí" descripcion="Quién es Samuel Clavijo y cómo contactar con él.">
   <Encabezado titulo="Acerca de mí" antetitulo="Quis sum" latin="Non nobis, Domine, non nobis, sed nomini tuo da gloriam" />
 
   <section class="contenedor perfil">
     <figure class="retrato">
-      <img src={`${import.meta.env.BASE_URL.replace(/\/$/, "")}/img/samuel.jpg`} alt="Samuel Clavijo con traje azul, con el santuario de Covadonga y los Picos de Europa al fondo" width="900" height="1200" decoding="async" />
+      <img src={foto.src} alt="Samuel Clavijo con traje azul, con el santuario de Covadonga y los Picos de Europa al fondo" width={foto.attributes.width} height={foto.attributes.height} decoding="async" />
     </figure>
     <div class="prosa">
       <p class="capitular">Me llamo Samuel Clavijo y soy católico. Desde el canal de YouTube intento explicar y defender la fe de la Iglesia con la Sagrada Escritura, la Tradición y la recta razón, con caridad y sin complejos.</p>

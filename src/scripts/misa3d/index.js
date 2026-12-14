@@ -9,6 +9,46 @@ import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import * as TX from './texturas.js';
 import { construirIglesia, alturaSuelo, M } from './iglesia.js';
 import { persona, objeto, cargarCabeza } from './personas.js';
+import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
+
+// Calidad gráfica: «baja» en móviles y equipos modestos, «alta» en ordenadores potentes.
+// Se puede forzar con ?calidad=baja|media|alta. Si el juego va a tirones, baja sola (ver vigilarRitmo).
+function elegirCalidad() {
+  const pedida = (location.search.match(/[?&]calidad=(baja|media|alta)/) || [])[1];
+  if (pedida) return pedida;
+  const movil = window.matchMedia && window.matchMedia('(hover: none)').matches;
+  const nucleos = navigator.hardwareConcurrency || 4, memoria = navigator.deviceMemory || 8;
+  if (movil || nucleos <= 4 || memoria <= 4) return 'baja';
+  return nucleos > 6 ? 'alta' : 'media';
+}
+
+// Une en una sola malla todas las piezas fijas de la iglesia que comparten material:
+// cientos de cajas y molduras pasan a unas pocas decenas de llamadas de dibujo.
+function fusionarFijos(escena, desde) {
+  const grupos = new Map(), quitar = [];
+  escena.updateMatrixWorld(true);
+  escena.children.slice(desde).forEach(raiz => raiz.traverse(o => {
+    if (!o.isMesh || o.isInstancedMesh || o.isSkinnedMesh || Array.isArray(o.material) || o.material.transparent || !o.visible) return;
+    const g = o.geometry, attrs = Object.keys(g.attributes).sort().join(',');
+    if (g.groups.length || g.morphAttributes.position) return;
+    const k = o.material.uuid + '|' + o.castShadow + o.receiveShadow + '|' + attrs + '|' + !!g.index;
+    if (!grupos.has(k)) grupos.set(k, []);
+    grupos.get(k).push(o);
+  }));
+  let antes = 0, despues = 0;
+  grupos.forEach(lista => {
+    antes += lista.length;
+    if (lista.length < 2) { despues++; return; }
+    const geos = lista.map(o => o.geometry.clone().applyMatrix4(o.matrixWorld));
+    const g = mergeGeometries(geos, false); geos.forEach(x => x.dispose());
+    if (!g) { despues += lista.length; return; }
+    const m = new THREE.Mesh(g, lista[0].material); m.castShadow = lista[0].castShadow; m.receiveShadow = lista[0].receiveShadow;
+    m.matrixAutoUpdate = false; escena.add(m); despues++;
+    lista.forEach(o => quitar.push(o));
+  });
+  quitar.forEach(o => { o.removeFromParent(); o.geometry.dispose(); });
+  return { antes, despues };
+}
 
 // Del plano del juego (960 × 540) al mundo (metros)
 export function aX(x) { return (x - 480) / 48; }
@@ -18,16 +58,17 @@ function angulo(a, b, t) { let d = b - a; while (d > Math.PI) d -= Math.PI * 2; 
 
 let R = null; // estado del motor
 
-function init(contenedor) {
+function init(contenedor, sinReflejos) {
   if (R) { contenedor.prepend(R.renderer.domElement); resize(); return true; }
   let renderer;
+  const CAL = elegirCalidad(), ALTA = CAL === 'alta', BAJA = CAL === 'baja';
   try { renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' }); } catch (e) { return false; }
   if (!renderer.getContext()) return false;
+  // Comprobar errores de los sombreadores obliga a esperar a cada uno: solo en desarrollo
+  renderer.debug.checkShaderErrors = !!import.meta.env.DEV;
   renderer.domElement.className = 'g-3d';
-  const movil = window.matchMedia && window.matchMedia('(hover: none)').matches;
-  const ALTA = !movil && (navigator.hardwareConcurrency || 4) > 4;
-  renderer.setPixelRatio(Math.min(ALTA ? 1.5 : 1.25, window.devicePixelRatio || 1));
-  renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  renderer.setPixelRatio(Math.min(ALTA ? 1.5 : BAJA ? 1 : 1.25, window.devicePixelRatio || 1));
+  renderer.shadowMap.enabled = true; renderer.shadowMap.type = BAJA ? THREE.PCFShadowMap : THREE.PCFSoftShadowMap;
   renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.08;
   contenedor.prepend(renderer.domElement);
 
@@ -49,21 +90,25 @@ function init(contenedor) {
   escena.add(sol, sol.target);
   const relleno = new THREE.DirectionalLight(0xffc896, 0.8); relleno.position.set(5, 7, 14); escena.add(relleno);
   const foco = new THREE.SpotLight(0xffd8a8, 260, 22, 0.42, 0.7, 2); foco.position.set(0, 10, 3.5); foco.target.position.set(0, 1.2, -1.5);
-  foco.castShadow = true; foco.shadow.mapSize.set(1024, 1024); foco.shadow.bias = -0.0005; escena.add(foco, foco.target);
+  foco.castShadow = !BAJA; foco.shadow.mapSize.set(1024, 1024); foco.shadow.bias = -0.0005; escena.add(foco, foco.target);
   const focoRet = new THREE.SpotLight(0xffc890, 60, 16, 0.5, 0.8, 2); focoRet.position.set(0, 9, 1); focoRet.target.position.set(0, 4.5, -3.6); escena.add(focoRet, focoRet.target);
   const luzVelas = new THREE.PointLight(0xff9a48, 7, 9, 2); luzVelas.position.set(0, 2.6, -1.0); escena.add(luzVelas);
   const luzLampara = new THREE.PointLight(0xff3020, 1.6, 4, 2); escena.add(luzLampara);
   const luzNave = new THREE.PointLight(0xffd0a0, 18, 18, 2); luzNave.position.set(0, 6, 7); escena.add(luzNave);
 
-  cargarCabeza('/apologetica/modelos/');
+  cargarCabeza('/apologetica/modelos/', BAJA);
+  const desde = escena.children.length;
   const din = construirIglesia(escena);
+  const fusion = fusionarFijos(escena, desde);
   luzLampara.position.copy(din.lampara);
   // reflejos: una foto de la iglesia en todas direcciones para el oro, el mármol y el suelo
-  try {
-    const rt = new THREE.WebGLCubeRenderTarget(256, { type: THREE.HalfFloatType });
-    const cc = new THREE.CubeCamera(0.1, 60, rt); cc.position.set(0, 1.6, 1.5); escena.add(cc); cc.update(renderer, escena); escena.remove(cc);
-    escena.environment = pmrem.fromCubemap(rt.texture).texture; escena.environmentIntensity = 0.55;
-  } catch (e) {}
+  const reflejos = () => {
+    try {
+      const rt = new THREE.WebGLCubeRenderTarget(BAJA ? 128 : 256, { type: THREE.HalfFloatType });
+      const cc = new THREE.CubeCamera(0.1, 60, rt); cc.position.set(0, 1.6, 1.5); escena.add(cc); cc.update(renderer, escena); escena.remove(cc);
+      escena.environment = pmrem.fromCubemap(rt.texture).texture; escena.environmentIntensity = 0.55; rt.dispose();
+    } catch (e) {}
+  };
 
   // Llamas y halos (sprites aditivos; el bloom hace el resto)
   const matLlama = new THREE.SpriteMaterial({ map: TX.llama(), color: 0xffffff, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true });
@@ -85,7 +130,7 @@ function init(contenedor) {
     const dir = new THREE.Vector3(z < -3 ? dx * 0.25 : dx * 0.9, -1, z < -3 ? 0.9 : 0.25).normalize();
     m.quaternion.setFromUnitVectors(new THREE.Vector3(0, -1, 0), dir); escena.add(m); haces.push(m);
   });
-  const NP = 500, pp = new Float32Array(NP * 3), pv = [];
+  const NP = BAJA ? 200 : 500, pp = new Float32Array(NP * 3), pv = [];
   for (let i = 0; i < NP; i++) { pp[i * 3] = (Math.random() - 0.5) * 18; pp[i * 3 + 1] = Math.random() * 8; pp[i * 3 + 2] = -3.5 + Math.random() * 9; pv.push(Math.random()); }
   const gp = new THREE.BufferGeometry(); gp.setAttribute('position', new THREE.BufferAttribute(pp, 3));
   const polvo = new THREE.Points(gp, new THREE.PointsMaterial({ map: TX.destello(), size: 0.035, color: 0xffe8c8, transparent: true, opacity: 0.55, depthWrite: false, blending: THREE.AdditiveBlending }));
@@ -121,22 +166,60 @@ function init(contenedor) {
   const haloElev = new THREE.Sprite(new THREE.SpriteMaterial({ map: TX.destello(), color: 0xfff0c0, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0 }));
   haloElev.scale.set(0.45, 0.45, 1); sac.elev.add(haloElev); sac.haloElev = haloElev;
 
-  const composer = new EffectComposer(renderer);
-  composer.addPass(new RenderPass(escena, camara));
-  const bloom = new UnrealBloomPass(new THREE.Vector2(512, 288), 0.3, 0.4, 0.92);
-  if (ALTA) { const ao = new GTAOPass(escena, camara, 800, 450); ao.output = GTAOPass.OUTPUT.Default; ao.blendIntensity = 1.0; ao.updateGtaoMaterial({ radius: 0.35, distanceExponent: 1.5, thickness: 1.0, scale: 1.2 }); composer.addPass(ao); }
-  composer.addPass(bloom);
-  composer.addPass(new OutputPass());
+  // Posproceso (resplandor y oclusión ambiental): solo en calidad media y alta
+  let composer = null, bloom = null, ao = null;
+  if (!BAJA) {
+    composer = new EffectComposer(renderer);
+    composer.addPass(new RenderPass(escena, camara));
+    bloom = new UnrealBloomPass(new THREE.Vector2(512, 288), 0.3, 0.4, 0.92);
+    if (ALTA) { ao = new GTAOPass(escena, camara, 800, 450); ao.output = GTAOPass.OUTPUT.Default; ao.blendIntensity = 1.0; ao.updateGtaoMaterial({ radius: 0.35, distanceExponent: 1.5, thickness: 1.0, scale: 1.2 });
+      // que las llamas, halos, haces y polvo (sin profundidad) no proyecten sombra de oclusión: dejaban cuadros negros
+      ao._overrideVisibility = function () { const cache = this._visibilityCache; this.scene.traverse(o => { if (o.visible && (o.isPoints || o.isLine || o.isSprite || (o.material && !Array.isArray(o.material) && o.material.depthWrite === false))) { o.visible = false; cache.push(o); } }); };
+      composer.addPass(ao); }
+    composer.addPass(bloom);
+    composer.addPass(new OutputPass());
+  }
 
-  R = { reclinatorio, din, renderer, escena, camara, composer, bloom, contenedor, sol, luzVelas, luzLampara, haloLamp, llamas, polvo, pv, anillo, disco, fijos, mon, sac, fieles: [], npc: new Map(), ultimo: 0, camX: 0 };
+  R = { calidad: CAL, brillo: composer ? 1 : 1.7, // sin resplandor (bloom), halos algo más vivos
+     fusion, reflejos, reclinatorio, din, renderer, escena, camara, composer, bloom, ao, contenedor, sol, foco, luzVelas, luzLampara, haloLamp, llamas, polvo, pv, anillo, disco, fijos, mon, sac, fieles: [], npc: new Map(), ultimo: 0, camX: 0, ritmo: { n: 0, suma: 0, desde: 0 } };
+  if (!sinReflejos) reflejos();
   resize();
   return true;
+}
+
+// Versión asíncrona: compila los sombreadores sin bloquear la página (en paralelo si el navegador
+// lo permite) y después hace la foto de reflejos. Devuelve una promesa que resuelve true/false.
+async function initAsync(contenedor) {
+  const nuevo = !R;
+  if (!init(contenedor, true)) return false;
+  if (nuevo) {
+    try { await R.renderer.compileAsync(R.escena, R.camara); } catch (e) {}
+    R.reflejos();
+  }
+  return true;
+}
+
+// Si los primeros segundos van a menos de ~24 imágenes por segundo, quita efectos poco a poco.
+function vigilarRitmo(dt) {
+  const r = R.ritmo;
+  if (r.hecho || dt <= 0 || dt > 1000) return; // > 1 s: pestaña oculta o pausa, no cuenta
+  if (++r.desde < 30) return; // dejar que se asiente
+  r.n++; r.suma += dt;
+  if (r.n < 90) return;
+  const media = r.suma / r.n; r.n = 0; r.suma = 0;
+  if (media < 42) { r.hecho = true; return; }
+  if (R.ao) { R.ao.enabled = false; R.ao = null; return; }
+  if (R.composer) { R.composer = null; R.brillo = 1.7; return; }
+  if (R.foco.castShadow) { R.foco.castShadow = false; return; }
+  const pr = R.renderer.getPixelRatio();
+  if (pr > 0.75) { R.renderer.setPixelRatio(Math.max(0.75, pr - 0.25)); resize(); return; }
+  r.hecho = true;
 }
 
 function resize() {
   if (!R) return;
   const r = R.contenedor.getBoundingClientRect(), w = Math.max(320, Math.round(r.width)), h = Math.round(w * 9 / 16);
-  R.renderer.setSize(w, h, false); R.composer.setSize(w, h);
+  R.renderer.setSize(w, h, false); if (R.composer) R.composer.setSize(w, h);
   R.camara.aspect = w / h; R.camara.updateProjectionMatrix();
 }
 
@@ -153,6 +236,8 @@ function fielesIniciar(ST) {
     const P = persona('fiel', { color: colorHex(q.c), pelo: colorHex(q.pelo), piel: q.piel || 0, estilo: q.sexo === 1 ? 'largo' : (q.sexo === 2 && q.pelo === '#9a9a9a') ? 'calvo' : null, mantilla: q.mantilla ? colorHex(q.mantilla) : null, falda: q.sexo === 1, alto: q.sexo === 1 ? 0.95 : 1.0 + (i % 3) * 0.02 });
     let fx = aX(q.x); if (Math.abs(fx) < 1.15) fx = fx < 0 ? -1.15 : 1.15; q.X3 = fx;
     P.raiz.position.set(fx, 0, (q.fila ? 9.8 : 7.75) + 0.42);
+    // en calidad baja los fieles no proyectan sombra: ahorra cientos de dibujos por imagen
+    if (R.calidad === 'baja') { P.cabeza.userData.sinSombra = true; P.raiz.traverse(o => { o.castShadow = false; }); }
     R.escena.add(P.raiz); R.fieles.push({ q, P });
   });
 }
@@ -171,7 +256,8 @@ function animar(P, mov, dt, t) {
 
 function frame(ST, PASOS, ZONAS, t, info) {
   if (!R) return;
-  const dt = Math.min(50, t - (R.ultimo || t)); R.ultimo = t;
+  const dtReal = t - (R.ultimo || t), dt = Math.min(50, dtReal); R.ultimo = t;
+  vigilarRitmo(dtReal);
   if (R.st !== ST) { R.st = ST; fielesIniciar(ST); R.npc.forEach(n => R.escena.remove(n.P.raiz)); R.npc.clear(); }
 
   // ---- monaguillo ----
@@ -297,11 +383,11 @@ function frame(ST, PASOS, ZONAS, t, info) {
   // ---- luces vivas ----
   R.llamas.forEach((L, k2) => {
     const fl = 1 + Math.sin(t / 85 + L.f) * 0.1 + Math.sin(t / 31 + L.f * 2) * 0.06;
-    L.l.scale.set(0.045 * (2 - fl), 0.1 * fl, 1); L.h.material.opacity = 0.45 * fl;
+    L.l.scale.set(0.045 * (2 - fl), 0.1 * fl, 1); L.h.material.opacity = 0.45 * fl * R.brillo;
   });
   R.luzVelas.intensity = 7 * (1 + Math.sin(t / 90) * 0.05 + Math.sin(t / 37) * 0.04);
   const pulso = 0.85 + Math.sin(t / 420) * 0.1 + Math.sin(t / 97) * 0.05;
-  R.luzLampara.intensity = 1.6 * pulso; R.haloLamp.material.opacity = 0.7 * pulso;
+  R.luzLampara.intensity = 1.6 * pulso; R.haloLamp.material.opacity = 0.7 * pulso * R.brillo;
   const pa = R.polvo.geometry.attributes.position;
   for (let k3 = 0; k3 < pa.count; k3++) {
     let y = pa.getY(k3) - dt * 0.00006 * (0.4 + R.pv[k3]); if (y < 0) y = 8;
@@ -328,7 +414,7 @@ function frame(ST, PASOS, ZONAS, t, info) {
   sa.matPuerta.opacity = sa.matMuro.opacity; sa.matPuerta.depthWrite = sa.matMuro.depthWrite;
   sa.muros.forEach(m => { m.castShadow = sa.matMuro.opacity > 0.9; });
 
-  R.composer.render();
+  if (R.composer) R.composer.render(); else R.renderer.render(R.escena, R.camara);
 }
 
 // Proyección de un punto del juego (x, y en px de 960×540; alto en metros) a coordenadas del lienzo 960×540
@@ -341,5 +427,5 @@ function proyectar(x, y, alto) {
 
 function soportado() { try { const c = document.createElement('canvas'); return !!(c.getContext('webgl2') || c.getContext('webgl')); } catch (e) { return false; } }
 
-window.__render3d = { soportado, init, resize, frame, proyectar, get R() { return R; } };
+window.__render3d = { soportado, init, initAsync, resize, frame, proyectar, get R() { return R; } };
 window.dispatchEvent(new Event('render3d-listo'));
