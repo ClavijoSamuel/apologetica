@@ -1,6 +1,7 @@
 ---
 /** Encabezado solemne para cada página interior. */
 import corazones from '../assets/sagrados-corazones.webp';
+import Remate from './Remate.astro';
 interface Props { titulo: string; antetitulo?: string; latin?: string }
 const { titulo, antetitulo, latin } = Astro.props;
 ---
@@ -12,7 +13,7 @@ const { titulo, antetitulo, latin } = Astro.props;
     {latin && <p class="latin">{latin}</p>}
     <div class="intro"><slot /></div>
   </div>
-  <span class="remate" aria-hidden="true">⚜</span>
+  <Remate />
 </section>
 <style>
   .encabezado { padding: 1.1rem 0; }
