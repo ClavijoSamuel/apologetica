@@ -31,6 +31,14 @@
           "ref": "66",
           "texto": "No los recibimos como pan común ni como bebida común; […] el alimento sobre el que se ha dado gracias con la oración de su palabra es la carne y la sangre de aquel Jesús que se encarnó.",
           "url": "https://bkv.unifr.ch/en/works/cpg-1073a/versions/the-first-apology-of-justin/divisions/67"
+        },
+        {
+          "autor": "San Agustín",
+          "obra": "Sermón 130",
+          "ref": "2",
+          "texto": "Este pan estaba simbolizado por el maná.",
+          "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/PAS_PAR_04.htm",
+          "nota": "Agustín comenta el discurso del pan de vida (Jn 6,31-33.49-51). Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
         }
       ]
     },
@@ -58,6 +66,14 @@
           "ref": "19-21 (SC 25bis, 164-170)",
           "texto": "De ahí has de deducir que el agua no purifica sin la acción del Espíritu.",
           "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_18.htm",
+          "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+        },
+        {
+          "autor": "San Basilio Magno",
+          "obra": "Sobre el Espíritu Santo",
+          "ref": "15,35-36 (PG 32, 130-131)",
+          "texto": "Esto es, pues, lo que significa nacer de nuevo del agua y del Espíritu […]",
+          "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/PAS_IMPAR_04.htm",
           "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
         }
       ]
@@ -260,7 +276,25 @@
       "objecion": "Es una objeción frecuente entre evangélicos: si Jesús es «el camino» y «nadie va al Padre sino por mí» (14,6), acudir a María o a los santos es buscar otro camino.",
       "respuesta": "La Iglesia católica afirma lo mismo que Jn 14,6: Cristo es el único camino al Padre, y nadie se salva sino por él (Hch 4,12; CIC 846). Los santos no son otro camino, sino personas que van por el mismo camino y ayudan a otros a recorrerlo, como lo hace cualquier cristiano que reza por un amigo o le anuncia el Evangelio. Pablo pide constantemente oraciones (Rom 15,30; Ef 6,18-19; 1 Tes 5,25) y se pone como modelo: «sed imitadores míos, como yo lo soy de Cristo» (1 Cor 11,1). Pedirle a un santo que interceda es como pedírselo a un hermano: la oración llega al Padre por Cristo. Toda oración litúrgica de la Iglesia termina «por Jesucristo nuestro Señor».",
       "apoyo": "Jn 14,6; Hch 4,12; Rom 15,30; 1 Cor 11,1; Ef 6,18-19; 1 Tes 5,25; 1 Tim 2,1-5; Sant 5,16; Lumen gentium 49-50 y 62; CIC 846, 956 y 2634-2636.",
-      "replica": "«Una cosa es pedir a un hermano vivo y otra a un muerto». Respuesta: la diferencia no está en el camino, que es el mismo, sino en si los santos difuntos pueden oírnos e interceder. Eso se trata en otras fichas (Lc 16; Ap 5,8; 2 Mac 15; Jr 15,1). Jn 14,6 no excluye la intercesión de nadie."
+      "replica": "«Una cosa es pedir a un hermano vivo y otra a un muerto». Respuesta: la diferencia no está en el camino, que es el mismo, sino en si los santos difuntos pueden oírnos e interceder. Eso se trata en otras fichas (Lc 16; Ap 5,8; 2 Mac 15; Jr 15,1). Jn 14,6 no excluye la intercesión de nadie.",
+      "padres": [
+        {
+          "autor": "San Cirilo de Alejandría",
+          "obra": "Comentario sobre el evangelio de san Juan",
+          "ref": "XI,8 (PG 74, 506-507)",
+          "texto": "Cristo intercede por nosotros como hombre de Dios y reconciliador y mediador de los hombres.",
+          "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/CUA_IMPAR_SEMANA_03.htm",
+          "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+        },
+        {
+          "autor": "San Clemente Romano",
+          "obra": "Carta a los corintios",
+          "ref": "36-38 (Funk 1, 105-109)",
+          "texto": "Jesucristo es, amados hermanos, el camino por el que llegamos a la salvación […]",
+          "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/PAS_PAR_04.htm",
+          "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+        }
+      ]
     },
     {
       "n": 11,
@@ -470,6 +504,15 @@
       "ref": "Sermón 1, 5-7 (PG 56, 297-298)",
       "texto": "Pues Jesús es para nosotros salvación mientras todavía vivimos en el mundo y, además, vida cuando lo abandonamos.",
       "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_25.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Jn 10,7-11",
+      "autor": "San Agustín",
+      "obra": "Sermón 137",
+      "ref": "1-3 (PL 38, 754-756)",
+      "texto": "Pero mientras permanecemos aquí, somos miembros, no desesperemos: seguiremos a nuestra cabeza.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/PAS_IMPAR_04.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     }
   ]
