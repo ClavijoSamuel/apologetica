@@ -24,6 +24,7 @@ verTambien:
     ruta: /biblioteca/biblia-apologetica/santiago#ficha-3
   - texto: "Biblia apologética: tema «Penitencia y perdón»"
     ruta: /biblioteca/biblia-apologetica/temas/penitencia
+temasBiblia: [penitencia]
 ---
 
 La objeción protestante a la confesión sacramental suele formularse así: solo Dios perdona los pecados, el creyente se confiesa directamente con él, y la confesión ante un sacerdote sería una invención medieval, impuesta por el IV Concilio de Letrán (1215). José Miguel Arráiz, en un capítulo de su *Compendio de apologética católica*, examina la base bíblica y la historia del sacramento. Aquí resumimos sobre todo la parte histórica.

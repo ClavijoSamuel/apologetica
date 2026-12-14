@@ -4,6 +4,7 @@ import Encabezado from '../../../../components/Encabezado.astro';
 import Fuerza from '../../../../components/Fuerza.astro';
 import { LIBROS, TEMAS, type Tema } from '../../../../data/biblia';
 import { url } from '../../../../lib/url';
+import { lecturasDeTema } from '../../../../lib/biblia-lecturas';
 
 export function getStaticPaths() {
   return (Object.keys(TEMAS) as Tema[]).map((tema) => ({ params: { tema }, props: { tema } }));
@@ -12,6 +13,7 @@ const { tema } = Astro.props as { tema: Tema };
 const info = TEMAS[tema];
 const grupos = LIBROS.map((libro) => ({ libro, fichas: libro.fichas.filter((f) => f.temas?.includes(tema)) })).filter((g) => g.fichas.length);
 const total = grupos.reduce((n, g) => n + g.fichas.length, 0);
+const lecturas = lecturasDeTema(tema);
 const otros = (Object.keys(TEMAS) as Tema[]).filter((t) => t !== tema);
 ---
 <Base titulo={`${info.nombre} · Biblia Apologética`} descripcion={info.descripcion}>
@@ -19,6 +21,15 @@ const otros = (Object.keys(TEMAS) as Tema[]).filter((t) => t !== tema);
     <p>{info.descripcion}</p>
     <p><a href={url('/biblioteca/biblia-apologetica')}>← Biblia Apologética</a> · {total} {total === 1 ? 'ficha' : 'fichas'} en {grupos.length} {grupos.length === 1 ? 'libro' : 'libros'}</p>
   </Encabezado>
+
+  {lecturas.length > 0 && (
+    <section class="contenedor">
+      <nav class="lecturas" aria-label="Para profundizar">
+        <h2>Para profundizar en esta web</h2>
+        <ul>{lecturas.map((l) => <li><span class="clase">{l.clase}</span> <a href={l.href}>{l.titulo}</a></li>)}</ul>
+      </nav>
+    </section>
+  )}
 
   <section class="contenedor">
     <div class="lamina lista">
@@ -54,6 +65,10 @@ const otros = (Object.keys(TEMAS) as Tema[]).filter((t) => t !== tema);
   .libro li a { display: grid; grid-template-columns: 10rem 1fr; gap: 0.8rem; text-decoration: none; }
   .pas { font-family: var(--capitales); font-size: 0.8rem; letter-spacing: 0.05em; color: var(--oro); }
   .tem { font-size: 1.05rem; }
+  .lecturas { max-width: 52rem; margin: 0 auto 1.6rem; }
+  .lecturas h2 { font-size: 1.3rem; margin: 0 0 0.5rem; }
+  .lecturas ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.3rem; }
+  .lecturas .clase { font-family: var(--capitales); font-size: 0.62rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--tinta-suave); margin-right: 0.35rem; }
   .otros { list-style: none; padding: 0; margin: 0 auto; max-width: 52rem; display: flex; flex-wrap: wrap; gap: 0.5rem 1.2rem; justify-content: center; }
   @media (max-width: 640px) { .libro li { grid-template-columns: 1fr; gap: 0.2rem; } .libro li a { grid-template-columns: 1fr; gap: 0.1rem; } }
 </style>

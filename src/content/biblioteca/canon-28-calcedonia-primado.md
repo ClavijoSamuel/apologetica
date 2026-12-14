@@ -24,6 +24,7 @@ verTambien:
     ruta: /biblioteca/biblia-apologetica/lucas#ficha-5
   - texto: "Biblia apologética: tema «Pedro y el papado»"
     ruta: /biblioteca/biblia-apologetica/temas/pedro
+temasBiblia: [pedro]
 ---
 
 Entre los argumentos históricos contra el primado del papa ocupa un lugar destacado el canon 28 del Concilio de Calcedonia (451). Algunos diccionarios y foros afirman que ese canon puso a Constantinopla «al mismo nivel» que Roma, que los patriarcas quedaron en «perfecta igualdad» y que la ratificación romana nunca fue necesaria. José Miguel Arráiz revisa las actas y la correspondencia del concilio para ver qué ocurrió realmente.

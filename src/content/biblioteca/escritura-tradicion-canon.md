@@ -11,6 +11,7 @@ portada: /img/portadas/escritura-tradicion-canon.jpg
 descarga: /descargas/escritura-tradicion-canon.pdf
 enlace: /descargas/escritura-tradicion-canon.pdf
 etiquetas: [sola Scriptura, Tradición, Magisterio, canon bíblico, deuterocanónicos, protestantismo]
+temasBiblia: [escritura]
 ---
 
 Este tratado de divulgación expone, con la voz de la Tradición y las fuentes a la vista:

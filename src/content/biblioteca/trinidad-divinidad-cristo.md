@@ -11,6 +11,7 @@ portada: /img/portadas/trinidad-divinidad-cristo.jpg
 descarga: /descargas/trinidad-divinidad-cristo.pdf
 enlace: /descargas/trinidad-divinidad-cristo.pdf
 etiquetas: [Trinidad, divinidad de Cristo, Espíritu Santo, Nicea, Testigos de Jehová]
+temasBiblia: [cristo]
 ---
 
 Este tratado de divulgación expone, con la voz de la Tradición y las fuentes a la vista:

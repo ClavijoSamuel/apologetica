@@ -11,6 +11,7 @@ portada: /img/portadas/gracia-justificacion.jpg
 descarga: /descargas/gracia-justificacion.pdf
 enlace: /descargas/gracia-justificacion.pdf
 etiquetas: [justificación, gracia, fe y obras, mérito, protestantismo, Trento]
+temasBiblia: [justificacion]
 ---
 
 Este tratado de divulgación expone, con la voz de la Tradición y las fuentes a la vista:

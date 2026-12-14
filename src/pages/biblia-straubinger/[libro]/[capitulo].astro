@@ -7,6 +7,7 @@ import { libros, pasaje, type Libro } from '../../../lib/biblia';
 import { url } from '../../../lib/url';
 import { notasDe, marcar } from '../../../lib/biblia-notas';
 import { NIVELES } from '../../../data/biblia';
+import { lecturasDeFicha } from '../../../lib/biblia-lecturas';
 
 export function getStaticPaths() {
   const todos = libros.flatMap((l) => l.capitulos.map((c) => ({ l, c })));
@@ -22,6 +23,10 @@ const notasBA = notasDe(l.slug, c.id);
 const html = notasBA.length ? marcar(p.html, l.slug, c.id, notasBA) : p.html;
 const fichasBA = notasBA.filter((n) => n.tipo === 'ficha');
 const padresBA = notasBA.filter((n) => n.tipo === 'padre');
+const lecturasBA = (() => {
+  const vistas = new Set<string>();
+  return fichasBA.flatMap((n) => lecturasDeFicha(n.enlace.match(/biblia-apologetica\/([a-z0-9-]+)#/)?.[1] ?? '', n.ficha!, 3)).filter((x) => !vistas.has(x.href) && vistas.add(x.href)).slice(0, 6);
+})();
 const titulo = l.slug === 'salmos' && c.id !== 'introduccion' ? c.etiqueta : `${l.nombre}${c.id === 'introduccion' ? '' : ` ${c.id}`}`;
 const ruta = (x: Paso) => url(`/biblia-straubinger/${x.l.slug}/${x.c.id}/`);
 const nombre = (x: Paso) => `${x.l.nombre} ${x.c.id === 'introduccion' ? '(introducción)' : x.c.id.toUpperCase()}`;
@@ -57,6 +62,14 @@ const nombre = (x: Paso) => `${x.l.nombre} ${x.c.id === 'introduccion' ? '(intro
                   <p class="ba-autor">{n.padre!.autor}, <cite>{n.padre!.obra}</cite> {n.padre!.ref}</p>
                 </li>
               ))}
+            </ul>
+          </>
+        )}
+        {lecturasBA.length > 0 && (
+          <>
+            <h3>Para profundizar en esta web</h3>
+            <ul class="ba-lecturas">
+              {lecturasBA.map((x) => <li><span class="ba-nivel">{x.clase}</span> <a href={x.href}>{x.titulo}</a></li>)}
             </ul>
           </>
         )}

@@ -255,7 +255,7 @@
         },
         {
           "autor": "San Vicente de Lerins",
-          "obra": "Primer Conmonitorio",
+          "obra": "Conmonitorio",
           "ref": "23 (PL 50, 667-668)",
           "texto": "¿Es posible que se dé en la Iglesia un progreso en los conocimientos religiosos? Ciertamente que es posible, y la realidad es que este progreso se da. […] Pero este progreso sólo puede darse con la condición de que se trate de un auténtico progreso en el conocimiento de la fe, no de un cambio en la misma fe. Lo propio del progreso es que la misma cosa que progresa crezca y aumente, mientras lo característico del cambio es que la cosa que se muda se convierta en algo totalmente distinto.",
           "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_05.htm",
@@ -399,6 +399,14 @@
     {
       "pasaje": "Jn 13,1-15 (lavatorio de los pies)",
       "motivo": "Algunos grupos lo consideran sacramento; la Iglesia lo celebra el Jueves Santo como signo, no como sacramento."
+    },
+    {
+      "pasaje": "Jn 5,39 («Escudriñad las Escrituras»)",
+      "motivo": "Se cita a favor de la sola Scriptura. En griego puede leerse como indicativo («vosotros escrutáis las Escrituras, porque pensáis tener en ellas vida eterna») y Jesús reprocha a sus oyentes que, leyéndolas, no vengan a él (5,40). Es una invitación a reconocer en la Escritura el testimonio sobre Cristo, que la Iglesia hace suya, no una afirmación sobre la suficiencia de la Escritura sola."
+    },
+    {
+      "pasaje": "Jn 19,30 («Todo está cumplido»)",
+      "motivo": "Se usa contra el carácter sacrificial de la misa y contra el purgatorio: si todo está cumplido, nada quedaría por ofrecer ni por purificar. La Iglesia afirma que el sacrificio de la cruz es único y completo; la misa no lo repite, sino que lo hace presente (CIC 1366-1367), y el purgatorio no añade nada a la redención, sino que aplica su fruto (CIC 1030-1032). Véanse las fichas de Heb 7,27; 9,25-28 y 1 Cor 3,10-15."
     }
   ],
   "solidos": [
@@ -467,7 +475,7 @@
     {
       "pasaje": "Jn 1,14",
       "autor": "San Juan Crisóstomo",
-      "obra": "Homilías sobre el Evangelio de san Juan",
+      "obra": "Homilías sobre el evangelio de san Juan",
       "ref": "11,1 (NPNF I/14, 38-39)",
       "texto": "Se hizo Hijo del hombre el que era Hijo propio de Dios, para hacer a los hijos de los hombres hijos de Dios.",
       "url": "https://ccel.org/ccel/schaff/npnf114"
@@ -493,7 +501,7 @@
     {
       "pasaje": "Jn 3,5",
       "autor": "San Justino Mártir",
-      "obra": "Primera apología",
+      "obra": "Primera Apología",
       "ref": "61 (ANF 1, 183)",
       "texto": "Los que creen que lo que enseñamos es verdad son llevados a donde hay agua y son regenerados del mismo modo que nosotros: en el nombre de Dios Padre y Señor de todo, de nuestro Salvador Jesucristo y del Espíritu Santo reciben el baño del agua. Porque Cristo dijo: «Si no nacéis de nuevo, no entraréis en el reino de los cielos».",
       "url": "https://ccel.org/ccel/schaff/anf01"
@@ -501,7 +509,7 @@
     {
       "pasaje": "Jn 3,16",
       "autor": "San Juan Crisóstomo",
-      "obra": "Homilías sobre el Evangelio de san Juan",
+      "obra": "Homilías sobre el evangelio de san Juan",
       "ref": "27,2-3 (NPNF I/14, 95-96)",
       "texto": "«Tanto amó Dios al mundo» muestra la intensidad de ese amor. Inmensa es la distancia: el Inmortal, sin principio ni fin, amó a quienes son polvo y ceniza, cargados de pecados e ingratos. Y no dio un siervo, ni un ángel, ni un arcángel, sino a su Hijo unigénito.",
       "url": "https://ccel.org/ccel/schaff/npnf114"
@@ -545,7 +553,7 @@
     {
       "pasaje": "Jn 6,44",
       "autor": "San Agustín",
-      "obra": "Tratados sobre el evangelio de san Juan",
+      "obra": "Tratados sobre el Evangelio de san Juan",
       "ref": "26,4-6 (CCL 36, 261-263)",
       "texto": "No vayas a creer que eres atraído contra tu voluntad; el alma es atraída también por el amor.",
       "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_12.htm",
@@ -571,7 +579,7 @@
     {
       "pasaje": "Jn 6,55",
       "autor": "San Juan Crisóstomo",
-      "obra": "Homilías sobre el Evangelio de san Juan",
+      "obra": "Homilías sobre el evangelio de san Juan",
       "ref": "47,1 (NPNF I/14, 168)",
       "texto": "Quiere asegurarles que lo dicho no era un enigma ni una parábola, sino que de verdad hay que comer el cuerpo de Cristo.",
       "url": "https://ccel.org/ccel/schaff/npnf114"
@@ -666,7 +674,7 @@
     {
       "pasaje": "Jn 15,17",
       "autor": "San Agustín",
-      "obra": "Tratados sobre el evangelio de san Juan",
+      "obra": "Tratados sobre el Evangelio de san Juan",
       "ref": "87,1 (CCL 36, 543-544)",
       "texto": "Por esta caridad nos amamos mutuamente, por la caridad amamos a Dios.",
       "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/PAS_IMPAR_07.htm",
@@ -675,7 +683,7 @@
     {
       "pasaje": "Jn 15,26-27",
       "autor": "San Agustín",
-      "obra": "Tratados sobre el evangelio de san Juan",
+      "obra": "Tratados sobre el Evangelio de san Juan",
       "ref": "92,1-2 (CCL 36, 555-556)",
       "contexto": "Agustín comenta Jn 15,26-27: el Espíritu dará testimonio de Cristo, y también los discípulos, que estuvieron con él desde el principio. Se refiere a ese testimonio:",
       "texto": "Lo dará el Espíritu Santo, lo daréis también vosotros.",
@@ -735,7 +743,7 @@
     {
       "pasaje": "Jn 21,15-17",
       "autor": "San Juan Crisóstomo",
-      "obra": "Homilías sobre el Evangelio de san Juan",
+      "obra": "Homilías sobre el evangelio de san Juan",
       "ref": "88,1 (NPNF I/14, 331)",
       "texto": "¿Por qué habla de esto con Pedro, dejando a los demás? Porque era el escogido de los apóstoles, la boca de los discípulos y el jefe del grupo. […] Jesús le confía la presidencia sobre sus hermanos.",
       "url": "https://ccel.org/ccel/schaff/npnf114"

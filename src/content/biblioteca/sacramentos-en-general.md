@@ -11,6 +11,7 @@ portada: /img/portadas/sacramentos-en-general.jpg
 descarga: /descargas/sacramentos-en-general.pdf
 enlace: /descargas/sacramentos-en-general.pdf
 etiquetas: [sacramentos, ex opere operato, gracia, liturgia]
+temasBiblia: [bautismo]
 ---
 
 Este tratado de divulgación expone, con la voz de la Tradición y las fuentes a la vista:

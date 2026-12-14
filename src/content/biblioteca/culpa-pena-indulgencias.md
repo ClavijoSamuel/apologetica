@@ -12,6 +12,7 @@ descarga: /descargas/culpa-pena-indulgencias.pdf
 enlace: /descargas/culpa-pena-indulgencias.pdf
 etiquetas: [indulgencias, purgatorio, pena temporal, comunión de los santos]
 destacado: true
+temasBiblia: [penitencia, difuntos]
 ---
 
 Este tratado de divulgación expone, con la voz de la Tradición y las fuentes a la vista:

@@ -11,6 +11,7 @@ portada: /img/portadas/purgatorio-oracion-difuntos.jpg
 descarga: /descargas/purgatorio-oracion-difuntos.pdf
 enlace: /descargas/purgatorio-oracion-difuntos.pdf
 etiquetas: [purgatorio, difuntos, 2 Macabeos, comunión de los santos, protestantismo]
+temasBiblia: [difuntos]
 ---
 
 Este tratado de divulgación expone, con la voz de la Tradición y las fuentes a la vista:

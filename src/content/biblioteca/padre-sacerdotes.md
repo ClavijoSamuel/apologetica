@@ -6,6 +6,7 @@ autor: Samuel Clavijo
 fecha: 2026-12-03
 descripcion: Respuesta a una objeción frecuente a partir de Mateo 23, 9 y del uso que hace el propio Nuevo Testamento de la palabra «padre».
 etiquetas: [objeciones, sacerdocio, Biblia]
+temasBiblia: [sacerdocio]
 ---
 
 *Artículo de ejemplo. Sustituir por un texto de Samuel.*

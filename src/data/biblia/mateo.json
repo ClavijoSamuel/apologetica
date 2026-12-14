@@ -351,6 +351,39 @@
           "nota": "Responde a quien quería esperar al octavo día para bautizar a los recién nacidos."
         }
       ]
+    },
+    {
+      "n": 13,
+      "pasaje": "Mt 19,16-22 (con Mc 10,17-22; Lc 18,18-23; 1 Cor 7,25-35)",
+      "tema": "«Si quieres entrar en la vida, guarda los mandamientos»; «si quieres ser perfecto…»",
+      "fuerza": "Apoyo convergente",
+      "nivel": "complementario",
+      "temas": [
+        "justificacion",
+        "moral"
+      ],
+      "objecion": "Para la teología protestante clásica, la salvación se recibe solo por la fe y las obras son fruto, no condición; y no hay en el Evangelio dos grados de vida cristiana: los «consejos evangélicos» y los votos religiosos (pobreza, castidad, obediencia) serían una invención medieval. Lutero los rechazó en Sobre los votos monásticos (1521).",
+      "respuesta": "Al joven que pregunta qué hacer para tener vida eterna, Jesús responde: «Si quieres entrar en la vida, guarda los mandamientos» (19,17), y enumera los de la segunda tabla. Después añade: «Si quieres ser perfecto, ve, vende lo que tienes, dalo a los pobres, y tendrás un tesoro en el cielo; luego ven y sígueme» (19,21). La respuesta católica ve aquí dos cosas. Primera: la vida eterna no se separa de la obediencia a los mandamientos, vivida en la gracia y la fe en Cristo (Rom 2,6-7; Gál 5,6; Sant 2,24). Segunda: hay una distinción entre lo que se manda a todos («si quieres entrar en la vida») y lo que se propone a quien quiere seguir a Cristo más de cerca («si quieres ser perfecto»). Pablo hace la misma distinción con la virginidad: «no tengo precepto del Señor, sino que doy un consejo» (1 Cor 7,25). De ahí la doctrina de los consejos evangélicos (CIC 1973-1974; 915).",
+      "apoyo": "Mt 19,16-30; 25,31-46; Mc 10,17-31; Lc 18,18-30; Rom 2,6-7; 1 Cor 7,7-8.25-35; Gál 5,6; Sant 2,24; Jerónimo, Contra Vigilancio 15; Trento, Ses. VI, can. 20; Lumen gentium 42-44; CIC 1973-1974.",
+      "replica": "«Jesús pone al joven ante una exigencia imposible para mostrarle que nadie cumple la Ley y que necesita la gracia». Respuesta: la necesidad de la gracia es doctrina católica, pero el texto no presenta los mandamientos como imposibles: Jesús dice «si quieres entrar en la vida, guárdalos», y el joven se va triste no por incapacidad, sino porque «tenía muchos bienes» (19,22). Y la segunda propuesta no se dirige a todos («si quieres ser perfecto»): por eso la Iglesia nunca ha exigido a todos los fieles la pobreza voluntaria.",
+      "padres": [
+        {
+          "autor": "Orígenes",
+          "obra": "citado en la Catena Aurea de santo Tomás de Aquino, sobre san Mateo",
+          "ref": "Mt 19,16-22",
+          "texto": "Quizá estos preceptos bastan para introducir a uno, por así decirlo, en la entrada de la vida; pero ni estos ni otros semejantes bastan para llevarlo a lo más interior de la vida. Y quien quebranta uno de estos mandamientos ni siquiera llegará a la entrada de la vida.",
+          "url": "https://www.ecatholic2000.com/catena/untitled-26.shtml",
+          "nota": "Traducción propia desde la edición inglesa enlazada."
+        },
+        {
+          "autor": "San Jerónimo",
+          "obra": "citado en la Catena Aurea de santo Tomás de Aquino, sobre san Mateo",
+          "ref": "Mt 19,21 (Contra Vigilancio 15)",
+          "texto": "A Vigilancio, que afirma que hacen mejor quienes conservan el uso de sus bienes y reparten de vez en cuando sus rentas a los pobres que quienes venden sus posesiones y las dan de una vez, no le respondo yo, sino Dios: «Si quieres ser perfecto, ve y vende». Lo que tú tanto alabas es el segundo o el tercer grado, que también nosotros admitimos, con tal de recordar que lo primero ha de ponerse delante de lo tercero o lo segundo.",
+          "url": "https://www.ecatholic2000.com/catena/untitled-26.shtml",
+          "nota": "Traducción propia desde la edición inglesa enlazada."
+        }
+      ]
     }
   ],
   "descartados": [
@@ -377,6 +410,10 @@
     {
       "pasaje": "Mt 5,34-37 (no juréis)",
       "motivo": "Ver la ficha de Ecl 5 (votos)."
+    },
+    {
+      "pasaje": "Mt 26,11 («a mí no siempre me tendréis»)",
+      "motivo": "Se usa a veces contra la presencia real: Cristo ya no estaría corporalmente entre los suyos. Jesús habla de su presencia visible y terrena, ante la unción de Betania que anticipa su sepultura (26,12); no de la Eucaristía, que él mismo instituye pocos versículos después (26,26-28). Véase la ficha de Mt 26,26-28."
     }
   ],
   "solidos": [
@@ -416,7 +453,7 @@
     {
       "pasaje": "Mt 1,1",
       "autor": "San Juan Crisóstomo",
-      "obra": "Homilías sobre el Evangelio de san Mateo",
+      "obra": "Homilías sobre el evangelio de san Mateo",
       "ref": "1,6",
       "texto": "Esa discordancia que parece haber en pequeñas cosas los libra de toda sospecha.",
       "url": "https://www.newadvent.org/fathers/200101.htm",
@@ -497,7 +534,7 @@
     {
       "pasaje": "Mt 5,4",
       "autor": "San Juan Crisóstomo",
-      "obra": "Homilías sobre el Evangelio de san Mateo",
+      "obra": "Homilías sobre el evangelio de san Mateo",
       "ref": "15,3 (NPNF I/10, 93)",
       "texto": "No dice simplemente «los que están tristes», sino «los que lloran»: un duelo intenso. Quien llora a un hijo o a una esposa no tiene gusto por ganancias ni placeres mientras dura su pena; así debe ocupar el dolor por el pecado toda nuestra atención.",
       "url": "https://ccel.org/ccel/schaff/npnf110"
@@ -659,7 +696,7 @@
     {
       "pasaje": "Mt 26,26-28",
       "autor": "San Juan Crisóstomo",
-      "obra": "Homilías sobre el Evangelio de san Mateo",
+      "obra": "Homilías sobre el evangelio de san Mateo",
       "ref": "82,1 (NPNF I/10, 491)",
       "texto": "¿Por qué instituyó este sacramento en la Pascua? Para que aprendamos que Él es el legislador y que lo anunciado en la Ley se cumple en Él. El Antiguo Testamento era figura de lo que había de venir; Él es la verdad de esas figuras.",
       "url": "https://ccel.org/ccel/schaff/npnf110"
@@ -667,7 +704,7 @@
     {
       "pasaje": "Mt 28,19-20",
       "autor": "San Juan Crisóstomo",
-      "obra": "Homilías sobre el Evangelio de san Mateo",
+      "obra": "Homilías sobre el evangelio de san Mateo",
       "ref": "90,2 (NPNF I/10, 531)",
       "texto": "No prometió estar solo con aquellos discípulos, sino con todos los que después creyeran: «Yo estoy con vosotros todos los días hasta el fin del mundo» se dice a todos ellos como a un solo cuerpo.",
       "url": "https://ccel.org/ccel/schaff/npnf110"
