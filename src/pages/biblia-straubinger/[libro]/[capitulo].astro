@@ -52,6 +52,7 @@ const nombre = (x: Paso) => `${x.l.nombre} ${x.c.id === 'introduccion' ? '(intro
               {padresBA.map((n) => (
                 <li id={n.id}>
                   <p class="ba-pas">{n.pasaje}</p>
+                  {n.padre!.contexto && <p class="contexto"><span>Contexto, resumido por el editor (no es cita):</span> {n.padre!.contexto}</p>}
                   <blockquote>«{n.padre!.texto}»</blockquote>
                   <p class="ba-autor">{n.padre!.autor}, <cite>{n.padre!.obra}</cite> {n.padre!.ref}</p>
                 </li>
@@ -76,6 +77,8 @@ const nombre = (x: Paso) => `${x.l.nombre} ${x.c.id === 'introduccion' ? '(intro
   .ba-pas { font-family: var(--capitales); font-size: 0.78rem; letter-spacing: 0.05em; color: var(--oro); margin: 0; }
   .ba-nivel { font-size: 0.85rem; color: var(--tinta-suave); }
   .ba-padres blockquote { margin: 0.2rem 0; font-style: italic; }
+  .ba-padres .contexto { font-size: 0.85rem; color: var(--tinta-suave); margin: 0.2rem 0 0; }
+  .ba-padres .contexto span { font-variant: small-caps; }
   .ba-autor { margin: 0; font-size: 0.9rem; color: var(--tinta-suave); }
   .ba li:target { background: color-mix(in srgb, var(--oro) 12%, transparent); }
   :global(.ba-marca) { font-size: 0.75em; vertical-align: super; text-decoration: none; color: var(--rubrica); margin: 0 0.15em; }

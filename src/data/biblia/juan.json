@@ -39,6 +39,7 @@
           "autor": "San Agustín",
           "obra": "Sermón 130",
           "ref": "2",
+          "contexto": "Agustín habla de Cristo, pan bajado del cielo que alimenta sin agotarse, y lo compara con el maná del desierto:",
           "texto": "Este pan estaba simbolizado por el maná.",
           "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/PAS_PAR_04.htm",
           "nota": "Agustín comenta el discurso del pan de vida (Jn 6,31-33.49-51). Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
@@ -157,6 +158,7 @@
           "autor": "San Beda el Venerable",
           "obra": "citado en la Catena Aurea de santo Tomás de Aquino, sobre san Juan",
           "ref": "Jn 2,3",
+          "contexto": "En Caná, Beda comenta la confianza de María en su Hijo, aunque Jesús parecía haberse negado a intervenir. Dice de ella:",
           "texto": "Conocía su piedad y su misericordia.",
           "url": "https://www.ecatholic2000.com/catena/untitled-90.shtml",
           "nota": "Sobre la confianza de María al decir «No tienen vino»."
@@ -172,6 +174,7 @@
           "autor": "Fausto de Riez",
           "obra": "Sermón 5, sobre la Epifanía",
           "ref": "",
+          "contexto": "Fausto compara el vino de Caná con la ley: el precepto antiguo manda amar al prójimo; el Evangelio, amar incluso a los enemigos. El vino de la ley es bueno:",
           "texto": "Pero es mejor y más fuerte el vino del Evangelio.",
           "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/epifania_impar.htm",
           "nota": "Fausto lee el signo de Caná como figura del paso de la Ley al Evangelio. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
@@ -245,6 +248,7 @@
           "autor": "Tertuliano",
           "obra": "Prescripción contra los herejes",
           "ref": "22",
+          "contexto": "Tertuliano cita la promesa de Cristo a los apóstoles: aún tenía muchas cosas que decirles, pero el Espíritu de la verdad los guiaría hasta la verdad plena (Jn 16,12-13):",
           "texto": "Con estas palabras demostraba que nada habían de ignorar.",
           "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_09.htm",
           "nota": "Tertuliano comenta «Muchas cosas me quedan por deciros» (Jn 16,12-13): el Espíritu guiaría a los apóstoles a la verdad completa. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
@@ -363,6 +367,7 @@
           "autor": "San Hilario de Poitiers",
           "obra": "citado en la Catena Aurea de santo Tomás de Aquino, sobre san Juan",
           "ref": "Jn 15,2",
+          "contexto": "Hilario comenta Jn 15,2 («todo sarmiento que en mí no da fruto, lo corta»), referido a los sarmientos que no dan fruto:",
           "texto": "Los sarmientos inútiles y engañosos los corta para el fuego.",
           "url": "https://www.ecatholic2000.com/catena/untitled-103.shtml",
           "nota": "Tomado de su obra Sobre la Trinidad, libro IX."
@@ -672,6 +677,7 @@
       "autor": "San Agustín",
       "obra": "Tratados sobre el evangelio de san Juan",
       "ref": "92,1-2 (CCL 36, 555-556)",
+      "contexto": "Agustín comenta Jn 15,26-27: el Espíritu dará testimonio de Cristo, y también los discípulos, que estuvieron con él desde el principio. Se refiere a ese testimonio:",
       "texto": "Lo dará el Espíritu Santo, lo daréis también vosotros.",
       "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/PAS_IMPAR_07.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."

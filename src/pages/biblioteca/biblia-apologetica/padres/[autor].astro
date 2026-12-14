@@ -25,6 +25,7 @@ for (const c of p.citas) { if (!porLibro.has(c.libro.libro)) porLibro.set(c.libr
             {lista.map((c) => (
               <li>
                 <p class="pas"><a href={c.enlace}>{c.pasaje}</a>{c.ficha && <> · <span class="tem">{c.ficha.tema}</span></>}</p>
+                {c.texto.contexto && <p class="contexto"><span>Contexto, resumido por el editor (no es cita):</span> {c.texto.contexto}</p>}
                 <blockquote>«{c.texto.texto}»</blockquote>
                 <p class="ref"><cite>{c.texto.obra}</cite> {c.texto.ref}{c.texto.url && <> · <a href={c.texto.url} target="_blank" rel="noopener">texto completo</a></>}{c.texto.nota && <span> {c.texto.nota}</span>}</p>
               </li>
@@ -43,5 +44,7 @@ for (const c of p.citas) { if (!porLibro.has(c.libro.libro)) porLibro.set(c.libr
   .pas a { color: var(--oro); }
   .tem { font-family: inherit; color: var(--tinta-suave); }
   blockquote { margin: 0.3rem 0; font-style: italic; }
+  .contexto { font-size: 0.9rem; color: var(--tinta-suave); margin: 0.3rem 0 0; }
+  .contexto span { font-variant: small-caps; }
   .ref { margin: 0; font-size: 0.9rem; color: var(--tinta-suave); }
 </style>
