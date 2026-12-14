@@ -16,7 +16,7 @@ export const enlazar = (html: string) => html.replaceAll('href="@/', `href="${ur
 export const CREDITO = 'Traducción de los textos originales y comentarios de Mons. Dr. Juan Straubinger (1883-1956). Texto tomado de la edición digital de Voz Católica Ediciones (2026), todavía en proceso de corrección. En esta web los libros llevan sus nombres habituales y se han completado Eclesiástico 29, 17-18 y Hechos 8, 37 con las palabras que el propio Straubinger da en el capítulo 17 y en su nota.';
 
 /** Salmo en numeración hebrea → capítulos de la Vulgata/Septuaginta. */
-function salmoVulgata(n: number): string[] {
+export function salmoVulgata(n: number): string[] {
   if (n === 9) return ['9a'];
   if (n === 10) return ['9b'];
   if (n === 114) return ['113a'];
