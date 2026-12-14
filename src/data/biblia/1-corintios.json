@@ -44,6 +44,14 @@
           "ref": "20,2",
           "texto": "Partiendo un mismo pan, que es medicina de inmortalidad, antídoto para no morir, sino para vivir siempre en Jesucristo.",
           "url": "https://www.newadvent.org/fathers/0104.htm"
+        },
+        {
+          "autor": "Didajé (Doctrina de los doce apóstoles)",
+          "obra": "Doctrina de los doce apóstoles",
+          "ref": "9,5 (Funk 2, 20)",
+          "texto": "Pero que de vuestra acción de gracias coman y beban sólo los bautizados en el nombre del Señor […]",
+          "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_16.htm",
+          "nota": "«Acción de gracias» traduce el griego eucharistía. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
         }
       ]
     },
@@ -127,6 +135,14 @@
           "texto": "Así es también el cuerpo de Cristo, que es la Iglesia.",
           "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_07.htm",
           "nota": "Crisóstomo explica 1 Cor 12,12. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+        },
+        {
+          "autor": "Nicetas de Remesiana",
+          "obra": "Exposición del Símbolo",
+          "ref": "8.10.11.14 (PL 52, 870-874)",
+          "texto": "Ten por cierto, pues, que sólo en esta única Iglesia podrás conseguir la comunión de los santos.",
+          "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_11.htm",
+          "nota": "Comentario al artículo del Credo sobre la comunión de los santos (finales del siglo IV). Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
         }
       ]
     },
@@ -242,6 +258,51 @@
       "texto": "Espiritualmente la misma, corporalmente diversa.",
       "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_06.htm",
       "nota": "Sobre la «bebida espiritual» de los padres en el desierto y la de los cristianos. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "1 Cor 2,7",
+      "autor": "San Juan Crisóstomo",
+      "obra": "Homilías sobre la primera carta a los Corintios",
+      "ref": "7,1-2 (PG 61, 55-56)",
+      "texto": "El misterio no admite demostración, pero anuncia lo que es.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_05.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "1 Cor 15,21-22",
+      "autor": "San Ambrosio de Milán",
+      "obra": "Sobre la muerte de su hermano Sátiro",
+      "ref": "II,89-93 (CSEL 73, 298-300)",
+      "texto": "[…] como Adán es la primicia de la muerte, así Cristo es la primicia de la resurrección.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_08.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "1 Cor 16,2",
+      "autor": "San Juan Crisóstomo",
+      "obra": "Homilía sobre la limosna",
+      "ref": "3 (PG 51, 263-265)",
+      "texto": "Estábamos perdidos y fuimos reconciliados.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_05.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "1 Cor 3,16-17",
+      "autor": "San Cesáreo de Arlés",
+      "obra": "Sermón 229",
+      "ref": "2 (CCL 104, 905-907)",
+      "texto": "Un cristiano, un templo de Dios; muchos cristianos, muchos templos de Dios.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_16.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "1 Cor 10,31",
+      "autor": "San Máximo de Turín",
+      "obra": "Sermón 73",
+      "ref": "1-4 (CCL 23, 305-307)",
+      "texto": "Cristo en las cosas buenas es nuestra ayuda, en las malas es nuestro conservador.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_25.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     }
   ]
 }
