@@ -178,6 +178,14 @@
           "texto": "Por causa de ellos se nos describe con todo lujo de detalles aquel tremendo juicio.",
           "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_23.htm",
           "nota": "Sobre Mt 25,31-46: el juicio se describe con detalle a causa de los pobres. Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+        },
+        {
+          "autor": "Homilía de un autor del siglo II (llamada Segunda carta de Clemente)",
+          "obra": "Homilía",
+          "ref": "3-4; 7 (Funk 1, 149-152)",
+          "texto": "Esta será nuestra recompensa si nos ponemos de parte de aquel que nos salvó.",
+          "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_33.htm",
+          "nota": "La homilía comenta que no basta decir «Señor, Señor» (Mt 7,21). Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
         }
       ]
     },
@@ -538,6 +546,33 @@
       "texto": "Realmente él es el Padre de todos nosotros y a todos nos conserva en el ser.",
       "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_25.htm",
       "nota": "Obra atribuida a san Germán (siglo VIII). Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Mt 11,27",
+      "autor": "San Ireneo de Lyon",
+      "obra": "Contra las herejías",
+      "ref": "IV,6,3-7 (SC 100, 442-454)",
+      "texto": "Nadie puede conocer al Padre sin el Verbo de Dios, esto es, si no se lo revela el Hijo […]",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_28.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Mt 3,13",
+      "autor": "San Máximo de Turín",
+      "obra": "Sermón 13",
+      "ref": "1-4 (CCL 23, 51-52)",
+      "texto": "Hemos de bañarnos, pues, hermanos, en la misma fuente en que Cristo se bañó […]",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/TO_IMPAR_SEMANA_19.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
+    },
+    {
+      "pasaje": "Mt 17,20",
+      "autor": "San Cirilo de Jerusalén",
+      "obra": "Catequesis 5, sobre la fe y el símbolo",
+      "ref": "10-11 (PG 33, 518-519)",
+      "texto": "La fe, aunque por su nombre es una, tiene dos realidades distintas.",
+      "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Par/TO_PAR_SEMANA_32.htm",
+      "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
     }
   ]
 }
