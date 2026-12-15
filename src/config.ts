@@ -38,6 +38,7 @@ export const NAV = [
   { href: '/biblioteca', label: 'Biblioteca' },
   { href: '/biblioteca/biblia-apologetica', label: 'Biblia Apologética' },
   { href: '/biblioteca/doctrinas-explicadas', label: 'Doctrinas explicadas' },
+  { href: '/historia', label: 'Historia de la Iglesia' },
   { href: '/canal', label: 'El Canal' },
   { href: '/devocionario', label: 'Devocionario' },
   { href: '/misa', label: 'La Santa Misa' },
@@ -55,6 +56,7 @@ export const MENU: ({ label: string; href: string } | { label: string; grupo: { 
   { label: 'Doctrina', grupo: [
     { href: '/biblioteca', label: 'Biblioteca' },
     { href: '/biblioteca/doctrinas-explicadas', label: 'Doctrinas explicadas' },
+    { href: '/historia', label: 'Historia de la Iglesia' },
   ] },
   { label: 'Biblia', grupo: [
     { href: '/biblia-straubinger', label: 'Biblia Straubinger con comentarios' },

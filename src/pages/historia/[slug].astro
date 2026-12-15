@@ -1,0 +1,111 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Filete from '../../components/Filete.astro';
+import { EPOCAS, DOCUMENTALES, enlaceDocumental, type Epoca } from '../../data/historia';
+import { url } from '../../lib/url';
+
+export async function getStaticPaths() {
+  const todas = (await getCollection('historia')).sort((a, b) => a.data.orden - b.data.orden);
+  return todas.map((p) => {
+    const mismas = todas.filter((o) => o.data.tipo === p.data.tipo);
+    const i = mismas.indexOf(p);
+    return { params: { slug: p.id }, props: { pagina: p, ant: mismas[i - 1], sig: mismas[i + 1] } };
+  });
+}
+const { pagina, ant, sig } = Astro.props;
+const d = pagina.data;
+const { Content } = await render(pagina);
+const esObjecion = d.tipo === 'objecion';
+const epoca = d.epoca ? EPOCAS[d.epoca as Epoca] : undefined;
+---
+<Base titulo={`${d.titulo} · Historia de la Iglesia`} descripcion={d.resumen}>
+  <article class="contenedor pagina">
+    <nav class="migas" aria-label="Ruta">
+      <a href={url('/historia')}>Historia de la Iglesia</a>{' › '}
+      {esObjecion ? <a href={url('/historia#objeciones')}>Objeciones históricas</a> : <a href={url('/historia#leer')}>Cómo leer la historia</a>}
+    </nav>
+
+    <header class="cabeza">
+      <span class="etiqueta">{esObjecion ? 'Objeción histórica' : 'Cómo leer la historia'}{d.fecha && <> · {d.fecha}</>}</span>
+      <h1>{d.titulo}</h1>
+      <p class="resumen">{d.resumen}</p>
+      {epoca && <p class="epoca">Época: <a href={url(`/historia#epoca-${d.epoca}`)}>{epoca.nombre} ({epoca.fechas})</a></p>}
+    </header>
+
+    <Filete />
+
+    {d.objecion && (
+      <aside class="objecion" aria-label="La objeción">
+        <h2>La objeción</h2>
+        <p>{d.objecion}</p>
+      </aside>
+    )}
+
+    <div class="prosa"><Content /></div>
+
+    {d.alcance && (
+      <aside class="alcance" aria-label="Alcance del argumento">
+        <h2>Alcance del argumento</h2>
+        <p>{d.alcance}</p>
+      </aside>
+    )}
+
+    {d.fuentes.length > 0 && (
+      <section class="fuentes">
+        <h2>Fuentes</h2>
+        <ul>{d.fuentes.map((f) => <li>{f.url ? <a href={f.url} target="_blank" rel="noopener">{f.texto}</a> : f.texto}</li>)}</ul>
+        <p class="nota">Las citas de los Padres van en traducción propia desde la edición enlazada, salvo que se indique otra cosa.</p>
+      </section>
+    )}
+
+    {d.documentales.length > 0 && (
+      <section class="fuentes">
+        <h2>Para profundizar</h2>
+        <ul>
+          {d.documentales.map((v) => (
+            <li>Documental <em>{DOCUMENTALES[v.n as keyof typeof DOCUMENTALES].titulo}</em> (canal Distinguo, en inglés), <a href={enlaceDocumental(v.n as keyof typeof DOCUMENTALES, v.desde)} target="_blank" rel="noopener">a partir de {v.desde}</a>.</li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    {d.verTambien.length > 0 && (
+      <nav class="fuentes" aria-label="Para seguir leyendo">
+        <h2>Para seguir leyendo en esta web</h2>
+        <ul>{d.verTambien.map((v) => <li><a href={url(v.ruta)}>{v.texto}</a></li>)}</ul>
+      </nav>
+    )}
+
+    <nav class="pasos">
+      {ant ? <a class="ant" href={url(`/historia/${ant.id}`)}><small>← Anterior</small>{ant.data.titulo}</a> : <span />}
+      {sig ? <a class="sig" href={url(`/historia/${sig.id}`)}><small>Siguiente →</small>{sig.data.titulo}</a> : <span />}
+    </nav>
+  </article>
+</Base>
+
+<style>
+  .pagina { padding-top: 2rem; }
+  .migas { font-size: 0.95rem; color: var(--tinta-suave); margin-bottom: 2rem; }
+  .cabeza { max-width: var(--ancho-texto); margin: 0 auto; text-align: center; }
+  .cabeza h1 { margin: 0.3em 0; }
+  .resumen { font-size: 1.25rem; font-style: italic; color: var(--tinta-suave); }
+  .epoca { font-size: 1rem; }
+  .prosa { margin: 0 auto; }
+  .objecion, .alcance { max-width: var(--ancho-texto); margin: 0 auto 2.2rem; padding: 1rem 1.3rem; border: 1px solid var(--linea); border-left: 3px solid var(--rubrica); background: var(--velo); }
+  .alcance { margin: 2.5rem auto 0; border-left-color: var(--oro); }
+  .objecion h2, .alcance h2 { font-family: var(--capitales); font-size: 0.78rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--rubrica); margin: 0 0 0.4rem; }
+  .objecion p, .alcance p { margin: 0; font-size: 1.1rem; }
+  .fuentes { max-width: var(--ancho-texto); margin: 2.5rem auto 0; padding-top: 1.2rem; border-top: 1px solid var(--linea); font-size: 1rem; }
+  .fuentes h2 { font-size: 1.2rem; text-align: center; }
+  .fuentes ul { padding-left: 1.2rem; }
+  .fuentes li { margin: 0.3rem 0; }
+  .fuentes .nota { font-size: 0.92rem; font-style: italic; color: var(--tinta-suave); }
+  .pasos { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; max-width: var(--ancho-texto); margin: 3rem auto 0; padding-top: 1rem; border-top: 1px solid var(--linea); font-size: 1.05rem; }
+  .pasos small { display: block; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--tinta-suave); margin-bottom: 0.2rem; }
+  .pasos .sig { text-align: right; }
+  @media (max-width: 560px) {
+    .pasos { grid-template-columns: 1fr; }
+    .pasos .sig { text-align: left; }
+  }
+</style>
