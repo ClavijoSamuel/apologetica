@@ -216,3 +216,21 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--o
 .desplegable[open] > summary::after { transform: rotate(45deg); }
 .desplegable > summary:hover { color: var(--rubrica); }
 .desplegable > .cuerpo-plegable { padding: 0.5rem 0 2rem; }
+
+/* Rejilla de hasta 4 tarjetas que siempre llena filas completas, sin huecos:
+   4 columnas en ordenador; 3 en tableta vertical (se oculta la 4.ª);
+   2 en móvil (se oculta la 3.ª si fuera la última); 1 en pantallas muy estrechas. */
+.filas-completas { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 12rem)); justify-content: center; gap: 1.6rem 1.8rem; }
+@media (max-width: 960px) {
+  .filas-completas { grid-template-columns: repeat(3, minmax(0, 12rem)); }
+  .filas-completas > :nth-child(n+4) { display: none; }
+}
+@media (max-width: 640px) {
+  .filas-completas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .filas-completas > :nth-child(n+4) { display: revert; }
+  .filas-completas > :nth-child(3):last-child { display: none; }
+}
+@media (max-width: 340px) {
+  .filas-completas { grid-template-columns: minmax(0, 1fr); }
+  .filas-completas > :nth-child(3):last-child { display: revert; }
+}
