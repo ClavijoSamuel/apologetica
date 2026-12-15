@@ -85,7 +85,9 @@ const deEpoca = (e: string) => objeciones.filter((o) => o.data.epoca === e);
   .presentacion { max-width: var(--ancho-texto); margin: 0 auto 2.5rem; font-size: 1.2rem; text-align: center; font-style: italic; color: var(--tinta-suave); }
   .bloque h2 { text-align: center; }
   .bloque .intro { max-width: 44rem; margin: -0.5rem auto 1.6rem; text-align: center; font-style: italic; color: var(--tinta-suave); }
-  .tarjetas { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); gap: 1rem; }
+  /* Dos columnas: 6 principios y 14 objeciones llenan siempre las filas */
+  .tarjetas { list-style: none; margin: 0 auto; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; max-width: 62rem; }
+  @media (max-width: 640px) { .tarjetas { grid-template-columns: minmax(0, 1fr); } }
   .tarjetas a {
     display: flex; flex-direction: column; gap: 0.35rem; height: 100%; padding: 1.2rem 1.4rem; text-decoration: none; color: inherit;
     border: 1px solid var(--linea); border-left: 3px solid var(--rubrica); background: var(--velo); transition: background 0.2s;
