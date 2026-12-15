@@ -3,6 +3,7 @@ titulo: La señal de la Cruz
 latin: Signum Crucis
 categoria: Oraciones fundamentales
 orden: 1
+destacada: 1
 resumen: Con ella comienza y termina toda oración del cristiano.
 ---
 <div class="bilingue">

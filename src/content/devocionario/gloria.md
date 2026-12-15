@@ -3,6 +3,7 @@ titulo: Gloria
 latin: Gloria Patri
 categoria: Oraciones fundamentales
 orden: 4
+destacada: 4
 resumen: La doxología menor, alabanza a la Santísima Trinidad.
 ---
 <div class="bilingue">

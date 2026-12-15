@@ -3,6 +3,7 @@ titulo: Padre nuestro
 latin: Pater noster
 categoria: Oraciones fundamentales
 orden: 2
+destacada: 2
 resumen: La oración que el mismo Señor enseñó a sus discípulos.
 ---
 <div class="bilingue">

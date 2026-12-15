@@ -3,6 +3,7 @@ titulo: Ángelus
 latin: Angelus Domini
 categoria: Oraciones a la Virgen
 orden: 12
+destacada: 7
 resumen: Se reza al alba, a mediodía y al atardecer, en memoria de la Encarnación.
 ---
 <div class="bilingue">

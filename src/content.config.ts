@@ -83,8 +83,15 @@ const devocionario = defineCollection({
   schema: z.object({
     titulo: z.string(),
     latin: z.string().optional(),
-    categoria: z.enum(['Oraciones fundamentales', 'Oraciones a la Virgen', 'Santo Rosario', 'Oraciones diversas', 'Examen de conciencia', 'Letanías', 'Coronillas', 'Devociones clásicas']),
+    categoria: z.enum([
+      'Oraciones fundamentales', 'Oraciones a la Virgen', 'Santo Rosario', 'Oraciones diversas', 'Examen de conciencia',
+      'Letanías', 'Coronillas', 'Devociones clásicas', 'Santísimo Sacramento', 'Sagrado Corazón y Divina Misericordia',
+      'Penitencia y confesión', 'Espíritu Santo', 'Santos Ángeles', 'Por los difuntos', 'Por la Iglesia',
+      'San José y los santos', 'Oraciones de los santos', 'Novenas',
+    ]),
     orden: z.number().default(100),
+    // Posición en «Las oraciones de cada día», la sección preferente de la portada del devocionario.
+    destacada: z.number().optional(),
     resumen: z.string(),
   }),
 });

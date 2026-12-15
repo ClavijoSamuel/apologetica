@@ -6,6 +6,9 @@ import { url } from '../../lib/url';
 
 const oraciones = (await getCollection('devocionario')).sort((a, b) => a.data.orden - b.data.orden);
 const categorias = [...new Set(oraciones.map((o) => o.data.categoria))];
+// Sección preferente: las oraciones de cada día, en el orden marcado con «destacada».
+const destacadas = oraciones.filter((o) => o.data.destacada !== undefined).sort((a, b) => a.data.destacada! - b.data.destacada!);
+const ancla = (c: string) => c.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 ---
 <Base titulo="Devocionario" descripcion="Oraciones tradicionales en latín y castellano y el Santo Rosario.">
   <Encabezado titulo="Devocionario" antetitulo="Preces" latin="Domine, doce nos orare">
@@ -18,8 +21,30 @@ const categorias = [...new Set(oraciones.map((o) => o.data.categoria))];
       <p class="misterios"><span id="dia">Hoy</span> se contemplan los <a id="mist" href={url('/devocionario/santo-rosario')}>misterios del día</a>.</p>
     </aside>
 
+    <section class="grupo preferente" aria-labelledby="cada-dia">
+      <h2 id="cada-dia">Las oraciones de cada día</h2>
+      <p class="intro">Las que todo católico sabe de memoria y reza a diario: para empezar por aquí.</p>
+      <ul class="oraciones">
+        {destacadas.map((o) => (
+          <li>
+            <a href={url(`/devocionario/${o.id}`)}>
+              <span class="titulo">{o.data.titulo}</span>
+              {o.data.latin && <span class="latin">{o.data.latin}</span>}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <nav class="indice" aria-label="Secciones del devocionario">
+      <span class="etiqueta">Todas las oraciones ({oraciones.length})</span>
+      <ul>
+        {categorias.map((c) => <li><a href={`#${ancla(c)}`}>{c}</a></li>)}
+      </ul>
+    </nav>
+
     {categorias.map((c) => (
-      <section class="grupo">
+      <section class="grupo" id={ancla(c)}>
         <h2>{c}</h2>
         <ul class="oraciones">
           {oraciones.filter((o) => o.data.categoria === c).map((o) => (
@@ -41,6 +66,13 @@ const categorias = [...new Set(oraciones.map((o) => o.data.categoria))];
   .hoy { text-align: center; max-width: 40rem; margin: 0 auto 1rem; }
   .misterios { font-size: 1.3rem; margin: 0.4rem 0 0; }
   .grupo h2 { text-align: center; }
+  .preferente { margin-top: 2rem; }
+  .preferente .intro { text-align: center; font-style: italic; color: var(--tinta-suave); margin-top: -0.5rem; }
+  .preferente .oraciones { grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); }
+  .preferente .oraciones a { border-left-color: var(--oro); background: var(--papel); }
+  .indice { max-width: 56rem; margin: 3rem auto 1rem; text-align: center; padding: 1rem 0; border-top: 1px solid var(--linea); border-bottom: 1px solid var(--linea); }
+  .indice ul { list-style: none; margin: 0.6rem 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem 1.2rem; }
+  .indice a { font-size: 1.05rem; }
   .oraciones { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 1rem; }
   .oraciones a {
     display: flex; flex-direction: column; height: 100%; padding: 1.2rem 1.4rem; text-decoration: none; color: inherit;

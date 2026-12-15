@@ -2,6 +2,7 @@
 titulo: Acto de contrición
 categoria: Oraciones diversas
 orden: 22
+destacada: 8
 resumen: "«Señor mío Jesucristo»: para pedir perdón y prepararse a la confesión."
 ---
 <div class="prosa">

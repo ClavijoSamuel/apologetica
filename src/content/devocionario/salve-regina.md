@@ -3,6 +3,7 @@ titulo: Salve
 latin: Salve Regina
 categoria: Oraciones a la Virgen
 orden: 10
+destacada: 6
 resumen: La antífona mariana con que se cierra el día y el Santo Rosario.
 ---
 <div class="bilingue">
