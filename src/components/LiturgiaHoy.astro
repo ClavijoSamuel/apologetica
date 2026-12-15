@@ -1,0 +1,116 @@
+---
+/**
+ * «Hoy en la liturgia»: santo o celebración del día, color, semana y datos litúrgicos.
+ * Se generan en la compilación los días de alrededor y el navegador muestra el de su fecha,
+ * así la página acierta aunque se publique de madrugada o un día falle la reconstrucción.
+ */
+import { ventana, hoyEnEspana, COLOR_CSS } from '../lib/liturgia';
+import { url } from '../lib/url';
+
+interface Props { fecha?: string; mostrarTodos?: boolean }
+const { fecha, mostrarTodos = false } = Astro.props;
+const hoy = fecha ?? hoyEnEspana();
+const dias = mostrarTodos && fecha ? ventana(hoy, 0, 0) : ventana(hoy);
+const color = (c?: string) => (c ? COLOR_CSS[c] ?? '#999' : 'transparent');
+---
+{dias.length > 0 && (
+  <section class="liturgia-hoy contenedor" aria-labelledby="liturgia-hoy-t">
+    <div class="seccion-titulo izq">
+      <span class="etiqueta">Hodie · Calendario de la Iglesia en España</span>
+      <h2 id="liturgia-hoy-t">Hoy en la liturgia</h2>
+    </div>
+    {dias.map((d) => (
+      <article class="dia" data-dia={d.fecha} hidden={d.fecha !== hoy} style={`--color-lit: ${color(d.colores[0])}`}>
+        <div class="banda" aria-hidden="true"></div>
+        <div class="cuerpo-dia">
+          <div class="principal">
+            <p class="fecha">{d.fechaLarga}{!/SEMANA/.test(d.principal.nombre) && <> · <span>{d.semana}</span></>}</p>
+            <h3 class="nombre">{d.principal.nombre}</h3>
+            {(d.principal.detalle || d.principal.grado) && (
+              <p class="detalle">{[d.principal.detalle, d.principal.grado].filter(Boolean).join(' · ')}</p>
+            )}
+            {d.opciones.length > 0 && (
+              <ul class="opciones">
+                {d.opciones.map((o) => (
+                  <li>
+                    <span class="punto" style={`background:${color(o.color)}`} title={o.color} aria-hidden="true"></span>
+                    o también <span class="nombre-op">{o.nombre}</span>{o.detalle && `, ${o.detalle}`}{o.grado && ` (${o.grado})`}
+                  </li>
+                ))}
+              </ul>
+            )}
+            {d.resumen && (
+              <div class="resumen">
+                <h4>{d.resumen.tipo === 'vida' ? 'Su vida' : 'Qué celebramos'}</h4>
+                <p>{d.resumen.texto}</p>
+              </div>
+            )}
+          </div>
+          <div class="datos">
+            <p class="color-lit">
+              {d.colores.length ? (
+                <>
+                  <span class="muestra" style={`background:${color(d.colores[0])}`} aria-hidden="true"></span>
+                  Color litúrgico: <strong>{d.colores[0]}</strong>
+                  {d.colores.length > 1 && <span class="otros"> (o {d.colores.slice(1).join(', ')})</span>}
+                </>
+              ) : <>Hoy no se celebra la misa</>}
+            </p>
+            <ul class="etiquetas">{d.etiquetas.map((e) => <li>{e}</li>)}</ul>
+            {d.lecturas.length > 0 && (
+              <p class="lecturas"><span class="rotulo">Lecturas de la misa</span> {d.lecturas.join(' · ')}</p>
+            )}
+            {d.notas.map((n) => <p class="nota"><span class="cruz" aria-hidden="true">✠</span> {n}</p>)}
+            <p class="enlaces"><a href={url('/liturgia-de-las-horas')}>Liturgia de las Horas</a> · <a href={url('/misa')}>La Santa Misa</a></p>
+          </div>
+        </div>
+      </article>
+    ))}
+    <p class="fuente">Fuente: Calendario litúrgico-pastoral 2026-2027 de la Conferencia Episcopal Española (forma ordinaria del rito romano). Los resúmenes son propios. Las diócesis y familias religiosas tienen además su calendario particular.</p>
+  </section>
+)}
+
+<script is:inline>
+  (() => {
+    const d = new Date();
+    const hoy = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    const dias = document.querySelectorAll('.liturgia-hoy .dia');
+    if (![...dias].some((e) => e.dataset.dia === hoy)) return;
+    dias.forEach((e) => { e.hidden = e.dataset.dia !== hoy; });
+  })();
+</script>
+
+<style>
+  .liturgia-hoy { margin-top: 2.6rem; }
+  .izq { text-align: left; margin-bottom: 1rem; }
+  .dia { display: grid; grid-template-columns: 0.55rem 1fr; background: var(--papel); border: 1px solid var(--linea); box-shadow: 0 1px 0 var(--brillo) inset; }
+  .dia[hidden] { display: none; }
+  .banda { background: var(--color-lit); border-right: 1px solid var(--linea); }
+  .cuerpo-dia { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 2.2rem; padding: 1.3rem 1.6rem 1.4rem; }
+  .fecha { margin: 0 0 0.35rem; font-family: var(--capitales); font-size: 0.74rem; letter-spacing: 0.14em; color: var(--tinta-suave); text-transform: uppercase; }
+  .fecha span { color: var(--burdeos); }
+  .nombre { margin: 0; font-family: var(--capitales); font-weight: 400; font-size: clamp(1.25rem, 2.6vw, 1.6rem); line-height: 1.2; letter-spacing: 0.02em; color: var(--burdeos-osc); text-transform: uppercase; }
+  .detalle { margin: 0.25rem 0 0; font-style: italic; color: var(--tinta-suave); }
+  .opciones { list-style: none; margin: 0.7rem 0 0; padding: 0; font-size: 0.98rem; color: var(--tinta-suave); }
+  .opciones li { margin: 0.2rem 0; }
+  .nombre-op { font-variant: small-caps; text-transform: lowercase; font-size: 1.08em; color: var(--tinta); }
+  .punto, .muestra { display: inline-block; width: 0.8em; height: 0.8em; border-radius: 50%; border: 1px solid rgba(0, 0, 0, 0.25); vertical-align: -0.05em; margin-right: 0.35em; }
+  .muestra { width: 1em; height: 1em; }
+  .resumen { margin-top: 1rem; padding-top: 0.8rem; border-top: 1px solid var(--linea); }
+  .resumen h4 { margin: 0 0 0.3rem; font-family: var(--capitales); font-weight: 400; font-size: 0.8rem; letter-spacing: 0.16em; color: var(--rubrica); text-transform: uppercase; }
+  .resumen p { margin: 0; line-height: 1.55; }
+  .datos { font-size: 0.98rem; line-height: 1.5; }
+  .datos p { margin: 0 0 0.6rem; }
+  .color-lit strong { font-weight: 600; }
+  .otros { color: var(--tinta-suave); }
+  .etiquetas { list-style: none; padding: 0; margin: 0 0 0.75rem; display: flex; flex-wrap: wrap; gap: 0.35rem; }
+  .etiquetas li { border: 1px solid var(--linea); background: var(--pergamino-2); padding: 0.1rem 0.55rem; font-size: 0.85rem; color: var(--tinta-suave); }
+  .rotulo { display: block; font-family: var(--capitales); font-size: 0.7rem; letter-spacing: 0.16em; color: var(--rubrica); text-transform: uppercase; }
+  .nota { color: var(--tinta-suave); }
+  .cruz { color: var(--rubrica); }
+  .enlaces { font-size: 0.92rem; }
+  .fuente { margin: 0.5rem 0 0; font-size: 0.82rem; color: var(--tinta-suave); font-style: italic; }
+  @media (max-width: 760px) {
+    .cuerpo-dia { grid-template-columns: 1fr; gap: 1rem; padding: 1.1rem 1.1rem 1.2rem; }
+  }
+</style>

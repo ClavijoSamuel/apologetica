@@ -3,6 +3,7 @@ import { getCollection, render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Filete from '../components/Filete.astro';
 import VideosInicio from '../components/VideosInicio.astro';
+import LiturgiaHoy from '../components/LiturgiaHoy.astro';
 import Tarjeta from '../components/Tarjeta.astro';
 import { SITE } from '../config';
 import { url, fechaLarga } from '../lib/url';
@@ -45,6 +46,8 @@ const secciones = [
     </div>
     <span class="remate" aria-hidden="true">⚜</span>
   </section>
+
+  <LiturgiaHoy />
 
   <section class="seccion contenedor tablon-y-videos">
     <div class="tablon">
