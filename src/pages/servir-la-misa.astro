@@ -34,7 +34,14 @@ import Encabezado from '../components/Encabezado.astro';
       <div class="g-escena">
         <div class="g-lienzo" id="g-lienzo">
           <canvas id="g-canvas" aria-label="Escena de la iglesia: el altar, el sacerdote y tú, el monaguillo"></canvas>
-          <div class="g-preparando" id="g-preparando" role="status" hidden>Preparando la iglesia…</div>
+          <div class="g-preparando" id="g-preparando" role="progressbar" aria-label="Cargando el juego" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" hidden>
+            <div class="g-carga">
+              <p class="g-carga-tit">Cargando…</p>
+              <div class="g-carga-pista"><div class="g-carga-barra" id="g-carga-barra"></div></div>
+              <p class="g-carga-pie"><span id="g-carga-texto">Preparando la iglesia…</span> <span id="g-carga-pct">0 %</span></p>
+              <p class="g-carga-nota">La primera vez tarda unos segundos; puedes seguir usando la página mientras tanto.</p>
+            </div>
+          </div>
         </div>
         <aside class="g-panel" aria-label="Objetivo y avisos">
           <p class="g-etq">Ahora</p>
@@ -90,6 +97,19 @@ import Encabezado from '../components/Encabezado.astro';
 .pg-game .g-escena { display: grid; grid-template-columns: minmax(0, 1fr) 15.5rem; gap: 0.8rem; align-items: stretch; }
 .pg-game .g-preparando { position: absolute; inset: 0; display: grid; place-items: center; color: #f3e3b4; font-family: var(--capitales); letter-spacing: 0.12em; background: #120a0a; z-index: 3; }
 .pg-game .g-preparando[hidden] { display: none; }
+.pg-game .g-carga { width: min(26rem, 80%); text-align: center; }
+.pg-game .g-carga-tit { margin: 0 0 0.9rem; font-size: 1.35rem; letter-spacing: 0.16em; }
+.pg-game .g-carga-pista { position: relative; height: 0.55rem; border: 1px solid rgba(243, 227, 180, 0.55); background: rgba(243, 227, 180, 0.08); overflow: hidden; }
+/* la barra crece con transform y el brillo se desliza con transform: el navegador los anima aparte,
+   así se siguen moviendo aunque el juego esté un instante ocupado */
+.pg-game .g-carga-barra { position: absolute; inset: 0; background: linear-gradient(90deg, #b8892e, #f3d27a); transform-origin: left center; transform: scaleX(0.02); transition: transform 0.35s ease-out; }
+.pg-game .g-carga-pista::after { content: ""; position: absolute; inset: 0; width: 35%; background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.45), transparent); animation: g-brillo 1.3s linear infinite; will-change: transform; }
+@keyframes g-brillo { from { transform: translateX(-100%); } to { transform: translateX(300%); } }
+.pg-game .g-carga-pie { display: flex; justify-content: space-between; gap: 1rem; margin: 0.6rem 0 0; font-family: var(--serif); letter-spacing: 0.02em; font-size: 0.88rem; color: #e8d6a6; }
+.pg-game .g-carga-nota { margin: 0.9rem 0 0; font-family: var(--serif); letter-spacing: 0; font-size: 0.8rem; color: rgba(232, 214, 166, 0.7); }
+.pg-game #g-carga-pct { white-space: nowrap; font-variant-numeric: tabular-nums; }
+@media (max-width: 34rem) { .pg-game .g-carga { width: 86%; } .pg-game .g-carga-tit { font-size: 1.05rem; margin-bottom: 0.6rem; } .pg-game .g-carga-pie { font-size: 0.78rem; text-align: left; } .pg-game .g-carga-nota { display: none; } }
+@media (prefers-reduced-motion: reduce) { .pg-game .g-carga-pista::after { animation: none; } .pg-game .g-carga-barra { transition: none; } }
 .pg-game .g-lienzo { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #120a0a; border: 1px solid var(--oro); box-shadow: 0 0 0 3px var(--burdeos-osc, #4a0d17), 0 12px 30px rgba(0, 0, 0, 0.35); overflow: hidden; }
 .pg-game #g-canvas { width: 100%; height: 100%; display: block; touch-action: none; }
 .pg-game .g-lienzo.con-3d #g-canvas { position: absolute; inset: 0; pointer-events: none; }

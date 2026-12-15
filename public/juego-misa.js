@@ -952,14 +952,27 @@
   // El motor 3D (three.js) se descarga y prepara solo al pulsar «Comenzar» (o antes, en segundo plano,
   // cuando la página está tranquila): así la página abre ligera y el 2D no lo necesita nunca.
   var preparando = false;
+  // Pantalla de carga: barra con el avance real de cada etapa. Tapa solo el lienzo mientras se
+  // prepara (antes de empezar); durante la partida no hay nada encima de la escena.
+  function avisarCarga(pct, texto) {
+    var b = $('g-carga-barra'), t = $('g-carga-texto'), n = $('g-carga-pct');
+    if (b) b.style.transform = 'scaleX(' + Math.max(0.02, pct / 100) + ')';
+    if (t && texto) t.textContent = texto + '…';
+    if (n) n.textContent = Math.round(pct) + ' %';
+    var c = $('g-preparando'); if (c) c.setAttribute('aria-valuenow', Math.round(pct));
+  }
   function preparar3D() {
     if (r3d || pedir2D || !window.__cargar3d) return Promise.resolve(false);
     preparando = true;
     $('g-inicio').hidden = true; $('g-fin').hidden = true; $('g-juego').hidden = false; $('g-preparando').hidden = false;
+    $('g-lienzo').scrollIntoView({ block: 'center' });
+    avisarCarga(4, 'Descargando el motor 3D');
+    nuevaPartida(); // la misma gente que habrá al empezar: así se prepara ya en la pantalla de carga
     return window.__cargar3d().then(function () {
       var R3 = window.__render3d;
       if (!R3 || !R3.soportado()) return false;
-      return R3.initAsync($('g-lienzo')).then(function (ok) {
+      avisarCarga(10, 'Abriendo la iglesia');
+      return R3.initAsync($('g-lienzo'), ST, avisarCarga).then(function (ok) {
         if (ok) { r3d = R3; $('g-lienzo').classList.add('con-3d'); }
         return ok;
       });

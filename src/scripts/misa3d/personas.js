@@ -4,15 +4,25 @@ import * as TX from './texturas.js';
 import { M } from './iglesia.js';
 
 // Cabeza escaneada (Lee Perry-Smith, CC BY 3.0): se carga una vez y sustituye a la cabeza simple
-const CABEZAS = []; let ESCANEO = null;
+const CABEZAS = []; let ESCANEO = null, CARGA = null;
+// Devuelve una promesa (la misma si se llama otra vez) que se cumple cuando la cabeza está lista o ha fallado.
+// Las fotos se decodifican fuera del hilo principal (ImageBitmap) para no congelar la página.
 export function cargarCabeza(base, ligera = false) {
-  const tl = new THREE.TextureLoader(), suf = ligera ? '-512' : '';
-  const color = tl.load(base + 'cabeza-color' + suf + '.jpg'); color.colorSpace = THREE.SRGBColorSpace; color.flipY = false;
-  const normal = tl.load(base + 'cabeza-normal' + suf + '.jpg'); normal.flipY = false;
+  if (CARGA) return CARGA;
+  const suf = ligera ? '-512' : '';
+  const foto = (nombre, srgb) => {
+    const t = new THREE.Texture(); t.flipY = false; if (srgb) t.colorSpace = THREE.SRGBColorSpace;
+    const listo = fetch(base + nombre + suf + '.jpg').then(r => r.blob())
+      .then(b => createImageBitmap(b, { imageOrientation: 'none', premultiplyAlpha: 'none', colorSpaceConversion: 'none' }))
+      .catch(() => new Promise((ok, mal) => { const im = new Image(); im.onload = () => ok(im); im.onerror = mal; im.src = base + nombre + suf + '.jpg'; }))
+      .then(img => { t.image = img; t.needsUpdate = true; });
+    return [t, listo];
+  };
+  const [color, colorListo] = foto('cabeza-color', true), [normal, normalListo] = foto('cabeza-normal', false);
   const arr = (b64, T) => { const bin = atob(b64), u = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i); return new T(u.buffer); };
   // cabeza.json (formato 2): ya recortada y en su sitio; posiciones y uv en 16 bits, normales en 8 bits
   const desc = (q, n, min, max) => { const f = new Float32Array(q.length); for (let i = 0; i < q.length; i++) { const c = i % n; f[i] = min[c] + q[i] / 65535 * (max[c] - min[c]); } return f; };
-  fetch(base + 'cabeza.json').then(r => r.json()).then(d => {
+  const geometria = fetch(base + 'cabeza.json').then(r => r.json()).then(d => {
     const geo = new THREE.BufferGeometry();
     geo.setAttribute('position', new THREE.BufferAttribute(desc(arr(d.pos, Uint16Array), 3, d.posMin, d.posMax), 3));
     const nq = arr(d.nor, Int8Array), nf = new Float32Array(nq.length); for (let i = 0; i < nq.length; i++) nf[i] = nq[i] / 127;
@@ -35,7 +45,9 @@ export function cargarCabeza(base, ligera = false) {
     ESCANEO = { geo, geoLod, color, normal, pelo: { corto: pelo('corto'), largo: pelo('largo'), calvo: pelo('calvo') },
       peloLod: { corto: pelo('corto', geoLod), largo: pelo('largo', geoLod), calvo: pelo('calvo', geoLod) } };
     CABEZAS.forEach(ponerEscaneo);
-  }).catch(() => {});
+  });
+  CARGA = Promise.all([geometria, colorListo, normalListo]).then(() => true, () => false);
+  return CARGA;
 }
 function ponerEscaneo(cab) {
   if (!ESCANEO || cab.userData.escaneo) return;
