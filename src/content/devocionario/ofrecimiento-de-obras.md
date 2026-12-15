@@ -3,6 +3,7 @@ titulo: "Ofrecimiento de obras"
 latin: "Oblatio operum"
 categoria: Devociones clásicas
 orden: 77
+destacada: 17
 resumen: "Ofrecimiento de la mañana del Apostolado de la Oración: consagrar el día al Corazón de Jesús."
 ---
 <div class="prosa">

@@ -3,6 +3,7 @@ titulo: Oración a San Miguel Arcángel
 latin: Sancte Michael Archangele
 categoria: Oraciones diversas
 orden: 21
+destacada: 14
 resumen: Compuesta por León XIII y rezada durante décadas al final de la Misa rezada.
 ---
 <div class="bilingue">

@@ -3,6 +3,7 @@ titulo: "Bendición y acción de gracias de la mesa"
 latin: "Benedic, Domine"
 categoria: Devociones clásicas
 orden: 76
+destacada: 16
 resumen: "Oraciones tradicionales antes y después de las comidas, en latín y castellano, con el responso por los difuntos."
 ---
 <div class="prosa">

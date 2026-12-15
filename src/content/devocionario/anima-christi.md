@@ -3,6 +3,7 @@ titulo: Alma de Cristo
 latin: Anima Christi
 categoria: Oraciones diversas
 orden: 20
+destacada: 13
 resumen: Oración para después de la Sagrada Comunión, muy querida por San Ignacio.
 ---
 <div class="bilingue">

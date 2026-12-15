@@ -3,6 +3,7 @@ titulo: "Memorare (Acordaos)"
 latin: "Memorare"
 categoria: Devociones clásicas
 orden: 70
+destacada: 15
 resumen: "La oración de san Bernardo a la Virgen: confianza en su intercesión."
 ---
 <div class="prosa">

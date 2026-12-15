@@ -3,6 +3,7 @@ titulo: Credo de los Apóstoles
 latin: Symbolum Apostolorum
 categoria: Oraciones fundamentales
 orden: 5
+destacada: 5
 resumen: El resumen de la fe recibida de los Apóstoles.
 ---
 <div class="bilingue">

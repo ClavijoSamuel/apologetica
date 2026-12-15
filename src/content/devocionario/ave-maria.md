@@ -3,6 +3,7 @@ titulo: Avemaría
 latin: Ave María
 categoria: Oraciones fundamentales
 orden: 3
+destacada: 3
 resumen: El saludo del Ángel y de Santa Isabel, y la súplica de la Iglesia.
 ---
 <div class="bilingue">
