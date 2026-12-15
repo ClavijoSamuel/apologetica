@@ -452,6 +452,8 @@ def generar_libro(slug, desde=None, hasta=None, ficha_idx=None):
             return r'\vmark{%s}%s%s%s' % (ref, num, rojo(fr['txt']).strip(), fn)
         pendientes = []
         for tipo, contenido in capitulo(html):
+            if tipo != 'estrofa' and not primero:
+                cuerpo.append(r'\capcerrar')
             if tipo == 'division':
                 cuerpo.append(r'\division{%s}' % contenido)
             elif tipo in ('titulo', 'h2'):
@@ -461,6 +463,7 @@ def generar_libro(slug, desde=None, hasta=None, ficha_idx=None):
             elif tipo in ('parrafo', 'estrofa'):
                 lineas = [contenido] if tipo == 'parrafo' else contenido
                 salida = []
+                abre = primero and not salmos
                 for k, linea in enumerate(lineas):
                     trozos = []
                     if primero and k == 0 and not salmos:
@@ -472,9 +475,11 @@ def generar_libro(slug, desde=None, hasta=None, ficha_idx=None):
                             primero = False
                     salida.append(' '.join(x for x in trozos if x).strip())
                 if tipo == 'parrafo':
-                    cuerpo.append(salida[0] + '\n')
+                    cuerpo.append(salida[0] + (r'\capitulopar' if abre else '') + '\n')
                 else:
                     cuerpo.append(r'\begin{estrofa}' + '\n' + '\n'.join(r'\linea{%s}' % s for s in salida) + '\n' + r'\end{estrofa}' + '\n')
+                if pendientes:
+                    cuerpo.append(r'\capcerrar')
                 for p in pendientes:
                     cuerpo.append(p + '\n')
                 pendientes = []
