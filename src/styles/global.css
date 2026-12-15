@@ -206,3 +206,13 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--o
   * { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
 }
 [hidden] { display: none !important; }
+
+/* Secciones plegables (devocionario, Biblia Apologética, monaguillos…) */
+.desplegable { border-bottom: 1px solid var(--linea); }
+.desplegable:first-of-type { border-top: 1px solid var(--linea); }
+.desplegable > summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 0.9rem 0.3rem; font-family: var(--capitales); font-size: 1.05rem; letter-spacing: 0.06em; color: var(--burdeos-osc); }
+.desplegable > summary::-webkit-details-marker { display: none; }
+.desplegable > summary::after { content: '+'; font-family: var(--serif); font-size: 1.5rem; line-height: 1; color: var(--oro); transition: transform 0.2s; }
+.desplegable[open] > summary::after { transform: rotate(45deg); }
+.desplegable > summary:hover { color: var(--rubrica); }
+.desplegable > .cuerpo-plegable { padding: 0.5rem 0 2rem; }

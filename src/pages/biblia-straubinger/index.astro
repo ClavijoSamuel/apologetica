@@ -23,14 +23,34 @@ const grupos = [
       <div><input id="q" type="search" required /><button class="boton">Buscar</button></div>
     </form>
     <div id="resultados" aria-live="polite"></div>
-    {grupos.map(([titulo, lista]) => (
-      <>
-        <h2>{titulo}</h2>
-        <ul class="lista-biblia">
-          {lista.map((l) => <li><a href={url(`/biblia-straubinger/${l.slug}/`)} data-slug={l.slug}>{l.nombre}</a></li>)}
-        </ul>
-      </>
-    ))}
+    <form id="selector" class="selector" action={url('/biblia-straubinger/')} data-base={url('/biblia-straubinger/')}
+      data-capitulos={JSON.stringify(Object.fromEntries(indice.map((l) => [l.slug, l.capitulos.map(([c, e]) => [c, c === 'introduccion' ? 'Introducción' : l.slug === 'salmos' ? e : `Capítulo ${c}`])])))}>
+      <label>Libro
+        <select id="libro" required>
+          <option value="">Elige un libro…</option>
+          {grupos.map(([titulo, lista]) => (
+            <optgroup label={titulo}>
+              {lista.map((l) => <option value={l.slug}>{l.nombre}</option>)}
+            </optgroup>
+          ))}
+        </select>
+      </label>
+      <label>Capítulo
+        <select id="capitulo" disabled><option value="">—</option></select>
+      </label>
+      <button class="boton">Leer</button>
+    </form>
+    <details class="todos-libros">
+      <summary>Ver la lista de todos los libros</summary>
+      {grupos.map(([titulo, lista]) => (
+        <>
+          <h2>{titulo}</h2>
+          <ul class="lista-biblia">
+            {lista.map((l) => <li><a href={url(`/biblia-straubinger/${l.slug}/`)} data-slug={l.slug}>{l.nombre}</a></li>)}
+          </ul>
+        </>
+      ))}
+    </details>
     <div class="sin-conexion" data-paginas={JSON.stringify(indice.flatMap((l) => l.capitulos.map(([c]) => url(`/biblia-straubinger/${l.slug}/${c}/`))))}>
       <button type="button" class="boton secundario" id="descargar" hidden>Guardar la Biblia para leer sin conexión</button>
       <p id="estado-descarga" aria-live="polite"></p>
@@ -121,6 +141,23 @@ const grupos = [
     });
   }
   form.addEventListener('submit', (e) => { e.preventDefault(); buscar(); });
+
+  // Selector de libro y capítulo
+  const sel = document.getElementById('selector') as HTMLFormElement;
+  const selLibro = document.getElementById('libro') as HTMLSelectElement;
+  const selCap = document.getElementById('capitulo') as HTMLSelectElement;
+  const caps: Record<string, [string, string][]> = JSON.parse(sel.dataset.capitulos!);
+  selLibro.addEventListener('change', () => {
+    const lista = caps[selLibro.value] ?? [];
+    selCap.replaceChildren(...lista.map(([c, e]) => new Option(e, c)));
+    selCap.disabled = !lista.length;
+    if (!lista.length) selCap.append(new Option('—', ''));
+  });
+  sel.addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (!selLibro.value) return selLibro.focus();
+    location.href = `${sel.dataset.base}${selLibro.value}/${selCap.value ? `${selCap.value}/` : ''}`;
+  });
 </script>
 
 <style>
@@ -128,5 +165,10 @@ const grupos = [
   form div { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem; }
   input { flex: 1 1 14rem; max-width: 26rem; font: inherit; padding: 0.5rem 0.7rem; border: 1px solid var(--oro); background: var(--papel); color: var(--tinta); }
   h2 { text-align: center; }
+  .selector { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; gap: 0.8rem 1rem; margin: 0 0 1.5rem; padding: 1.2rem; border: 1px solid var(--linea); background: var(--velo); }
+  .selector label { display: flex; flex-direction: column; gap: 0.3rem; font-family: var(--capitales); font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--rubrica); text-align: left; }
+  .selector select { font: inherit; font-family: var(--serif); font-size: 1.1rem; letter-spacing: 0; text-transform: none; color: var(--tinta); padding: 0.45rem 0.6rem; border: 1px solid var(--oro); background: var(--papel); min-width: 12rem; }
+  .todos-libros { margin: 0 0 2rem; text-align: center; }
+  .todos-libros summary { cursor: pointer; color: var(--burdeos); }
   .continuar, .sin-conexion { text-align: center; margin: 1rem 0; }
 </style>

@@ -36,29 +36,23 @@ const ancla = (c: string) => c.toLowerCase().normalize('NFD').replace(/[\u0300-\
       </ul>
     </section>
 
-    <nav class="indice" aria-label="Secciones del devocionario">
-      <span class="etiqueta">Todas las oraciones ({oraciones.length})</span>
-      <ul>
-        {categorias.map((c) => <li><a href={`#${ancla(c)}`}>{c}</a></li>)}
-      </ul>
-    </nav>
-
-    {categorias.map((c) => (
-      <section class="grupo" id={ancla(c)}>
-        <h2>{c}</h2>
-        <ul class="oraciones">
-          {oraciones.filter((o) => o.data.categoria === c).map((o) => (
-            <li>
-              <a href={url(`/devocionario/${o.id}`)}>
-                <span class="titulo">{o.data.titulo}</span>
+    <section class="todas" aria-labelledby="todas">
+      <h2 id="todas">Todas las oraciones</h2>
+      <p class="intro">Ordenadas por secciones: pulsa en una para desplegarla.</p>
+      {categorias.map((c) => (
+        <details class="desplegable" id={ancla(c)}>
+          <summary>{c}</summary>
+          <ul>
+            {oraciones.filter((o) => o.data.categoria === c).map((o) => (
+              <li>
+                <a href={url(`/devocionario/${o.id}`)}>{o.data.titulo}</a>
                 {o.data.latin && <span class="latin">{o.data.latin}</span>}
-                <span class="resumen">{o.data.resumen}</span>
-              </a>
-            </li>
-          ))}
-        </ul>
-      </section>
-    ))}
+              </li>
+            ))}
+          </ul>
+        </details>
+      ))}
+    </section>
   </section>
 </Base>
 
@@ -70,9 +64,11 @@ const ancla = (c: string) => c.toLowerCase().normalize('NFD').replace(/[\u0300-\
   .preferente .intro { text-align: center; font-style: italic; color: var(--tinta-suave); margin-top: -0.5rem; }
   .preferente .oraciones { grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); }
   .preferente .oraciones a { border-left-color: var(--oro); background: var(--papel); }
-  .indice { max-width: 56rem; margin: 3rem auto 1rem; text-align: center; padding: 1rem 0; border-top: 1px solid var(--linea); border-bottom: 1px solid var(--linea); }
-  .indice ul { list-style: none; margin: 0.6rem 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem 1.2rem; }
-  .indice a { font-size: 1.05rem; }
+  .todas { max-width: 46rem; margin: 3rem auto 0; }
+  .todas .intro { text-align: center; font-style: italic; color: var(--tinta-suave); margin-top: -0.5rem; }
+  .desplegable ul { list-style: none; margin: 0 0 1rem; padding: 0 0.3rem; columns: 2 18rem; column-gap: 2rem; }
+  .desplegable li { break-inside: avoid; padding: 0.3rem 0; font-size: 1.1rem; line-height: 1.35; }
+  .desplegable li .latin { display: block; font-size: 0.95rem; }
   .oraciones { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 1rem; }
   .oraciones a {
     display: flex; flex-direction: column; height: 100%; padding: 1.2rem 1.4rem; text-decoration: none; color: inherit;
@@ -81,7 +77,6 @@ const ancla = (c: string) => c.toLowerCase().normalize('NFD').replace(/[\u0300-\
   .oraciones a:hover { background: var(--papel); }
   .titulo { font-weight: 600; font-size: 1.2rem; color: var(--burdeos-osc); }
   .latin { font-style: italic; color: var(--rubrica); }
-  .resumen { font-size: 1rem; color: var(--tinta-suave); margin-top: 0.3rem; }
 </style>
 
 <script>

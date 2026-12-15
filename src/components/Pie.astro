@@ -1,5 +1,5 @@
 ---
-import { NAV, SITE } from '../config';
+import { MENU, SITE } from '../config';
 import { url } from '../lib/url';
 import Cruz from './Cruz.astro';
 const anio = new Date().getFullYear();
@@ -11,8 +11,20 @@ const anio = new Date().getFullYear();
       <p class="nombre">{SITE.nombre}</p>
       <p class="lema">{SITE.lema}</p>
     </div>
-    <nav aria-label="Pie">
-      <ul>{NAV.map((n) => <li><a href={url(n.href)}>{n.label}</a></li>)}</ul>
+    <nav aria-label="Pie" class="mapa">
+      {MENU.filter((m) => 'grupo' in m).map((m) => (
+        <div class="grupo-pie">
+          <p class="capitales titulo">{m.label}</p>
+          <ul>{m.grupo.map((n) => <li><a href={url(n.href)}>{n.label}</a></li>)}</ul>
+        </div>
+      ))}
+      <div class="grupo-pie">
+        <p class="capitales titulo">La web</p>
+        <ul>
+          <li><a href={url('/')}>Inicio</a></li>
+          {MENU.filter((m) => !('grupo' in m)).map((m) => 'href' in m && <li><a href={url(m.href)}>{m.label}</a></li>)}
+        </ul>
+      </div>
     </nav>
     <div>
       <p class="capitales titulo">Sígueme</p>
@@ -47,15 +59,18 @@ const anio = new Date().getFullYear();
   .enlace:hover { color: var(--oro-claro); }
   .ayuda { font-size: 0.9rem; font-style: italic; opacity: 0.85; }
   .pie { margin-top: 5rem; border-top: 1px solid var(--oro-claro); background: var(--franja); color: #e9dcc0; font-size: 1.05rem; }
-  .rejilla { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 2.5rem; padding: 3rem 0 2rem; }
+  .rejilla { display: grid; grid-template-columns: 1fr auto; gap: 2rem 2.5rem; padding: 3rem 0 2rem; }
+  .mapa { grid-column: 1 / -1; order: 3; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.5rem 2rem; padding-top: 1.8rem; border-top: 1px solid rgba(205, 178, 103, 0.25); }
+  @media (max-width: 1000px) { .mapa { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .grupo-pie .titulo { margin: 0 0 0.5rem; }
   .pie :global(.cruz) { color: var(--oro); }
   .nombre { font-family: var(--capitales); letter-spacing: 0.14em; font-size: 1.3rem; margin: 0.5rem 0 0.3rem; color: #fff8e6; }
   .lema { font-style: italic; opacity: 0.85; }
   .titulo { font-size: 0.8rem; color: var(--oro-claro); }
-  ul { list-style: none; margin: 0; padding: 0; columns: 2; }
+  ul { list-style: none; margin: 0; padding: 0; }
   li { margin-bottom: 0.25rem; }
   a { color: #f1e5c9; text-decoration-color: rgba(205, 178, 103, 0.4); }
   a:hover { color: var(--oro-claro); }
   .cierre { text-align: center; font-size: 0.9rem; padding: 1rem; margin: 0; border-top: 1px solid rgba(205, 178, 103, 0.25); opacity: 0.8; }
-  @media (max-width: 760px) { .rejilla { grid-template-columns: 1fr; text-align: center; } }
+  @media (max-width: 760px) { .rejilla { grid-template-columns: 1fr; text-align: center; } .mapa { grid-template-columns: 1fr 1fr; } }
 </style>

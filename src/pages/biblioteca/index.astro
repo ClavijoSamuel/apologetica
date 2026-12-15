@@ -17,18 +17,6 @@ const autores = [...new Set(recursos.map((r) => r.data.autor))].sort((a, b) => a
   </Encabezado>
 
   <section class="contenedor">
-    <a class="biblia" href={url('/biblioteca/biblia-apologetica')}>
-      <span class="etiqueta">Nueva sección</span>
-      <strong>Biblia Apologética</strong>
-      <span>La Escritura explicada apologéticamente, libro a libro. Ya disponible toda la Biblia, del Génesis al Apocalipsis.</span>
-    </a>
-
-    <a class="biblia" href={url('/biblioteca/doctrinas-explicadas')}>
-      <span class="etiqueta">Nueva sección</span>
-      <strong>Doctrinas explicadas</strong>
-      <span>Las doctrinas de la Iglesia, una a una, con sus fuentes.</span>
-    </a>
-
     <form class="buscador" id="buscador" role="search" onsubmit="return false">
       <div class="campo-busqueda">
         <label for="q">Buscar</label>
@@ -75,6 +63,7 @@ const autores = [...new Set(recursos.map((r) => r.data.autor))].sort((a, b) => a
     <ul class="rejilla" id="rejilla">
       {recursos.map((r) => <Tarjeta recurso={r} />)}
     </ul>
+    <p class="centrado mas" id="mas-caja" hidden><button type="button" class="boton secundario" id="ver-mas">Ver más</button></p>
     <div class="vacio" id="vacio" hidden>
       <p>No hay recursos que coincidan con la búsqueda.</p>
       <button type="button" class="boton secundario" id="limpiar">Quitar filtros</button>
@@ -83,11 +72,6 @@ const autores = [...new Set(recursos.map((r) => r.data.autor))].sort((a, b) => a
 </Base>
 
 <style>
-  .biblia { display: flex; align-items: baseline; gap: 1rem; flex-wrap: wrap; text-decoration: none; color: inherit; margin: 1.6rem 0; padding: 0.9rem 1.3rem; background: var(--pergamino-2); border-left: 3px solid var(--burdeos); }
-  .biblia:hover strong { color: var(--burdeos); }
-  .biblia strong { font-weight: 500; font-size: 1.25rem; color: var(--burdeos-osc); }
-  .biblia span:last-child { color: var(--tinta-suave); font-style: italic; }
-
   .buscador { display: grid; gap: 1.3rem; margin-bottom: 1.5rem; }
   .campo-busqueda input { font-size: 1.2rem; padding: 0.75rem 1rem; }
   .tipos { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.6rem; }
@@ -104,6 +88,7 @@ const autores = [...new Set(recursos.map((r) => r.data.autor))].sort((a, b) => a
   .selectores { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
   .resultado { font-style: italic; color: var(--tinta-suave); margin: 0 0 1.2rem; }
   .rejilla { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr)); gap: 1.8rem 1.3rem; }
+  .mas { margin-top: 2rem; }
   .vacio { text-align: center; padding: 3rem 0; font-style: italic; }
   @media (max-width: 680px) { .selectores { grid-template-columns: 1fr; } .rejilla { grid-template-columns: 1fr 1fr; gap: 1.8rem 1rem; } }
 </style>
@@ -119,6 +104,9 @@ const autores = [...new Set(recursos.map((r) => r.data.autor))].sort((a, b) => a
   const chips = [...document.querySelectorAll<HTMLButtonElement>('.chip')];
   const tarjetas = [...rejilla.querySelectorAll<HTMLLIElement>('.tarjeta')];
   let tipo = '';
+  // Se enseñan de 12 en 12 para que la página no sea una pared de portadas.
+  const TANDA = 12;
+  let mostrar = TANDA;
 
   function leerURL() {
     const p = new URLSearchParams(location.search);
@@ -143,33 +131,36 @@ const autores = [...new Set(recursos.map((r) => r.data.autor))].sort((a, b) => a
   function aplicar() {
     const palabras = norm(q.value).split(/\s+/).filter(Boolean);
     let visibles = 0;
-    for (const t of tarjetas) {
-      const d = t.dataset;
-      const ok =
-        (!tipo || d.tipo === tipo) &&
-        (!tema.value || d.tema === tema.value) &&
-        (!autor.value || d.autor === autor.value) &&
-        palabras.every((w) => d.texto!.includes(w));
-      t.hidden = !ok;
-      if (ok) visibles++;
-    }
     const ordenadas = [...tarjetas].sort((a, b) =>
       orden.value === 'titulo'
         ? a.dataset.titulo!.localeCompare(b.dataset.titulo!, 'es')
         : b.dataset.fecha!.localeCompare(a.dataset.fecha!),
     );
     rejilla.append(...ordenadas);
+    for (const t of ordenadas) {
+      const d = t.dataset;
+      const ok =
+        (!tipo || d.tipo === tipo) &&
+        (!tema.value || d.tema === tema.value) &&
+        (!autor.value || d.autor === autor.value) &&
+        palabras.every((w) => d.texto!.includes(w));
+      if (ok) visibles++;
+      t.hidden = !ok || visibles > mostrar;
+    }
+    $('mas-caja').hidden = visibles <= mostrar;
     chips.forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.tipo === tipo)));
     $('total').textContent = String(visibles);
     $('vacio').hidden = visibles > 0;
     escribirURL();
   }
 
-  chips.forEach((c) => c.addEventListener('click', () => { tipo = c.dataset.tipo ?? ''; aplicar(); }));
-  q.addEventListener('input', aplicar);
-  [tema, autor, orden].forEach((s) => s.addEventListener('change', aplicar));
+  const filtrar = () => { mostrar = TANDA; aplicar(); };
+  chips.forEach((c) => c.addEventListener('click', () => { tipo = c.dataset.tipo ?? ''; filtrar(); }));
+  q.addEventListener('input', filtrar);
+  [tema, autor, orden].forEach((s) => s.addEventListener('change', filtrar));
+  $('ver-mas').addEventListener('click', () => { mostrar += TANDA; aplicar(); });
   $('limpiar').addEventListener('click', () => {
-    q.value = ''; tipo = ''; tema.value = ''; autor.value = ''; aplicar();
+    q.value = ''; tipo = ''; tema.value = ''; autor.value = ''; filtrar();
   });
 
   leerURL();

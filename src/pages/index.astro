@@ -80,15 +80,6 @@ const secciones = [
 
   <Filete />
 
-  <section class="contenedor">
-    <a class="biblia lamina" href={url('/biblioteca/biblia-apologetica')}>
-      <span class="etiqueta">Nueva sección</span>
-      <strong>Biblia Apologética</strong>
-      <span class="sub">La Sagrada Escritura explicada apologéticamente, pasaje a pasaje: objeción, respuesta católica, fuentes y alcance del argumento. Ya disponible toda la Biblia, del Génesis al Apocalipsis.</span>
-      <span class="ir">Abrir la Biblia Apologética →</span>
-    </a>
-  </section>
-
   <section class="seccion contenedor">
     <div class="seccion-titulo">
       <span class="etiqueta">Biblioteca</span>
@@ -140,11 +131,6 @@ const secciones = [
   .cuerpo :global(p) { margin-bottom: 0.4em; }
   .mas { margin-top: 1.5rem; }
 
-  .biblia { display: grid; gap: 0.3rem; text-align: center; text-decoration: none; color: inherit; max-width: 46rem; margin: 0 auto; transition: transform 0.25s; }
-  .biblia:hover { transform: translateY(-2px); }
-  .biblia strong { font-weight: 400; font-size: clamp(1.8rem, 4vw, 2.3rem); color: var(--burdeos-osc); line-height: 1.1; }
-  .biblia .sub { color: var(--tinta-suave); font-style: italic; }
-  .biblia .ir { color: var(--burdeos); margin-top: 0.3rem; }
   .rejilla { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 12rem)); justify-content: center; gap: 1.6rem 1.8rem; }
 
   .bandas { margin-top: 2rem; padding: 2.2rem 0; }

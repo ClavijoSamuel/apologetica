@@ -52,23 +52,27 @@ export const NAV = [
 
 /** Menú superior agrupado. Un elemento con `grupo` se despliega. */
 export const MENU: ({ label: string; href: string } | { label: string; grupo: { label: string; href: string }[] })[] = [
-  { label: 'Doctrina Católica', grupo: [
+  { label: 'Doctrina', grupo: [
     { href: '/biblioteca', label: 'Biblioteca' },
-    { href: '/biblioteca/biblia-apologetica', label: 'Biblia Apologética' },
     { href: '/biblioteca/doctrinas-explicadas', label: 'Doctrinas explicadas' },
   ] },
-  { href: '/canal', label: 'El canal' },
-  { label: 'Orar', grupo: [
-    { href: '/devocionario', label: 'Devocionario' },
-    { href: '/biblia-en-un-ano', label: 'La Biblia en un año' },
+  { label: 'Biblia', grupo: [
     { href: '/biblia-straubinger', label: 'Biblia Straubinger con comentarios' },
+    { href: '/biblioteca/biblia-apologetica', label: 'Biblia Apologética' },
+    { href: '/biblia-en-un-ano', label: 'La Biblia en un año' },
+  ] },
+  { label: 'Misa', grupo: [
     { href: '/misa', label: 'La Santa Misa' },
     { href: '/monaguillos', label: 'Monaguillos' },
     { href: '/servir-la-misa', label: 'Servir la Misa (juego)' },
     { href: '/vivir-la-misa', label: 'Vivir la Misa (repaso)' },
+  ] },
+  { label: 'Orar', grupo: [
+    { href: '/devocionario', label: 'Devocionario' },
     { href: '/liturgia-de-las-horas', label: 'Liturgia de las Horas' },
     { href: '/gregoriano', label: 'Canto gregoriano' },
   ] },
+  { href: '/canal', label: 'El canal' },
   { href: '/vocacion', label: '¿Dudas vocacionales?' },
   { href: '/acerca-de-mi', label: 'Acerca de mí' },
 ];
