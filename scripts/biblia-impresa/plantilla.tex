@@ -141,10 +141,14 @@
 \newenvironment{padres}[1]{\par\Needspace{5\baselineskip}\begin{padrescaja}\setlength\parindent{0pt}%
   {\color{rubrica}\fontsize{6.6pt}{8pt}\selectfont\addfontfeature{LetterSpace=14}\MakeUppercase{#1}\par}\vspace{2pt}}%
   {\end{padrescaja}}
-\newcommand\padre[4]{{\itshape «#1»\par}
-  {\raggedleft\fontsize{7.2pt}{8.6pt}\selectfont — {\scshape #2}, #3\par}
+% Cada cita: nombre del Padre en versalitas al frente, texto y obra debajo.
+% Entre citas del mismo recuadro, un separador discreto (el rótulo va una sola vez).
+\newcommand\padre[4]{{\color{rubrica}\scshape #2.}\enspace{\itshape «#1»}\par
+  {\raggedleft\fontsize{7.2pt}{8.6pt}\selectfont #3\par}
   \if\relax\detokenize{#4}\relax\else{\fontsize{6.9pt}{8.3pt}\selectfont\color{tenue}#4\par}\fi
   \vspace{3pt}}
+
+\newcommand\separapadres{{\centering\color{rubrica}\fontsize{7pt}{7pt}\selectfont ·\hspace{.6em}·\hspace{.6em}·\par}\vspace{2pt}}
 
 % Llamada a una ficha que trata el pasaje en otro lugar.
 \newcommand\llamada[3]{\par\vspace{2pt}{\setlength\parindent{0pt}\fontsize{7.2pt}{8.6pt}\selectfont
