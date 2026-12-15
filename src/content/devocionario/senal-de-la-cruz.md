@@ -7,6 +7,7 @@ resumen: Con ella comienza y termina toda oración del cristiano.
 ---
 <div class="bilingue">
 <div class="lat">
+<p>Per signum Crucis de inimícis nostris líbera nos, Deus noster.</p>
 <p>In nómine Patris, et Fílii, et Spíritus Sancti. Amen.</p>
 </div>
 <div>
