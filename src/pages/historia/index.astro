@@ -9,7 +9,9 @@ import { url } from '../../lib/url';
 const todas = (await getCollection('historia')).sort((a, b) => a.data.orden - b.data.orden);
 const principios = todas.filter((p) => p.data.tipo === 'principio');
 const objeciones = todas.filter((p) => p.data.tipo === 'objecion');
+const personajes = todas.filter((p) => p.data.tipo === 'personaje');
 const deEpoca = (e: string) => objeciones.filter((o) => o.data.epoca === e);
+const personajesDe = (e: string) => personajes.filter((o) => o.data.epoca === e);
 ---
 <Base titulo="Historia de la Iglesia" descripcion="La historia de la Iglesia leída con rigor: principios para interpretarla, línea del tiempo y respuesta a las objeciones históricas más frecuentes contra la fe católica.">
   <Encabezado titulo="Historia de la Iglesia" antetitulo="Historia y apologética" latin="Ecclesia semper eadem">
@@ -50,6 +52,12 @@ const deEpoca = (e: string) => objeciones.filter((o) => o.data.epoca === e);
               <ul class="hitos">
                 {e.hitos.map((h) => <li><span class="f">{h.fecha}</span> {h.texto}</li>)}
               </ul>
+              {personajesDe(clave).length > 0 && (
+                <p class="personas">
+                  <span>Personajes:</span>{' '}
+                  {personajesDe(clave).map((o, i) => <>{i > 0 && ', '}<a href={url(`/historia/${o.id}`)}>{o.data.nombre ?? o.data.titulo}</a></>)}
+                </p>
+              )}
               {deEpoca(clave).length > 0 && (
                 <ul class="enlaces">
                   {deEpoca(clave).map((o) => <li><a href={url(`/historia/${o.id}`)}>{o.data.titulo}</a></li>)}
@@ -78,6 +86,24 @@ const deEpoca = (e: string) => objeciones.filter((o) => o.data.epoca === e);
         ))}
       </ul>
     </section>
+
+    <Filete />
+
+    <section class="bloque" aria-labelledby="personajes">
+      <h2 id="personajes">Personajes</h2>
+      <p class="intro">Padres, papas y teólogos que aparecen en esta sección: quiénes fueron y por qué importan para leer la historia de la Iglesia.</p>
+      <ul class="tarjetas personajes">
+        {personajes.map((o) => (
+          <li>
+            <a href={url(`/historia/${o.id}`)}>
+              {o.data.fecha && <span class="fecha">{o.data.fecha}</span>}
+              <span class="titulo">{o.data.nombre ?? o.data.titulo}</span>
+              <span class="resumen">{o.data.resumen}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
   </section>
 </Base>
 
@@ -85,7 +111,7 @@ const deEpoca = (e: string) => objeciones.filter((o) => o.data.epoca === e);
   .presentacion { max-width: var(--ancho-texto); margin: 0 auto 2.5rem; font-size: 1.2rem; text-align: center; font-style: italic; color: var(--tinta-suave); }
   .bloque h2 { text-align: center; }
   .bloque .intro { max-width: 44rem; margin: -0.5rem auto 1.6rem; text-align: center; font-style: italic; color: var(--tinta-suave); }
-  /* Dos columnas: 6 principios y 14 objeciones llenan siempre las filas */
+  /* Dos columnas: 6 principios, 14 objeciones y 12 personajes llenan siempre las filas */
   .tarjetas { list-style: none; margin: 0 auto; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; max-width: 62rem; }
   @media (max-width: 640px) { .tarjetas { grid-template-columns: minmax(0, 1fr); } }
   .tarjetas a {
@@ -97,6 +123,9 @@ const deEpoca = (e: string) => objeciones.filter((o) => o.data.epoca === e);
   .titulo { font-weight: 600; font-size: 1.2rem; line-height: 1.3; color: var(--burdeos-osc); }
   .resumen { font-size: 1rem; color: var(--tinta-suave); line-height: 1.4; }
   .objeciones a { border-left-color: var(--oro); }
+  .personajes a { border-left-color: var(--burdeos-osc); }
+  .personas { font-size: 1rem; }
+  .personas span { font-family: var(--capitales); font-size: 0.8rem; letter-spacing: 0.1em; color: var(--rubrica); }
 
   .linea { list-style: none; margin: 0 auto; padding: 0; max-width: 52rem; position: relative; }
   .linea::before { content: ''; position: absolute; left: 7.4rem; top: 0.4rem; bottom: 0.4rem; width: 2px; background: var(--oro-claro); }
