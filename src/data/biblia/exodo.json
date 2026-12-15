@@ -93,10 +93,11 @@
       "temas": [
         "maria"
       ],
-      "objecion": "Se sostiene a veces que Mt 1,25 y Lc 2,7 («primogénito») implican que María tuvo más hijos después, y se leen los «hermanos» de Jesús (Mc 6,3) como hermanos de sangre. Dato importante para el debate: Lutero y Zuinglio defendieron la virginidad perpetua de María, Wesley también, y Calvino negó que el texto obligara a deducir lo contrario (Lutero, Artículos de Esmalcalda I,4: «siempre virgen»; Zuinglio, sermón Sobre María, pura madre de Dios, 1522; Wesley, Carta a un católico romano, 1749; Calvino, Comentario a la Armonía de los Evangelios, sobre Mt 1,25).",
+      "objecion": "Se sostiene a veces que Mt 1,25 y Lc 2,7 («primogénito») implican que María tuvo más hijos después, y se leen los «hermanos» de Jesús (Mc 6,3) como hermanos de sangre. Dato histórico: Lutero y Zuinglio defendieron la virginidad perpetua de María, Wesley también, y Calvino negó que el texto obligara a deducir lo contrario (Lutero, Artículos de Esmalcalda I,4: «siempre virgen»; Zuinglio, sermón Sobre María, pura madre de Dios, 1522; Wesley, Carta a un católico romano, 1749; Calvino, Comentario a la Armonía de los Evangelios, sobre Mt 1,25).",
       "respuesta": "En Éx 13,2 «primogénito» es un título legal: el que abre el seno materno, y debía consagrarse al Señor desde el nacimiento, sin esperar a que nacieran otros hijos (13,12-13; 34,19-20); Lc 2,22-23 aplica ese texto a Jesús. «Primogénito» no dice nada, por tanto, sobre hermanos posteriores. En cuanto a Mt 1,25, el «hasta que» no implica cambio posterior (cf. Gén 8,7; 2 Sam 6,23). Y «hermano» en hebreo designa también a parientes: Abraham llama «hermano» a Lot, su sobrino (Gén 13,8; 14,14).",
       "apoyo": "Lc 1,34; Jn 19,26-27 (Jesús confía a María a Juan); Ez 44,2 (lectura patrística); san Jerónimo, Contra Helvidio; Concilio de Letrán (649), can. 3; CIC 499-501.",
-      "replica": "«Mt 1,25 sugiere relaciones después del nacimiento». Respuesta: el texto no lo dice; solo afirma que no las hubo antes de dar a luz. La virginidad perpetua no se prueba con Éx 13, que solo desactiva la objeción; se apoya en Lc 1,34, Jn 19,26-27 y en la Tradición.",
+      "replica": "«Mt 1,25 sugiere relaciones después del nacimiento». Respuesta: el texto no lo dice; solo afirma que no las hubo antes de dar a luz.",
+      "alcance": "Éx 13 no prueba la virginidad perpetua: solo muestra que «primogénito» no implica hermanos posteriores. La doctrina se apoya en Lc 1,34, Jn 19,26-27 y la Tradición.",
       "padres": [
         {
           "autor": "Tertuliano",
@@ -159,7 +160,8 @@
       "objecion": "Otra lectura entiende Jn 6 como un discurso sobre creer en Jesús (6,29.35.40) y la Cena como símbolo. Para ellos, el maná era pan material y no guarda relación con la Eucaristía.",
       "respuesta": "Jesús presenta el maná como figura y lo supera: «vuestros padres comieron el maná y murieron… el pan que yo daré es mi carne» (Jn 6,49-51). En el discurso hay un paso del creer (6,35-47) al comer (6,51-58), y desde el v. 54 el verbo griego pasa a trógō («masticar»). El «pan de la Presencia» (25,30) permanecía siempre ante Dios en el santuario y solo los sacerdotes podían comerlo (Lv 24,5-9; Mt 12,4); una urna con maná se conservaba ante el Señor (16,33-34; Heb 9,4).",
       "apoyo": "Jn 6,31-58; Sal 78,24-25; Sab 16,20-21; Ap 2,17; Heb 9,2-4; san Agustín, Tratados sobre san Juan 26; CIC 1333-1334 y 1374-1381.",
-      "replica": "Jn 6,63 («las palabras que os he dicho son espíritu y vida»). Respuesta: la fe es el comienzo (6,29) y no excluye la comida real; la lectura eucarística de Jn 6,51-58 se encuentra también en la tradición luterana. Las referencias a la urna del maná como «reserva» eucarística son tipología más débil: preséntalas como apoyo, no como prueba.",
+      "replica": "Jn 6,63 («las palabras que os he dicho son espíritu y vida»). Respuesta: la fe es el comienzo (6,29) y no excluye la comida real; la lectura eucarística de Jn 6,51-58 se encuentra también en la tradición luterana.",
+      "alcance": "La fuerza del pasaje está en la lectura que Jesús hace del maná en Jn 6. Ver en la urna del maná una figura de la reserva eucarística es una tipología más débil, de valor ilustrativo y no probatorio.",
       "padres": [
         {
           "autor": "San Ambrosio de Milán",
@@ -276,7 +278,8 @@
       "objecion": "El ayuno es personal y voluntario (Mt 6,16-18); Col 2,16-23 rechaza «reglas humanas» sobre alimentos; la Cuaresma, como tiempo obligatorio, no tendría base bíblica.",
       "respuesta": "Moisés ayuna cuarenta días y cuarenta noches en el monte (24,18; 34,28; Dt 9,9), Elías otros cuarenta (1 Re 19,8) y Jesús también (Mt 4,2): el ayuno aparece ligado a la preparación para el encuentro con Dios. Jesús supone que sus discípulos ayunarán (Mt 6,16; 9,15) y la Iglesia apostólica ayunaba al decidir (Hch 13,2-3; 14,23). Con la autoridad de Mt 18,17-18, la Iglesia puede ordenar tiempos de ayuno; la Didaché 8 ya atestigua el ayuno semanal.",
       "apoyo": "Mt 4,2; 6,16-18; 9,15; Hch 13,2-3; Didaché 8,1; CIC 538-540, 1434 y 1438.",
-      "replica": "Col 2,16-23. Respuesta: Pablo critica imposiciones de grupos ascéticos que sustituyen a Cristo, no el ayuno cristiano, que él mismo practica (2 Cor 6,5; 11,27). Éxodo no establece una obligación cuaresmal; muestra el sentido del ayuno.",
+      "replica": "Col 2,16-23. Respuesta: Pablo critica imposiciones de grupos ascéticos que sustituyen a Cristo, no el ayuno cristiano, que él mismo practica (2 Cor 6,5; 11,27).",
+      "alcance": "Éxodo no establece una obligación cuaresmal: muestra el sentido bíblico del ayuno de cuarenta días, que la Iglesia regula con su propia autoridad.",
       "padres": [
         {
           "autor": "San Juan Crisóstomo",
@@ -329,7 +332,8 @@
       "objecion": "La tipología mariana del Arca es una alegoría sin apoyo explícito en el Nuevo Testamento; el Arca prefigura a Cristo o la presencia de Dios (Heb 9,4-5), y aplicarla a María le atribuye un lugar que la Escritura no le da. Algunos consideran forzados los paralelos con 2 Sam 6.",
       "respuesta": "El Arca guardaba la ley, el maná y la vara de Aarón (Heb 9,4); la nube «cubría» el Tabernáculo y la gloria lo llenaba (40,34-35). En Lc 1,35, el poder del Altísimo «cubrirá con su sombra» a María (verbo episkiázō, el mismo que usa la versión griega en Éx 40,35). Lc 1,39-56 reproduce rasgos de 2 Sam 6: David pregunta cómo va a venir a él el Arca (2 Sam 6,9) e Isabel «¿quién soy yo para que la madre de mi Señor venga a mí?» (Lc 1,43); David danza ante el Arca y el niño salta de gozo (2 Sam 6,14-16; Lc 1,41.44); el Arca permanece tres meses en casa de Obededom (2 Sam 6,11) y María unos tres meses con Isabel (Lc 1,56). Además, Ap 11,19 muestra el Arca en el cielo y 12,1 presenta de inmediato a la Mujer.",
       "apoyo": "Lc 1,35.39-56; 2 Sam 6,1-15; Ap 11,19–12,1; Letanías de Loreto («Arca de la Alianza»); Lumen gentium 55-59; CIC 489.",
-      "replica": "«Lucas no dice que María sea el Arca». Respuesta: es cierto; es una tipología basada en paralelos verbales y narrativos que también reconocen estudiosos no católicos, aunque sin unanimidad. No es dogma de fe: preséntala como lectura tradicional, no como prueba.",
+      "replica": "«Lucas no dice que María sea el Arca». Respuesta: es cierto; es una tipología basada en paralelos verbales y narrativos que también reconocen estudiosos no católicos, aunque sin unanimidad.",
+      "alcance": "María como Arca de la Alianza es una lectura tipológica tradicional, no un dogma de fe ni una prueba: ilustra la fe de la Iglesia a partir de paralelos verbales y narrativos.",
       "padres": [
         {
           "autor": "San Gregorio Magno",
@@ -352,7 +356,8 @@
       "objecion": "Se acepta que Moisés intercediera, pero se niega que los santos difuntos sigan haciéndolo. Algunos leen «Dios se arrepintió» (32,14) como lenguaje figurado, y subrayan que Moisés no logra salvarlos a todos: Dios responde que borrará de su libro a quien haya pecado (32,33-35).",
       "respuesta": "Moisés se pone «en la brecha» (Sal 106,23) y Dios «se arrepiente del mal que había amenazado» (32,14): la intercesión de un justo cuenta ante Dios, que habla con él «cara a cara, como habla un hombre con su amigo» (33,11). Moisés llega a ofrecer su propia vida por el pueblo (32,32). La «penitencia» de Dios es lenguaje humano (Núm 23,19): Dios no cambia, pero ha dispuesto que su acción dependa en parte de la oración (CIC 306). Jr 15,1 y Sal 99,6 recuerdan a Moisés y a Samuel como grandes intercesores.",
       "apoyo": "Gén 18,22-33 (ver estudio de Génesis); Sal 99,6; 106,23; Ap 5,8; Heb 7,25; CIC 306, 956 y 2634-2636.",
-      "replica": "Dt 18,11, 1 Tim 2,5 y que Dios rechaza la oferta de Moisés (32,33). Respuesta: el rechazo muestra que la intercesión no es omnipotente, no que no exista. Jr 15,1 es ambiguo: algunos lo leen como alusión a una intercesión que continuaría tras la muerte, pero no basta por sí solo.",
+      "replica": "Dt 18,11, 1 Tim 2,5 y que Dios rechaza la oferta de Moisés (32,33). Respuesta: el rechazo muestra que la intercesión no es omnipotente, no que no exista.",
+      "alcance": "El pasaje prueba con claridad el valor de la intercesión de un justo en vida. Su aplicación a los santos del cielo es convergente: Jr 15,1 se ha leído como alusión a una intercesión que continúa tras la muerte, pero es ambiguo y no basta por sí solo.",
       "padres": [
         {
           "autor": "San Clemente Romano",
@@ -415,7 +420,7 @@
       "ficha": 2
     }
   ],
-  "solidosTitulo": "Los pasajes más sólidos",
+  "solidosTitulo": "Los pasajes de apoyo más directo",
   "patristica": [
     {
       "pasaje": "Éx 12–14",

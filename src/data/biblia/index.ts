@@ -59,6 +59,8 @@ export interface TextoPadre {
 export interface Ficha {
   n: number; pasaje: string; tema: string; fuerza: string; nivel: Nivel;
   objecion: string; respuesta: string; apoyo: string; replica: string;
+  /** Alcance del argumento: qué prueba el pasaje por sí solo y dónde está su fuerza (redacción impersonal). */
+  alcance?: string;
   /** Temas doctrinales de la ficha (véase TEMAS), para el índice por temas. */
   temas?: Tema[];
   padres?: TextoPadre[];
