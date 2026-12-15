@@ -1,15 +1,10 @@
 ---
 /** Encabezado solemne para cada página interior. */
-import { getImage } from 'astro:assets';
-import original from '../assets/sagrados-corazones.webp';
-// La imagen original mide 639 px y se muestra a menos de 160: se sirve reducida (doble densidad)
-const corazones = await getImage({ src: original, width: 300, format: 'webp', quality: 82 });
 interface Props { titulo: string; antetitulo?: string; latin?: string }
 const { titulo, antetitulo, latin } = Astro.props;
 ---
 <section class="encabezado franja">
   <div class="contenedor">
-    <img class="corazones" src={corazones.src} width={corazones.attributes.width} height={corazones.attributes.height} alt="" />
     {antetitulo && <span class="etiqueta">{antetitulo}</span>}
     <h1>{titulo}</h1>
     {latin && <p class="latin">{latin}</p>}
@@ -19,9 +14,7 @@ const { titulo, antetitulo, latin } = Astro.props;
 </section>
 <style>
   .encabezado { padding: 1.1rem 0; }
-  .encabezado .contenedor { display: grid; grid-template-columns: 1fr auto; column-gap: 2rem; align-items: center; text-align: left; }
-  .encabezado .contenedor > :not(.corazones) { grid-column: 1; }
-  .corazones { grid-column: 2; grid-row: 1 / span 4; width: 8.5rem; height: auto; margin: -0.4rem 3% -0.4rem 0; filter: drop-shadow(0 0 28px rgba(201, 169, 90, 0.5)); }
+  .encabezado .contenedor { text-align: left; }
   .etiqueta { color: var(--oro-claro); letter-spacing: 0.4em; font-size: 0.72rem; }
   h1 { margin: 0.1em 0 0.15em; color: #fbf3dc; font-size: clamp(1.9rem, 4vw, 2.6rem); }
   .latin { font-style: italic; font-size: 1.2rem; color: #e6d9b8; margin: 0 0 0.3rem; }
@@ -31,8 +24,7 @@ const { titulo, antetitulo, latin } = Astro.props;
   .intro :global(.boton:not(.secundario)) { background: #f3e3b4; color: #3a0c17; border-color: #f3e3b4; font-weight: 600; }
   .intro :global(.boton.secundario) { color: #fbf3dc; border-color: #fbf3dc; }
   @media (max-width: 600px) {
-    .encabezado .contenedor { grid-template-columns: 1fr; text-align: center; }
-    .encabezado .contenedor > :not(.corazones) { grid-column: 1; }
-    .corazones { grid-column: 1; grid-row: 1; order: -1; margin: 0 auto 0.4rem; width: 5.5rem; }
+    .encabezado .contenedor { text-align: center; }
+    .intro { margin-inline: auto; }
   }
 </style>

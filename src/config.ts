@@ -3,11 +3,12 @@
  * de que Samuel lo confirme.
  */
 export const SITE = {
-  nombre: 'Samuel Clavijo',
+  nombre: 'Arriba los corazones',
+  autor: 'Samuel Clavijo',
   subtitulo: 'Apologética Católica',
-  lema: 'Descubriendo el Sagrado Depósito de la Fe de la Iglesia. ¡Arriba los corazones!',
+  lema: 'Descubriendo el Sagrado Depósito de la Fe de la Iglesia.',
   descripcion:
-    'Web personal de Samuel Clavijo, apologeta católico: biblioteca de documentos doctrinales, libros, artículos e infografías, devocionario, Liturgia de las Horas y canto gregoriano.',
+    'Arriba los corazones, la web de apologética católica de Samuel Clavijo: biblioteca de documentos doctrinales, libros, artículos e infografías, devocionario, Liturgia de las Horas y canto gregoriano.',
 
   youtube: {
     url: 'https://www.youtube.com/@samuelclavijoapologetica',

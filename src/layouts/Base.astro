@@ -20,15 +20,18 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <title>{tituloCompleto}</title>
     <meta name="description" content={descripcion} />
     <link rel="canonical" href={canonical} />
-    <link rel="icon" type="image/svg+xml" href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/favicon.svg`} />
+    <link rel="icon" type="image/png" sizes="64x64" href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/favicon.png`} />
     <meta property="og:title" content={tituloCompleto} />
     <meta property="og:description" content={descripcion} />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="es_ES" />
     <meta name="theme-color" content="#4a0d17" />
-    <link rel="apple-touch-icon" href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/iconos/icono-192.png`} />
+    <link rel="apple-touch-icon" href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/iconos/apple-touch-icon.png`} />
     <link rel="manifest" href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/manifest.webmanifest`} />
     <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content={SITE.nombre} />
+    <meta property="og:site_name" content={SITE.nombre} />
+    <meta name="author" content={SITE.autor} />
     <script is:inline>
       (function () {
         var t = null;
