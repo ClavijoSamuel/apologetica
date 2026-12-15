@@ -1,0 +1,119 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Encabezado from '../../components/Encabezado.astro';
+import Filete from '../../components/Filete.astro';
+import { EPOCAS, type Epoca } from '../../data/historia';
+import { url } from '../../lib/url';
+
+const todas = (await getCollection('historia')).sort((a, b) => a.data.orden - b.data.orden);
+const principios = todas.filter((p) => p.data.tipo === 'principio');
+const objeciones = todas.filter((p) => p.data.tipo === 'objecion');
+const deEpoca = (e: string) => objeciones.filter((o) => o.data.epoca === e);
+---
+<Base titulo="Historia de la Iglesia" descripcion="La historia de la Iglesia leída con rigor: principios para interpretarla, línea del tiempo y respuesta a las objeciones históricas más frecuentes contra la fe católica.">
+  <Encabezado titulo="Historia de la Iglesia" antetitulo="Historia y apologética" latin="Ecclesia semper eadem">
+    <p>Veinte siglos de historia leídos con rigor y sin miedo: cómo interpretarla, sus grandes etapas y las objeciones históricas que más se repiten contra la fe católica, respondidas con las fuentes en la mano.</p>
+  </Encabezado>
+
+  <section class="contenedor">
+    <p class="presentacion">Esta sección está pensada para cualquier lector, católico o no. La historia de la Iglesia es compleja y tiene páginas oscuras: aquí no se trata de esconderlas, sino de leerla entera, con los documentos originales y con criterio. Cada página indica sus fuentes para que puedan comprobarse.</p>
+
+    <section class="bloque" aria-labelledby="leer">
+      <h2 id="leer">Cómo leer la historia de la Iglesia</h2>
+      <p class="intro">Los principios que permiten no perderse entre los datos: qué pesa un Padre de la Iglesia, qué significa que una doctrina «se desarrolle», cómo se reconoce la Iglesia verdadera.</p>
+      <ol class="tarjetas">
+        {principios.map((p, i) => (
+          <li>
+            <a href={url(`/historia/${p.id}`)}>
+              <span class="num">{i + 1}</span>
+              <span class="titulo">{p.data.titulo}</span>
+              <span class="resumen">{p.data.resumen}</span>
+            </a>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <Filete />
+
+    <section class="bloque" aria-labelledby="linea">
+      <h2 id="linea">Línea del tiempo</h2>
+      <p class="intro">Las grandes etapas de la historia de la Iglesia, con algunos hitos y las objeciones históricas que ya tienen respuesta en esta sección. Se irá completando.</p>
+      <ol class="linea">
+        {(Object.entries(EPOCAS) as [Epoca, (typeof EPOCAS)[Epoca]][]).map(([clave, e]) => (
+          <li class="epoca" id={`epoca-${clave}`}>
+            <div class="marca"><span class="fechas">{e.fechas}</span></div>
+            <div class="cuerpo">
+              <h3>{e.nombre}</h3>
+              <p>{e.texto}</p>
+              <ul class="hitos">
+                {e.hitos.map((h) => <li><span class="f">{h.fecha}</span> {h.texto}</li>)}
+              </ul>
+              {deEpoca(clave).length > 0 && (
+                <ul class="enlaces">
+                  {deEpoca(clave).map((o) => <li><a href={url(`/historia/${o.id}`)}>{o.data.titulo}</a></li>)}
+                </ul>
+              )}
+            </div>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <Filete />
+
+    <section class="bloque" aria-labelledby="objeciones">
+      <h2 id="objeciones">Objeciones históricas</h2>
+      <p class="intro">Las preguntas históricas que más se plantean contra la fe católica, formuladas con honradez y respondidas con las fuentes.</p>
+      <ul class="tarjetas objeciones">
+        {objeciones.map((o) => (
+          <li>
+            <a href={url(`/historia/${o.id}`)}>
+              {o.data.fecha && <span class="fecha">{o.data.fecha}</span>}
+              <span class="titulo">{o.data.titulo}</span>
+              <span class="resumen">{o.data.resumen}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  </section>
+</Base>
+
+<style>
+  .presentacion { max-width: var(--ancho-texto); margin: 0 auto 2.5rem; font-size: 1.2rem; text-align: center; font-style: italic; color: var(--tinta-suave); }
+  .bloque h2 { text-align: center; }
+  .bloque .intro { max-width: 44rem; margin: -0.5rem auto 1.6rem; text-align: center; font-style: italic; color: var(--tinta-suave); }
+  .tarjetas { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); gap: 1rem; }
+  .tarjetas a {
+    display: flex; flex-direction: column; gap: 0.35rem; height: 100%; padding: 1.2rem 1.4rem; text-decoration: none; color: inherit;
+    border: 1px solid var(--linea); border-left: 3px solid var(--rubrica); background: var(--velo); transition: background 0.2s;
+  }
+  .tarjetas a:hover { background: var(--papel); }
+  .num, .fecha { font-family: var(--capitales); font-size: 0.75rem; letter-spacing: 0.18em; color: var(--rubrica); }
+  .titulo { font-weight: 600; font-size: 1.2rem; line-height: 1.3; color: var(--burdeos-osc); }
+  .resumen { font-size: 1rem; color: var(--tinta-suave); line-height: 1.4; }
+  .objeciones a { border-left-color: var(--oro); }
+
+  .linea { list-style: none; margin: 0 auto; padding: 0; max-width: 52rem; position: relative; }
+  .linea::before { content: ''; position: absolute; left: 7.4rem; top: 0.4rem; bottom: 0.4rem; width: 2px; background: var(--oro-claro); }
+  .epoca { display: grid; grid-template-columns: 7rem 1fr; gap: 1.6rem; padding: 0 0 2rem; position: relative; }
+  .epoca::before { content: ''; position: absolute; left: 7.05rem; top: 0.45rem; width: 0.85rem; height: 0.85rem; border-radius: 50%; background: var(--rubrica); border: 2px solid var(--papel); box-shadow: 0 0 0 1px var(--oro-claro); }
+  .marca { text-align: right; }
+  .fechas { font-family: var(--capitales); font-size: 0.8rem; letter-spacing: 0.08em; color: var(--rubrica); }
+  .cuerpo h3 { margin: 0 0 0.3rem; font-size: 1.3rem; }
+  .cuerpo p { margin: 0 0 0.5rem; }
+  .hitos { list-style: none; padding: 0; margin: 0 0 0.6rem; font-size: 1rem; }
+  .hitos li { padding: 0.15rem 0; }
+  .hitos .f { display: inline-block; min-width: 5.5rem; font-variant-numeric: tabular-nums; color: var(--rubrica); }
+  .enlaces { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.3rem; }
+  .enlaces a { font-weight: 600; }
+  .enlaces a::before { content: '✠ '; color: var(--rubrica); font-weight: 400; }
+  @media (max-width: 640px) {
+    .linea::before { left: 0.4rem; }
+    .epoca { grid-template-columns: 1fr; gap: 0.2rem; padding-left: 1.8rem; }
+    .epoca::before { left: 0; }
+    .marca { text-align: left; }
+  }
+</style>

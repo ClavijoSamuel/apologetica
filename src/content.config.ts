@@ -1,6 +1,7 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { EPOCAS, DOCUMENTALES } from './data/historia';
 
 /** Tipos de recurso de la biblioteca. */
 export const TIPOS = {
@@ -96,4 +97,30 @@ const devocionario = defineCollection({
   }),
 });
 
-export const collections = { biblioteca, anuncios, devocionario };
+/** Historia de la Iglesia: principios para leerla y objeciones históricas con su respuesta. */
+const historia = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/historia' }),
+  schema: z.object({
+    titulo: z.string(),
+    tipo: z.enum(['principio', 'objecion']),
+    orden: z.number().default(100),
+    resumen: z.string(),
+    /** Época de la línea del tiempo a la que pertenece (objeciones). */
+    epoca: z.enum(Object.keys(EPOCAS) as [string, ...string[]]).optional(),
+    /** Fecha o años del hecho discutido («359», «417-418»). */
+    fecha: z.string().optional(),
+    /** La objeción, formulada con honradez (solo en tipo «objecion»). */
+    objecion: z.string().optional(),
+    /** Límites del argumento, en tono impersonal. */
+    alcance: z.string().optional(),
+    /** Fuentes y ediciones citadas, con enlace cuando lo hay. */
+    fuentes: z.array(z.object({ texto: z.string(), url: z.string().optional() })).default([]),
+    /** Documentales de referencia (n.º de DOCUMENTALES) y minuto en que empieza el tema. */
+    documentales: z
+      .array(z.object({ n: z.number().refine((n) => n in DOCUMENTALES), desde: z.string() }))
+      .default([]),
+    verTambien: z.array(z.object({ texto: z.string(), ruta: z.string() })).default([]),
+  }),
+});
+
+export const collections = { biblioteca, anuncios, devocionario, historia };
