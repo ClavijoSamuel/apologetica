@@ -9,6 +9,7 @@ const anio = new Date().getFullYear();
     <div>
       <Cruz size={26} class="cruz" />
       <p class="nombre">{SITE.nombre}</p>
+      <p class="autor">By {SITE.autor}</p>
       <p class="lema">{SITE.lema}</p>
     </div>
     <nav aria-label="Pie" class="mapa">
@@ -35,7 +36,7 @@ const anio = new Date().getFullYear();
       <p id="ayuda-ios" hidden class="ayuda">Para instalar la app: toca Compartir y «Añadir a pantalla de inicio».</p>
     </div>
   </div>
-  <p class="cierre">© {anio} {SITE.nombre} · Omnia in laudem Dei · <span class="versalitas">Laus Deo Virginique Matri</span></p>
+  <p class="cierre">© {anio} {SITE.autor} · Omnia in laudem Dei · <span class="versalitas">Laus Deo Virginique Matri</span></p>
 </footer>
 
 <script>
@@ -65,6 +66,7 @@ const anio = new Date().getFullYear();
   .grupo-pie .titulo { margin: 0 0 0.5rem; }
   .pie :global(.cruz) { color: var(--oro); }
   .nombre { font-family: var(--capitales); letter-spacing: 0.14em; font-size: 1.3rem; margin: 0.5rem 0 0.3rem; color: #fff8e6; }
+  .autor { font-style: italic; color: var(--oro-claro); margin: 0 0 0.6rem; }
   .lema { font-style: italic; opacity: 0.85; }
   .titulo { font-size: 0.8rem; color: var(--oro-claro); }
   ul { list-style: none; margin: 0; padding: 0; }

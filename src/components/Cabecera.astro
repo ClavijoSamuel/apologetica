@@ -1,6 +1,10 @@
 ---
 import { NAV, MENU, SITE } from '../config';
 import { url } from '../lib/url';
+import { getImage } from 'astro:assets';
+import original from '../assets/sagrados-corazones.webp';
+// Logotipo: los Sagrados Corazones, servidos pequeños (doble densidad)
+const logo = await getImage({ src: original, width: 128, format: 'webp', quality: 85 });
 
 const actual = Astro.url.pathname.replace(import.meta.env.BASE_URL.replace(/\/$/, ''), '') || '/';
 const casa = (href: string) =>
@@ -13,10 +17,10 @@ const grupoActivo = (g: { href: string }[]) => g.some((x) => activo(x.href));
 <header class="cabecera">
   <div class="contenedor barra">
     <a href={url('/')} class="logo">
-      <img class="crucifijo" src={url('/img/crucifijo.png')} alt="" width="40" height="51" />
+      <img class="corazones" src={logo.src} width={logo.attributes.width} height={logo.attributes.height} alt="" />
       <span class="rotulo">
         <span class="nombre">{SITE.nombre}</span>
-        <span class="apellido">Apologética</span>
+        <span class="autor">By {SITE.autor}</span>
       </span>
     </a>
     <nav class="nav" aria-label="Principal">
@@ -85,11 +89,11 @@ const grupoActivo = (g: { href: string }[]) => g.some((x) => activo(x.href));
   .barra { display: flex; align-items: center; gap: 1.5rem; padding: 0.9rem 0; width: min(100% - 2.5rem, 78rem); }
   .logo { flex: none; display: inline-flex; align-items: center; gap: 0.9rem; text-decoration: none; white-space: nowrap; color: var(--tinta); }
   .flor { color: var(--burdeos); font-size: 1.3rem; line-height: 1; }
-  .nombre { color: var(--tinta); font-family: var(--capitales); font-weight: 600; font-size: 1.05rem; letter-spacing: 0.22em; text-transform: uppercase; }
+  .nombre { color: var(--tinta); font-family: var(--titulares); font-weight: 600; font-size: 1.25rem; letter-spacing: 0.01em; line-height: 1.05; }
   .nav { margin-left: auto; }
-  .crucifijo { height: 2.7rem; width: auto; display: block; flex: none; padding-right: 0.9rem; border-right: 1px solid var(--oro); box-sizing: content-box; }
+  .corazones { height: 3.1rem; width: auto; display: block; flex: none; padding-right: 0.9rem; border-right: 1px solid var(--oro); box-sizing: content-box; }
   .rotulo { display: flex; flex-direction: column; gap: 0.2rem; }
-  .apellido { font-family: var(--capitales); font-size: 0.6rem; letter-spacing: 0.42em; text-transform: uppercase; color: var(--oro); line-height: 1; }
+  .autor { font-family: var(--capitales); font-size: 0.6rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--oro); line-height: 1; }
   ul { list-style: none; margin: 0; padding: 0; }
   .menu { display: flex; gap: 2rem; align-items: center; }
   .grupo { position: relative; }
@@ -143,8 +147,8 @@ const grupoActivo = (g: { href: string }[]) => g.some((x) => activo(x.href));
     .tema { margin-right: calc(41rem - 50vw); }
     .nav { margin-right: calc(50vw - 41rem); }
   }
-  /* El menú completo no cabe junto al nombre por debajo de 1160px */
-  @media (max-width: 1159px) {
+  /* El menú completo no cabe junto al nombre por debajo de 1300px */
+  @media (max-width: 1299px) {
     .nav { display: none; }
     .menu-movil { display: block; margin-left: auto; order: 2; }
     .lupa { order: 3; }
@@ -153,15 +157,22 @@ const grupoActivo = (g: { href: string }[]) => g.some((x) => activo(x.href));
   @media (max-width: 860px) {
     .tema { gap: 0.4rem; }
     .tema b { display: none; }
-    .crucifijo { height: 2.1rem; }
-    .apellido { display: none; }
-    .nombre { font-size: 0.8rem; letter-spacing: 0.12em; }
+    .corazones { height: 2.4rem; }
+    .nombre { font-size: 1.1rem; }
+    .autor { font-size: 0.52rem; letter-spacing: 0.2em; }
   }
   /* Móviles muy estrechos: que el botón del tema no se salga */
   @media (max-width: 400px) {
     .barra { gap: 0.6rem; width: calc(100% - 1.5rem); }
     .logo { gap: 0.5rem; }
-    .crucifijo { padding-right: 0.5rem; }
+    .corazones { padding-right: 0.5rem; }
     .menu-movil summary { letter-spacing: 0.08em; }
+  }
+  /* En móvil el nombre va en dos líneas para que quepan menú, lupa y tema */
+  @media (max-width: 480px) {
+    .logo { white-space: normal; }
+    .rotulo { width: 6.8rem; }
+    .nombre { font-size: 1.05rem; }
+    .autor { font-size: 0.5rem; letter-spacing: 0.1em; white-space: nowrap; }
   }
 </style>

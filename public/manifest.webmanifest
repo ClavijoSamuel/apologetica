@@ -1,6 +1,6 @@
 {
-  "name": "Samuel Clavijo · Apologética Católica",
-  "short_name": "Samuel Clavijo",
+  "name": "Arriba los corazones · Apologética Católica",
+  "short_name": "Arriba los corazones",
   "description": "Apologética católica: biblioteca, devocionario, Liturgia de las Horas y canto gregoriano.",
   "lang": "es",
   "start_url": "/apologetica/",
@@ -12,6 +12,6 @@
     { "src": "iconos/icono-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "iconos/icono-512.png", "sizes": "512x512", "type": "image/png" },
     { "src": "iconos/icono-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
-    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+    { "src": "favicon.png", "sizes": "64x64", "type": "image/png" }
   ]
 }

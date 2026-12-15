@@ -7,10 +7,6 @@ import LiturgiaHoy from '../components/LiturgiaHoy.astro';
 import Tarjeta from '../components/Tarjeta.astro';
 import { SITE } from '../config';
 import { url, fechaLarga } from '../lib/url';
-import { getImage } from 'astro:assets';
-import original from '../assets/sagrados-corazones.webp';
-// La imagen original mide 639 px y se muestra a menos de 160: se sirve reducida (doble densidad)
-const corazones = await getImage({ src: original, width: 320, format: 'webp', quality: 82 });
 
 const hoy = new Date();
 const mes = (d: Date) => d.toLocaleDateString('es-ES', { month: 'short', timeZone: 'UTC' }).replace('.', '').toUpperCase();
@@ -33,7 +29,6 @@ const secciones = [
 <Base>
   <section class="portico franja">
     <div class="contenedor">
-      <img class="corazones" src={corazones.src} width={corazones.attributes.width} height={corazones.attributes.height} alt="Sagrado Corazón de Jesús e Inmaculado Corazón de María" />
       <div class="hornacina">
         <p class="etiqueta">Apologética católica</p>
         <h1>Dar razón de la esperanza</h1>
@@ -109,7 +104,6 @@ const secciones = [
 <style>
   .portico { padding: 1.3rem 0; text-align: left; }
   .portico .contenedor { display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
-  .corazones { order: 2; width: 9.5rem; height: auto; flex: none; margin: -0.4rem 3% -0.4rem 0; filter: drop-shadow(0 0 30px rgba(201, 169, 90, 0.5)); }
   .hornacina .etiqueta { color: var(--oro-claro); letter-spacing: 0.45em; font-size: 0.72rem; }
   .portico h1 { color: #fbf3dc; margin: 0.1em 0 0.25em; text-wrap: balance; font-size: clamp(1.9rem, 4vw, 2.6rem); }
   .cita { font-size: 1.1rem; font-style: italic; max-width: 46rem; margin: 0; line-height: 1.4; color: #e6d9b8; }
@@ -148,7 +142,6 @@ const secciones = [
   }
   @media (max-width: 640px) {
     .portico .contenedor { flex-direction: column; text-align: center; gap: 1rem; }
-    .corazones { order: 0; width: 6rem; margin: 0; }
     .acciones { justify-content: center; }
   }
   @media (max-width: 520px) { .secciones { grid-template-columns: 1fr; } }
