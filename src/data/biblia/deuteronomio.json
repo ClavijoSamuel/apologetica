@@ -54,9 +54,10 @@
         "maria"
       ],
       "objecion": "Se acepta honrar a María, pero se objeta que ese honor se convierta en devoción, invocación o títulos (Reina, Mediadora). Añaden Mt 12,46-50 y Lc 11,27-28, donde Jesús parece relativizar el vínculo con su madre.",
-      "respuesta": "Jesús, «nacido bajo la ley» (Gál 4,4), cumplió perfectamente el cuarto mandamiento: obedecía a María y José (Lc 2,51) y, desde la cruz, entrega a su madre a Juan (Jn 19,26-27). De ahí que la tradición vea en el honor a María una consecuencia filial, y Lc 1,48 profetiza que «todas las generaciones» la felicitarán. Pero Dt 5,16 es un principio general de honor filial: no prueba por sí solo la intercesión, la mediación ni los títulos marianos. Para eso se necesitan Lc 1,28.43; Jn 2,1-11; 19,26-27 y Ap 12.",
+      "respuesta": "Jesús, «nacido bajo la ley» (Gál 4,4), cumplió perfectamente el cuarto mandamiento: obedecía a María y José (Lc 2,51) y, desde la cruz, entrega a su madre a Juan (Jn 19,26-27). De ahí que la tradición vea en el honor a María una consecuencia filial, y Lc 1,48 profetiza que «todas las generaciones» la felicitarán.",
       "apoyo": "Lc 1,28.43.48; 2,51; Jn 2,1-11; 19,26-27; Lumen gentium 53-58; CIC 963-970 y 2214-2220.",
-      "replica": "Mt 12,46-50 y Lc 11,27-28. Respuesta: Jesús no rebaja a su madre: la presenta como modelo de quien escucha la palabra y la cumple (Lc 1,38; 2,19.51)."
+      "replica": "Mt 12,46-50 y Lc 11,27-28. Respuesta: Jesús no rebaja a su madre: la presenta como modelo de quien escucha la palabra y la cumple (Lc 1,38; 2,19.51).",
+      "alcance": "Dt 5,16 es un principio general de honor filial: no prueba por sí solo la intercesión, la mediación ni los títulos marianos, que se apoyan en Lc 1,28.43; Jn 2,1-11; 19,26-27 y Ap 12."
     },
     {
       "n": 4,
@@ -69,7 +70,7 @@
         "culto"
       ],
       "objecion": "Se objeta que el culto es exclusivo de Dios: Jesús cita Dt 6,13 en Mt 4,10 («al Señor tu Dios adorarás y a él solo servirás»). Postrarse, rezar o dar honor religioso a María, los santos o las imágenes sería idolatría (Ap 19,10; 22,8-9).",
-      "respuesta": "La Iglesia acepta que la adoración (latría) pertenece solo a Dios y distingue de ella la veneración (dulía) a los santos y la hiperdulía a María (Nicea II, 787; san Agustín, La ciudad de Dios X,1). Hay que reconocer que Mt 4,10 usa el verbo proskynéō para la adoración a Dios, pero ese verbo no distingue por sí solo: el Nuevo Testamento lo usa también para el honor a personas (Mt 18,26, el siervo ante el rey; Ap 3,9, donde Cristo promete que se postrarán a los pies de los fieles de Filadelfia), y el hebreo shachah igual (Gén 23,7; 33,3; 1 Cr 29,20). El contexto decide. La Misa se ofrece solo a Dios; la oración a los santos pide su intercesión, no les atribuye poder propio.",
+      "respuesta": "La Iglesia acepta que la adoración (latría) pertenece solo a Dios y distingue de ella la veneración (dulía) a los santos y la hiperdulía a María (Nicea II, 787; san Agustín, La ciudad de Dios X,1). Mt 4,10 usa el verbo proskynéō para la adoración a Dios, pero ese verbo no distingue por sí solo: el Nuevo Testamento lo usa también para el honor a personas (Mt 18,26, el siervo ante el rey; Ap 3,9, donde Cristo promete que se postrarán a los pies de los fieles de Filadelfia), y el hebreo shachah igual (Gén 23,7; 33,3; 1 Cr 29,20). El contexto decide. La Misa se ofrece solo a Dios; la oración a los santos pide su intercesión, no les atribuye poder propio.",
       "apoyo": "Mt 18,26; Ap 3,9; Gén 23,7; 1 Cr 29,20; Nicea II (787); santo Tomás, STh II-II, q. 103; CIC 971, 2096-2097 y 2132.",
       "replica": "Ap 19,10 y 22,8-9: Juan se postra ante el ángel y es corregido. Respuesta: Juan cae para «adorarlo» y el ángel rechaza la latría; eso confirma la distinción, no prohíbe todo gesto de honra (ver Gén 18).",
       "padres": [
@@ -202,7 +203,7 @@
       "ficha": 2
     }
   ],
-  "solidosTitulo": "Los pasajes más sólidos",
+  "solidosTitulo": "Los pasajes de apoyo más directo",
   "patristica": [
     {
       "pasaje": "Dt 1–34",

@@ -19,7 +19,8 @@
       "objecion": "Se afirma a menudo que el Nuevo Testamento no cita ni alude a los deuterocanónicos, prueba de que Jesús y los apóstoles no los consideraban Escritura.",
       "respuesta": "Los impíos dicen: «Acechemos al justo, porque nos resulta incómodo… Se gloría de tener a Dios por padre. Veamos si sus palabras son verdaderas… Si el justo es hijo de Dios, él lo auxiliará y lo librará de las manos de sus enemigos. Sometámoslo a ultraje y tortura… condenémoslo a una muerte infame» (2,12-20). Al pie de la cruz, los sumos sacerdotes dicen de Jesús: «Ha confiado en Dios: que lo libre ahora, si es que lo quiere, pues dijo: \"Soy Hijo de Dios\"» (Mt 27,43). La frase combina Sal 22,9 con Sab 2,18-20: el «si es hijo de Dios, que lo libre» no está en el salmo, sino en Sabiduría. Mateo presenta la Pasión como cumplimiento de este retrato del justo perseguido. Los Padres leyeron Sab 2 como profecía de la Pasión (Agustín, Ciudad de Dios XVII,20).",
       "apoyo": "Sal 22,8-9; Is 53; Mt 27,39-43; Jn 5,18; 10,33-36; Sant 5,6; Agustín, Ciudad de Dios XVII,20; Trento, Ses. IV.",
-      "replica": "«Mt 27,43 cita el Sal 22,9, no Sabiduría». Respuesta: el Sal 22,9 dice «acudió al Señor, que lo libre, que lo salve si tanto lo quiere», pero no menciona la filiación divina. El nexo «si es hijo de Dios… lo librará» es exclusivo de Sab 2,18. Lo más probable es que Mateo combine los dos textos, como hace en otros lugares (Mt 21,5 une Is 62,11 y Zac 9,9). La alusión no prueba por sí sola la canonicidad, pero desmiente el tópico de que el Nuevo Testamento ignora los deuterocanónicos.",
+      "replica": "«Mt 27,43 cita el Sal 22,9, no Sabiduría». Respuesta: el Sal 22,9 dice «acudió al Señor, que lo libre, que lo salve si tanto lo quiere», pero no menciona la filiación divina. El nexo «si es hijo de Dios… lo librará» es exclusivo de Sab 2,18. Lo más probable es que Mateo combine los dos textos, como hace en otros lugares (Mt 21,5 une Is 62,11 y Zac 9,9).",
+      "alcance": "La alusión no prueba por sí sola la canonicidad de Sabiduría, pero desmiente que el Nuevo Testamento ignore los deuterocanónicos.",
       "padres": [
         {
           "autor": "San Ambrosio de Milán",
@@ -56,7 +57,8 @@
       "objecion": "De nuevo, que el Nuevo Testamento no conoce los deuterocanónicos. Esta ficha tiene, además, un interés trinitario en el diálogo con testigos de Jehová y unitarios.",
       "respuesta": "La Sabiduría es «un hálito del poder de Dios, una emanación pura de la gloria del Todopoderoso… reflejo (apáugasma) de la luz eterna, espejo sin mancha de la actividad de Dios e imagen (eikón) de su bondad» (7,25-26). Hebreos dice del Hijo: «es resplandor (apáugasma) de su gloria e impronta de su ser» (Heb 1,3). La palabra apáugasma aparece en toda la Biblia griega solo en estos dos lugares, y el contexto (la Sabiduría o el Hijo por quien Dios hizo el mundo, Heb 1,2 y Sab 9,1-2.9) coincide. Pablo, a su vez, llama a Cristo «imagen (eikón) del Dios invisible» (Col 1,15) y «sabiduría de Dios» (1 Cor 1,24). El Nuevo Testamento usa el lenguaje de Sabiduría para hablar de Cristo.",
       "apoyo": "Prov 8,22-31; Sab 7,22-8,1; 9,1-2.9; Jn 1,1-3; 1 Cor 1,24; Col 1,15-17; Heb 1,2-3; Concilio de Nicea (325): «Luz de Luz»; CIC 241-242.",
-      "replica": "«Hebreos pudo tomar la palabra de Filón o del lenguaje filosófico de la época». Respuesta: es posible, y conviene no exagerar el argumento. Pero la coincidencia de la palabra rara con el mismo tema (la mediación en la creación y la imagen de Dios) hace muy probable la dependencia de Sabiduría, libro que formaba parte de la Biblia griega que leían los destinatarios.",
+      "replica": "«Hebreos pudo tomar la palabra de Filón o del lenguaje filosófico de la época». Respuesta: es posible. Pero la coincidencia de la palabra rara con el mismo tema (la mediación en la creación y la imagen de Dios) hace muy probable la dependencia de Sabiduría, libro que formaba parte de la Biblia griega que leían los destinatarios.",
+      "alcance": "Apáugasma solo aparece en Sab 7,26 y Heb 1,3, con el mismo tema; la dependencia es muy probable, aunque cabe una fuente común en el lenguaje filosófico de la época.",
       "padres": [
         {
           "autor": "Atenágoras de Atenas",
@@ -150,7 +152,7 @@
       "ficha": 5
     }
   ],
-  "solidosTitulo": "Los pasajes más sólidos",
+  "solidosTitulo": "Los pasajes de apoyo más directo",
   "patristica": [
     {
       "pasaje": "Sab 3,1-3",
