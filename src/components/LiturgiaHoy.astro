@@ -19,13 +19,18 @@ const color = (c?: string) => (c ? COLOR_CSS[c] ?? '#999' : 'transparent');
       <span class="etiqueta">Hodie · Calendario de la Iglesia en España</span>
       <h2 id="liturgia-hoy-t">Hoy en la liturgia</h2>
     </div>
+    <div class="formas" role="group" aria-label="Forma del rito romano">
+      <button type="button" data-forma="ordinaria" aria-pressed="true">Forma ordinaria<small>Misal de Pablo VI</small></button>
+      <button type="button" data-forma="extraordinaria" aria-pressed="false">Forma extraordinaria<small>Misal de 1962</small></button>
+    </div>
     {dias.map((d) => (
-      <article class="dia" data-dia={d.fecha} hidden={d.fecha !== hoy} style={`--color-lit: ${color(d.colores[0])}`}>
+      <article class="dia" data-dia={d.fecha} data-forma={d.forma} hidden={d.fecha !== hoy || d.forma !== 'ordinaria'} style={`--color-lit: ${color(d.colores[0])}`}>
         <div class="banda" aria-hidden="true"></div>
         <div class="cuerpo-dia">
           <div class="principal">
-            <p class="fecha">{d.fechaLarga}{!/SEMANA/.test(d.principal.nombre) && <> · <span>{d.semana}</span></>}</p>
+            <p class="fecha">{d.fechaLarga}{d.semana && !/SEMANA/.test(d.principal.nombre) && <> · <span>{d.semana}</span></>}</p>
             <h3 class="nombre">{d.principal.nombre}</h3>
+            {d.latin && <p class="latin" lang="la">{d.latin}</p>}
             {(d.principal.detalle || d.principal.grado) && (
               <p class="detalle">{[d.principal.detalle, d.principal.grado].filter(Boolean).join(' · ')}</p>
             )}
@@ -41,8 +46,14 @@ const color = (c?: string) => (c ? COLOR_CSS[c] ?? '#999' : 'transparent');
             )}
             {d.resumen && (
               <div class="resumen">
-                <h4>{d.resumen.tipo === 'vida' ? 'Su vida' : 'Qué celebramos'}</h4>
-                <p>{d.resumen.texto}</p>
+                <h4>{d.resumen.tipo === 'vida' ? 'Su vida' : d.resumen.tipo === 'breviario' ? 'Su vida, según el Breviario Romano' : 'Qué celebramos'}</h4>
+                {d.resumen.texto.length > 700 ? (() => {
+                  const corte = d.resumen.texto.indexOf('. ', 380) + 1 || 400;
+                  return <>
+                    <p>{d.resumen.texto.slice(0, corte)}</p>
+                    <details><summary>Seguir leyendo</summary><p>{d.resumen.texto.slice(corte).trim()}</p></details>
+                  </>;
+                })() : <p>{d.resumen.texto}</p>}
               </div>
             )}
           </div>
@@ -61,28 +72,53 @@ const color = (c?: string) => (c ? COLOR_CSS[c] ?? '#999' : 'transparent');
               <p class="lecturas"><span class="rotulo">Lecturas de la misa</span> {d.lecturas.join(' · ')}</p>
             )}
             {d.notas.map((n) => <p class="nota"><span class="cruz" aria-hidden="true">✠</span> {n}</p>)}
-            <p class="enlaces"><a href={url('/liturgia-de-las-horas')}>Liturgia de las Horas</a> · <a href={url('/misa')}>La Santa Misa</a></p>
+            <p class="enlaces">{d.forma === 'ordinaria'
+              ? <><a href={url('/liturgia-de-las-horas')}>Liturgia de las Horas</a> · <a href={url('/misa')}>La Santa Misa</a></>
+              : <><a href={url('/liturgia-de-las-horas')}>Oficio Divino de hoy</a> · <a href={url('/misa?forma=extraordinaria')}>La Misa tradicional</a></>}</p>
           </div>
         </div>
       </article>
     ))}
-    <p class="fuente">Fuente: Calendario litúrgico-pastoral 2026-2027 de la Conferencia Episcopal Española (forma ordinaria del rito romano). Los resúmenes son propios. Las diócesis y familias religiosas tienen además su calendario particular.</p>
+    <p class="fuente" data-forma="ordinaria">Fuente: Calendario litúrgico-pastoral 2026-2027 de la Conferencia Episcopal Española (forma ordinaria del rito romano). Los resúmenes son propios. Las diócesis y familias religiosas tienen además su calendario particular.</p>
+    <p class="fuente" data-forma="extraordinaria" hidden>Fuente: <a href="https://www.divinumofficium.com/">Divinum Officium</a> (rúbricas de 1960, Misal de 1962), con el Propio de España del calendario tradicional de Una Voce Sevilla. La vida del santo es la lección del Breviario Romano en la traducción de Divinum Officium.</p>
   </section>
 )}
 
 <script is:inline>
   (() => {
+    const sec = document.querySelector('.liturgia-hoy');
+    if (!sec) return;
     const d = new Date();
-    const hoy = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-    const dias = document.querySelectorAll('.liturgia-hoy .dia');
-    if (![...dias].some((e) => e.dataset.dia === hoy)) return;
-    dias.forEach((e) => { e.hidden = e.dataset.dia !== hoy; });
+    const local = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    const dias = [...sec.querySelectorAll('.dia')];
+    const hoy = dias.some((e) => e.dataset.dia === local) ? local : (dias.find((e) => !e.hidden)?.dataset.dia ?? '');
+    const pedida = new URLSearchParams(location.search).get('forma');
+    let forma = pedida === 'extraordinaria' || pedida === 'ordinaria' ? pedida : null;
+    try { forma = forma ?? localStorage.getItem('liturgia-forma'); } catch {}
+    const mostrar = (f) => {
+      forma = f === 'extraordinaria' ? 'extraordinaria' : 'ordinaria';
+      dias.forEach((e) => { e.hidden = e.dataset.dia !== hoy || e.dataset.forma !== forma; });
+      sec.querySelectorAll('.fuente').forEach((e) => { e.hidden = e.dataset.forma !== forma; });
+      sec.querySelectorAll('.formas button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.forma === forma)));
+    };
+    sec.querySelectorAll('.formas button').forEach((b) => b.addEventListener('click', () => {
+      mostrar(b.dataset.forma);
+      try { localStorage.setItem('liturgia-forma', forma); } catch {}
+    }));
+    mostrar(forma);
   })();
 </script>
 
 <style>
   .liturgia-hoy { margin-top: 2.6rem; }
   .izq { text-align: left; margin-bottom: 1rem; }
+  .formas { display: inline-grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; margin: 0 0 0.9rem; }
+  .formas button { background: transparent; color: var(--tinta); border: 1px solid var(--linea); border-radius: 2px; padding: 0.45rem 0.9rem; font-family: var(--serif); font-size: 1rem; cursor: pointer; display: flex; flex-direction: column; align-items: center; line-height: 1.25; }
+  .formas button small { font-size: 0.78rem; color: var(--tinta-suave); }
+  .formas button:hover { border-color: var(--burdeos); }
+  .formas button[aria-pressed='true'] { background: var(--burdeos); color: var(--pergamino); border-color: var(--burdeos); }
+  .formas button[aria-pressed='true'] small { color: var(--pergamino); opacity: 0.85; }
+  .latin { margin: 0.2rem 0 0; font-style: italic; color: var(--tinta-suave); font-size: 0.95rem; }
   .dia { display: grid; grid-template-columns: 0.55rem 1fr; background: var(--papel); border: 1px solid var(--linea); box-shadow: 0 1px 0 var(--brillo) inset; }
   .dia[hidden] { display: none; }
   .banda { background: var(--color-lit); border-right: 1px solid var(--linea); }
@@ -99,6 +135,8 @@ const color = (c?: string) => (c ? COLOR_CSS[c] ?? '#999' : 'transparent');
   .resumen { margin-top: 1rem; padding-top: 0.8rem; border-top: 1px solid var(--linea); }
   .resumen h4 { margin: 0 0 0.3rem; font-family: var(--capitales); font-weight: 400; font-size: 0.8rem; letter-spacing: 0.16em; color: var(--rubrica); text-transform: uppercase; }
   .resumen p { margin: 0; line-height: 1.55; }
+  .resumen details summary { cursor: pointer; color: var(--burdeos); margin-top: 0.4rem; font-size: 0.95rem; }
+  .resumen details[open] p { margin-top: 0.4rem; }
   .datos { font-size: 0.98rem; line-height: 1.5; }
   .datos p { margin: 0 0 0.6rem; }
   .color-lit strong { font-weight: 600; }
@@ -109,6 +147,7 @@ const color = (c?: string) => (c ? COLOR_CSS[c] ?? '#999' : 'transparent');
   .nota { color: var(--tinta-suave); }
   .cruz { color: var(--rubrica); }
   .enlaces { font-size: 0.92rem; }
+  .fuente[hidden] { display: none; }
   .fuente { margin: 0.5rem 0 0; font-size: 0.82rem; color: var(--tinta-suave); font-style: italic; }
   @media (max-width: 760px) {
     .cuerpo-dia { grid-template-columns: 1fr; gap: 1rem; padding: 1.1rem 1.1rem 1.2rem; }

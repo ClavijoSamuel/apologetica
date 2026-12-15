@@ -5,6 +5,7 @@
  */
 import calendario from '../data/calendario-liturgico.json';
 import santoral from '../data/santoral.json';
+import calendario1962 from '../data/calendario-1962.json';
 import { normalizar } from './url';
 
 export interface DiaBruto {
@@ -16,9 +17,10 @@ export interface DiaBruto {
 
 export interface Celebracion { nombre: string; detalle: string; grado: string }
 export interface DiaLiturgico {
+  forma: 'ordinaria' | 'extraordinaria';
   fecha: string; fechaLarga: string; principal: Celebracion; opciones: (Celebracion & { color?: string })[];
   colores: string[]; semana: string; tiempo: string; etiquetas: string[]; lecturas: string[];
-  resumen?: { tipo: 'vida' | 'fiesta'; texto: string }; notas: string[];
+  resumen?: { tipo: 'vida' | 'fiesta' | 'breviario'; texto: string }; notas: string[]; latin?: string; conmemoraciones?: string[];
 }
 
 const CAL = calendario as Record<string, DiaBruto>;
@@ -121,7 +123,7 @@ export function diaLiturgico(fecha: string): DiaLiturgico | undefined {
   if (d.salterio) etiquetas.push(`Salterio: semana ${ROMANO[d.salterio]}`);
   etiquetas.push(`Ciclo ${d.ciclo} · año ${d.anoFerial === 'I' ? 'impar' : 'par'}`);
   return {
-    fecha, fechaLarga: fechaLarga(f), principal, opciones, colores: d.colores, semana: d.semana, tiempo: d.tiempo,
+    forma: 'ordinaria', fecha, fechaLarga: fechaLarga(f), principal, opciones, colores: d.colores, semana: d.semana, tiempo: d.tiempo,
     etiquetas: [...etiquetas, ...d.jornadas], lecturas: d.lecturas,
     resumen: resumenDe(d.titulo), notas: notas(d, f, principal),
   };
@@ -137,8 +139,94 @@ export function ventana(desde: string, antes = 1, despues = 10): DiaLiturgico[] 
   const base = new Date(`${desde}T00:00:00Z`).valueOf();
   const out: DiaLiturgico[] = [];
   for (let i = -antes; i <= despues; i++) {
-    const d = diaLiturgico(new Date(base + i * 86_400_000).toISOString().slice(0, 10));
-    if (d) out.push(d);
+    const f = new Date(base + i * 86_400_000).toISOString().slice(0, 10);
+    for (const d of [diaLiturgico(f), diaTradicional(f)]) if (d) out.push(d);
   }
   return out;
+}
+
+/* ---------- Forma extraordinaria (Misal de 1962) ---------- */
+
+interface Dia1962 {
+  titulo: string; latin: string; clase: string; colores: string[]; conmemoraciones: string[];
+  gloria: boolean; credo: boolean; lecturas: string[]; vida?: string; precepto?: boolean;
+}
+const CAL62 = calendario1962 as Record<string, Dia1962>;
+const D = (s: string) => new Date(`${s}T00:00:00Z`).valueOf();
+
+/** Tiempos del año litúrgico tradicional 2026-2027 (Pascua: 28-III-2027). */
+function tiempo1962(fecha: string): { id: string; nombre: string } {
+  const t = D(fecha);
+  if (t < D('2026-12-25') || (t >= D('2027-11-28') && t < D('2027-12-25'))) return { id: 'adviento', nombre: 'Tiempo de Adviento' };
+  if (t <= D('2027-01-13') || t >= D('2027-12-25')) return { id: 'navidad', nombre: 'Tiempo de Navidad' };
+  if (t < D('2027-01-24')) return { id: 'epifania', nombre: 'Tiempo después de Epifanía' };
+  if (t < D('2027-02-10')) return { id: 'septuagesima', nombre: 'Tiempo de Septuagésima' };
+  if (t < D('2027-03-14')) return { id: 'cuaresma', nombre: 'Tiempo de Cuaresma' };
+  if (t < D('2027-03-21')) return { id: 'pasion', nombre: 'Tiempo de Pasión' };
+  if (t < D('2027-03-28')) return { id: 'pasion', nombre: 'Semana Santa' };
+  if (t < D('2027-05-16')) return { id: 'pascua', nombre: 'Tiempo pascual' };
+  if (t < D('2027-05-23')) return { id: 'pascua', nombre: 'Octava de Pentecostés' };
+  return { id: 'pentecostes', nombre: 'Tiempo después de Pentecostés' };
+}
+
+function antifonaMariana(fecha: string): string {
+  const t = D(fecha);
+  if (t < D('2027-02-02') || t >= D('2027-11-28')) return 'Alma Redemptoris Mater';
+  if (t < D('2027-03-27')) return 'Ave Regina cælorum';
+  if (t < D('2027-05-23')) return 'Regina cæli';
+  return 'Salve Regina';
+}
+
+const NOTAS_1962: Record<string, string[]> = {
+  adviento: ['En Adviento los ornamentos son morados, no se dice el Gloria y el órgano calla salvo el domingo Gaudete; las Témporas de diciembre son días de oración y penitencia.'],
+  navidad: ['En el tiempo de Navidad la Iglesia celebra el misterio de la Encarnación desde la Natividad hasta el 13 de enero, día en que se conmemora el Bautismo del Señor.'],
+  epifania: ['Los domingos después de Epifanía muestran a Cristo manifestando su divinidad con sus milagros; el color es el verde.'],
+  septuagesima: ['Con la Septuagésima empieza la preparación de la Cuaresma: se dejan el Aleluya y el Gloria y se visten ornamentos morados.'],
+  cuaresma: ['En Cuaresma la misa de cada día tiene su propio formulario, herencia de las antiguas estaciones romanas.'],
+  pasion: ['Desde el domingo de Pasión se cubren las cruces y las imágenes con velos morados y se omite el salmo Iudica me al pie del altar.'],
+  pascua: ['En el tiempo pascual se canta el Aleluya en abundancia y el cirio pascual arde hasta la Ascensión.'],
+  pentecostes: ['El tiempo después de Pentecostés, de color verde, representa la vida de la Iglesia guiada por el Espíritu Santo hasta la segunda venida de Cristo.'],
+};
+
+const LIBROS: Record<string, string> = {
+  Matt: 'Mt', Marc: 'Mc', Luc: 'Lc', Ioann: 'Jn', Ioannes: 'Jn', Eccli: 'Eclo', Sap: 'Sab', Is: 'Is', Isa: 'Is', Prov: 'Prov',
+  Phil: 'Flp', Philipp: 'Flp', Act: 'Hch', Acts: 'Hch', Apoc: 'Ap', Hebr: 'Heb', Heb: 'Heb', Ezech: 'Ez', Ier: 'Jer',
+  Ephes: 'Ef', Eph: 'Ef', Exod: 'Ex', Exodus: 'Ex', Lev: 'Lev', Levit: 'Lev', Deut: 'Dt', Ias: 'Sant', Iac: 'Sant', Ic: 'Sant',
+  Malach: 'Mal', Ioel: 'Jl', Osee: 'Os', Iudith: 'Jdt', Amos: 'Am', Cant: 'Cant', Num: 'Num', Gen: 'Gen', Dan: 'Dan',
+  '1 Pet': '1 Pe', '1 Petri': '1 Pe', '2 Petri': '2 Pe', '1 Ioannes': '1 Jn', '1 Ioann': '1 Jn', '1 Iohn': '1 Jn', '1 Ioannnes': '1 Jn',
+  '1 Thess': '1 Tes', '3 Reg': '1 Re', '4 Reg': '2 Re',
+};
+const cita = (c: string) => c.replace(/^((?:\d )?[A-Za-z]+)\.?/, (m, l) => LIBROS[l] ?? l).replace(/\.$/, '');
+
+const CLASE: Record<string, string> = { I: 'I clase', II: 'II clase', III: 'III clase', IV: 'IV clase' };
+
+export function diaTradicional(fecha: string): DiaLiturgico | undefined {
+  const d = CAL62[fecha];
+  if (!d) return undefined;
+  const f = new Date(`${fecha}T00:00:00Z`);
+  const tiempo = tiempo1962(fecha);
+  const precepto = Boolean(d.precepto || CAL[fecha]?.precepto);
+  const etiquetas: string[] = [];
+  if (precepto) etiquetas.push('Día de precepto');
+  if (d.gloria) etiquetas.push('Gloria');
+  if (d.credo) etiquetas.push('Credo');
+  etiquetas.push(`Antífona mariana: ${antifonaMariana(fecha)}`);
+  const notas: string[] = [];
+  if (d.conmemoraciones.length) notas.push(`Conmemoración: ${d.conmemoraciones.join('; ')}.`);
+  if (precepto) notas.push('Es día de precepto: los fieles tienen obligación de participar en la misa.');
+  if (fecha === '2027-02-10' || fecha === '2027-03-26') notas.push('Es día de ayuno y de abstinencia de carne.');
+  else if (fecha === '2027-03-27') notas.push('Se recomienda guardar el ayuno y la abstinencia hasta la Vigilia pascual.');
+  else if (/Témporas|Vigilia/.test(d.titulo) && !/Pascua/.test(d.titulo)) notas.push('En los días de Témporas y en las vigilias se recomiendan el ayuno y la abstinencia.');
+  if (f.getUTCDay() === 5 && !precepto && fecha !== '2027-03-26') notas.push('La ley de la Iglesia pide abstinencia de carne los viernes.');
+  if (d.colores.includes('rosa')) notas.push('Puede usarse el color rosa, signo de alegría a mitad del tiempo penitencial.');
+  if (d.colores.includes('azul')) notas.push('En España, por privilegio singular, se permite el color azul en la fiesta de la Inmaculada Concepción.');
+  if (notas.length < 2) notas.push(...(NOTAS_1962[tiempo.id] ?? []));
+  return {
+    forma: 'extraordinaria', fecha, fechaLarga: fechaLarga(f),
+    principal: { nombre: d.titulo.replace(/, en la noche$/, ''), detalle: '', grado: CLASE[d.clase] ?? '' },
+    latin: d.latin, conmemoraciones: d.conmemoraciones, opciones: [], colores: d.colores,
+    semana: /semana|Domingo|Témporas|Octava|Pascua/i.test(d.titulo) ? '' : tiempo.nombre,
+    tiempo: tiempo.id, etiquetas, lecturas: d.lecturas.map(cita),
+    resumen: d.vida ? { tipo: 'breviario', texto: d.vida } : undefined, notas: notas.slice(0, 3),
+  };
 }
