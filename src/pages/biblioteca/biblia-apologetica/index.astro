@@ -37,8 +37,10 @@ const totalFichas = LIBROS.reduce((n, l) => n + l.fichas.length, 0);
     </nav>
   </section>
 
-  <section class="contenedor seccion" id="preguntas">
-    <div class="seccion-titulo"><span class="etiqueta">Por pregunta</span><h2>Preguntas frecuentes</h2></div>
+  <section class="contenedor plegables">
+  <details class="desplegable" id="preguntas">
+    <summary>Preguntas frecuentes</summary>
+    <div class="cuerpo-plegable">
     <ul class="preguntas">
       {PREGUNTAS.map((q) => {
         const l = porSlug.get(q.libro);
@@ -46,19 +48,25 @@ const totalFichas = LIBROS.reduce((n, l) => n + l.fichas.length, 0);
         return l && f ? <li><a href={url(`/biblioteca/biblia-apologetica/${l.slug}#ficha-${f.n}`)}><strong>{q.pregunta}</strong><span>{f.pasaje} · {f.tema}</span></a></li> : null;
       })}
     </ul>
-  </section>
+    </div>
+  </details>
 
-  <section class="contenedor seccion" id="temas">
-    <div class="seccion-titulo"><span class="etiqueta">Por tema</span><h2>Temas doctrinales</h2><p>Cada ficha está clasificada en uno o varios temas.</p></div>
+  <details class="desplegable" id="temas">
+    <summary>Temas doctrinales</summary>
+    <div class="cuerpo-plegable">
+    <p class="nota-plegable">Cada ficha está clasificada en uno o varios temas.</p>
     <ul class="temas">
       {(Object.keys(TEMAS) as Tema[]).map((t) => (
         <li><a href={url(`/biblioteca/biblia-apologetica/temas/${t}`)}><strong>{TEMAS[t].nombre} <span>{cuentaTema(t)}</span></strong><em>{TEMAS[t].descripcion}</em></a></li>
       ))}
     </ul>
-  </section>
+    </div>
+  </details>
 
-  <section class="contenedor seccion" id="libros">
-    <div class="seccion-titulo"><span class="etiqueta">Libros</span><h2>Antiguo y Nuevo Testamento</h2><p>Los 73 libros del canon católico, del Génesis al Apocalipsis.</p></div>
+  <details class="desplegable" id="libros">
+    <summary>Los 73 libros</summary>
+    <div class="cuerpo-plegable">
+    <p class="nota-plegable">Los 73 libros del canon católico, del Génesis al Apocalipsis.</p>
     <div class="canon">
       {CANON.map(([grupo, libros]) => (
         <div class="grupo">
@@ -74,22 +82,23 @@ const totalFichas = LIBROS.reduce((n, l) => n + l.fichas.length, 0);
         </div>
       ))}
     </div>
-  </section>
-  <section class="contenedor seccion">
-    <div class="como lamina">
-      <h2>Cómo leer las fichas</h2>
+    </div>
+  </details>
+
+  <details class="desplegable" id="como-leer">
+    <summary>Cómo leer las fichas</summary>
+    <div class="cuerpo-plegable como">
       <p>Cada pasaje sigue la misma estructura: <strong>objeción</strong> (indicando qué corriente la sostiene), <strong>respuesta católica</strong>, <strong>fuentes</strong> en la Escritura, los Padres y el Magisterio, y <strong>debate</strong>, con la réplica habitual y su respuesta. Cada ficha indica además el alcance del argumento:</p>
       <ul class="niveles">
         {(Object.keys(NIVELES) as Nivel[]).map((k) => <li><Fuerza nivel={k} /> {NIVELES[k].explicacion}</li>)}
       </ul>
       <p class="reglas">Dos reglas guían todo el estudio: distinguir entre corrientes protestantes (luteranos, anglicanos, reformados, bautistas y evangélicos no piensan igual) y no presentar la doctrina católica de la justificación como «salvación por obras»: Trento enseña que la justificación es gratuita y que ninguna obra previa la merece (Ses. VI, cap. 8 y cánones 1-3).</p>
     </div>
-  </section>
+  </details>
 
-
-  <section class="contenedor seccion">
-    <div class="como lamina">
-      <h2>Criterios y método</h2>
+  <details class="desplegable" id="criterios">
+    <summary>Criterios y método</summary>
+    <div class="cuerpo-plegable como">
       <ul class="criterios">
         <li><strong>Para todos.</strong> Estas fichas exponen la lectura católica de la Escritura, pero están pensadas también para lectores protestantes, ortodoxos, de otras religiones o sin religión. Las objeciones se presentan en su forma más sólida, atribuidas a la tradición que las sostiene, y se reconocen los puntos en que la otra parte tiene razón o el texto no basta.</li>
         <li><strong>Fuentes verificables.</strong> Cada referencia a los Padres de la Iglesia, a los concilios, al Magisterio o a autores protestantes remite a la obra y al pasaje concretos, para que pueda comprobarse en cualquier edición. Las citas bíblicas se dan por referencia, con los nombres de los libros y la numeración de las Biblias católicas actuales (Biblia de Jerusalén, Biblia de la Conferencia Episcopal Española): los salmos van en numeración hebrea, con la de la Vulgata entre paréntesis cuando ayuda, y donde las Biblias protestantes numeran distinto (por ejemplo, Jl 3,1 = 2,28) se indica.</li>
@@ -98,11 +107,14 @@ const totalFichas = LIBROS.reduce((n, l) => n + l.fichas.length, 0);
         <li><strong>Correcciones.</strong> Si encuentra un error en una cita o una objeción mal expuesta, puede escribir a <a href={`mailto:${SITE.contacto.email}`}>{SITE.contacto.email}</a>.</li>
       </ul>
     </div>
+  </details>
   </section>
 
 </Base>
 
 <style>
+  .plegables { max-width: 60rem; margin-top: 3rem; }
+  .nota-plegable { text-align: center; font-style: italic; color: var(--tinta-suave); }
   .buscacita { max-width: 52rem; margin: 0 auto 1.5rem; }
   .buscacita .fila { display: flex; gap: 0.6rem; margin-top: 0.4rem; }
   .buscacita input { flex: 1; font: inherit; font-size: 1.1rem; padding: 0.5rem 0.7rem; border: 1px solid var(--linea); background: transparent; color: inherit; }

@@ -48,6 +48,15 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     </main>
     <Pie />
     <script>
+      // Un enlace a #algo que es un desplegable lo abre (devocionario, Biblia Apologética, monaguillos…).
+      const abrirDesplegable = () => {
+        const el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+        if (el instanceof HTMLDetailsElement) { el.open = true; el.scrollIntoView(); }
+      };
+      abrirDesplegable();
+      addEventListener('hashchange', abrirDesplegable);
+    </script>
+    <script>
       if ('serviceWorker' in navigator && isSecureContext) {
         const base = document.querySelector<HTMLLinkElement>('link[rel=manifest]')!.href.replace(/manifest\.webmanifest$/, '');
         addEventListener('load', () => navigator.serviceWorker.register(base + 'sw.js', { scope: base }).catch(() => {}));

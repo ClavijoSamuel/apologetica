@@ -1,7 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
 import Encabezado from '../components/Encabezado.astro';
-import Filete from '../components/Filete.astro';
 import { GLOSARIO, CATEGORIAS, ZONAS, COLORES, GESTOS, ROLES, PASOS, QUIZ, LISTA } from '../data/monaguillos';
 
 const datos = { GLOSARIO, ZONAS, COLORES, GESTOS, ROLES, PASOS, QUIZ, LISTA, CATEGORIAS };
@@ -13,7 +12,7 @@ const grupos = [...new Set(LISTA.map((t) => t.grupo))];
   </Encabezado>
 <div class="pg-mon">
 
-  <nav class="indice-pagina contenedor" aria-label="Secciones">
+  <nav class="indice-pagina contenedor" aria-label="Secciones" id="pestanas">
     <a href="#espiritu">Cómo ser monaguillo</a>
     <a href="#presbiterio">El presbiterio</a>
     <a href="#misa">La Misa paso a paso</a>
@@ -34,8 +33,6 @@ const grupos = [...new Set(LISTA.map((t) => t.grupo))];
     </ul>
     <p class="nota-i">San Juan Pablo II y Benedicto XVI fueron monaguillos de niños. Quizá Dios te llame luego a servirle de otra forma, sea en la vida sacerdotal, religiosa o familiar.</p>
   </section>
-
-  <Filete />
 
   <section class="contenedor" id="presbiterio">
     <div class="seccion-titulo"><span class="etiqueta">Plano interactivo</span><h2>El presbiterio</h2><p>Toca cada zona de la iglesia para saber qué es y qué haces ahí.</p></div>
@@ -90,8 +87,6 @@ const grupos = [...new Set(LISTA.map((t) => t.grupo))];
     </div>
   </section>
 
-  <Filete />
-
   <section class="contenedor" id="misa">
     <div class="seccion-titulo"><span class="etiqueta">Servir al altar</span><h2>La Misa paso a paso</h2><p>Elige tu función y avanza por cada momento de la celebración. Verás qué hacer, cómo ponerte y cuándo tocar la campanilla.</p></div>
     <div class="roles" id="roles" role="tablist" aria-label="Función"></div>
@@ -108,8 +103,6 @@ const grupos = [...new Set(LISTA.map((t) => t.grupo))];
     </div>
   </section>
 
-  <Filete />
-
   <section class="contenedor" id="glosario">
     <div class="seccion-titulo"><span class="etiqueta">Conocer lo que tocas</span><h2>Objetos litúrgicos</h2><p>Busca por nombre o filtra por tipo. Cada objeto indica qué te corresponde hacer con él.</p></div>
     <div class="filtros-glo">
@@ -120,14 +113,10 @@ const grupos = [...new Set(LISTA.map((t) => t.grupo))];
     <ul class="glo-lista" id="glo-lista"></ul>
   </section>
 
-  <Filete />
-
   <section class="contenedor texto" id="gestos">
     <div class="seccion-titulo"><span class="etiqueta">Movimiento y reverencia</span><h2>Gestos y posturas</h2></div>
     <div id="gestos-lista"></div>
   </section>
-
-  <Filete />
 
   <section class="contenedor" id="colores">
     <div class="seccion-titulo"><span class="etiqueta">Año litúrgico</span><h2>Colores litúrgicos</h2><p>Elige un color: la casulla cambia y verás cuándo se usa.</p></div>
@@ -142,8 +131,6 @@ const grupos = [...new Set(LISTA.map((t) => t.grupo))];
       </div>
     </div>
   </section>
-
-  <Filete />
 
   <section class="contenedor texto" id="lista">
     <div class="seccion-titulo"><span class="etiqueta">Antes de que empiece</span><h2>Lista de preparación</h2><p>Marca lo que ya tienes listo. Se guarda en este navegador.</p></div>
@@ -161,8 +148,6 @@ const grupos = [...new Set(LISTA.map((t) => t.grupo))];
     <button type="button" class="boton secundario" id="lista-reset">Desmarcar todo</button>
   </section>
 
-  <Filete />
-
   <section class="contenedor texto" id="quiz">
     <div class="seccion-titulo"><span class="etiqueta">Repaso</span><h2>Pon a prueba lo aprendido</h2></div>
     <div class="quiz lamina" id="quiz-caja" aria-live="polite"></div>
@@ -175,7 +160,10 @@ const grupos = [...new Set(LISTA.map((t) => t.grupo))];
 </Base>
 
 <style is:global>
-.pg-mon .indice-pagina { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; padding: 1.2rem 0 0.2rem; }
+.pg-mon .indice-pagina { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; padding: 1.2rem 0 0.2rem; position: sticky; top: 0; z-index: 5; background: var(--pergamino); }
+.pg-mon .indice-pagina a[aria-current='true'] { background: var(--burdeos); border-color: var(--burdeos); color: #fff; }
+.pg-mon section[hidden] { display: none !important; }
+.pg-mon section { padding-top: 2rem; }
 .pg-mon .indice-pagina a { font-family: var(--capitales); font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; padding: 0.45rem 0.9rem; border: 1px solid var(--oro); color: var(--burdeos); background: var(--papel); }
 .pg-mon .indice-pagina a:hover { background: var(--burdeos); color: var(--pergamino); }
 .pg-mon section[id] { scroll-margin-top: 5rem; }
@@ -426,5 +414,24 @@ const grupos = [...new Set(LISTA.map((t) => t.grupo))];
       }));
     };
     barajar(); pintarQuiz();
+  }
+
+  // Pestañas: se ve una sección cada vez (la del enlace #…, o la primera).
+  {
+    const enlaces = [...document.querySelectorAll<HTMLAnchorElement>('#pestanas a')];
+    const secciones = enlaces.map((a) => document.getElementById(a.hash.slice(1))!);
+    const mostrar = (id: string, mover = false) => {
+      if (!secciones.some((s) => s.id === id)) id = secciones[0].id;
+      secciones.forEach((s) => (s.hidden = s.id !== id));
+      enlaces.forEach((a) => a.setAttribute('aria-current', a.hash === `#${id}` ? 'true' : 'false'));
+      if (mover) document.getElementById('pestanas')!.scrollIntoView({ block: 'start' });
+    };
+    enlaces.forEach((a) => a.addEventListener('click', (e) => {
+      e.preventDefault();
+      history.replaceState(null, '', a.hash);
+      mostrar(a.hash.slice(1), true);
+    }));
+    addEventListener('hashchange', () => mostrar(location.hash.slice(1), true));
+    mostrar(location.hash.slice(1));
   }
 </script>

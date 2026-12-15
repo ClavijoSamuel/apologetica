@@ -66,13 +66,6 @@ const ancla = (c: string) => c.toLowerCase().normalize('NFD').replace(/[\u0300-\
   .preferente .oraciones a { border-left-color: var(--oro); background: var(--papel); }
   .todas { max-width: 46rem; margin: 3rem auto 0; }
   .todas .intro { text-align: center; font-style: italic; color: var(--tinta-suave); margin-top: -0.5rem; }
-  .desplegable { border-bottom: 1px solid var(--linea); }
-  .desplegable:first-of-type { border-top: 1px solid var(--linea); }
-  .desplegable summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; padding: 0.9rem 0.3rem; font-family: var(--capitales); font-size: 1.05rem; letter-spacing: 0.06em; color: var(--burdeos-osc); }
-  .desplegable summary::-webkit-details-marker { display: none; }
-  .desplegable summary::after { content: '+'; font-family: var(--serif); font-size: 1.5rem; line-height: 1; color: var(--oro); transition: transform 0.2s; }
-  .desplegable[open] summary::after { transform: rotate(45deg); }
-  .desplegable summary:hover { color: var(--rubrica); }
   .desplegable ul { list-style: none; margin: 0 0 1rem; padding: 0 0.3rem; columns: 2 18rem; column-gap: 2rem; }
   .desplegable li { break-inside: avoid; padding: 0.3rem 0; font-size: 1.1rem; line-height: 1.35; }
   .desplegable li .latin { display: block; font-size: 0.95rem; }
@@ -93,7 +86,4 @@ const ancla = (c: string) => c.toLowerCase().normalize('NFD').replace(/[\u0300-\
   const d = new Date().getDay();
   document.getElementById('dia')!.textContent = `Hoy, ${dias[d]},`;
   document.getElementById('mist')!.textContent = `misterios ${misterios[d]}`;
-  // Si se llega con #seccion, abrirla.
-  const abrir = () => { const el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1))); if (el instanceof HTMLDetailsElement) { el.open = true; el.scrollIntoView(); } };
-  abrir(); window.addEventListener('hashchange', abrir);
 </script>
