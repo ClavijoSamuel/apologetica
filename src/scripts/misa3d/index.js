@@ -7,7 +7,7 @@ import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { GTAOPass } from 'three/addons/postprocessing/GTAOPass.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import * as TX from './texturas.js';
-import { construirIglesia, alturaSuelo, M } from './iglesia.js';
+import { construirIglesia, alturaSuelo, materiales, M } from './iglesia.js';
 import { persona, objeto, cargarCabeza } from './personas.js';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 
@@ -57,18 +57,33 @@ const lerp = (a, b, t) => a + (b - a) * t;
 function angulo(a, b, t) { let d = b - a; while (d > Math.PI) d -= Math.PI * 2; while (d < -Math.PI) d += Math.PI * 2; return a + d * t; }
 
 let R = null; // estado del motor
+const BASE_MODELOS = '/apologetica/modelos/';
 
-function init(contenedor, sinReflejos) {
+// Devuelve el control al navegador un momento (para que pinte la barra de carga y atienda clics y
+// desplazamientos) antes de seguir con el siguiente trozo de trabajo. Si la pestaña está oculta,
+// requestAnimationFrame no llega: el temporizador de reserva sigue adelante igualmente.
+function ceder() {
+  return new Promise(ok => {
+    let hecho = false; const seguir = () => { if (!hecho) { hecho = true; setTimeout(ok, 0); } };
+    requestAnimationFrame(seguir); setTimeout(seguir, 60);
+  });
+}
+
+// Prepara la iglesia por etapas, cediendo el control entre una y otra. avisar(porcentaje, texto).
+async function init(contenedor, avisar = () => {}) {
   if (R) { contenedor.prepend(R.renderer.domElement); resize(); return true; }
   let renderer;
   const CAL = elegirCalidad(), ALTA = CAL === 'alta', BAJA = CAL === 'baja';
+  avisar(12, 'Encendiendo las luces');
   try { renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' }); } catch (e) { return false; }
   if (!renderer.getContext()) return false;
   // Comprobar errores de los sombreadores obliga a esperar a cada uno: solo en desarrollo
   renderer.debug.checkShaderErrors = !!import.meta.env.DEV;
   renderer.domElement.className = 'g-3d';
   renderer.setPixelRatio(Math.min(ALTA ? 1.5 : BAJA ? 1 : 1.25, window.devicePixelRatio || 1));
-  renderer.shadowMap.enabled = true; renderer.shadowMap.type = BAJA ? THREE.PCFShadowMap : THREE.PCFSoftShadowMap;
+  // PCF en todas las calidades: three.js ya no tiene PCFSoft y, si se pide, lo cambia por PCF al
+  // dibujar la primera sombra, lo que obligaba a recompilar todos los sombreadores ya preparados
+  renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap;
   renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.08;
   contenedor.prepend(renderer.domElement);
 
@@ -96,15 +111,21 @@ function init(contenedor, sinReflejos) {
   const luzLampara = new THREE.PointLight(0xff3020, 1.6, 4, 2); escena.add(luzLampara);
   const luzNave = new THREE.PointLight(0xffd0a0, 18, 18, 2); luzNave.position.set(0, 6, 7); escena.add(luzNave);
 
-  cargarCabeza('/apologetica/modelos/', BAJA);
+  cargarCabeza(BASE_MODELOS, BAJA);
+  await ceder(); avisar(18, 'Tallando la piedra y el mármol');
+  materiales();
+  await ceder(); avisar(30, 'Levantando el altar y el retablo');
   const desde = escena.children.length;
   const din = construirIglesia(escena);
+  await ceder(); avisar(38, 'Colocando los bancos');
   const fusion = fusionarFijos(escena, desde);
+  await ceder(); avisar(44, 'Encendiendo las velas');
   luzLampara.position.copy(din.lampara);
   // reflejos: una foto de la iglesia en todas direcciones para el oro, el mármol y el suelo
   const reflejos = () => {
     try {
-      const rt = new THREE.WebGLCubeRenderTarget(BAJA ? 128 : 256, { type: THREE.HalfFloatType });
+      // 256 también en calidad baja: con otro tamaño cambiaría la variante de todos los sombreadores
+      const rt = new THREE.WebGLCubeRenderTarget(256, { type: THREE.HalfFloatType });
       const cc = new THREE.CubeCamera(0.1, 60, rt); cc.position.set(0, 1.6, 1.5); escena.add(cc); cc.update(renderer, escena); escena.remove(cc);
       escena.environment = pmrem.fromCubemap(rt.texture).texture; escena.environmentIntensity = 0.55; rt.dispose();
     } catch (e) {}
@@ -158,6 +179,7 @@ function init(contenedor, sinReflejos) {
   escena.add(reclinatorio);
 
   // Personajes
+  await ceder(); avisar(50, 'Llamando al sacerdote y al monaguillo');
   const mon = persona('monaguillo', { piel: 0, pelo: 0x2e1c10 });
   const sac = persona('sacerdote', { piel: 1, pelo: 0x9a948c, estilo: 'calvo', alto: 1.04 });
   escena.add(mon.raiz, sac.raiz);
@@ -182,21 +204,51 @@ function init(contenedor, sinReflejos) {
 
   R = { calidad: CAL, brillo: composer ? 1 : 1.7, // sin resplandor (bloom), halos algo más vivos
      fusion, reflejos, reclinatorio, din, renderer, escena, camara, composer, bloom, ao, contenedor, sol, foco, luzVelas, luzLampara, haloLamp, llamas, polvo, pv, anillo, disco, fijos, mon, sac, fieles: [], npc: new Map(), ultimo: 0, camX: 0, ritmo: { n: 0, suma: 0, desde: 0 } };
-  if (!sinReflejos) reflejos();
   resize();
   return true;
 }
 
-// Versión asíncrona: compila los sombreadores sin bloquear la página (en paralelo si el navegador
-// lo permite) y después hace la foto de reflejos. Devuelve una promesa que resuelve true/false.
-async function initAsync(contenedor) {
+// Prepara todo detrás de la pantalla de carga, para que al empezar no haya ningún parón:
+// iglesia por etapas, cabezas escaneadas, los fieles de la partida (ST), sombreadores compilados
+// en paralelo sin bloquear, reflejos y una primera imagen de prueba (que compila sombras y efectos).
+// avisar(porcentaje, texto) va informando del avance. Devuelve una promesa que resuelve true/false.
+async function initAsync(contenedor, ST, avisar = () => {}) {
   const nuevo = !R;
-  if (!init(contenedor, true)) return false;
-  if (nuevo) {
-    try { await R.renderer.compileAsync(R.escena, R.camara); } catch (e) {}
-    R.reflejos();
-  }
+  let ok = false;
+  try { ok = await init(contenedor, avisar); } catch (e) { console.error(e); R = null; ok = false; }
+  if (!ok) return false;
+  if (!nuevo) { if (ST && R.st !== ST) await fielesIniciar(ST, true); return true; }
+  avisar(58, 'Esperando los rostros de los personajes');
+  // si la red va muy lenta, no esperar más de 12 s: las cabezas se pondrán cuando lleguen
+  await Promise.race([cargarCabeza(BASE_MODELOS, R.calidad === 'baja'), new Promise(ok2 => setTimeout(ok2, 12000))]);
+  await ceder(); avisar(66, 'Sentando a los fieles en los bancos');
+  if (ST) await fielesIniciar(ST, true, (k, n) => avisar(66 + Math.round(14 * k / n), 'Sentando a los fieles en los bancos'));
+  await ceder(); avisar(82, 'Preparando los materiales');
+  await compilar();
+  await ceder(); avisar(90, 'Reflejos del oro y del mármol');
+  R.reflejos();
+  await ceder(); avisar(95, 'Últimos retoques');
+  // primera imagen fuera de la vista: sube texturas y compila sombras y posproceso ahora, no al jugar
+  if (R.composer) R.composer.render(); else R.renderer.render(R.escena, R.camara);
+  await ceder(); avisar(100, 'Listo');
   return true;
+}
+
+// Compila los sombreadores de toda la escena en paralelo y sin bloquear (si el navegador lo permite).
+// Ojo: three.js usa variantes distintas para dibujar en pantalla y para dibujar en una textura (sin
+// tono ni conversión de color). Los reflejos y el posproceso dibujan en textura; solo la calidad baja
+// (sin posproceso) dibuja directamente en pantalla. Se compila exactamente lo que se va a usar.
+async function compilar() {
+  const { renderer, escena, camara, composer } = R;
+  const tareas = [];
+  try {
+    if (!composer) tareas.push(renderer.compileAsync(escena, camara));
+    const rt = composer ? composer.readBuffer : new THREE.WebGLRenderTarget(4, 4, { type: THREE.HalfFloatType });
+    renderer.setRenderTarget(rt);
+    tareas.push(renderer.compileAsync(escena, camara));
+  } catch (e) {}
+  renderer.setRenderTarget(null);
+  await Promise.all(tareas).catch(() => {});
 }
 
 // Si los primeros segundos van a menos de ~24 imágenes por segundo, quita efectos poco a poco.
@@ -230,16 +282,32 @@ function ponerObjeto(P, nombre) {
 }
 
 function colorHex(c) { return new THREE.Color(c).getHex(); }
-function fielesIniciar(ST) {
-  R.fieles.forEach(f => R.escena.remove(f.P.raiz)); R.fieles = [];
-  ST.fieles.forEach((q, i) => {
-    const P = persona('fiel', { color: colorHex(q.c), pelo: colorHex(q.pelo), piel: q.piel || 0, estilo: q.sexo === 1 ? 'largo' : (q.sexo === 2 && q.pelo === '#9a9a9a') ? 'calvo' : null, mantilla: q.mantilla ? colorHex(q.mantilla) : null, falda: q.sexo === 1, alto: q.sexo === 1 ? 0.95 : 1.0 + (i % 3) * 0.02 });
+// Pone a los fieles de la partida en los bancos. Si ya estaban (otra partida, misma gente), se
+// reaprovechan: así «Servir otra vez» y el comienzo tras la pantalla de carga no rehacen nada.
+// Con despacio = true cede el control entre persona y persona (para la pantalla de carga).
+async function fielesIniciar(ST, despacio = false, avance = null) {
+  R.st = ST;
+  const viejos = R.fieles; R.fieles = [];
+  for (let i = 0; i < ST.fieles.length; i++) {
+    const q = ST.fieles[i], firma = [q.c, q.pelo, q.piel, q.sexo, q.mantilla, i % 3].join('|');
+    let P = viejos[i] && viejos[i].firma === firma ? viejos[i].P : null;
+    if (!P) {
+      if (viejos[i]) R.escena.remove(viejos[i].P.raiz);
+      P = crearFiel(q, i);
+      if (despacio) { if (avance) avance(i + 1, ST.fieles.length); await ceder(); }
+    }
     let fx = aX(q.x); if (Math.abs(fx) < 1.15) fx = fx < 0 ? -1.15 : 1.15; q.X3 = fx;
     P.raiz.position.set(fx, 0, (q.fila ? 9.8 : 7.75) + 0.42);
-    // en calidad baja los fieles no proyectan sombra: ahorra cientos de dibujos por imagen
-    if (R.calidad === 'baja') { P.cabeza.userData.sinSombra = true; P.raiz.traverse(o => { o.castShadow = false; }); }
-    R.escena.add(P.raiz); R.fieles.push({ q, P });
-  });
+    R.fieles.push({ q, P, firma });
+  }
+  viejos.slice(ST.fieles.length).forEach(f => R.escena.remove(f.P.raiz));
+}
+function crearFiel(q, i) {
+  const P = persona('fiel', { color: colorHex(q.c), pelo: colorHex(q.pelo), piel: q.piel || 0, estilo: q.sexo === 1 ? 'largo' : (q.sexo === 2 && q.pelo === '#9a9a9a') ? 'calvo' : null, mantilla: q.mantilla ? colorHex(q.mantilla) : null, falda: q.sexo === 1, alto: q.sexo === 1 ? 0.95 : 1.0 + (i % 3) * 0.02 });
+  // en calidad baja los fieles no proyectan sombra: ahorra cientos de dibujos por imagen
+  if (R.calidad === 'baja') { P.cabeza.userData.sinSombra = true; P.raiz.traverse(o => { o.castShadow = false; }); }
+  R.escena.add(P.raiz);
+  return P;
 }
 
 // Animación genérica: andar, brazos colgando
@@ -258,7 +326,7 @@ function frame(ST, PASOS, ZONAS, t, info) {
   if (!R) return;
   const dtReal = t - (R.ultimo || t), dt = Math.min(50, dtReal); R.ultimo = t;
   vigilarRitmo(dtReal);
-  if (R.st !== ST) { R.st = ST; fielesIniciar(ST); R.npc.forEach(n => R.escena.remove(n.P.raiz)); R.npc.clear(); }
+  if (R.st !== ST) { fielesIniciar(ST); R.npc.forEach(n => R.escena.remove(n.P.raiz)); R.npc.clear(); }
 
   // ---- monaguillo ----
   const q = ST.p, mon = R.mon, mx = aX(q.x), mz = aZ(q.y);
@@ -429,3 +497,7 @@ function soportado() { try { const c = document.createElement('canvas'); return 
 
 window.__render3d = { soportado, init, initAsync, resize, frame, proyectar, get R() { return R; } };
 window.dispatchEvent(new Event('render3d-listo'));
+
+// En cuanto la página está tranquila, se adelanta la descarga de las cabezas escaneadas (fotos
+// decodificadas fuera del hilo principal): al pulsar «Comenzar» ya suelen estar listas.
+(window.requestIdleCallback || ((f) => setTimeout(f, 800)))(() => { cargarCabeza(BASE_MODELOS, elegirCalidad() === 'baja'); }, { timeout: 3000 });
