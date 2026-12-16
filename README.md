@@ -16,7 +16,7 @@ base de datos, que se publica gratis en GitHub Pages.
 | Devocionario | `/devocionario` | Oraciones en latín y castellano y el Santo Rosario |
 | Liturgia de las Horas | `/liturgia-de-las-horas` | Reloj de las horas canónicas, enlaces al oficio del día e himno de Completas |
 | Gregoriano | `/gregoriano` | Introducción, los ocho modos y enlace a Breviarium Gregorianum |
-| ¿Dudas vocacionales? | `/vocacion` | Orientación para discernir y formulario confidencial |
+| ¿Dudas vocacionales? | `/vocacion` | Orientación para discernir y botón para escribirme por correo |
 | Acerca de mí | `/acerca-de-mi` | Presentación y contacto |
 
 ## Cómo añadir contenido (sin programar)
