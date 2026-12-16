@@ -397,13 +397,19 @@ def rango(txt):
         return None
     return int(m[1]), int(m[2]), int(m[3] or m[2])
 
+# Libros de un solo capítulo: se citan sin capítulo («3 Jn 13-14»).
+UN_CAPITULO = {'abdias', 'filemon', '2-juan', '3-juan', 'judas'}
+
 def refs_del_libro(pasaje, abrev, slug):
-    """Referencias del libro dentro de «pasaje»: [(c, v1, v2), ...] en la
-    numeración de la Straubinger (c es el id del capítulo, texto: «16»,
-    «9a»). La primera es la principal."""
+    """Referencias del libro dentro de «pasaje»: [(c, v1, v2, c_ini), ...] en
+    la numeración de la Straubinger (c es el id del capítulo, texto: «16»,
+    «9a»). La primera es la principal. c_ini es el primer capítulo cuando la
+    referencia abarca capítulos enteros («Núm 16–18»: c = 18, v1 = 1,
+    v2 = 999, c_ini = 16); si no, es igual a c."""
     out, libro = [], abrev
     vg = re.search(r'\(Vg (\d+)\)', pasaje)
-    for trozo in re.split(r'[;()]', pasaje):
+    trozos = [t for x in re.split(r'[;()]', pasaje) for t in re.split(r'\s+con\s+', x)]
+    for trozo in trozos:
         trozo = re.sub(r'^con\s+', '', trozo.strip())
         if not trozo or trozo.startswith('Vg '):
             continue
@@ -412,13 +418,26 @@ def refs_del_libro(pasaje, abrev, slug):
             libro, trozo = m[1], m[2]
         if libro != abrev:
             continue
-        for sub in trozo.split('.'):
+        for k, sub in enumerate(trozo.split('.')):
             r = rango(sub)
-            if r:
-                c, a, b = r
-                if slug == 'salmos':
-                    c = vg[1] if (vg and not out and c not in (9, 10, 114, 115)) else salmo_vg(c)
-                out.append((str(c), a, b))
+            ci = None
+            if not r:
+                solo = re.match(r'^\s*(\d+)(?:[-–](\d+))?\s*$', sub)
+                if not solo:
+                    continue
+                a, b = int(solo[1]), int(solo[2] or solo[1])
+                if slug in UN_CAPITULO:
+                    r = (1, a, b)                 # versículos del único capítulo
+                elif k == 0:
+                    r, ci = (b, 1, 999), a        # capítulos enteros
+                else:
+                    continue                      # «3,1-8.22»: ya cubierto por rango() abajo
+            c, a, b = r
+            ci = c if ci is None else ci
+            if slug == 'salmos':
+                c = vg[1] if (vg and not out and c not in (9, 10, 114, 115)) else salmo_vg(c)
+                ci = c if ci == r[0] else salmo_vg(ci)
+            out.append((str(c), a, b, str(ci)))
     return out
 
 # ------------------------------------------------------------ montaje
@@ -472,11 +491,13 @@ def generar_libro(slug, desde=None, hasta=None, ficha_idx=None):
                 ficha_idx.setdefault(tema, []).append((slug, f))
         if not refs:
             generales.extend(piezas); continue
-        c, a, b = refs[0]
-        marcas.add((c, min(a, maxv.get(c, a))))
+        c, a, b, ci = refs[0]
+        # Rombo donde empieza el pasaje (si abarca capítulos enteros, en el
+        # primero); la ficha va tras su último versículo.
+        marcas.add((ci, 1) if ci != c or b == 999 else (c, min(a, maxv.get(c, a))))
         for pz in piezas:
             poner(c, b, pz)
-        for (c2, a2, b2) in refs[1:]:
+        for (c2, a2, b2, _) in refs[1:]:
             if (c2, b2) != (c, b) and c2 in maxv:
                 poner(c2, b2, llamada(slug, f))
     # «Los Padres leen»: todas las lecturas que caen tras el mismo versículo
