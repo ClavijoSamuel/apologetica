@@ -41,6 +41,8 @@ En *Contra Eunomio* (libro I) Gregorio dice además que el Espíritu está unido
 
 El Concilio de Florencia, con griegos y latinos, afirmó que la fórmula griega «del Padre **por** el Hijo» y la latina «del Padre **y del** Hijo» dicen lo mismo si se entienden bien: el Hijo, como el Padre, es principio del Espíritu, que los griegos llaman *causa*, aunque el Padre lo es como fuente sin principio y el Hijo lo recibe del Padre.
 
+En el siglo XIX, el teólogo alemán **Matthias Joseph Scheeben**, gran conocedor de los Padres griegos, resumió en su dogmática por qué la doctrina latina importa: sin ella, el Hijo y el Espíritu solo se relacionarían con el Padre, y desaparecería el orden y la unión entre las tres personas que los propios Padres griegos subrayan con su «por medio del Hijo».
+
 ## Qué enseña el caso
 
 - **La tradición griega no es muda.** Los Padres griegos hablan de la procesión del Espíritu *por* el Hijo y de una mediación real del Hijo, también en el orden del origen eterno.

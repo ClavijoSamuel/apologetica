@@ -102,7 +102,7 @@ const historia = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/historia' }),
   schema: z.object({
     titulo: z.string(),
-    tipo: z.enum(['principio', 'objecion']),
+    tipo: z.enum(['principio', 'objecion', 'personaje']),
     orden: z.number().default(100),
     resumen: z.string(),
     /** Época de la línea del tiempo a la que pertenece (objeciones). */
@@ -120,6 +120,10 @@ const historia = defineCollection({
       .array(z.object({ n: z.number().refine((n) => n in DOCUMENTALES), desde: z.string() }))
       .default([]),
     verTambien: z.array(z.object({ texto: z.string(), ruta: z.string() })).default([]),
+    /** Personajes: nombre breve para tarjetas y listas («San Optato»). */
+    nombre: z.string().optional(),
+    /** Personajes: textos que, si aparecen en otra página de la sección, la enlazan («Optato»). */
+    buscar: z.array(z.string()).default([]),
   }),
 });
 

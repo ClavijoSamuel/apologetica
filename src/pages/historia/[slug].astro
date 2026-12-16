@@ -10,24 +10,34 @@ export async function getStaticPaths() {
   return todas.map((p) => {
     const mismas = todas.filter((o) => o.data.tipo === p.data.tipo);
     const i = mismas.indexOf(p);
-    return { params: { slug: p.id }, props: { pagina: p, ant: mismas[i - 1], sig: mismas[i + 1] } };
+    const menciona = (pag: typeof p, per: typeof p) =>
+      pag !== per && per.data.buscar.some((t) => (pag.body ?? '').includes(t) || pag.data.titulo.includes(t));
+    // En un personaje: páginas de la sección donde aparece. En las demás: personajes que aparecen en ella.
+    const enlazadas =
+      p.data.tipo === 'personaje'
+        ? todas.filter((o) => o.data.tipo !== 'personaje' && menciona(o, p))
+        : todas.filter((o) => o.data.tipo === 'personaje' && menciona(p, o));
+    return { params: { slug: p.id }, props: { pagina: p, ant: mismas[i - 1], sig: mismas[i + 1], enlazadas } };
   });
 }
-const { pagina, ant, sig } = Astro.props;
+const { pagina, ant, sig, enlazadas } = Astro.props;
 const d = pagina.data;
 const { Content } = await render(pagina);
 const esObjecion = d.tipo === 'objecion';
+const esPersonaje = d.tipo === 'personaje';
+const RUBRO = { principio: ['Cómo leer la historia', '#leer'], objecion: ['Objeciones históricas', '#objeciones'], personaje: ['Personajes', '#personajes'] } as const;
+const ETIQUETA = { principio: 'Cómo leer la historia', objecion: 'Objeción histórica', personaje: 'Personaje' } as const;
 const epoca = d.epoca ? EPOCAS[d.epoca as Epoca] : undefined;
 ---
 <Base titulo={`${d.titulo} · Historia de la Iglesia`} descripcion={d.resumen}>
   <article class="contenedor pagina">
     <nav class="migas" aria-label="Ruta">
       <a href={url('/historia')}>Historia de la Iglesia</a>{' › '}
-      {esObjecion ? <a href={url('/historia#objeciones')}>Objeciones históricas</a> : <a href={url('/historia#leer')}>Cómo leer la historia</a>}
+      <a href={url(`/historia${RUBRO[d.tipo][1]}`)}>{RUBRO[d.tipo][0]}</a>
     </nav>
 
     <header class="cabeza">
-      <span class="etiqueta">{esObjecion ? 'Objeción histórica' : 'Cómo leer la historia'}{d.fecha && <> · {d.fecha}</>}</span>
+      <span class="etiqueta">{ETIQUETA[d.tipo]}{d.fecha && <> · {d.fecha}</>}</span>
       <h1>{d.titulo}</h1>
       <p class="resumen">{d.resumen}</p>
       {epoca && <p class="epoca">Época: <a href={url(`/historia#epoca-${d.epoca}`)}>{epoca.nombre} ({epoca.fechas})</a></p>}
@@ -68,6 +78,13 @@ const epoca = d.epoca ? EPOCAS[d.epoca as Epoca] : undefined;
           ))}
         </ul>
       </section>
+    )}
+
+    {enlazadas.length > 0 && (
+      <nav class="fuentes" aria-label={esPersonaje ? 'Aparece en' : 'Personajes'}>
+        <h2>{esPersonaje ? 'Aparece en esta sección' : 'Personajes'}</h2>
+        <ul>{enlazadas.map((o) => <li><a href={url(`/historia/${o.id}`)}>{o.data.nombre ?? o.data.titulo}</a></li>)}</ul>
+      </nav>
     )}
 
     {d.verTambien.length > 0 && (
