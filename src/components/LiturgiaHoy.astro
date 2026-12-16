@@ -5,7 +5,6 @@
  * así la página acierta aunque se publique de madrugada o un día falle la reconstrucción.
  */
 import { ventana, hoyEnEspana, COLOR_CSS } from '../lib/liturgia';
-import { url } from '../lib/url';
 
 interface Props { fecha?: string; mostrarTodos?: boolean }
 const { fecha, mostrarTodos = false } = Astro.props;
@@ -72,9 +71,6 @@ const color = (c?: string) => (c ? COLOR_CSS[c] ?? '#999' : 'transparent');
               <p class="lecturas"><span class="rotulo">Lecturas de la misa</span> {d.lecturas.join(' · ')}</p>
             )}
             {d.notas.map((n) => <p class="nota"><span class="cruz" aria-hidden="true">✠</span> {n}</p>)}
-            <p class="enlaces">{d.forma === 'ordinaria'
-              ? <><a href={url('/liturgia-de-las-horas')}>Liturgia de las Horas</a> · <a href={url('/misa')}>La Santa Misa</a></>
-              : <><a href={url('/liturgia-de-las-horas')}>Oficio Divino de hoy</a> · <a href={url('/misa?forma=extraordinaria')}>La Misa tradicional</a></>}</p>
           </div>
         </div>
       </article>
@@ -146,7 +142,6 @@ const color = (c?: string) => (c ? COLOR_CSS[c] ?? '#999' : 'transparent');
   .rotulo { display: block; font-family: var(--capitales); font-size: 0.7rem; letter-spacing: 0.16em; color: var(--rubrica); text-transform: uppercase; }
   .nota { color: var(--tinta-suave); }
   .cruz { color: var(--rubrica); }
-  .enlaces { font-size: 0.92rem; }
   .fuente[hidden] { display: none; }
   .fuente { margin: 0.5rem 0 0; font-size: 0.82rem; color: var(--tinta-suave); font-style: italic; }
   @media (max-width: 760px) {
