@@ -1,9 +1,0 @@
-cabeza.json (geometría convertida del .glb original), cabeza-color.jpg y cabeza-normal.jpg:
-«Infinite, 3D Head Scan» de Lee Perry-Smith (Infinite Realities, basado en www.triplegangers.com),
-con licencia Creative Commons Reconocimiento 3.0 (CC BY 3.0): https://creativecommons.org/licenses/by/3.0/
-Copia tomada de los ejemplos de three.js (examples/models/gltf/LeePerrySmith). Se usa como cabeza de los personajes del juego «Servir la Misa».
-
-Diciembre de 2026: para que el juego cargue antes, cabeza.json va ya recortada a cabeza y cuello, colocada en su
-sitio y cuantizada a 16 bits (scripts/modelos/preparar-cabeza.py, a partir del cabeza.json anterior del historial de git).
-cabeza-color-512.jpg y cabeza-normal-512.jpg son las mismas texturas a 512 px, para móviles y equipos modestos.
-idxLod (scripts/modelos/cabeza-lod.mjs) es la misma cabeza simplificada a unos 3000 triángulos, para los fieles.
