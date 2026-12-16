@@ -15,11 +15,12 @@ import Encabezado from '../components/Encabezado.astro';
       <ul class="g-ayuda">
         <li><strong>Moverte:</strong> flechas o WASD (o la cruceta táctil).</li>
         <li><strong>Actuar:</strong> tecla E, Espacio o Intro (o el botón «Actuar»). Aparece un globo cuando estás en el sitio correcto.</li>
+        <li><strong>Pantalla completa:</strong> botón «⛶» de la barra del juego; para salir, el mismo botón o la tecla Esc.</li>
         <li><strong>Gráficos:</strong> el juego se ve en 3D; si en tu equipo va lento, usa el botón «Gráficos» para pasar a 2D.</li>
         <li><strong>Fíjate</strong> en lo que hace el sacerdote: la campanilla solo suena bien cuando él hace el gesto.</li>
       </ul>
-      <p class="g-nota">Pensado para ordenador y tablet; en el móvil, mejor en horizontal. Después de jugar, el <a href="/apologetica/vivir-la-misa">modo repaso</a> te pone a prueba con preguntas.</p>
-      <div class="g-acc"><button class="boton" id="g-empezar" type="button">Comenzar la Misa</button></div>
+      <p class="g-nota">En el móvil, mejor a pantalla completa y en horizontal. Después de jugar, el <a href="/apologetica/vivir-la-misa">modo repaso</a> te pone a prueba con preguntas.</p>
+      <div class="g-acc"><button class="boton" id="g-empezar" type="button">Comenzar la Misa</button><button class="boton secundario" id="g-empezar-pc" type="button">Jugar a pantalla completa</button></div>
       <p class="g-mejor" id="g-mejor"></p>
     </div>
 
@@ -29,10 +30,12 @@ import Encabezado from '../components/Encabezado.astro';
         <div class="g-pts"><span id="g-pts">0</span> puntos</div>
         <button type="button" class="g-mini" id="g-sonido" aria-pressed="true">Sonido: sí</button>
         <button type="button" class="g-mini" id="g-graficos" title="Si el juego va lento, cambia a la versión 2D">Gráficos: 3D</button>
+        <button type="button" class="g-mini g-pc-boton" id="g-pc" aria-pressed="false" title="Pantalla completa"><span aria-hidden="true">⛶</span><span class="g-pc-txt"> Pantalla completa</span></button>
         <button type="button" class="g-mini" id="g-salir">Salir</button>
+        <p class="g-girar">Gira el móvil para ver la iglesia más grande.</p>
       </div>
       <div class="g-escena">
-        <div class="g-lienzo" id="g-lienzo">
+        <div class="g-marco"><div class="g-lienzo" id="g-lienzo">
           <canvas id="g-canvas" aria-label="Escena de la iglesia: el altar, el sacerdote y tú, el monaguillo"></canvas>
           <div class="g-preparando" id="g-preparando" role="progressbar" aria-label="Cargando el juego" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" hidden>
             <div class="g-carga">
@@ -42,7 +45,7 @@ import Encabezado from '../components/Encabezado.astro';
               <p class="g-carga-nota">La primera vez tarda unos segundos; puedes seguir usando la página mientras tanto.</p>
             </div>
           </div>
-        </div>
+        </div></div>
         <aside class="g-panel" aria-label="Objetivo y avisos">
           <p class="g-etq">Ahora</p>
           <div class="g-obj" id="g-obj" aria-live="polite"></div>
@@ -91,9 +94,11 @@ import Encabezado from '../components/Encabezado.astro';
 .pg-game .g-mejor { color: var(--rubrica); font-size: 0.9rem; margin: 0.8rem 0 0; }
 .pg-game #g-juego { max-width: 72rem; margin: 0 auto; }
 .pg-game .g-barra { display: flex; gap: 0.6rem; align-items: center; margin-bottom: 0.5rem; flex-wrap: wrap; }
-.pg-game .g-fase { font-family: var(--capitales); letter-spacing: 0.14em; text-transform: uppercase; font-size: 0.78rem; color: var(--rubrica); flex: 1; min-width: 10rem; }
+/* La fase tiene una base fija: su texto (más largo o más corto) no cambia cómo se reparte la barra. */
+.pg-game .g-fase { font-family: var(--capitales); letter-spacing: 0.14em; text-transform: uppercase; font-size: 0.78rem; color: var(--rubrica); flex: 1 1 10rem; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .pg-game .g-pts { font-family: var(--capitales); letter-spacing: 0.08em; color: var(--burdeos); }
-.pg-game .g-mini { font: inherit; font-size: 0.85rem; padding: 0.25rem 0.8rem; border: 1px solid var(--oro); background: var(--papel); color: var(--tinta); cursor: pointer; }
+.pg-game .g-mini { font: inherit; font-size: 0.85rem; padding: 0.25rem 0.8rem; border: 1px solid var(--oro); background: var(--papel); color: var(--tinta); cursor: pointer; white-space: nowrap; }
+.pg-game .g-girar { display: none; margin: 0; flex-basis: 100%; font-size: 0.78rem; font-style: italic; color: #e8d6a6; }
 .pg-game .g-escena { display: grid; grid-template-columns: minmax(0, 1fr) 15.5rem; gap: 0.8rem; align-items: stretch; }
 .pg-game .g-preparando { position: absolute; inset: 0; display: grid; place-items: center; color: #f3e3b4; font-family: var(--capitales); letter-spacing: 0.12em; background: #120a0a; z-index: 3; }
 .pg-game .g-preparando[hidden] { display: none; }
@@ -115,9 +120,10 @@ import Encabezado from '../components/Encabezado.astro';
 .pg-game .g-lienzo.con-3d #g-canvas { position: absolute; inset: 0; pointer-events: none; }
 .pg-game .g-lienzo .g-3d { position: absolute; inset: 0; width: 100% !important; height: 100% !important; display: block; }
 .pg-game .g-lienzo.con-3d::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse at 50% 45%, transparent 55%, rgba(0, 0, 0, 0.45) 100%); }
-.pg-game .g-panel { display: flex; flex-direction: column; min-width: 0; padding: 0.8rem 0.9rem; background: #1b1113; color: #efe4cc; border: 1px solid #5a4422; }
+/* contain: size → el panel nunca agranda la fila: mide lo que mida la escena y su texto se desplaza dentro. */
+.pg-game .g-panel { contain: size; display: flex; flex-direction: column; min-width: 0; min-height: 0; overflow: hidden; padding: 0.8rem 0.9rem; background: #1b1113; color: #efe4cc; border: 1px solid #5a4422; }
 .pg-game .g-etq { margin: 0 0 0.35rem; font-family: var(--capitales); font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; color: #c9a85a; }
-.pg-game .g-obj { font-weight: 600; font-size: 0.95rem; line-height: 1.4; padding: 0 0 0.8rem; margin-bottom: 0.8rem; border-bottom: 1px solid rgba(201, 168, 90, 0.3); }
+.pg-game .g-obj { flex: none; max-height: 9.8em; overflow-y: auto; overscroll-behavior: contain; font-weight: 600; font-size: 0.95rem; line-height: 1.4; padding: 0 0 0.8rem; margin-bottom: 0.8rem; border-bottom: 1px solid rgba(201, 168, 90, 0.3); }
 .pg-game .g-avisos { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.45rem; overflow: hidden; flex: 1; min-height: 0; }
 .pg-game .g-aviso { font-size: 0.84rem; line-height: 1.35; padding: 0.4rem 0.55rem; border-left: 3px solid #c9a85a; background: rgba(255, 255, 255, 0.04); animation: g-entra 0.35s ease-out; transition: opacity 0.6s; }
 .pg-game .g-aviso.bien { border-color: #7bc27b; }
@@ -126,13 +132,20 @@ import Encabezado from '../components/Encabezado.astro';
 .pg-game .g-aviso + .g-aviso + .g-aviso { opacity: 0.35; }
 @keyframes g-entra { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .pg-game .g-aviso { animation: none; } }
+/* En pantallas estrechas el panel va debajo de la escena con un alto FIJO (objetivo de hasta 3 líneas
+   y un aviso): así la cruceta y el botón «Actuar» no se mueven aunque cambie el largo de los textos. */
 @media (max-width: 900px) {
-  .pg-game .g-escena { grid-template-columns: 1fr; }
-  .pg-game .g-panel { padding: 0.6rem 0.8rem; }
-  .pg-game .g-avisos { max-height: 5.2rem; }
+  .pg-game .g-escena { grid-template-columns: 1fr; gap: 0.5rem; }
+  .pg-game .g-panel { contain: strict; height: 8.4rem; padding: 0.5rem 0.75rem; }
+  .pg-game .g-panel .g-etq { display: none; }
+  .pg-game .g-obj { height: 4.2em; max-height: none; font-size: 0.9rem; padding-bottom: 0.4rem; margin-bottom: 0.4rem; }
+  .pg-game .g-avisos { flex: 1; }
+  .pg-game .g-aviso { font-size: 0.8rem; padding: 0.3rem 0.5rem; }
   .pg-game .g-aviso + .g-aviso { display: none; }
 }
-.pg-game .g-voz { min-height: 3.2rem; margin-top: 0.6rem; padding: 0.6rem 1rem; border: 1px solid var(--linea); background: var(--papel); font-style: italic; }
+/* La voz (oraciones y diálogos) también tiene alto fijo; si una oración es larga, se desplaza dentro. */
+.pg-game .g-voz { height: 4.6rem; overflow-y: auto; overscroll-behavior: contain; margin-top: 0.6rem; padding: 0.55rem 1rem; border: 1px solid var(--linea); background: var(--papel); font-style: italic; line-height: 1.4; }
+@media (max-width: 900px) { .pg-game .g-voz { height: 5.4rem; margin-top: 0.5rem; padding: 0.45rem 0.75rem; font-size: 0.92rem; } }
 .pg-game .g-voz b { font-style: normal; color: var(--burdeos); }
 .pg-game .g-voz mark { background: #e0a21a; color: #2a1c05; padding: 0 0.2em; font-weight: 700; font-style: normal; }
 .pg-game .g-mando { display: none; justify-content: space-between; align-items: center; margin-top: 0.8rem; user-select: none; -webkit-user-select: none; }
@@ -142,6 +155,60 @@ import Encabezado from '../components/Encabezado.astro';
 .pg-game .g-actuar { touch-action: none; width: 7.5rem; height: 7.5rem; border-radius: 50%; border: 2px solid var(--burdeos); background: var(--burdeos); color: var(--pergamino); font-family: var(--capitales); letter-spacing: 0.08em; font-size: 1rem; cursor: pointer; }
 .pg-game .g-actuar:active, .pg-game .g-cruz button:active { filter: brightness(1.3); }
 @media (hover: none), (max-width: 900px) { .pg-game .g-mando { display: flex; } }
+/* ---------- Pantalla completa ----------
+   .g-pc ocupa toda la ventana. Donde el navegador tiene Fullscreen API (Android, ordenador, iPad) además
+   se oculta la interfaz del navegador; en iPhone (sin esa API) se queda en «casi pantalla completa».
+   Todas las zonas tienen tamaño fijo: escena 16:9 encajada en su hueco, textos con desplazamiento propio. */
+html.g-pc-activo, html.g-pc-activo body { overflow: hidden; overscroll-behavior: none; }
+.pg-game #g-juego.g-pc { position: fixed; inset: 0; z-index: 1000; max-width: none; margin: 0; background: #120a0a; color: #efe4cc;
+  height: 100vh; height: 100dvh; box-sizing: border-box; overflow: hidden;
+  padding: max(0.5rem, env(safe-area-inset-top)) max(0.6rem, env(safe-area-inset-right)) max(0.5rem, env(safe-area-inset-bottom)) max(0.6rem, env(safe-area-inset-left));
+  display: grid; gap: 0.5rem 0.7rem; grid-template-columns: minmax(0, 1fr) 17rem; grid-template-rows: auto minmax(0, 1fr) 5.2rem;
+  grid-template-areas: 'barra barra' 'lienzo panel' 'voz panel'; }
+.pg-game #g-juego.g-pc[hidden] { display: none; }
+.pg-game .g-pc .g-escena { display: contents; }
+.pg-game .g-pc .g-barra { grid-area: barra; margin: 0; flex-wrap: nowrap; }
+.pg-game .g-pc .g-fase { color: #e3c77d; }
+.pg-game .g-pc .g-pts { color: #f3e3b4; white-space: nowrap; }
+.pg-game .g-pc .g-mini { background: #2a1a1d; color: #efe4cc; border-color: #8a6a32; }
+.pg-game .g-pc .g-marco { grid-area: lienzo; min-width: 0; min-height: 0; container-type: size; display: grid; place-items: center; }
+.pg-game .g-pc .g-lienzo { width: min(100cqw, calc(100cqh * 16 / 9)); box-shadow: none; }
+.pg-game .g-pc .g-panel { grid-area: panel; contain: strict; height: auto; }
+.pg-game .g-pc .g-voz { grid-area: voz; height: auto; margin: 0; background: #f6eedd; color: #2a1c10; }
+.pg-game .g-pc .g-cruz { grid-area: cruz; }
+.pg-game .g-pc .g-actuar { grid-area: actuar; }
+.pg-game .g-pc-boton[aria-pressed='true'] { background: var(--burdeos); color: var(--pergamino); border-color: var(--oro); }
+/* Pantallas táctiles en horizontal: cruceta a la izquierda, «Actuar» a la derecha, escena en medio. */
+@media (hover: none), (max-width: 900px) {
+  /* la escena llega hasta abajo junto a la cruceta; la voz ocupa solo la franja inferior central */
+  .pg-game #g-juego.g-pc { grid-template-columns: 9.9rem minmax(0, 1fr) 9.4rem; grid-template-rows: auto minmax(0, 1fr) 2rem 4.4rem;
+    grid-template-areas: 'barra barra barra' 'panel lienzo actuar' 'cruz lienzo actuar' 'cruz voz actuar'; gap: 0.35rem 0.5rem; }
+  .pg-game .g-pc .g-mando { display: contents; }
+  .pg-game .g-pc .g-barra { gap: 0.4rem; }
+  .pg-game .g-pc .g-mini { font-size: 0.78rem; padding: 0.2rem 0.55rem; }
+  .pg-game .g-pc .g-pc-txt { display: none; }
+  .pg-game .g-pc .g-panel { padding: 0.45rem 0.6rem; }
+  .pg-game .g-pc .g-panel .g-etq { display: none; }
+  .pg-game .g-pc .g-obj { height: auto; max-height: 60%; font-size: 0.82rem; }
+  .pg-game .g-pc .g-aviso + .g-aviso { display: block; }
+  .pg-game .g-pc .g-aviso + .g-aviso + .g-aviso { display: none; }
+  .pg-game .g-pc .g-cruz { align-self: end; grid-template-columns: repeat(3, 3.15rem); grid-template-rows: repeat(2, 3.15rem); gap: 0.2rem; }
+  .pg-game .g-pc .g-actuar { align-self: end; justify-self: center; width: 7.4rem; height: 7.4rem; }
+  .pg-game .g-pc .g-voz { font-size: 0.82rem; line-height: 1.35; padding: 0.3rem 0.55rem; }
+}
+/* Móvil en vertical: todo apilado, con alturas fijas; la escena ocupa el ancho entero. */
+@media (orientation: portrait) and (max-width: 900px) {
+  .pg-game #g-juego.g-pc { grid-template-columns: 1fr auto; grid-template-rows: auto auto minmax(4.5rem, 1fr) 5.6rem auto;
+    grid-template-areas: 'barra barra' 'lienzo lienzo' 'panel panel' 'voz voz' 'cruz actuar'; padding-bottom: max(0.8rem, env(safe-area-inset-bottom)); }
+  .pg-game .g-pc .g-barra { flex-wrap: wrap; }
+  .pg-game .g-pc .g-girar { display: block; }
+  .pg-game .g-pc .g-marco { container-type: inline-size; }
+  .pg-game .g-pc .g-lienzo { width: 100%; }
+  .pg-game .g-pc .g-obj { max-height: 4.2em; font-size: 0.88rem; }
+  .pg-game .g-pc .g-voz { font-size: 0.9rem; padding: 0.4rem 0.65rem; }
+  .pg-game .g-pc .g-cruz { justify-self: start; grid-template-columns: repeat(3, 3.8rem); grid-template-rows: repeat(2, 3.8rem); }
+  .pg-game .g-pc .g-actuar { width: 7.8rem; height: 7.8rem; margin-right: 0.4rem; }
+}
 .pg-game .g-creditos { font-size: 0.78rem; color: var(--tinta-suave); text-align: center; margin-top: 1rem; }
 .pg-game .g-res { padding-left: 1.2em; }
 .pg-game .g-res li { margin-bottom: 0.5rem; }
