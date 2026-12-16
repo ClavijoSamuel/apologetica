@@ -19,6 +19,7 @@ import pymupdf
 
 ROJO = 0xA61E1A
 DEBUG = False
+MARGENES = (12 + 30) / 25.4 * 72  # margen interior + exterior (generar.py: --margen 30)
 CAB = re.compile(r'^(?P<libro>\D+?)\s*(?P<c1>\d+),(?P<v1>\d+)(?:–(?:(?P<c2>\d+),)?(?P<v2>\d+))?\s*$')
 
 
@@ -45,10 +46,20 @@ def eventos(page):
                     nums.append(('c', int(txt), x0, (y0 + y1) / 2, x1))
     if not cuerpo:
         return []
-    # Mitad de la caja de texto, con todo lo que hay en ella (no solo el
-    # cuerpo: una columna puede ser entera un recuadro).
-    xmin = min(c[0] for c in todo); xmax = max(c[1] for c in todo)
-    mitad = (xmin + xmax) / 2
+    # Mitad de la caja de texto: la cabecera arranca en su borde interior o
+    # exterior (número de página) y la caja mide el papel menos los márgenes.
+    # (No se puede deducir del texto: la última página de un libro puede
+    # tener solo la columna izquierda.)
+    cab = [s for b in page.get_text('dict')['blocks'] for l in b.get('lines', [])
+           for s in l['spans'] if s['size'] > 9.8 and s['bbox'][1] < 45 and s['text'].strip()]
+    ancho = page.rect.width - MARGENES
+    if cab and page.number % 2 == 1:      # página par (izquierda)
+        mitad = min(s['bbox'][0] for s in cab) + ancho / 2
+    elif cab:
+        mitad = max(s['bbox'][2] for s in cab) - ancho / 2
+    else:
+        xmin = min(c[0] for c in todo); xmax = max(c[1] for c in todo)
+        mitad = (xmin + xmax) / 2
     # Columna según el centro de cada trozo (la cifra del capítulo arranca
     # pegada al borde de la columna derecha).
     col = lambda a, b: 0 if (a + b) / 2 < mitad else 1

@@ -374,9 +374,12 @@ def llamada(slug, f):
 # ------------------------------------------------------------ ubicación
 
 def salmo_vg(n):
-    if n == 9: return '9'
-    if n == 10: return '9'
-    if n in (114, 115): return '113'
+    # Hebrea → capítulo de la Straubinger (Vulgata). El 9 y el 113 de la
+    # Vulgata están partidos en dos capítulos: 9a/9b y 113a/113b.
+    if n == 9: return '9a'
+    if n == 10: return '9b'
+    if n == 114: return '113a'
+    if n == 115: return '113b'
     if n == 116: return '114'
     if n == 147: return '146'
     return str(n - 1 if 11 <= n <= 146 else n)
@@ -396,7 +399,8 @@ def rango(txt):
 
 def refs_del_libro(pasaje, abrev, slug):
     """Referencias del libro dentro de «pasaje»: [(c, v1, v2), ...] en la
-    numeración de la Straubinger. La primera es la principal."""
+    numeración de la Straubinger (c es el id del capítulo, texto: «16»,
+    «9a»). La primera es la principal."""
     out, libro = [], abrev
     vg = re.search(r'\(Vg (\d+)\)', pasaje)
     for trozo in re.split(r'[;()]', pasaje):
@@ -413,8 +417,8 @@ def refs_del_libro(pasaje, abrev, slug):
             if r:
                 c, a, b = r
                 if slug == 'salmos':
-                    c = int(vg[1]) if (vg and not out) else int(salmo_vg(c))
-                out.append((c, a, b))
+                    c = vg[1] if (vg and not out and c not in (9, 10, 114, 115)) else salmo_vg(c)
+                out.append((str(c), a, b))
     return out
 
 # ------------------------------------------------------------ montaje
@@ -444,9 +448,9 @@ def generar_libro(slug, desde=None, hasta=None, ficha_idx=None):
     # Último versículo de cada capítulo (para pasajes fuera de rango).
     maxv = {}
     for cid, c in caps.items():
-        if cid.isdigit():
+        if cid[0].isdigit():
             vs = [int(x) for x in re.findall(r'<span class="n"[^>]*>(\d+)</span>', c['html'])]
-            maxv[int(cid)] = max(vs) if vs else 1
+            maxv[cid] = max(vs) if vs else 1
 
     tras, marcas, generales = {}, set(), []
     def poner(c, v, s):
@@ -520,14 +524,16 @@ def generar_libro(slug, desde=None, hasta=None, ficha_idx=None):
         cuerpo.append(r'\end{introlibro}')
     cuerpo += volcar(generales)
 
-    numeros = sorted(int(c) for c in caps if c.isdigit())
+    # Capítulos en el orden del libro (los Salmos tienen 9a, 9b, 113a, 113b).
+    numero = lambda cid: int(re.match(r'\d+', cid)[0])
+    numeros = [c['id'] for c in st['capitulos'] if c['id'][0].isdigit()]
     if desde:
-        numeros = [n for n in numeros if desde <= n <= (hasta or desde)]
-        if numeros and numeros[0] > 1:
-            cuerpo.append(r'\saltocapitulos{%d}' % numeros[0])
+        numeros = [n for n in numeros if desde <= numero(n) <= (hasta or desde)]
+        if numeros and numero(numeros[0]) > 1:
+            cuerpo.append(r'\saltocapitulos{%d}' % numero(numeros[0]))
     salmos = slug == 'salmos'
     for n in numeros:
-        cap = caps[str(n)]
+        cap = caps[n]
         html = marcar_jesus(slug, n, cap['html'])
         notas = {k: inline(v) for k, v in cap['notas']}
         primero = True
@@ -537,7 +543,7 @@ def generar_libro(slug, desde=None, hasta=None, ficha_idx=None):
             nonlocal primero
             if fr['v'] is None:
                 return rojo(fr['txt'])
-            ref = f'{n},{fr["v"]}'
+            ref = f'{n.upper()},{fr["v"]}'
             num = '' if (inicio and fr['v'] == 1 and not salmos) else r'\vn{%d}' % fr['v']
             if (n, fr['v']) in marcas:
                 num = r'\fichamarca{}' + num
@@ -560,7 +566,7 @@ def generar_libro(slug, desde=None, hasta=None, ficha_idx=None):
                 for k, linea in enumerate(lineas):
                     trozos = []
                     if primero and k == 0 and not salmos:
-                        trozos.append(r'\capitulo{%d}' % n)
+                        trozos.append(r'\capitulo{%d}' % numero(n))
                     for fr in linea:
                         trozos.append(frag_tex(fr, primero))
                         if fr['v'] is not None:
