@@ -279,7 +279,8 @@ def nota_padre(p):
 def caja_ficha(slug, f):
     partes = [r'\begin{ficha}{%s}{%s}{%s}{ficha:%s:%s}' % (t(f['pasaje']), t(f['tema']), t(f.get('fuerza', '')), slug, f['n'])]
     for clave, rotulo in (('objecion', 'Cuestión'), ('respuesta', 'Respuesta'),
-                          ('replica', 'Réplica y contrarréplica')):
+                          ('replica', 'Réplica y contrarréplica'),
+                          ('alcance', 'Alcance del argumento')):
         if f.get(clave):
             partes.append(r'\fichasec{%s}%s\par' % (rotulo, t(f[clave])))
     if f.get('apoyo'):
@@ -290,7 +291,9 @@ def caja_ficha(slug, f):
 
 def caja_padres(lista, titulo='Testimonio de los Padres'):
     out = [r'\begin{padres}{%s}' % titulo]
-    for p in lista:
+    for i, p in enumerate(lista):
+        if i:
+            out.append(r'\separapadres')
         obra = t(p['obra'])
         if not obra.startswith('citado'):
             obra = r'\emph{%s}' % obra
@@ -394,26 +397,53 @@ def generar_libro(slug, desde=None, hasta=None, ficha_idx=None):
 
     for f in ba.get('fichas', []):
         refs = refs_del_libro(f['pasaje'], abrev, slug)
-        bloque = caja_ficha(slug, f)
-        if f.get('padres'):
-            bloque += '\n' + caja_padres(f['padres'])
+        # El testimonio de los Padres se guarda aparte (tupla) para fundirlo,
+        # al volcar, con las lecturas patrísticas que caigan en el mismo sitio.
+        piezas = [caja_ficha(slug, f)] + ([('T', f['padres'])] if f.get('padres') else [])
         if ficha_idx is not None:
             for tema in f.get('temas', []):
                 ficha_idx.setdefault(tema, []).append((slug, f))
         if not refs:
-            generales.append(bloque); continue
+            generales.extend(piezas); continue
         c, a, b = refs[0]
         marcas.add((c, min(a, maxv.get(c, a))))
-        poner(c, b, bloque)
+        for pz in piezas:
+            poner(c, b, pz)
         for (c2, a2, b2) in refs[1:]:
             if (c2, b2) != (c, b) and c2 in maxv:
                 poner(c2, b2, llamada(slug, f))
+    # «Los Padres leen»: todas las lecturas que caen tras el mismo versículo
+    # van en un solo recuadro, con el rótulo una sola vez.
+    lecturas, sueltas = {}, []
     for p in ba.get('patristica', []):
         r = refs_del_libro(p['pasaje'], abrev, slug)
-        if r:
-            poner(r[0][0], r[0][2], caja_padres([p], 'Los Padres leen'))
+        if r and r[0][0] in maxv:
+            c, v = r[0][0], min(max(r[0][2], 1), maxv[r[0][0]])
+            lecturas.setdefault((c, v), []).append(p)
         else:
-            generales.append(caja_padres([p], 'Los Padres leen'))
+            sueltas.append(p)
+    # Se guardan como listas y se funden al volcarlas: si varios versículos de
+    # un mismo párrafo tienen lecturas, sale un único recuadro tras el párrafo.
+    for (c, v), lista in lecturas.items():
+        poner(c, v, lista)
+    if sueltas:
+        generales.append(sueltas)
+
+    def volcar(bloques):
+        # Citas patrísticas seguidas → un solo recuadro con un solo rótulo:
+        # «Testimonio de los Padres» si sigue a una ficha, si no «Los Padres leen».
+        out, acum, testimonio = [], [], False
+        for b in bloques + [None]:
+            if isinstance(b, tuple):
+                acum += b[1]; testimonio = True; continue
+            if isinstance(b, list):
+                acum += b; continue
+            if acum:
+                titulo = 'Testimonio de los Padres' if testimonio else 'Los Padres leen'
+                out.append(caja_padres(acum, titulo) + '\n'); acum, testimonio = [], False
+            if b is not None:
+                out.append(b + '\n')
+        return out
 
     cuerpo = []
     testamento = 'NUEVO TESTAMENTO' if st['testamento'] == 'NT' else 'ANTIGUO TESTAMENTO'
@@ -424,8 +454,7 @@ def generar_libro(slug, desde=None, hasta=None, ficha_idx=None):
         cuerpo.append(r'\begin{introlibro}')
         cuerpo.append(bloques_intro(intro['html']))
         cuerpo.append(r'\end{introlibro}')
-    for g in generales:
-        cuerpo.append(g + '\n')
+    cuerpo += volcar(generales)
 
     numeros = sorted(int(c) for c in caps if c.isdigit())
     if desde:
@@ -452,6 +481,8 @@ def generar_libro(slug, desde=None, hasta=None, ficha_idx=None):
             return r'\vmark{%s}%s%s%s' % (ref, num, rojo(fr['txt']).strip(), fn)
         pendientes = []
         for tipo, contenido in capitulo(html):
+            if tipo != 'estrofa' and not primero:
+                cuerpo.append(r'\capcerrar')
             if tipo == 'division':
                 cuerpo.append(r'\division{%s}' % contenido)
             elif tipo in ('titulo', 'h2'):
@@ -461,6 +492,7 @@ def generar_libro(slug, desde=None, hasta=None, ficha_idx=None):
             elif tipo in ('parrafo', 'estrofa'):
                 lineas = [contenido] if tipo == 'parrafo' else contenido
                 salida = []
+                abre = primero and not salmos
                 for k, linea in enumerate(lineas):
                     trozos = []
                     if primero and k == 0 and not salmos:
@@ -472,14 +504,14 @@ def generar_libro(slug, desde=None, hasta=None, ficha_idx=None):
                             primero = False
                     salida.append(' '.join(x for x in trozos if x).strip())
                 if tipo == 'parrafo':
-                    cuerpo.append(salida[0] + '\n')
+                    cuerpo.append(salida[0] + (r'\capitulopar' if abre else '') + '\n')
                 else:
                     cuerpo.append(r'\begin{estrofa}' + '\n' + '\n'.join(r'\linea{%s}' % s for s in salida) + '\n' + r'\end{estrofa}' + '\n')
-                for p in pendientes:
-                    cuerpo.append(p + '\n')
+                if pendientes:
+                    cuerpo.append(r'\capcerrar')
+                cuerpo += volcar(pendientes)
                 pendientes = []
-        for p in pendientes:
-            cuerpo.append(p + '\n')
+        cuerpo += volcar(pendientes)
     return '\n'.join(cuerpo)
 
 
