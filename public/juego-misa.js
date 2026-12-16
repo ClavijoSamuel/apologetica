@@ -161,7 +161,7 @@
     while (ul.children.length > 4) ul.removeChild(ul.lastChild);
     clearTimeout(toastT); toastT = setTimeout(function () { li.classList.add('viejo'); }, 6000);
   }
-  function voz(q, tx) { $('g-voz').innerHTML = '<b>' + esc(q) + ':</b> ' + tx; }
+  function voz(q, tx) { var v = $('g-voz'); v.innerHTML = '<b>' + esc(q) + ':</b> ' + tx; v.scrollTop = 0; }
   function puntos(n) { ST.pts = Math.max(0, ST.pts + n); $('g-pts').textContent = ST.pts; }
   function fallo(txt, porque) { puntos(-15); ST.errores.push(txt + ' ' + porque); toast(txt, 'mal'); sMal(); }
 
@@ -171,7 +171,7 @@
     if (n >= PASOS.length) return terminar();
     var p = PASOS[n]; ST.pst = { veces: 0, t0: performance.now(), ci: 0, lh: [], cd: [], fin: 0, npcs: 0, servidos: 0, fallosRit: 0 };
     $('g-fase').textContent = p.fase + ' · ' + (n + 1) + ' de ' + PASOS.length;
-    $('g-obj').textContent = p.obj;
+    $('g-obj').textContent = p.obj; $('g-obj').scrollTop = 0;
     if (p.voz) voz(p.voz[0], p.voz[1]);
     if (p.sigue !== undefined) ST.s.sigue = p.sigue;
     if (p.ini) p.ini();
@@ -965,7 +965,7 @@
     if (r3d || pedir2D || !window.__cargar3d) return Promise.resolve(false);
     preparando = true;
     $('g-inicio').hidden = true; $('g-fin').hidden = true; $('g-juego').hidden = false; $('g-preparando').hidden = false;
-    $('g-lienzo').scrollIntoView({ block: 'center' });
+    if (!pc) $('g-lienzo').scrollIntoView({ block: 'center' });
     avisarCarga(4, 'Descargando el motor 3D');
     nuevaPartida(); // la misma gente que habrá al empezar: así se prepara ya en la pantalla de carga
     return window.__cargar3d().then(function () {
@@ -992,10 +992,10 @@
     ajustarCanvas(); jugando = true; ultimo = performance.now(); ac();
     iniciarPaso(0);
     cancelAnimationFrame(raf); raf = requestAnimationFrame(ciclo);
-    $('g-lienzo').scrollIntoView({ block: 'center' });
+    if (!pc) $('g-lienzo').scrollIntoView({ block: 'center' });
   }
   function terminar() {
-    jugando = false; cancelAnimationFrame(raf);
+    jugando = false; cancelAnimationFrame(raf); salirPC();
     var max = PASOS.length * 100 + 6 * 40 + 60, pct = ST.pts / max;
     var rango = pct > 0.9 ? 'Maestro de ceremonias' : pct > 0.7 ? 'Monaguillo ejemplar' : pct > 0.45 ? 'Aspirante' : 'Recién llegado';
     var nuevo = ST.pts > mejor; if (nuevo) { mejor = ST.pts; try { localStorage.setItem(KEY, String(mejor)); } catch (e) {} }
@@ -1006,7 +1006,48 @@
     $('g-otra').addEventListener('click', empezar);
     f.scrollIntoView({ block: 'start' });
   }
-  function salir() { jugando = false; cancelAnimationFrame(raf); $('g-juego').hidden = true; $('g-fin').hidden = true; $('g-inicio').hidden = false; }
+  function salir() { salirPC(); jugando = false; cancelAnimationFrame(raf); $('g-juego').hidden = true; $('g-fin').hidden = true; $('g-inicio').hidden = false; }
+
+  /* ---------- Pantalla completa ----------
+     Con Fullscreen API (Android, ordenador, iPad) se oculta también la interfaz del navegador. En iPhone
+     no existe para una página: el juego ocupa toda la ventana con CSS («casi pantalla completa»). */
+  var pc = false;
+  function elementoFS() { return document.fullscreenElement || document.webkitFullscreenElement || null; }
+  function marcarPC(on) {
+    pc = on;
+    $('g-juego').classList.toggle('g-pc', on);
+    document.documentElement.classList.toggle('g-pc-activo', on);
+    var b = $('g-pc'); b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    b.title = on ? 'Salir de pantalla completa' : 'Pantalla completa';
+    b.querySelector('.g-pc-txt').textContent = on ? ' Salir de pantalla completa' : ' Pantalla completa';
+    if (jugando) ajustarCanvas();
+  }
+  function entrarPC() {
+    if (pc) return;
+    var el = $('g-juego'), pedir = el.requestFullscreen || el.webkitRequestFullscreen;
+    marcarPC(true);
+    if (pedir) {
+      try { var pr = pedir.call(el, { navigationUI: 'hide' }); if (pr && pr.catch) pr.catch(function () {}); } catch (e) {}
+    } else {
+      window.scrollTo(0, 0);
+      toast('En iPhone, Safari no deja ocultar del todo su barra. Para verlo sin ella, añade la web a la pantalla de inicio (Compartir → Añadir a pantalla de inicio).');
+    }
+  }
+  function salirPC() {
+    if (!pc) return;
+    marcarPC(false);
+    if (elementoFS()) { var f = document.exitFullscreen || document.webkitExitFullscreen; try { var pr = f.call(document); if (pr && pr.catch) pr.catch(function () {}); } catch (e) {} }
+  }
+  function cambioFS() { if (!elementoFS() && pc) marcarPC(false); else if (jugando) ajustarCanvas(); }
+  document.addEventListener('fullscreenchange', cambioFS);
+  document.addEventListener('webkitfullscreenchange', cambioFS);
+  $('g-pc').addEventListener('click', function () { if (pc) salirPC(); else entrarPC(); });
+  $('g-empezar-pc').addEventListener('click', function () {
+    // el elemento tiene que estar visible al pedir la pantalla completa (y dentro del mismo clic)
+    $('g-inicio').hidden = true; $('g-fin').hidden = true; $('g-juego').hidden = false;
+    entrarPC(); empezar();
+  });
+  document.addEventListener('keydown', function (e) { if (pc && e.key === 'Escape' && !elementoFS()) salirPC(); });
 
   /* ---------- Entrada ---------- */
   var MAPA = { ArrowLeft: 'left', ArrowRight: 'right', ArrowUp: 'up', ArrowDown: 'down', a: 'left', d: 'right', w: 'up', s: 'down', A: 'left', D: 'right', W: 'up', S: 'down' };
@@ -1031,6 +1072,14 @@
   $('g-graficos').addEventListener('click', function () { location.search = pedir2D ? '' : '?graficos=2d'; });
   $('g-sonido').addEventListener('click', function () { sonido = !sonido; this.textContent = 'Sonido: ' + (sonido ? 'sí' : 'no'); this.setAttribute('aria-pressed', sonido); });
   window.addEventListener('resize', function () { if (jugando) ajustarCanvas(); });
+  // El hueco de la escena puede cambiar sin que cambie la ventana (pantalla completa, giro del móvil).
+  if (window.ResizeObserver) {
+    var anchoPrevio = 0;
+    new ResizeObserver(function (ent) {
+      var w = Math.round(ent[0].contentRect.width);
+      if (w !== anchoPrevio) { anchoPrevio = w; if (jugando) ajustarCanvas(); }
+    }).observe($('g-lienzo'));
+  }
 
   // Para pruebas automáticas
   window.__juego = { get tresD() { return !!r3d; }, get st() { return ST; }, PASOS: PASOS, ZONAS: ZONAS, accion: accion, get jugando() { return jugando; } };
