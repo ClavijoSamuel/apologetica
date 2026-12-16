@@ -4,7 +4,7 @@ import Encabezado from '../components/Encabezado.astro';
 ---
 <Base titulo="Servir la Misa (juego)" descripcion="Videojuego: sirve la Santa Misa como monaguillo, de la sacristía al altar, con campanilla, vinajeras y comunión. Misa ad orientem, forma ordinaria del rito romano.">
   <Encabezado titulo="Servir la Misa" antetitulo="Ludus sacer" latin="Introibo ad altare Dei">
-    <p>En 3D: muévete por la iglesia, ve al sitio justo y haz el gesto en el momento exacto. Misa ad orientem, con el sacerdote revestido con casulla de guitarra.</p>
+    <p>En 3D: muévete por la iglesia, ve al sitio justo y haz el gesto en el momento exacto.</p>
   </Encabezado>
 
 <div class="pg-game">
@@ -67,7 +67,6 @@ import Encabezado from '../components/Encabezado.astro';
 
     <div id="g-fin" class="lamina g-inicio" hidden></div>
   </section>
-  <p class="contenedor g-creditos">Rostros de los personajes a partir de «Infinite, 3D Head Scan» de Lee Perry-Smith (Infinite Realities), <a href="https://creativecommons.org/licenses/by/3.0/deed.es">CC BY 3.0</a>. Motor 3D: three.js.</p>
 </div>
 
 <script>
@@ -148,6 +147,9 @@ import Encabezado from '../components/Encabezado.astro';
 /* La voz (oraciones y diálogos) también tiene alto fijo; si una oración es larga, se desplaza dentro. */
 .pg-game .g-voz { height: 4.6rem; overflow-y: auto; overscroll-behavior: contain; margin-top: 0.6rem; padding: 0.55rem 1rem; border: 1px solid var(--linea); background: var(--papel); font-style: italic; line-height: 1.4; }
 @media (max-width: 900px) { .pg-game .g-voz { height: 5.4rem; margin-top: 0.5rem; padding: 0.45rem 0.75rem; font-size: 0.92rem; } }
+.pg-game .g-cargando .g-voz, .pg-game .g-cargando .g-cruz button, .pg-game .g-cargando .g-actuar, .pg-game .g-cargando .g-mini { background: #120a0a; color: #120a0a; border-color: #2a1c10; box-shadow: none; }
+.pg-game .g-cargando .g-voz *, .pg-game .g-cargando .g-pts, .pg-game .g-cargando .g-fase { color: transparent; }
+.pg-game .g-voz, .pg-game .g-cruz button, .pg-game .g-actuar, .pg-game .g-mini { transition: background 0.6s, color 0.6s, border-color 0.6s; }
 .pg-game .g-voz b { font-style: normal; color: var(--burdeos); }
 .pg-game .g-voz mark { background: #e0a21a; color: #2a1c05; padding: 0 0.2em; font-weight: 700; font-style: normal; }
 .pg-game .g-mando { display: none; justify-content: space-between; align-items: center; margin-top: 0.8rem; user-select: none; -webkit-user-select: none; }

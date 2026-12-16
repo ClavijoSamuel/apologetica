@@ -30,6 +30,18 @@ const preguntas = [
     <p>Si sientes que Dios te pide algo más, no estás solo. Aquí tienes algunas pistas para empezar a discernir y la posibilidad de escribirme con total confidencialidad.</p>
   </Encabezado>
 
+  <section class="contenedor texto centrado" id="lectura">
+    <h2 class="centrado-h">Para empezar a leer</h2>
+    <a class="lamina lectura" href={url('/biblioteca/eleccion-de-estado')}>
+      <h3>Sobre la elección de estado</h3>
+      <p class="autor">D. Eduardo Vadillo Romero, pbro. · Instituto Teológico San Ildefonso de Toledo</p>
+      <p>¿Cómo conocer la voluntad de Dios al elegir entre matrimonio, vida consagrada o sacerdocio? Un artículo sobre el discernimiento, la acción de Dios en nuestra libertad y el peligro de buscar signos extraordinarios.</p>
+      <span class="leer">Leer el artículo</span>
+    </a>
+  </section>
+
+  <Filete />
+
   <section class="contenedor">
     <blockquote class="cita">«No me elegisteis vosotros a mí, sino que yo os elegí a vosotros»<cite>Jn 15, 16</cite></blockquote>
 
@@ -53,18 +65,6 @@ const preguntas = [
     {preguntas.map((q) => (
       <details class="faq"><summary>{q.p}</summary><p>{q.r}</p></details>
     ))}
-  </section>
-
-  <Filete />
-
-  <section class="contenedor texto centrado" id="lectura">
-    <h2 class="centrado-h">Para leer</h2>
-    <a class="lamina lectura" href={url('/biblioteca/eleccion-de-estado')}>
-      <h3>Sobre la elección de estado</h3>
-      <p class="autor">D. Eduardo Vadillo Romero, pbro. · Instituto Teológico San Ildefonso de Toledo</p>
-      <p>¿Cómo conocer la voluntad de Dios al elegir entre matrimonio, vida consagrada o sacerdocio? Un artículo sobre el discernimiento, la acción de Dios en nuestra libertad y el peligro de buscar signos extraordinarios.</p>
-      <span class="leer">Leer el artículo</span>
-    </a>
   </section>
 
   <Filete />
