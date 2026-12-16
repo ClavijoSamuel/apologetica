@@ -173,7 +173,7 @@
         {
           "autor": "Fausto de Riez",
           "obra": "Sermón 5, sobre la Epifanía",
-          "ref": "",
+          "ref": "2 (PLS 3, 560-562)",
           "contexto": "Fausto compara el vino de Caná con la ley: el precepto antiguo manda amar al prójimo; el Evangelio, amar incluso a los enemigos. El vino de la ley es bueno:",
           "texto": "Pero es mejor y más fuerte el vino del Evangelio.",
           "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/epifania_impar.htm",
@@ -484,7 +484,7 @@
       "pasaje": "Jn 1,29",
       "autor": "San Pedro Crisólogo",
       "obra": "Sermón 160",
-      "ref": "",
+      "ref": "PL 52, 620-622",
       "texto": "Hoy Cristo ha entrado en el cauce del Jordán para lavar el pecado del mundo.",
       "url": "https://www.mercaba.org/HORAS%20BIENAL/TIEMPOS/Impar/epifania_impar.htm",
       "nota": "Texto de la Liturgia de las Horas (Oficio de lectura), traducción litúrgica oficial en español."
@@ -631,8 +631,8 @@
     {
       "pasaje": "Jn 11,25-26",
       "autor": "Constituciones apostólicas",
-      "obra": "Libro V",
-      "ref": "7 (ANF 7, 439-440)",
+      "obra": "Constituciones apostólicas",
+      "ref": "V, 7 (ANF 7, 439-440)",
       "texto": "Dios todopoderoso nos resucitará por nuestro Señor Jesucristo, según su promesa infalible, con todos los que durmieron desde el principio del mundo, aunque hayamos muerto en el mar o estemos dispersos por la tierra. Porque Él dice: «Yo soy la resurrección y la vida».",
       "url": "https://ccel.org/ccel/schaff/anf07"
     },

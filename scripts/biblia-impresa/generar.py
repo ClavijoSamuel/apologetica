@@ -11,7 +11,8 @@ Uso:
   python3 scripts/biblia-impresa/generar.py                 # Biblia completa
   python3 scripts/biblia-impresa/generar.py mateo 16-17     # muestra de un libro
 
-Escribe SALIDA/biblia.tex y lo compila con lualatex (tres pasadas). Necesita
+Escribe SALIDA/biblia.tex y lo compila con lualatex (las pasadas que hagan
+falta para que no cambien las referencias de página ni las cabeceras). Necesita
 TeX Live (texlive-luatex, texlive-latex-extra, texlive-lang-spanish,
 texlive-pictures) y la fuente EB Garamond (OFL). Plantilla: plantilla.tex.
 
@@ -65,6 +66,10 @@ CABECERA = {'cantar-de-los-cantares': 'Cantar', 'mateo': 'Mateo', 'marcos': 'Mar
             'juan': 'Juan', 'hechos': 'Hechos'}
 
 ROJO_INI, ROJO_FIN = '', ''
+
+# Marcas laterales: posiciones que se repiten a lo largo del canto.
+PESTANAS = 14
+ORDEN = {}  # libro -> número de orden en la Biblia (se rellena en main)
 
 # ---------------------------------------------------------------- utilidades
 
@@ -276,6 +281,51 @@ def nota_padre(p):
         n = re.sub(r, '', n)
     return n.strip()
 
+# ------------------------------------------------------------ referencias cruzadas
+# Para cada ficha, otras fichas relacionadas con su página: primero las que
+# tratan un pasaje que esta ficha cita (en su pasaje o en sus fuentes) y
+# después las del mismo tema. Se calculan antes de componer (fichas_relacionadas).
+RELACION = {}
+CITA = re.compile(r'(?:((?:[123]\s)?[A-ZÁÉÍÓÚ][a-záéíóúñ]+)\.?\s+)?(\d+),(\d+)(?:[-–](\d+))?')
+
+def citas(texto, abrs):
+    out, libro = [], None
+    for m in CITA.finditer(texto or ''):
+        if m[1]:
+            libro = m[1] if m[1] in abrs else None
+        if libro:
+            out.append((libro, int(m[2]), int(m[3]), int(m[4] or m[3])))
+    return out
+
+def fichas_relacionadas(slugs, maximo=4):
+    abrs = abrevs()
+    todas = []
+    for slug in slugs:
+        bpath = DATOS / 'biblia' / f'{slug}.json'
+        if not bpath.exists():
+            continue
+        for f in json.loads(bpath.read_text()).get('fichas', []):
+            principal = citas(f['pasaje'].split(' (')[0], abrs)
+            todas.append({'slug': slug, 'f': f, 'ref': principal[0] if principal else None,
+                          'citas': citas(f['pasaje'], abrs) + citas(f.get('apoyo') if isinstance(f.get('apoyo'), str)
+                                                                    else '; '.join(f.get('apoyo') or []), abrs)})
+    def cubre(cita, ref):
+        return ref and cita[0] == ref[0] and cita[1] == ref[1] and cita[2] <= ref[3] and ref[2] <= cita[3]
+    for x in todas:
+        elegidas = []
+        for y in todas:
+            if y is x or y in elegidas:
+                continue
+            if any(cubre(c, y['ref']) for c in x['citas']):
+                elegidas.append(y)
+        tema = (x['f'].get('temas') or [None])[0]
+        for y in todas:
+            if len(elegidas) >= maximo:
+                break
+            if y is not x and y not in elegidas and tema and tema in (y['f'].get('temas') or []):
+                elegidas.append(y)
+        RELACION[(x['slug'], x['f']['n'])] = [(y['slug'], y['f']) for y in elegidas[:maximo]]
+
 def caja_ficha(slug, f):
     partes = [r'\begin{ficha}{%s}{%s}{%s}{ficha:%s:%s}' % (t(f['pasaje']), t(f['tema']), t(f.get('fuerza', '')), slug, f['n'])]
     for clave, rotulo in (('objecion', 'Cuestión'), ('respuesta', 'Respuesta'),
@@ -286,14 +336,24 @@ def caja_ficha(slug, f):
     if f.get('apoyo'):
         ap = f['apoyo'] if isinstance(f['apoyo'], str) else '; '.join(f['apoyo'])
         partes.append(r'\fichafuentes{%s}' % t(ap))
+    rel = RELACION.get((slug, f['n']))
+    if rel:
+        partes.append(r'\fichavease{%s}' % '; '.join(
+            r'%s, p.~{\lining\pageref{ficha:%s:%s}}' % (t(g['pasaje'].split(' (')[0]), s2, g['n']) for s2, g in rel))
     partes.append(r'\end{ficha}')
     return '\n'.join(partes)
+
+# Índice de Padres: cada cita, con su etiqueta para el número de página.
+PADRES_IDX = []
 
 def caja_padres(lista, titulo='Testimonio de los Padres'):
     out = [r'\begin{padres}{%s}' % titulo]
     for i, p in enumerate(lista):
         if i:
             out.append(r'\separapadres')
+        etiqueta = 'padre:%d' % len(PADRES_IDX)
+        PADRES_IDX.append((p, etiqueta))
+        out.append(r'\label{%s}' % etiqueta)
         obra = t(p['obra'])
         if not obra.startswith('citado'):
             obra = r'\emph{%s}' % obra
@@ -399,7 +459,10 @@ def generar_libro(slug, desde=None, hasta=None, ficha_idx=None):
         refs = refs_del_libro(f['pasaje'], abrev, slug)
         # El testimonio de los Padres se guarda aparte (tupla) para fundirlo,
         # al volcar, con las lecturas patrísticas que caigan en el mismo sitio.
-        piezas = [caja_ficha(slug, f)] + ([('T', f['padres'])] if f.get('padres') else [])
+        testimonio = [dict(p, pasaje=p.get('pasaje') or f['pasaje'].split(' (')[0]) for p in f.get('padres', [])]
+        piezas = [caja_ficha(slug, f)] + ([('T', testimonio)] if testimonio else [])
+        if ficha_idx is not None:
+            ficha_idx.setdefault('_pasajes', []).append((slug, f))
         if ficha_idx is not None:
             for tema in f.get('temas', []):
                 ficha_idx.setdefault(tema, []).append((slug, f))
@@ -447,8 +510,9 @@ def generar_libro(slug, desde=None, hasta=None, ficha_idx=None):
 
     cuerpo = []
     testamento = 'NUEVO TESTAMENTO' if st['testamento'] == 'NT' else 'ANTIGUO TESTAMENTO'
-    cuerpo.append(r'\aperturalibro{%s}{%s}{%s}{libro:%s}' % (
-        tex(TITULOS.get(slug, st['nombre'])), tex(CABECERA.get(slug, st['nombre'])), testamento, slug))
+    cuerpo.append(r'\aperturalibro{%s}{%s}{%s}{libro:%s}{%s}{%d}' % (
+        tex(TITULOS.get(slug, st['nombre'])), tex(CABECERA.get(slug, st['nombre'])), testamento, slug,
+        tex(abrev or slug[:3].capitalize()), ORDEN.get(slug, 0) % PESTANAS))
     intro = caps.get('introduccion')
     if intro:
         cuerpo.append(r'\begin{introlibro}')
@@ -504,7 +568,7 @@ def generar_libro(slug, desde=None, hasta=None, ficha_idx=None):
                             primero = False
                     salida.append(' '.join(x for x in trozos if x).strip())
                 if tipo == 'parrafo':
-                    cuerpo.append(salida[0] + (r'\capitulopar' if abre else '') + '\n')
+                    cuerpo.append(r'\btxt ' + salida[0] + (r'\capitulopar' if abre else r'\par') + r'\etxt' + '\n')
                 else:
                     cuerpo.append(r'\begin{estrofa}' + '\n' + '\n'.join(r'\linea{%s}' % s for s in salida) + '\n' + r'\end{estrofa}' + '\n')
                 if pendientes:
@@ -521,6 +585,51 @@ def generar_seccion(slug):
     html = st['capitulos'][0]['html']
     return '\n'.join([r'\introgeneral{%s}' % tex(st['nombre']), r'\begin{introlibro}',
                       bloques_intro(html), r'\end{introlibro}'])
+
+
+def indice_pasajes(idx):
+    # Fichas en el orden de la Biblia.
+    out = [r'\begin{indicepasajes}']
+    libro = None
+    for slug, f in idx.get('_pasajes', []):
+        if slug != libro:
+            libro = slug
+            out.append(r'\indicetema{%s}' % tex(TITULOS.get(slug, slug)))
+        out.append(r'\indiceficha{%s}{%s}{ficha:%s:%s}' % (t(f['pasaje'].split(' (')[0]), t(f['tema']), slug, f['n']))
+    out.append(r'\end{indicepasajes}')
+    return '\n'.join(out)
+
+
+def nombre_indice(autor):
+    # «San Juan Crisóstomo» → «Juan Crisóstomo, san», para ordenar por el nombre.
+    m = re.match(r'^(San|Santa|Santo)\s+(.*?)(\s+\(.*\))?$', autor)
+    if m and ' y ' not in m[2]:
+        return '%s, %s%s' % (m[2], m[1].lower(), m[3] or '')
+    return autor
+
+
+def clave_orden(txt):
+    import unicodedata
+    s = unicodedata.normalize('NFD', txt.lower())
+    return ''.join(c for c in s if not unicodedata.combining(c))
+
+
+def indice_padres():
+    autores = {}
+    for p, etiqueta in PADRES_IDX:
+        autores.setdefault(nombre_indice(p['autor'].strip()), []).append((p, etiqueta))
+    out = [r'\begin{indicepadres}']
+    for autor in sorted(autores, key=lambda a: clave_orden(re.sub(r'^(San|Santa|Santo) ', '', a))):
+        out.append(r'\indicetema{%s}' % t(autor))
+        citas = sorted(autores[autor], key=lambda x: (clave_orden(x[0]['obra']), x[1]))
+        for p, etiqueta in citas:
+            obra = t(p['obra'])
+            obra = obra if obra.startswith('citado') else r'\emph{%s}' % obra
+            ref = t(p.get('ref', ''))
+            out.append(r'\indicepadre{%s%s}{%s}{%s}' % (obra, (' ' + ref) if ref else '',
+                                                        t(p.get('pasaje', '').split(' (')[0]), etiqueta))
+    out.append(r'\end{indicepadres}')
+    return '\n'.join(out)
 
 
 def indice_fichas(idx):
@@ -550,6 +659,10 @@ def main():
     ap.add_argument('--sin-compilar', action='store_true')
     a = ap.parse_args()
     indice = json.loads((DATOS / 'straubinger' / '_indice.json').read_text())
+    for k, e in enumerate(x for x in indice if not x['intro']):
+        ORDEN[e['slug']] = k
+    # En una muestra de un solo libro, solo se remite a fichas del mismo libro.
+    fichas_relacionadas([a.libro] if a.libro else [e['slug'] for e in indice if not e['intro']])
     idx = {}
     partes = []
     if a.libro:
@@ -572,22 +685,50 @@ def main():
             libros.append(r'\par\addvspace{6pt}{\color{rubrica}\fontsize{7pt}{9pt}\selectfont\addfontfeature{LetterSpace=12}%s\par}\vspace{2pt}'
                           % ('ANTIGUO TESTAMENTO' if actual == 'AT' else 'NUEVO TESTAMENTO'))
         libros.append(r'%s\nobreak\dotfill\nobreak{\lining\pageref{libro:%s}}\par' % (tex(TITULOS.get(e['slug'], e['slug'])), e['slug']))
+    libros.append(r'\par\addvspace{6pt}{\color{rubrica}\fontsize{7pt}{9pt}\selectfont\addfontfeature{LetterSpace=12}AL FINAL DEL VOLUMEN\par}\vspace{2pt}')
+    for etiqueta, nombre in (('mapas', 'Mapas'), ('pasajes', 'Índice de pasajes'), ('temas', 'Índice de fichas por temas'),
+                             ('padres', 'Índice de los Padres de la Iglesia')):
+        libros.append(r'%s\nobreak\dotfill\nobreak{\lining\pageref{indice:%s}}\par' % (nombre, etiqueta))
     ancho, alto = (float(x) for x in a.formato.split('x'))
     plantilla = (AQUI / 'plantilla.tex').read_text()
-    doc = (plantilla.replace('%%ANCHO%%', f'{ancho:g}').replace('%%ALTO%%', f'{alto:g}')
-                    .replace('%%MARGEN%%', f'{a.margen:g}').replace('%%MUESTRA%%', muestra)
-                    .replace('%%INDICEFICHAS%%', indice_fichas(idx))
+    sal = Path(a.salida); sal.mkdir(parents=True, exist_ok=True)
+    mapas = ''
+    r = subprocess.run([sys.executable, str(AQUI / 'mapas.py'), '--salida', str(sal)], capture_output=True, text=True)
+    if r.returncode == 0:
+        nota = 'Costas y ríos actuales (Natural Earth). «(trad.)»: identificación tradicional, discutida.'
+        mapas = '\n'.join([r'\begin{mapas}',
+                           r'\paginamapa{mapa-tierra-santa.pdf}{Tierra Santa en tiempos de Jesús}{%s}' % nota,
+                           r'\paginamapagirado{mapa-oriente.pdf}{Oriente antiguo: de Abrahán al destierro}{%s}' % nota,
+                           r'\paginamapagirado{mapa-iglesia.pdf}{La Iglesia de los apóstoles y de los Padres}{%s}' % nota,
+                           r'\end{mapas}'])
+    else:
+        print('Aviso: sin mapas (mapas.py falló):', r.stderr[-500:], file=sys.stderr)
+    doc = (plantilla.replace('%%MAPAS%%', mapas).replace('%%ANCHO%%', f'{ancho:g}').replace('%%ALTO%%', f'{alto:g}')
+                    .replace('%%MARGEN%%', f'{a.margen:g}')
+                    .replace('%%PESTANAALTO%%', f'{(alto - 19 - 17) / PESTANAS:.2f}').replace('%%MUESTRA%%', muestra)
+                    .replace('%%INDICEFICHAS%%', '\n'.join([indice_pasajes(idx), indice_fichas(idx), indice_padres()]))
                     .replace('%%INDICELIBROS%%', '\n'.join(libros))
                     .replace('%%CUERPO%%', '\n'.join(partes)))
-    sal = Path(a.salida); sal.mkdir(parents=True, exist_ok=True)
     (sal / 'biblia.tex').write_text(doc)
+    shutil.copy(AQUI / 'cabecera.lua', sal / 'cabecera.lua')
     if a.sin_compilar or not shutil.which('lualatex'):
         print(sal / 'biblia.tex'); return
-    for _ in range(3):
+    # Se compila hasta que las referencias de página (.aux) y las cabeceras
+    # (.cab, ver cabecera.lua) dejan de cambiar: cada pasada usa lo que anotó
+    # la anterior, y un número de página más largo en una llamada puede mover
+    # una línea.
+    def estado():
+        return tuple((sal / f).read_bytes() if (sal / f).exists() else b'' for f in ('biblia.aux', 'biblia.cab'))
+    for pasada in range(1, 7):
+        antes = estado()
         r = subprocess.run(['lualatex', '-interaction=nonstopmode', '-halt-on-error', 'biblia.tex'],
                            cwd=sal, capture_output=True, text=True)
         if r.returncode:
             print(r.stdout[-3000:]); sys.exit(1)
+        if pasada >= 2 and estado() == antes:
+            break
+    else:
+        print('Aviso: las referencias no se estabilizaron tras 6 pasadas', file=sys.stderr)
     print(sal / 'biblia.pdf')
 
 if __name__ == '__main__':

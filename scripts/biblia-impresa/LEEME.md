@@ -10,6 +10,17 @@ y la fuente EB Garamond (github.com/octaviopardo/EBGaramond12, carpeta fonts/otf
     python3 scripts/biblia-impresa/generar.py mateo 15-18 --salida /tmp/mt  # muestra
     opciones: --formato 150x230 --margen 30 (margen exterior para anotar, mm) --sin-compilar
 
+Lleva además cronología al principio, marcas laterales por libro en el canto,
+«Véase también» en cada ficha, tres mapas (`mapas.py`, con costas de Natural
+Earth; necesita `pip install matplotlib shapely`) e índices finales de pasajes,
+de fichas por temas y de Padres por autor, con número de página.
+
+La cabecera de cada página (primer y último versículo que se leen en ella) la
+calcula `cabecera.lua` al componer; para revisarla en el PDF ya hecho:
+
+    pip install pymupdf
+    python3 scripts/biblia-impresa/comprobar_cabeceras.py /tmp/biblia/biblia.pdf
+
 Las palabras de Jesús en rojo vienen de `palabras-jesus.json`, que se regenera con
 `palabras_jesus.py` a partir de la World English Bible (USFX, dominio público, marca <wj>):
 
