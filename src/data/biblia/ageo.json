@@ -24,7 +24,7 @@
       "padres": [
         {
           "autor": "San Jerónimo",
-          "obra": "Carta 53 (a Paulino)",
+          "obra": "Carta 53, a Paulino",
           "ref": "3 (NPNF II/6, 97)",
           "texto": "El profeta Ageo dice, o mejor dicho el Señor por boca de Ageo: «Pregunta a los sacerdotes acerca de la ley». Tal es la importante función del sacerdocio: responder a quienes le preguntan sobre la ley.",
           "url": "https://ccel.org/ccel/schaff/npnf206",
@@ -50,7 +50,7 @@
       "ficha": 1
     }
   ],
-  "solidosTitulo": "El pasaje más útil",
+  "solidosTitulo": "El pasaje de apoyo más directo",
   "patristica": [
     {
       "pasaje": "Ag 1–2",

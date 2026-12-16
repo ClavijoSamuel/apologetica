@@ -137,12 +137,12 @@
       "ficha": 3
     }
   ],
-  "solidosTitulo": "Los pasajes más sólidos",
+  "solidosTitulo": "Los pasajes de apoyo más directo",
   "patristica": [
     {
       "pasaje": "1 Jn 1,1",
       "autor": "San Agustín",
-      "obra": "Homilías sobre la primera carta de san Juan",
+      "obra": "Tratados sobre la primera carta de san Juan",
       "ref": "1,1",
       "texto": "Teníamos con qué ver la carne, pero no teníamos con qué ver al Verbo.",
       "url": "https://www.newadvent.org/fathers/170201.htm"
@@ -177,7 +177,7 @@
     {
       "pasaje": "1 Jn 4,7-8",
       "autor": "San Agustín",
-      "obra": "Homilías sobre la primera carta de san Juan",
+      "obra": "Tratados sobre la primera carta de san Juan",
       "ref": "7,8",
       "texto": "Se te da, pues, de una vez para siempre, un breve precepto: ama y haz lo que quieras.",
       "url": "https://www.newadvent.org/fathers/170207.htm",

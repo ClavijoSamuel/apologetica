@@ -66,9 +66,10 @@
         "maria"
       ],
       "objecion": "Muchos cristianos aceptan el sentido mesiánico (el «linaje» de la mujer es Cristo) y niegan que el texto hable de María. Subrayan que el hebreo dice «él» (hû’) y no «ella», como la Vulgata (ipsa). Algunos añaden que la Mujer es Eva y el «linaje» la humanidad.",
-      "respuesta": "El sentido primario es el Redentor, linaje de la mujer (CIC 410). Conviene reconocer que el hebreo apunta a una persona masculina y que los LXX usan autós («él»), aunque «descendencia» es neutro en griego, lo que sugiere un individuo. Aun así, la Mujer queda unida a su linaje y a su victoria: la Tradición la lee como María, Nueva Eva, a la luz de Jn 2,4 y 19,26 (Jesús la llama «Mujer») y de Ap 12 (la Mujer frente a la «serpiente antigua», 12,9).",
+      "respuesta": "El sentido primario es el Redentor, linaje de la mujer (CIC 410). El hebreo apunta a una persona masculina y que los LXX usan autós («él»), aunque «descendencia» es neutro en griego, lo que sugiere un individuo. Aun así, la Mujer queda unida a su linaje y a su victoria: la Tradición la lee como María, Nueva Eva, a la luz de Jn 2,4 y 19,26 (Jesús la llama «Mujer») y de Ap 12 (la Mujer frente a la «serpiente antigua», 12,9).",
       "apoyo": "san Justino, Diálogo con Trifón 100; san Ireneo, Contra los herejes III,22,4 y V,19,1; Lc 1,28.38; Pío IX, Ineffabilis Deus (1854); CIC 410-411, 489 y 494.",
-      "replica": "«En el texto no hay nada de María». Respuesta: es cierto en la letra; la lectura mariana es canónica y patrística, y se ve a la luz de Lc 1 y Ap 12. El argumento de la «enemistad total» (’êbāh) como prueba directa de la Inmaculada Concepción es una inferencia de congruencia teológica, no exégesis directa: preséntalo como tal.",
+      "replica": "«En el texto no hay nada de María». Respuesta: es cierto en la letra; la lectura mariana es canónica y patrística, y se ve a la luz de Lc 1 y Ap 12.",
+      "alcance": "El sentido literal de Gén 3,15 es mesiánico; la identificación de la Mujer con María pertenece a la lectura tipológica de la Tradición (Justino, Ireneo), confirmada por Jn 19,26 y Ap 12. La «enemistad total» (’êbāh) como fundamento de la Inmaculada Concepción es un argumento de congruencia teológica, no una exégesis directa del versículo.",
       "padres": [
         {
           "autor": "San Ireneo de Lyon",
@@ -90,9 +91,10 @@
         "bautismo"
       ],
       "objecion": "La tradición luterana y la reformada afirman el pecado original, así que el desacuerdo es sobre su efecto: para ellas la culpa se imputa y la naturaleza queda corrompida incluso en el bautizado; para la doctrina católica el bautismo borra la culpa y la concupiscencia que permanece no es pecado en sentido propio. Otras comunidades rechazan la culpa heredada (relevante para el bautismo de niños).",
-      "respuesta": "Gén 3 narra la caída y sus consecuencias (muerte, trabajo, dolor, expulsión), pero la transmisión a toda la humanidad se formula en Rom 5,12-19 («por un solo hombre entró el pecado en el mundo»). Gén 3,19 solo anuncia la muerte, así que no basta por sí solo como prueba.",
+      "respuesta": "Gén 3 narra la caída y sus consecuencias (muerte, trabajo, dolor, expulsión), pero la transmisión a toda la humanidad se formula en Rom 5,12-19 («por un solo hombre entró el pecado en el mundo»).",
       "apoyo": "Sal 51,7 (51,5 en otras numeraciones); Job 14,4 (LXX); Ef 2,3; Rom 5,12-19; san Agustín contra los pelagianos; Concilio de Cartago (418); Trento, Ses. V; CIC 396-409.",
       "replica": "«El catolicismo niega la corrupción de la naturaleza». Respuesta: Trento (Ses. V, can. 5) afirma que la concupiscencia permanece tras el bautismo para el combate, procede del pecado e inclina al pecado, pero no es pecado propiamente. Hay mucho terreno común con la tradición luterana y la reformada.",
+      "alcance": "Gén 3 narra la caída y anuncia la muerte (3,19), pero no formula por sí solo la transmisión del pecado a toda la humanidad: el texto decisivo es Rom 5,12-19, leído a la luz de Génesis.",
       "padres": [
         {
           "autor": "San Paciano de Barcelona",
@@ -116,7 +118,8 @@
       "objecion": "El texto dice que Dios miró con agrado a Abel y su ofrenda, y Heb 11,4 explica que Abel ofreció «por la fe». Se concluye que Dios mira el corazón, es decir, la fe, y no la obra exterior.",
       "respuesta": "El pasaje enseña que la fe se manifiesta en un acto concreto: Abel ofrece lo mejor de su rebaño y a Caín se le advierte «si obras bien…» (4,7; el hebreo de este versículo es oscuro y las traducciones varían). 1 Jn 3,12 dice que las obras de Caín eran malas y las de su hermano justas. Además, Heb 11,4 afirma que Abel, ya muerto, «habla todavía», y Gén 4,10 presenta su sangre clamando desde la tierra.",
       "apoyo": "Heb 11,4; 1 Jn 3,12; Mt 23,35; Trento, Ses. VI, cap. 10 y cánones 24 y 32.",
-      "replica": "La teología reformada no niega que la fe se exprese en obras: las considera fruto de una fe que ya justificó. Por eso este pasaje no decide el debate. Los textos decisivos son Stg 2,14-26; Rom 2,6-7; Gál 5,6 y Mt 25,31-46.",
+      "replica": "La teología reformada no niega que la fe se exprese en obras: las considera fruto de una fe que ya justificó.",
+      "alcance": "El relato de Abel y Caín muestra que la fe se expresa en obras, algo que la teología reformada también admite; por eso no decide el debate sobre la justificación. Los textos decisivos son Stg 2,14-26; Rom 2,6-7; Gál 5,6 y Mt 25,31-46.",
       "padres": [
         {
           "autor": "San Agustín",
@@ -223,7 +226,7 @@
       "padres": [
         {
           "autor": "San Cipriano de Cartago",
-          "obra": "Carta 63 (62 en la numeración de la edición inglesa)",
+          "obra": "Carta 63, a Cecilio (62 en la edición inglesa)",
           "ref": "4",
           "texto": "«Melquisedec, rey de Salén, presentó pan y vino» […]. Cristo ofreció lo mismo que había ofrecido Melquisedec, es decir, pan y vino.",
           "url": "https://www.newadvent.org/fathers/050662.htm"
@@ -296,9 +299,10 @@
         "culto"
       ],
       "objecion": "Se sostiene a veces que inclinarse ante santos, imágenes o ángeles es idolatría (Éx 20,4-5; Ap 19,10; 22,8-9).",
-      "respuesta": "En Gén 18 los visitantes se identifican con Yahvé (18,1.13.22), así que el pasaje demuestra poco por sí solo. Son más claros los textos con sujetos claramente creaturales: Lot se postra ante dos ángeles (19,1); Abraham ante los hititas (23,7.12); Jacob siete veces ante Esaú (33,3); Josué ante el ángel (Jos 5,14); en 1 Cr 29,20 el pueblo se postra ante Yahvé «y ante el rey». El verbo hebreo (shachah) designa un gesto que puede ser de homenaje civil o de adoración según el objeto. La Iglesia distingue latría (solo a Dios), dulía (a los santos) e hiperdulía (a María): Nicea II (787); santo Tomás, STh II-II, q. 103.",
+      "respuesta": "En Gén 18 los visitantes se identifican con Yahvé (18,1.13.22). Son más claros los textos con sujetos claramente creaturales: Lot se postra ante dos ángeles (19,1); Abraham ante los hititas (23,7.12); Jacob siete veces ante Esaú (33,3); Josué ante el ángel (Jos 5,14); en 1 Cr 29,20 el pueblo se postra ante Yahvé «y ante el rey». El verbo hebreo (shachah) designa un gesto que puede ser de homenaje civil o de adoración según el objeto. La Iglesia distingue latría (solo a Dios), dulía (a los santos) e hiperdulía (a María): Nicea II (787); santo Tomás, STh II-II, q. 103.",
       "apoyo": "Nicea II (787); CIC 971, 2132 y 2141; santo Tomás de Aquino, STh II-II, q. 103.",
       "replica": "Ap 19,10 y 22,8-9: Juan se postra ante el ángel y es corregido. Respuesta: Juan cae «a sus pies para adorarlo»; el ángel rechaza la latría. Eso confirma la distinción, no prohíbe todo gesto de honra.",
+      "alcance": "Como los visitantes de Gén 18 se identifican con Yahvé, el pasaje aislado aporta poco a la distinción entre adoración y veneración; su fuerza está en los paralelos con destinatarios claramente creados (Gén 19,1; 23,7; 33,3; 1 Cr 29,20).",
       "padres": [
         {
           "autor": "Eusebio de Cesarea",
@@ -375,9 +379,10 @@
         "escritura"
       ],
       "objecion": "Sola Scriptura: la Escritura es la norma suprema de fe y las tradiciones humanas pueden errar (Mt 15,3-9; Mc 7,8).",
-      "respuesta": "Gén 26,5 afirma que Abraham guardó los preceptos, mandamientos, normas y leyes de Dios mucho antes de Moisés: había revelación sin Escritura (cf. Gén 2,16-17; 9,4-6). Pero este hecho también lo admiten los defensores de la Sola Scriptura: no niegan que existiera revelación oral, sino que, una vez puesta por escrito, la Escritura sea la norma suprema. Por eso Gén 26,5 no demuestra por sí solo el valor actual de la Tradición.",
+      "respuesta": "Gén 26,5 afirma que Abraham guardó los preceptos, mandamientos, normas y leyes de Dios mucho antes de Moisés: había revelación sin Escritura (cf. Gén 2,16-17; 9,4-6). Pero este hecho también lo admiten los defensores de la Sola Scriptura: no niegan que existiera revelación oral, sino que, una vez puesta por escrito, la Escritura sea la norma suprema.",
       "apoyo": "Mejores textos: 2 Tes 2,15; 1 Cor 11,2; 2 Tim 2,2; Jn 21,25; Mt 23,2-3; 1 Tim 3,15; Judas 9.14-15 (cita tradiciones no escritas). Además, el canon de los libros inspirados no está en la Biblia (Hipona, 393, y Cartago, 397). Dei Verbum 7-10.",
-      "replica": "Mt 15,3-9. Respuesta: Jesús condena las tradiciones humanas que anulan la Ley (el «corbán»), no toda tradición; Pablo manda guardar las recibidas «de palabra o por carta» (2 Tes 2,15)."
+      "replica": "Mt 15,3-9. Respuesta: Jesús condena las tradiciones humanas que anulan la Ley (el «corbán»), no toda tradición; Pablo manda guardar las recibidas «de palabra o por carta» (2 Tes 2,15).",
+      "alcance": "Gén 26,5 prueba que hubo revelación antes de la Escritura, un hecho que también admiten los defensores de la Sola Scriptura. No demuestra por sí solo el valor normativo actual de la Tradición, que se apoya en textos como 2 Tes 2,15 y 2 Tim 2,2."
     },
     {
       "n": 16,
@@ -412,9 +417,10 @@
         "santos"
       ],
       "objecion": "Se objeta que no se debe pedir a los ángeles (Col 2,18; Ap 22,8-9).",
-      "respuesta": "En ambos pasajes el «ángel» se identifica con Dios mismo: Jacob dice «he visto a Dios cara a cara» (32,31), y en 48,15-16 el «ángel que me ha librado» está en paralelo con «el Dios ante quien caminaron mis padres». Muchos Padres, como san Justino (Diálogo con Trifón), leen estas apariciones como teofanías del Verbo. Por eso no demuestran que se pueda pedir la intercesión de ángeles creados. Usos válidos: (a) Gén 32 como la lucha de la oración perseverante (cf. Os 12,4-5; Lc 18,1-8; CIC 2573); (b) los ángeles custodios se apoyan en Mt 18,10; Sal 91,11-12; Hch 12,15; Heb 1,14; Éx 23,20.",
+      "respuesta": "En ambos pasajes el «ángel» se identifica con Dios mismo: Jacob dice «he visto a Dios cara a cara» (32,31), y en 48,15-16 el «ángel que me ha librado» está en paralelo con «el Dios ante quien caminaron mis padres». Muchos Padres, como san Justino (Diálogo con Trifón), leen estas apariciones como teofanías del Verbo. Otros sentidos del pasaje: (a) Gén 32 como la lucha de la oración perseverante (cf. Os 12,4-5; Lc 18,1-8; CIC 2573); (b) los ángeles custodios se apoyan en Mt 18,10; Sal 91,11-12; Hch 12,15; Heb 1,14; Éx 23,20.",
       "apoyo": "CIC 328-336.",
       "replica": "Col 2,18 condena el «culto a los ángeles». Respuesta: la Iglesia no rinde latría a los ángeles, los honra y pide su ayuda como a creaturas (CIC 336); Col 2,18 apunta a un culto sincretista.",
+      "alcance": "Como el «ángel» de estos pasajes se identifica con Dios mismo, no sirven para fundar la intercesión de ángeles creados.",
       "padres": [
         {
           "autor": "San Cesáreo de Arles",
@@ -437,7 +443,8 @@
       "objecion": "La mayoría de los exegetas, de distintas confesiones y también judíos, lee el pecado de Onán como negarse a cumplir el levirato (Dt 25,5-10) para no dar descendencia a su hermano, no como condena genérica de la anticoncepción. Además, muchas confesiones cristianas aceptan hoy la anticoncepción (la Conferencia anglicana de Lambeth, en 1930, marcó el primer gran cambio).",
       "respuesta": "El texto dice que Onán «derramaba en tierra» para no dar descendencia (38,9) y que «lo que hacía era malo a los ojos de Yahvé» (38,10). La Tradición católica ha entendido que se condena el acto, no solo el incumplimiento del levirato (san Agustín, De coniugiis adulterinis II,12; Pío XI, Casti connubii 55). Es notable que Lutero y Calvino también lo leyeron como condena del acto: Calvino, en su comentario a Gén 38,10, dice que derramar el semen fuera de la unión del hombre y la mujer es «cosa horrible», y hacerlo a propósito, «doblemente horrible». Hasta 1930, la condena de la anticoncepción fue común a todos los cristianos.",
       "apoyo": "Pablo VI, Humanae vitae 11-14; Pío XI, Casti connubii (1930); Gén 1,28; Sal 127,3; CIC 2366-2370.",
-      "replica": "«Dios lo mató por desobedecer el levirato». Respuesta: ambos motivos aparecen entrelazados en el texto; hay que reconocerlo. Gén 38 no basta por sí solo y el argumento descansa en la Tradición y en la teología del cuerpo."
+      "replica": "«Dios lo mató por desobedecer el levirato». Respuesta: ambos motivos aparecen entrelazados en el texto.",
+      "alcance": "En Gén 38 la condena del acto y la del incumplimiento del levirato aparecen entrelazadas, de modo que el pasaje no basta por sí solo. El argumento descansa en la lectura constante de la Tradición, compartida por los reformadores hasta 1930, y en la teología del cuerpo."
     },
     {
       "n": 19,
@@ -497,7 +504,7 @@
   "solidos": [
     {
       "pasaje": "Gén 6–8 con 1 Pe 3,20-21",
-      "porque": "El Nuevo Testamento hace la tipología por ti: «el bautismo… ahora os salva».",
+      "porque": "El propio Nuevo Testamento establece la tipología: «el bautismo… ahora os salva».",
       "ficha": 6
     },
     {

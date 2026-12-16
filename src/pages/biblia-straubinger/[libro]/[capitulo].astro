@@ -23,6 +23,13 @@ const notasBA = notasDe(l.slug, c.id);
 const html = notasBA.length ? marcar(p.html, l.slug, c.id, notasBA) : p.html;
 const fichasBA = notasBA.filter((n) => n.tipo === 'ficha');
 const padresBA = notasBA.filter((n) => n.tipo === 'padre');
+// Citas seguidas sobre el mismo pasaje: el pasaje se rotula una sola vez.
+const gruposPadres = padresBA.reduce<{ pasaje: string; notas: typeof padresBA }[]>((acc, n) => {
+  const ult = acc.at(-1);
+  if (ult && ult.pasaje === n.pasaje) ult.notas.push(n);
+  else acc.push({ pasaje: n.pasaje, notas: [n] });
+  return acc;
+}, []);
 // Vuelta al texto: al versículo comentado (como las notas a pie de página) o, si comenta el capítulo entero, al principio del texto.
 const vuelta = (n: (typeof notasBA)[number]) => `#${n.v ? `${l.slug}-c${c.id}v${n.v}` : 'texto-biblico'}`;
 const lecturasBA = (() => {
@@ -56,12 +63,17 @@ const nombre = (x: Paso) => `${x.l.nombre} ${x.c.id === 'introduccion' ? '(intro
           <>
             <h3>Los Padres comentan</h3>
             <ul class="ba-padres">
-              {padresBA.map((n) => (
-                <li id={n.id}>
-                  <p class="ba-pas"><a class="volver" href={vuelta(n)} title="Volver al texto bíblico">{n.pasaje} <span aria-hidden="true">↑</span></a></p>
-                  {n.padre!.contexto && <p class="contexto"><span>Contexto, resumido por el editor (no es cita):</span> {n.padre!.contexto}</p>}
-                  <blockquote>«{n.padre!.texto}»</blockquote>
-                  <p class="ba-autor">{n.padre!.autor}, <cite>{n.padre!.obra}</cite> {n.padre!.ref}</p>
+              {gruposPadres.map((g) => (
+                <li>
+                  <p class="ba-pas"><a class="volver" href={vuelta(g.notas[0])} title="Volver al texto bíblico">{g.pasaje} <span aria-hidden="true">↑</span></a></p>
+                  {g.notas.map((n) => (
+                    <div class="ba-cita" id={n.id}>
+                      <p class="ba-autor">{n.padre!.autor}</p>
+                      {n.padre!.contexto && <p class="contexto"><span>Contexto, resumido por el editor (no es cita):</span> {n.padre!.contexto}</p>}
+                      <blockquote>«{n.padre!.texto}»</blockquote>
+                      <p class="ba-obra"><cite>{n.padre!.obra}</cite> {n.padre!.ref}</p>
+                    </div>
+                  ))}
                 </li>
               ))}
             </ul>
@@ -98,8 +110,11 @@ const nombre = (x: Paso) => `${x.l.nombre} ${x.c.id === 'introduccion' ? '(intro
   .ba-padres blockquote { margin: 0.2rem 0; font-style: italic; }
   .ba-padres .contexto { font-size: 0.85rem; color: var(--tinta-suave); margin: 0.2rem 0 0; }
   .ba-padres .contexto span { font-variant: small-caps; }
-  .ba-autor { margin: 0; font-size: 0.9rem; color: var(--tinta-suave); }
-  .ba li { scroll-margin-top: 7rem; }
+  .ba-autor { margin: 0.2rem 0 0; font-variant: small-caps; letter-spacing: 0.04em; font-weight: 600; color: var(--burdeos); }
+  .ba-obra { margin: 0; font-size: 0.9rem; color: var(--tinta-suave); }
+  .ba-cita + .ba-cita::before { content: '·  ·  ·'; white-space: pre; display: block; text-align: center; color: var(--oro); letter-spacing: 0.2em; margin: 0.5rem 0 0.2rem; line-height: 1; }
+  .ba-cita:target { background: color-mix(in srgb, var(--oro) 12%, transparent); }
+  .ba li, .ba-cita { scroll-margin-top: 7rem; }
   .ba li:target { background: color-mix(in srgb, var(--oro) 12%, transparent); }
   :global(.ba-marca) { font-size: 0.75em; vertical-align: super; text-decoration: none; color: var(--rubrica); margin: 0 0.15em; }
 </style>

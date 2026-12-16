@@ -48,8 +48,8 @@
       "padres": [
         {
           "autor": "Constituciones apostólicas",
-          "obra": "Libro VI",
-          "ref": "12 (ANF 7, 460)",
+          "obra": "Constituciones apostólicas",
+          "ref": "VI, 12 (ANF 7, 460)",
           "texto": "Escuchamos por Isaías: «¿Qué me importa la multitud de vuestros sacrificios? […]». Y por Samuel: «La obediencia vale más que el sacrificio». Porque el Señor no se complace tanto en el sacrificio como en que se le obedezca.",
           "url": "https://ccel.org/ccel/schaff/anf07",
           "nota": "Compilación siria de fines del siglo IV."
@@ -74,7 +74,7 @@
       "ficha": 1
     }
   ],
-  "solidosTitulo": "Los pasajes más útiles",
+  "solidosTitulo": "Los pasajes de apoyo más directo",
   "patristica": [
     {
       "pasaje": "Am 1–2",

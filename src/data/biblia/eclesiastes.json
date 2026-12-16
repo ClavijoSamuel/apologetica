@@ -24,7 +24,7 @@
       "padres": [
         {
           "autor": "San Cipriano de Cartago",
-          "obra": "Sobre la oración del Señor",
+          "obra": "Tratado sobre el Padrenuestro",
           "ref": "16",
           "texto": "Puesto que tenemos el cuerpo de la tierra y el espíritu del cielo, nosotros mismos somos tierra y cielo; y en ambos, en el cuerpo y en el espíritu, pedimos que se haga la voluntad de Dios.",
           "url": "https://ccel.org/ccel/schaff/anf05"
@@ -106,7 +106,7 @@
       "ficha": 3
     }
   ],
-  "solidosTitulo": "Los pasajes más útiles",
+  "solidosTitulo": "Los pasajes de apoyo más directo",
   "patristica": [
     {
       "pasaje": "Ecl 1–12",

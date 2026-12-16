@@ -55,8 +55,8 @@
       "padres": [
         {
           "autor": "Constituciones apostólicas",
-          "obra": "Libro II",
-          "ref": "28 (ANF 7, 411)",
+          "obra": "Constituciones apostólicas",
+          "ref": "II, 28 (ANF 7, 411)",
           "texto": "En otro tiempo nada sagrado se ofrecía o se hacía en el templo sin el sacerdote. «Porque los labios del sacerdote guardan la ciencia, y de su boca se busca la ley, pues es mensajero del Señor omnipotente».",
           "url": "https://ccel.org/ccel/schaff/anf07"
         },
@@ -148,7 +148,7 @@
       "ficha": 2
     }
   ],
-  "solidosTitulo": "Los pasajes más sólidos",
+  "solidosTitulo": "Los pasajes de apoyo más directo",
   "patristica": [
     {
       "pasaje": "Mal 1,10-11",
