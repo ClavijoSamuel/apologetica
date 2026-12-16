@@ -3,61 +3,9 @@ import * as THREE from 'three';
 import * as TX from './texturas.js';
 import { M } from './iglesia.js';
 
-// Cabeza escaneada (Lee Perry-Smith, CC BY 3.0): se carga una vez y sustituye a la cabeza simple
-const CABEZAS = []; let ESCANEO = null, CARGA = null;
-// Devuelve una promesa (la misma si se llama otra vez) que se cumple cuando la cabeza está lista o ha fallado.
-// Las fotos se decodifican fuera del hilo principal (ImageBitmap) para no congelar la página.
-export function cargarCabeza(base, ligera = false) {
-  if (CARGA) return CARGA;
-  const suf = ligera ? '-512' : '';
-  const foto = (nombre, srgb) => {
-    const t = new THREE.Texture(); t.flipY = false; if (srgb) t.colorSpace = THREE.SRGBColorSpace;
-    const listo = fetch(base + nombre + suf + '.jpg').then(r => r.blob())
-      .then(b => createImageBitmap(b, { imageOrientation: 'none', premultiplyAlpha: 'none', colorSpaceConversion: 'none' }))
-      .catch(() => new Promise((ok, mal) => { const im = new Image(); im.onload = () => ok(im); im.onerror = mal; im.src = base + nombre + suf + '.jpg'; }))
-      .then(img => { t.image = img; t.needsUpdate = true; });
-    return [t, listo];
-  };
-  const [color, colorListo] = foto('cabeza-color', true), [normal, normalListo] = foto('cabeza-normal', false);
-  const arr = (b64, T) => { const bin = atob(b64), u = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i); return new T(u.buffer); };
-  // cabeza.json (formato 2): ya recortada y en su sitio; posiciones y uv en 16 bits, normales en 8 bits
-  const desc = (q, n, min, max) => { const f = new Float32Array(q.length); for (let i = 0; i < q.length; i++) { const c = i % n; f[i] = min[c] + q[i] / 65535 * (max[c] - min[c]); } return f; };
-  const geometria = fetch(base + 'cabeza.json').then(r => r.json()).then(d => {
-    const geo = new THREE.BufferGeometry();
-    geo.setAttribute('position', new THREE.BufferAttribute(desc(arr(d.pos, Uint16Array), 3, d.posMin, d.posMax), 3));
-    const nq = arr(d.nor, Int8Array), nf = new Float32Array(nq.length); for (let i = 0; i < nq.length; i++) nf[i] = nq[i] / 127;
-    geo.setAttribute('normal', new THREE.BufferAttribute(nf, 3)); geo.normalizeNormals();
-    geo.setAttribute('uv', new THREE.BufferAttribute(desc(arr(d.uv, Uint16Array), 2, d.uvMin, d.uvMax), 2));
-    geo.setIndex(new THREE.BufferAttribute(arr(d.idx, Uint16Array), 1));
-    geo.computeBoundingBox(); geo.computeBoundingSphere();
-    // versión simplificada (unos 3000 triángulos en vez de 15 500) para los fieles, que se ven de lejos
-    const geoLod = new THREE.BufferGeometry();
-    for (const k of ['position', 'normal', 'uv']) geoLod.setAttribute(k, geo.attributes[k]);
-    geoLod.setIndex(d.idxLod ? new THREE.BufferAttribute(arr(d.idxLod, Uint16Array), 1) : geo.index);
-    geoLod.boundingBox = geo.boundingBox; geoLod.boundingSphere = geo.boundingSphere;
-    // pelo: la misma cabeza un poco más grande, solo la zona del cuero cabelludo
-    const pelo = (zona, base = geo) => {
-      const g2 = base.clone(), p2 = g2.attributes.position, ix2 = g2.index.array, keep = [], top = 0.118;
-      const dentro = (i) => { const y = p2.getY(i) - top, z = p2.getZ(i); return zona === 'calvo' ? (z < 0.0 && y < -0.05 && y > -0.13) : zona === 'largo' ? (y > -0.085 || (z < 0.01 && y > -0.19)) : (y > -0.075 || (z < -0.015 && y > -0.15)); };
-      for (let i = 0; i < ix2.length; i += 3) if (dentro(ix2[i]) && dentro(ix2[i + 1]) && dentro(ix2[i + 2])) keep.push(ix2[i], ix2[i + 1], ix2[i + 2]);
-      g2.setIndex(keep); g2.translate(0, -0.03, 0); g2.scale(1.06, 1.05, 1.06); g2.translate(0, 0.03 + 0.004, 0); return g2;
-    };
-    ESCANEO = { geo, geoLod, color, normal, pelo: { corto: pelo('corto'), largo: pelo('largo'), calvo: pelo('calvo') },
-      peloLod: { corto: pelo('corto', geoLod), largo: pelo('largo', geoLod), calvo: pelo('calvo', geoLod) } };
-    CABEZAS.forEach(ponerEscaneo);
-  });
-  CARGA = Promise.all([geometria, colorListo, normalListo]).then(() => true, () => false);
-  return CARGA;
-}
-function ponerEscaneo(cab) {
-  if (!ESCANEO || cab.userData.escaneo) return;
-  const mat = new THREE.MeshPhysicalMaterial({ map: ESCANEO.color, normalMap: ESCANEO.normal, color: cab.userData.tinte, roughness: 0.6, sheen: 0.15, sheenColor: new THREE.Color(0xff9a80) });
-  const lod = cab.userData.lod, m = new THREE.Mesh(lod ? ESCANEO.geoLod : ESCANEO.geo, mat); m.castShadow = !cab.userData.sinSombra; m.rotation.y = Math.PI; m.position.set(0, 0, 0.01);
-  cab.add(m); cab.userData.escaneo = m;
-  const ph = new THREE.Mesh((lod ? ESCANEO.peloLod : ESCANEO.pelo)[cab.userData.estilo || 'corto'], new THREE.MeshStandardMaterial({ color: cab.userData.pelo, roughness: 0.7, normalMap: ESCANEO.normal, side: THREE.DoubleSide }));
-  ph.rotation.y = Math.PI; ph.position.copy(m.position); ph.castShadow = !cab.userData.sinSombra; cab.add(ph);
-  cab.children.forEach(o => { if (o.userData.rasgo || o.userData.peloSimple) o.visible = false; });
-}
+// Las cabezas son las sencillas, modeladas aquí mismo (sin escaneos de terceros).
+// Se mantiene por compatibilidad con index.js: ya no hay nada que descargar.
+export function cargarCabeza() { return Promise.resolve(true); }
 
 const PIELES = [0xe8c0a0, 0xd8a47e, 0xc08a62, 0xf0d0b4, 0xa87452];
 function piel(i) { return new THREE.MeshPhysicalMaterial({ color: PIELES[i % PIELES.length], roughness: 0.55, sheen: 0.4, sheenColor: new THREE.Color(0xff9a80), clearcoat: 0.08 }); }
@@ -103,7 +51,7 @@ function cabeza(pielMat, pelo, estilo, lod = false) {
     const c = new THREE.Mesh(new THREE.TorusGeometry(0.085, 0.03, 10, 30, Math.PI * 1.3), pm); c.rotation.set(Math.PI / 2, 0, Math.PI * 0.35 + Math.PI); c.position.y = 0.01; c.scale.z = 1.1; g.add(c);
   }
   g.children.slice(nPelo).forEach(o => { if (!o.userData.melena) o.userData.peloSimple = true; });
-  g.userData.lod = lod; CABEZAS.push(g); ponerEscaneo(g);
+  g.userData.lod = lod;
   return g;
 }
 
