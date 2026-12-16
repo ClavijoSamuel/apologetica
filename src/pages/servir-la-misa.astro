@@ -93,6 +93,8 @@ import Encabezado from '../components/Encabezado.astro';
 .pg-game .g-acc { display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; }
 .pg-game .g-mejor { color: var(--rubrica); font-size: 0.9rem; margin: 0.8rem 0 0; }
 .pg-game #g-juego { max-width: 72rem; margin: 0 auto; }
+/* En el juego no se selecciona texto ni sale el menú de copiar/lupa al mantener el dedo (iPad, móvil). */
+.pg-game #g-juego, .pg-game #g-juego * { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
 .pg-game .g-barra { display: flex; gap: 0.6rem; align-items: center; margin-bottom: 0.5rem; flex-wrap: wrap; }
 /* La fase tiene una base fija: su texto (más largo o más corto) no cambia cómo se reparte la barra. */
 .pg-game .g-fase { font-family: var(--capitales); letter-spacing: 0.14em; text-transform: uppercase; font-size: 0.78rem; color: var(--rubrica); flex: 1 1 10rem; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
