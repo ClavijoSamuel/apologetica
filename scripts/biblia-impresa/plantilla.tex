@@ -18,7 +18,7 @@
 \usepackage[protrusion=true,expansion=true]{microtype}
 \usepackage[table]{xcolor}
 \usepackage{luacolor}
-\usepackage{fancyhdr,perpage,lettrine,tikz,eso-pic,ragged2e,needspace,multicol,graphicx,array,pdflscape}
+\usepackage{fancyhdr,perpage,lettrine,tikz,eso-pic,ragged2e,needspace,multicol,graphicx,array,lscape}
 \usepackage[most]{tcolorbox}
 % Marcadores del PDF (testamentos, libros, capítulos) y enlaces del índice.
 \usepackage[unicode,hidelinks,hyperfootnotes=false,bookmarksopen,
@@ -225,7 +225,7 @@
 
 % ---------------------------------------------------------------- partes y libros
 \newcommand\partetestamento[1]{%
-  \onecolumn\global\rayadofalse\global\pestanafalse\cleardoublepage\thispagestyle{empty}%
+  \onecolumn\global\rayadofalse\global\pestanafalse\clearpage\thispagestyle{empty}%
   \pdfbookmark[0]{#1}{parte.#1}%
   \vspace*{\fill}
   {\centering\color{rubrica}\rule{24mm}{.5pt}\par\vspace{7mm}%
@@ -275,7 +275,8 @@
   \vspace{4mm}}
 
 % ---------------------------------------------------------------- mapas
-% #1 archivo, #2 título, #3 nota. Los mapas apaisados van girados en la página.
+% #1 archivo, #2 título, #3 nota. Los mapas apaisados van girados dentro de una
+% página vertical (lscape, sin girar la página del PDF), como el resto del libro.
 \newcommand\paginamapa[3]{\clearpage\thispagestyle{empty}%
   {\centering{\color{rubrica}\fontsize{7.5pt}{9pt}\selectfont\addfontfeature{LetterSpace=25}MAPA\par}
    \vspace{1.5mm}{\fontsize{13pt}{16pt}\selectfont #2\par}\vspace{4mm}
