@@ -961,9 +961,26 @@
     if (n) n.textContent = Math.round(pct) + ' %';
     var c = $('g-preparando'); if (c) c.setAttribute('aria-valuenow', Math.round(pct));
   }
+  // Canto gregoriano (Salve Regina, Verbum Gloriae) mientras carga el juego; se apaga con fundido al terminar.
+  var canto = null, cantoT = 0;
+  function cantoCarga(on) {
+    clearInterval(cantoT);
+    if (on) {
+      if (!sonido) return;
+      try {
+        if (!canto) { canto = new Audio('/apologetica/audio/salve-regina.mp3'); canto.loop = true; canto.preload = 'auto'; }
+        canto.volume = 0.7; var pr = canto.play(); if (pr && pr.catch) pr.catch(function () {});
+      } catch (e) {}
+    } else if (canto) {
+      cantoT = setInterval(function () {
+        if (canto.volume > 0.08) canto.volume = Math.max(0, canto.volume - 0.08);
+        else { canto.pause(); canto.currentTime = 0; clearInterval(cantoT); }
+      }, 90);
+    }
+  }
   function preparar3D() {
     if (r3d || pedir2D || !window.__cargar3d) return Promise.resolve(false);
-    preparando = true;
+    preparando = true; $('g-juego').classList.add('g-cargando'); cantoCarga(true);
     $('g-inicio').hidden = true; $('g-fin').hidden = true; $('g-juego').hidden = false; $('g-preparando').hidden = false;
     if (!pc) $('g-lienzo').scrollIntoView({ block: 'center' });
     avisarCarga(4, 'Descargando el motor 3D');
@@ -977,7 +994,7 @@
         return ok;
       });
     }).catch(function () { return false; }).then(function (ok) {
-      preparando = false; $('g-preparando').hidden = true; return ok;
+      preparando = false; $('g-preparando').hidden = true; $('g-juego').classList.remove('g-cargando'); cantoCarga(false); return ok;
     });
   }
   function empezar() {
