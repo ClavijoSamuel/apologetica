@@ -14,3 +14,17 @@ Las palabras de Jesús en rojo vienen de `palabras-jesus.json`, que se regenera 
 `palabras_jesus.py` a partir de la World English Bible (USFX, dominio público, marca <wj>):
 
     python3 palabras_jesus.py eng-web.usfx.xml > palabras-jesus.json
+
+## Cubierta exterior
+
+`cubierta.mjs` dibuja contracubierta, lomo y cubierta en una sola pieza (granate,
+dorado y flor de lis, como la web) y calcula el lomo por el número de páginas:
+
+    node scripts/biblia-impresa/cubierta.mjs --interior /tmp/biblia/biblia-apologetica-completa.pdf --salida /tmp/cubierta
+    node scripts/biblia-impresa/cubierta.mjs --paginas 2083 --tapa dura --salida /tmp/cubierta
+    opciones: --micras 45 (grosor de hoja; papel biblia de 40 g) --lomo 48 (medida de la imprenta) --formato 150x230
+
+Saca el PDF a tamaño real (rústica: 3 mm de sangrado; tapa dura: 15 mm de vuelta y
+cajos de 8 mm), vistas previas PNG (plana, con guías y solo la cubierta) y un JSON
+con las medidas. Necesita Playwright con Chromium, EB Garamond y Cinzel; con
+Ghostscript (`gs`) el texto del PDF se convierte en trazados.
