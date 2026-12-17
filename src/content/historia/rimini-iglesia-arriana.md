@@ -5,6 +5,8 @@ orden: 20
 epoca: concilios
 fecha: '359'
 resumen: '«El orbe entero gimió y se asombró de verse arriano», escribió san Jerónimo. La frase se cita como prueba de una apostasía general; el propio Jerónimo explica, a continuación, qué quería decir.'
+grupo: padres
+breve: 'La frase de Jerónimo describe a obispos engañados por una fórmula ambigua que retiraron enseguida. No hubo una enseñanza arriana de la Iglesia, y la fe de Nicea se confirmó en 381.'
 objecion: 'En el siglo IV casi todos los obispos aceptaron fórmulas arrianas, como reconoce san Jerónimo. Si la Iglesia visible pudo apostatar casi entera, no puede ser criterio seguro de la verdad.'
 alcance: 'El episodio muestra que muchos obispos firmaron una fórmula ambigua bajo presión. No muestra que la Iglesia enseñara el arrianismo como doctrina: la fe de Nicea siguió profesada, se restableció pronto y fue confirmada en el Concilio de Constantinopla (381).'
 fuentes:

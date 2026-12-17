@@ -59,6 +59,13 @@ const epoca = d.epoca ? EPOCAS[d.epoca as Epoca] : undefined;
       </aside>
     )}
 
+    {d.breve && (
+      <aside class="breve" aria-label="Respuesta breve">
+        <h2>En pocas palabras</h2>
+        <p>{d.breve}</p>
+      </aside>
+    )}
+
     <div class="prosa"><Content /></div>
 
     {d.alcance && (
@@ -124,10 +131,10 @@ const epoca = d.epoca ? EPOCAS[d.epoca as Epoca] : undefined;
   .resumen { font-size: 1.25rem; font-style: italic; color: var(--tinta-suave); }
   .epoca { font-size: 1rem; }
   .prosa { margin: 0 auto; }
-  .objecion, .alcance { max-width: var(--ancho-texto); margin: 0 auto 2.2rem; padding: 1rem 1.3rem; border: 1px solid var(--linea); border-left: 3px solid var(--rubrica); background: var(--velo); }
+  .objecion, .alcance, .breve { max-width: var(--ancho-texto); margin: 0 auto 2.2rem; padding: 1rem 1.3rem; border: 1px solid var(--linea); border-left: 3px solid var(--rubrica); background: var(--velo); }
   .alcance { margin: 2.5rem auto 0; border-left-color: var(--oro); }
-  .objecion h2, .alcance h2 { font-family: var(--capitales); font-size: 0.78rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--rubrica); margin: 0 0 0.4rem; }
-  .objecion p, .alcance p { margin: 0; font-size: 1.1rem; }
+  .objecion h2, .alcance h2, .breve h2 { font-family: var(--capitales); font-size: 0.78rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--rubrica); margin: 0 0 0.4rem; }
+  .objecion p, .alcance p, .breve p { margin: 0; font-size: 1.1rem; }
   .fuentes { max-width: var(--ancho-texto); margin: 2.5rem auto 0; padding-top: 1.2rem; border-top: 1px solid var(--linea); font-size: 1rem; }
   .fuentes h2 { font-size: 1.2rem; text-align: center; }
   .fuentes ul { padding-left: 1.2rem; }
@@ -143,4 +150,5 @@ const epoca = d.epoca ? EPOCAS[d.epoca as Epoca] : undefined;
     .pasos { grid-template-columns: 1fr; }
     .pasos .sig { text-align: left; }
   }
+  .breve { border-left-color: var(--oro); background: var(--papel); }
 </style>

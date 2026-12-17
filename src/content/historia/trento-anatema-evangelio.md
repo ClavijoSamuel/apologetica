@@ -5,6 +5,8 @@ orden: 62
 epoca: reforma
 fecha: '1547'
 resumen: 'El canon 9 sobre la justificación condena a quien diga que el impío se justifica «por la sola fe». Para muchos protestantes, con eso Trento condenó el Evangelio. Leer el canon entero cambia bastante la cuestión.'
+grupo: fe
+breve: 'Trento no condenó que la justificación sea gratuita ni que la fe sea su raíz, sino que baste la fe sin ninguna otra disposición de la voluntad.'
 objecion: 'El Evangelio enseña que somos justificados solo por la fe. Al anatematizar a quien lo afirma, el Concilio de Trento condenó el Evangelio mismo y separó a la Iglesia católica de la fe apostólica.'
 alcance: 'La lectura atenta del canon muestra qué condenó Trento y qué no. No resuelve todas las diferencias entre la doctrina católica y la protestante sobre la justificación, que siguen siendo reales, como reconoce la Declaración conjunta luterano-católica de 1999.'
 fuentes:

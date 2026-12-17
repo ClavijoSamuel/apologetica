@@ -5,6 +5,8 @@ orden: 58
 epoca: medieval
 fecha: '1302'
 resumen: 'La bula Unam sanctam afirma que las dos espadas, la espiritual y la temporal, están en poder de la Iglesia. El Vaticano II dice que la misión de la Iglesia no es de orden político. ¿Cambió la doctrina?'
+grupo: papado
+breve: 'Bonifacio VIII afirma un poder espiritual con efectos sobre lo temporal, no un gobierno político. El Vaticano II lo reconoce al defender el juicio moral de la Iglesia.'
 objecion: 'Bonifacio VIII enseñó que el papa tiene poder sobre los reyes en lo temporal. El Vaticano II afirma que la Iglesia no tiene una misión propia en el orden político. Una de las dos enseñanzas contradice a la otra.'
 alcance: 'Algunos teólogos medievales defendieron un poder directo del papa sobre lo temporal, y el lenguaje de Unam sanctam se presta a esa lectura. La interpretación que se expone aquí es la de la mayoría de los teólogos y la de los papas posteriores, pero el contexto político de la época fue tenso y complejo.'
 fuentes:

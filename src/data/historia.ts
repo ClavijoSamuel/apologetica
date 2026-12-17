@@ -122,3 +122,14 @@ export function enlaceDocumental(n: keyof typeof DOCUMENTALES, tramo: string) {
   const s = tramo.split(':').map(Number).reduce((a, b) => a * 60 + b, 0);
   return `https://www.youtube.com/watch?v=${DOCUMENTALES[n].id}&t=${s}s`;
 }
+
+/** Agrupación de las objeciones en la portada (clave del campo `grupo`). */
+export const GRUPOS = {
+  papado: { nombre: 'El papado y la autoridad de la Iglesia', texto: 'Roma, los concilios y el gobierno de la Iglesia a lo largo de los siglos.' },
+  escritura: { nombre: 'Escritura, Tradición y canon', texto: 'Cómo se formó la Biblia, cómo se leyó y qué papel tuvo la Tradición.' },
+  padres: { nombre: 'Los Padres y los primeros siglos', texto: 'Qué creían y practicaban los cristianos de la Iglesia antigua.' },
+  oriente: { nombre: 'Oriente y ecumenismo', texto: 'Las relaciones con las Iglesias orientales y con las demás confesiones.' },
+  fe: { nombre: 'María, sacramentos y justificación', texto: 'Doctrinas y disciplinas cuya historia se discute.' },
+  mitos: { nombre: 'Mitos y leyendas negras', texto: 'Lo que casi todo el mundo «sabe» de la Iglesia y conviene comprobar.' },
+} as const;
+export type Grupo = keyof typeof GRUPOS;

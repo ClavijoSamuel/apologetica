@@ -5,6 +5,8 @@ orden: 30
 epoca: concilios
 fecha: '330-415'
 resumen: 'Durante casi un siglo Antioquía tuvo dos y hasta tres obispos que se disputaban la sede. Roma prefirió a Paulino, mientras gran parte de Oriente seguía a Melecio, hoy venerado como santo. ¿Se equivocó Roma de bando?'
+grupo: papado
+breve: 'Roma prefirió a Paulino, pero no consta que excomulgara a Melecio, que firmó en 379 la fe enviada por Roma. El cisma lo cerró Roma, no el concilio de 381.'
 objecion: 'San Melecio de Antioquía, santo para Oriente y para Occidente, no estuvo en comunión con Roma, que apoyaba a su rival Paulino. Luego en el siglo IV la comunión con Roma no era lo que distinguía a la Iglesia verdadera.'
 alcance: 'Las fuentes no permiten afirmar que Roma excomulgara a Melecio, y muestran que el cisma se cerró con el reconocimiento romano. Es un caso confuso, y las conclusiones en uno u otro sentido se apoyan en parte en silencios de las fuentes.'
 fuentes:

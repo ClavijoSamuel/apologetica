@@ -5,6 +5,8 @@ orden: 80
 epoca: actual
 fecha: '1928-1964'
 resumen: 'En 1928 Pío XI prohibía a los católicos participar en los congresos ecuménicos. En 1964 el Vaticano II publicaba un decreto sobre el ecumenismo. Para unos es una ruptura; la historia de esos años muestra una evolución más gradual de lo que se suele creer.'
+grupo: oriente
+breve: 'Los principios no cambian (la unidad no se construye federando confesiones). Cambian las normas prudenciales de participación, que ya habían variado antes de 1964.'
 objecion: 'Antes del Concilio la Iglesia condenaba el movimiento ecuménico y prohibía toda participación en él. Después lo promueve. O se equivocó antes o se equivoca ahora: en ambos casos la doctrina ha cambiado.'
 alcance: 'El caso muestra continuidad en los principios y cambio en las normas prudenciales sobre cómo participar. No resuelve todas las cuestiones sobre la aplicación posterior del ecumenismo, que se debaten dentro de la Iglesia.'
 fuentes:

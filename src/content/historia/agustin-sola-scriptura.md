@@ -5,6 +5,8 @@ orden: 45
 epoca: concilios
 fecha: '354-430'
 resumen: 'Católicos y protestantes reclaman a san Agustín. Se cita su respeto absoluto por la Escritura y sus dudas sobre el fuego después de la muerte. Leído entero, su pensamiento sobre la Iglesia y los difuntos es bastante claro.'
+grupo: escritura
+breve: 'Agustín da a la Escritura una autoridad única, pero reconoce también a la Iglesia universal y a la tradición apostólica no escrita, y enseña la oración por los difuntos.'
 objecion: 'San Agustín solo concedía autoridad infalible a la Escritura, decía que en ella está todo lo que atañe a la fe y que los concilios se corrigen unos a otros. Y sobre el purgatorio solo especuló, sin afirmarlo. Luego su teología se acerca más a la Reforma que a Trento.'
 alcance: 'Agustín no es regla de fe ni para católicos ni para protestantes, y su autoridad, como la de cualquier doctor, es solo probable. Lo que muestran sus textos es que doctrinas como el purgatorio o la autoridad de la Iglesia universal no son añadidos medievales.'
 fuentes:
