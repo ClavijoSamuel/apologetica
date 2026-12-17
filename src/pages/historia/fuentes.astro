@@ -1,0 +1,49 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Encabezado from '../../components/Encabezado.astro';
+import { url } from '../../lib/url';
+
+const todas = (await getCollection('historia')).sort((a, b) => a.data.orden - b.data.orden);
+const TIPOS = [
+  { tipo: 'principio', nombre: 'Cómo leer la historia' },
+  { tipo: 'objecion', nombre: 'Objeciones' },
+  { tipo: 'personaje', nombre: 'Personajes' },
+] as const;
+const secciones = TIPOS.map((t) => ({
+  ...t,
+  paginas: todas.filter((p) => p.data.tipo === t.tipo && p.data.fuentes.length > 0),
+}));
+const total = todas.reduce((n, p) => n + p.data.fuentes.length, 0);
+---
+<Base titulo="Fuentes de Historia de la Iglesia" descripcion="Índice de las fuentes que se citan en cada página de la sección de historia de la Iglesia: documentos, concilios, obras de los Padres y estudios.">
+  <Encabezado titulo="Fuentes" antetitulo="Historia de la Iglesia" latin="Ad fontes">
+    <p>Las fuentes de cada página de la sección de historia, reunidas en un solo lugar: {total} referencias. Cuando existe, se enlaza el texto original o una edición accesible.</p>
+  </Encabezado>
+  <section class="contenedor texto">
+    <p class="volver"><a href={url('/historia')}>← Historia de la Iglesia</a></p>
+    {secciones.map((s) => (
+      <section class="bloque">
+        <h2>{s.nombre}</h2>
+        {s.paginas.map((p) => (
+          <div class="pagina">
+            <h3><a href={url(`/historia/${p.id}`)}>{p.data.titulo}</a></h3>
+            <ul>
+              {p.data.fuentes.map((f) => (
+                <li>{f.url ? <a href={f.url} rel="noopener">{f.texto}</a> : f.texto}</li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </section>
+    ))}
+  </section>
+</Base>
+
+<style>
+  .volver { margin-bottom: 1.5rem; }
+  .bloque { margin-bottom: 2.5rem; }
+  .pagina { margin-bottom: 1.25rem; }
+  .pagina h3 { font-size: 1.1rem; margin-bottom: 0.35rem; }
+  .pagina ul { margin: 0; padding-left: 1.25rem; color: var(--tinta-suave); }
+</style>
