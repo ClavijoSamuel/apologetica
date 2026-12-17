@@ -4,6 +4,9 @@ import Base from '../../layouts/Base.astro';
 import Filete from '../../components/Filete.astro';
 import { EPOCAS, DOCUMENTALES, enlaceDocumental, type Epoca } from '../../data/historia';
 import { url } from '../../lib/url';
+import CitasPadre from '../../components/CitasPadre.astro';
+import { padreDe } from '../../lib/padres';
+import { TEMAS, type Tema } from '../../data/biblia';
 
 export async function getStaticPaths() {
   const todas = (await getCollection('historia')).sort((a, b) => a.data.orden - b.data.orden);
@@ -27,6 +30,9 @@ const esObjecion = d.tipo === 'objecion';
 const esPersonaje = d.tipo === 'personaje';
 const RUBRO = { principio: ['Cómo leer la historia', '#leer'], objecion: ['Objeciones históricas', '#objeciones'], personaje: ['Personajes', '#personajes'] } as const;
 const ETIQUETA = { principio: 'Cómo leer la historia', objecion: 'Objeción histórica', personaje: 'Personaje' } as const;
+// Ficha única del Padre: si también se le cita en la Biblia Apologética, sus textos se muestran aquí.
+const padre = esPersonaje ? padreDe(d.nombre ?? d.titulo) : undefined;
+const temas = (d.temas as Tema[]).filter((t) => t in TEMAS);
 const epoca = d.epoca ? EPOCAS[d.epoca as Epoca] : undefined;
 ---
 <Base titulo={`${d.titulo} · Historia de la Iglesia`} descripcion={d.resumen}>
@@ -41,6 +47,7 @@ const epoca = d.epoca ? EPOCAS[d.epoca as Epoca] : undefined;
       <h1>{d.titulo}</h1>
       <p class="resumen">{d.resumen}</p>
       {epoca && <p class="epoca">Época: <a href={url(`/historia#epoca-${d.epoca}`)}>{epoca.nombre} ({epoca.fechas})</a></p>}
+      {temas.length > 0 && <p class="epoca">Tema: {temas.map((t, i) => <>{i > 0 && ' · '}<a href={url(`/temas/${t}`)}>{TEMAS[t].nombre}</a></>)}</p>}
     </header>
 
     <Filete />
@@ -77,6 +84,14 @@ const epoca = d.epoca ? EPOCAS[d.epoca as Epoca] : undefined;
             <li>Documental <em>{DOCUMENTALES[v.n as keyof typeof DOCUMENTALES].titulo}</em> (canal Distinguo, en inglés), <a href={enlaceDocumental(v.n as keyof typeof DOCUMENTALES, v.desde)} target="_blank" rel="noopener">a partir de {v.desde}</a>.</li>
           ))}
         </ul>
+      </section>
+    )}
+
+    {padre && (
+      <section class="textos" id="textos">
+        <h2>Sus textos sobre la Escritura</h2>
+        <p class="nota">{padre.citas.length} {padre.citas.length === 1 ? 'texto recogido' : 'textos recogidos'} en la <a href={url('/biblioteca/biblia-apologetica/padres')}>Biblia Apologética</a>, cada uno con el pasaje que comenta.</p>
+        <CitasPadre citas={padre.citas} />
       </section>
     )}
 
@@ -118,6 +133,9 @@ const epoca = d.epoca ? EPOCAS[d.epoca as Epoca] : undefined;
   .fuentes ul { padding-left: 1.2rem; }
   .fuentes li { margin: 0.3rem 0; }
   .fuentes .nota { font-size: 0.92rem; font-style: italic; color: var(--tinta-suave); }
+  .textos { margin: 2.5rem auto 0; padding-top: 1.2rem; border-top: 1px solid var(--linea); }
+  .textos h2 { font-size: 1.2rem; text-align: center; }
+  .textos .nota { max-width: var(--ancho-texto); margin: 0 auto 1.2rem; text-align: center; font-size: 0.95rem; font-style: italic; color: var(--tinta-suave); }
   .pasos { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; max-width: var(--ancho-texto); margin: 3rem auto 0; padding-top: 1rem; border-top: 1px solid var(--linea); font-size: 1.05rem; }
   .pasos small { display: block; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--tinta-suave); margin-bottom: 0.2rem; }
   .pasos .sig { text-align: right; }

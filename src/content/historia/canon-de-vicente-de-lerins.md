@@ -12,6 +12,7 @@ verTambien:
   - { texto: 'El consenso de los Padres', ruta: '/historia/consenso-de-los-padres' }
   - { texto: 'El desarrollo del dogma', ruta: '/historia/desarrollo-del-dogma' }
   - { texto: '¿Erraron los Padres? San Cipriano y el rebautismo', ruta: '/historia/cipriano-rebautismo' }
+temas: [escritura, iglesia]
 ---
 
 San Vicente, monje de Lerins, escribió en el año 434 su *Conmonitorio*, un pequeño tratado para distinguir la fe católica de las herejías. En él está la fórmula más famosa de la teología histórica: hay que mantener «lo que ha sido creído en todas partes, siempre y por todos», y para ello seguir «la universalidad, la antigüedad y el consentimiento» (c. 2).

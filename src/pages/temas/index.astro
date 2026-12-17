@@ -1,0 +1,38 @@
+---
+import Base from '../../layouts/Base.astro';
+import Encabezado from '../../components/Encabezado.astro';
+import { CLAVES, TEMAS, contenidoDe } from '../../lib/temas';
+import { url } from '../../lib/url';
+
+const temas = CLAVES.map((t) => {
+  const c = contenidoDe(t);
+  const partes = [
+    c.doctrinas.length && `${c.doctrinas.length} ${c.doctrinas.length === 1 ? 'tratado' : 'tratados'}`,
+    c.preguntas.length && `${c.preguntas.length} ${c.preguntas.length === 1 ? 'pregunta' : 'preguntas'}`,
+    c.fichas.length && `${c.fichas.length} fichas bíblicas`,
+    c.historia.length && `${c.historia.length} en Historia`,
+  ].filter(Boolean);
+  return { t, info: TEMAS[t], partes };
+});
+---
+<Base titulo="Temas" descripcion="La doctrina católica por temas: lo que enseña la Iglesia, la Escritura, los Padres y la historia de cada cuestión, reunidos en una página.">
+  <Encabezado titulo="Temas" antetitulo="Doctrina" latin="Fides quaerens intellectum">
+    <p>Cada tema reúne en una sola página lo que hay en la web sobre él: los tratados de Doctrinas explicadas, las preguntas frecuentes, las fichas de la Biblia Apologética, los Padres de la Iglesia y las objeciones de Historia de la Iglesia.</p>
+    <p><a href={url('/preguntas')}>Ver todas las preguntas frecuentes</a></p>
+  </Encabezado>
+  <section class="contenedor">
+    <ul class="temas">
+      {temas.map(({ t, info, partes }) => (
+        <li><a href={url(`/temas/${t}`)}><strong>{info.nombre}</strong><span class="desc">{info.descripcion}</span><span class="cuenta">{partes.join(' · ')}</span></a></li>
+      ))}
+    </ul>
+  </section>
+</Base>
+<style>
+  .temas { list-style: none; margin: 0 auto; padding: 0; max-width: 62rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); gap: 1rem; }
+  .temas a { display: flex; flex-direction: column; gap: 0.35rem; height: 100%; padding: 1.1rem 1.3rem; text-decoration: none; color: inherit; border: 1px solid var(--linea); border-left: 3px solid var(--rubrica); background: var(--velo); transition: background 0.2s; }
+  .temas a:hover { background: var(--papel); }
+  strong { font-size: 1.2rem; color: var(--burdeos-osc); line-height: 1.3; }
+  .desc { font-size: 1rem; color: var(--tinta-suave); line-height: 1.4; }
+  .cuenta { margin-top: auto; padding-top: 0.3rem; font-family: var(--capitales); font-size: 0.66rem; letter-spacing: 0.1em; color: var(--oro); }
+</style>

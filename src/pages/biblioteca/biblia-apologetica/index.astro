@@ -48,13 +48,14 @@ const totalFichas = LIBROS.reduce((n, l) => n + l.fichas.length, 0);
         return l && f ? <li><a href={url(`/biblioteca/biblia-apologetica/${l.slug}#ficha-${f.n}`)}><strong>{q.pregunta}</strong><span>{f.pasaje} · {f.tema}</span></a></li> : null;
       })}
     </ul>
+    <p class="nota-plegable"><a href={url('/preguntas')}>Todas las preguntas frecuentes de la web</a>, también las históricas, ordenadas por temas.</p>
     </div>
   </details>
 
   <details class="desplegable" id="temas">
     <summary>Temas doctrinales</summary>
     <div class="cuerpo-plegable">
-    <p class="nota-plegable">Cada ficha está clasificada en uno o varios temas.</p>
+    <p class="nota-plegable">Cada ficha está clasificada en uno o varios temas. Son los mismos <a href={url('/temas')}>temas de toda la web</a>, donde cada uno reúne además la doctrina, los Padres y la historia.</p>
     <ul class="temas">
       {(Object.keys(TEMAS) as Tema[]).map((t) => (
         <li><a href={url(`/biblioteca/biblia-apologetica/temas/${t}`)}><strong>{TEMAS[t].nombre} <span>{cuentaTema(t)}</span></strong><em>{TEMAS[t].descripcion}</em></a></li>

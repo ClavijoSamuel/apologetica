@@ -19,6 +19,7 @@ documentales:
 verTambien:
   - { texto: 'La gracia y la justificación', ruta: '/biblioteca/gracia-justificacion' }
   - { texto: 'El primado de Pedro y el papado', ruta: '/biblioteca/primado-pedro-papado' }
+temas: [pedro, justificacion]
 ---
 
 ## Los hechos

@@ -16,6 +16,7 @@ documentales:
 verTambien:
   - { texto: 'El canon de san Vicente de Lerins', ruta: '/historia/canon-de-vicente-de-lerins' }
   - { texto: '¿Erraron los Padres? San Cipriano y el rebautismo', ruta: '/historia/cipriano-rebautismo' }
+temas: [escritura]
 ---
 
 «Los Padres dicen…» es una de las expresiones más usadas, y peor usadas, en la apologética. Los propios teólogos católicos han advertido durante siglos contra la costumbre de citar a unos pocos Padres como si bastaran para probar algo: lo hacían ya Petavio en el siglo XVII y los manuales del siglo XX, que reconocían que a menudo se citaba a dos o tres autores en lugar de demostrar un verdadero acuerdo.

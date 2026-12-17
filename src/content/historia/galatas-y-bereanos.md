@@ -20,6 +20,7 @@ verTambien:
   - { texto: 'Tradición y sola Scriptura en la Iglesia primitiva', ruta: '/biblioteca/tradicion-sola-scriptura-iglesia-primitiva' }
   - { texto: 'La historia y la fe: motivos de credibilidad', ruta: '/historia/historia-y-fe' }
   - { texto: '¿Qué pasa si un papa cae en herejía?', ruta: '/historia/papa-hereje' }
+temas: [escritura, iglesia]
 ---
 
 ## Gálatas 1,8: una hipótesis imposible

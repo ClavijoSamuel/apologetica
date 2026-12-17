@@ -14,6 +14,7 @@ documentales:
 verTambien:
   - { texto: 'El primado de Pedro y el papado', ruta: '/biblioteca/primado-pedro-papado' }
   - { texto: '¿Prueba el cisma de Antioquía que Roma no era criterio de comunión?', ruta: '/historia/cisma-de-antioquia' }
+temas: [iglesia, pedro]
 ---
 
 El Credo confiesa una Iglesia **una, santa, católica y apostólica**. La teología católica llama a estas cuatro propiedades *notas*: rasgos visibles que permiten reconocer cuál de las comunidades que se llaman cristianas es la Iglesia fundada por Cristo.

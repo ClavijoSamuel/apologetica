@@ -20,6 +20,7 @@ documentales:
 verTambien:
   - { texto: 'El primado de Pedro y el papado', ruta: '/biblioteca/primado-pedro-papado' }
   - { texto: 'Cómo se reconoce la Iglesia verdadera', ruta: '/historia/notas-de-la-iglesia' }
+temas: [pedro, iglesia]
 ---
 
 ## Los hechos

@@ -19,6 +19,7 @@ const otros = (Object.keys(TEMAS) as Tema[]).filter((t) => t !== tema);
 <Base titulo={`${info.nombre} · Biblia Apologética`} descripcion={info.descripcion}>
   <Encabezado titulo={info.nombre} antetitulo="Biblia Apologética · Por temas">
     <p>{info.descripcion}</p>
+    <p class="puente">Estas son las fichas bíblicas. <a href={url(`/temas/${tema}`)}>Todo lo que hay en la web sobre este tema</a>: doctrina, preguntas, Padres e historia.</p>
     <p><a href={url('/biblioteca/biblia-apologetica')}>← Biblia Apologética</a> · {total} {total === 1 ? 'ficha' : 'fichas'} en {grupos.length} {grupos.length === 1 ? 'libro' : 'libros'}</p>
   </Encabezado>
 

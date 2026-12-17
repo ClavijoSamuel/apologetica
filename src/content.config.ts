@@ -124,6 +124,8 @@ const historia = defineCollection({
     nombre: z.string().optional(),
     /** Personajes: textos que, si aparecen en otra página de la sección, la enlazan («Optato»). */
     buscar: z.array(z.string()).default([]),
+    /** Temas doctrinales que trata (claves de TEMAS en src/data/biblia): la página aparece en /temas/<tema>. */
+    temas: z.array(z.string()).default([]),
   }),
 });
 

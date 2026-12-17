@@ -16,6 +16,7 @@ documentales:
 verTambien:
   - { texto: 'Escritura, Tradición y canon', ruta: '/biblioteca/escritura-tradicion-canon' }
   - { texto: '¿Quitó Lutero la carta de Santiago de la Biblia?', ruta: '/historia/lutero-carta-de-santiago' }
+temas: [escritura]
 ---
 
 ## La Biblia en el centro de la teología

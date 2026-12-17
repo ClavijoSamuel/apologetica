@@ -19,6 +19,7 @@ documentales:
   - { n: 3, desde: '1:20:00' }
 verTambien:
   - { texto: 'El desarrollo del dogma', ruta: '/historia/desarrollo-del-dogma' }
+temas: [sacerdocio]
 ---
 
 ## Celibato y continencia

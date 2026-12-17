@@ -73,7 +73,7 @@ const personajesDe = (e: string) => personajes.filter((o) => o.data.epoca === e)
 
     <section class="bloque" aria-labelledby="objeciones">
       <h2 id="objeciones">Objeciones históricas</h2>
-      <p class="intro">Las preguntas históricas que más se plantean contra la fe católica, formuladas con honradez y respondidas con las fuentes.</p>
+      <p class="intro">Las preguntas históricas que más se plantean contra la fe católica, formuladas con honradez y respondidas con las fuentes. También están, junto a las bíblicas, en las <a href={url('/preguntas')}>preguntas frecuentes</a> y en cada <a href={url('/temas')}>tema</a>.</p>
       <ul class="tarjetas objeciones">
         {objeciones.map((o) => (
           <li>
@@ -91,7 +91,7 @@ const personajesDe = (e: string) => personajes.filter((o) => o.data.epoca === e)
 
     <section class="bloque" aria-labelledby="personajes">
       <h2 id="personajes">Personajes</h2>
-      <p class="intro">Padres, papas y teólogos que aparecen en esta sección: quiénes fueron y por qué importan para leer la historia de la Iglesia.</p>
+      <p class="intro">Padres, papas y teólogos que aparecen en esta sección: quiénes fueron y por qué importan para leer la historia de la Iglesia. Si un Padre se cita también en la Biblia Apologética, su página reúne además todos sus textos sobre la Escritura.</p>
       <ul class="tarjetas personajes">
         {personajes.map((o) => (
           <li>
