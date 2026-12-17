@@ -5,6 +5,8 @@ orden: 66
 epoca: moderna
 fecha: '1854'
 resumen: 'La Inmaculada se definió en 1854, y grandes doctores medievales, como san Bernardo y santo Tomás, no la aceptaron. ¿Cómo puede ser dogma de fe algo que la Iglesia discutió durante siglos?'
+grupo: fe
+breve: 'La Iglesia dejó libre la discusión medieval; Escoto resolvió la dificultad con la redención preservativa, y Pío IX definió en 1854 lo que ya creía casi toda la Iglesia.'
 objecion: 'La Escritura no habla de la Inmaculada Concepción, la Iglesia antigua no la conoció, y en la Edad Media la rechazaron algunos de sus mayores teólogos. Su definición en 1854 muestra que el papado puede crear dogmas nuevos.'
 alcance: 'Es cierto que la doctrina se discutió abiertamente durante siglos y que ningún texto bíblico la enseña de forma explícita. El argumento católico no pretende lo contrario: muestra cómo la Iglesia llegó a reconocer como revelado lo que estaba contenido en la fe sobre la santidad de María y la redención de Cristo.'
 fuentes:

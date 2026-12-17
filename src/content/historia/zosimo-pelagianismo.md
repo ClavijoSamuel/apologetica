@@ -5,6 +5,8 @@ orden: 50
 epoca: concilios
 fecha: '417-418'
 resumen: 'En 417 el papa Zósimo recibió con benevolencia a Celestio, discípulo de Pelagio, y reprochó a los obispos africanos su precipitación. Un año después condenó a ambos ante todo el orbe. ¿Se contradijo un papa en materia de fe?'
+grupo: papado
+breve: 'Zósimo se fió de la confesión de Celestio y, al ver que huía del examen, lo condenó. Agustín afirma que nunca enseñó el error pelagiano: fue un error sobre personas, no sobre doctrina.'
 objecion: 'El papa Zósimo rehabilitó a los pelagianos que su predecesor había condenado, y san Agustín y los africanos tuvieron que corregirle. Un papa aprobó la herejía, luego el obispo de Roma no era guardián seguro de la fe.'
 alcance: 'El caso muestra un error de juicio sobre unas personas y un procedimiento, que Zósimo rectificó. No muestra una enseñanza doctrinal pelagiana del papa: el testimonio contemporáneo de san Agustín lo niega expresamente.'
 fuentes:

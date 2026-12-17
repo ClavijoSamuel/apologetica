@@ -5,6 +5,8 @@ orden: 60
 epoca: reforma
 fecha: '1522'
 resumen: 'Es habitual decir que Lutero arrancó Santiago de la Biblia por contradecir la justificación solo por la fe. Lo que hizo exactamente fue algo distinto, y en ciertos aspectos más significativo.'
+grupo: escritura
+breve: 'Lutero no quitó Santiago de su Biblia, pero la dejó al final, la llamó «de paja» frente a los libros principales y negó que fuera apostólica.'
 objecion: 'La acusación de que Lutero eliminó la carta de Santiago es una leyenda: su Nuevo Testamento de 1522 la incluye. No hay nada que reprocharle en la cuestión del canon.'
 alcance: 'Las opiniones personales de Lutero no son la doctrina oficial luterana, que acabó aceptando la carta. Lo que el caso muestra es que, con el principio de que la Escritura se juzga por su contenido, el canon heredado podía ponerse en duda.'
 fuentes:

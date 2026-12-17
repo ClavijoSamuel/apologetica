@@ -5,6 +5,8 @@ orden: 5
 epoca: apostolica
 fecha: 'h. 50-55'
 resumen: '«Aunque nosotros o un ángel del cielo os anunciara otro evangelio, sea anatema» (Gál 1,8). Y los bereanos «examinaban cada día las Escrituras» (Hch 17,11). Dos textos que se usan para someter toda enseñanza de la Iglesia al examen personal.'
+grupo: escritura
+breve: 'Gál 1,8 es una hipótesis imposible que defiende el Evangelio recibido, y los bereanos aún no eran cristianos: examinaban los motivos para creer, no cada doctrina.'
 objecion: 'San Pablo admite que incluso un apóstol podría predicar otro evangelio, y alaba a los bereanos por comprobar su predicación con la Escritura. Luego todo maestro, también el Magisterio, debe ser examinado por cada creyente a la luz de la Biblia.'
 alcance: 'La lectura tradicional de ambos pasajes es amplia y constante, pero se trata de exégesis, no de definiciones. Los textos no bastan, por sí solos, para probar la autoridad del Magisterio; sí muestran que no pueden usarse para negarla.'
 fuentes:

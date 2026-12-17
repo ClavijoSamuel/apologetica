@@ -5,6 +5,8 @@ orden: 40
 epoca: concilios
 fecha: 's. IV-VIII'
 resumen: 'Occidente confiesa que el Espíritu Santo procede del Padre «y del Hijo». Se objeta que los Padres griegos solo conocen al Padre como causa. San Gregorio de Nisa, uno de los grandes capadocios, habla de otro modo.'
+grupo: oriente
+breve: 'Gregorio de Nisa enseña que el Espíritu procede del Padre por medio del Hijo, y el Concilio de Florencia (1439) reconoció que «por el Hijo» y «y del Hijo» expresan la misma fe.'
 objecion: 'Los Padres capadocios enseñan que solo el Padre es causa en la Trinidad. El Filioque, añadido al Credo en Occidente, contradice esa tradición griega y es una novedad latina.'
 alcance: 'Los textos muestran que los Padres griegos atribuyen al Hijo una mediación real en el origen del Espíritu, lo que la tradición latina expresa con el Filioque. La cuestión distinta de si fue legítimo añadir la palabra al Credo pertenece a la historia de los concilios y no se resuelve con estos textos.'
 fuentes:

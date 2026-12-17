@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Encabezado from '../../components/Encabezado.astro';
 import Filete from '../../components/Filete.astro';
-import { EPOCAS, type Epoca } from '../../data/historia';
+import { EPOCAS, GRUPOS, type Epoca, type Grupo } from '../../data/historia';
 import { url } from '../../lib/url';
 
 const todas = (await getCollection('historia')).sort((a, b) => a.data.orden - b.data.orden);
@@ -12,6 +12,16 @@ const objeciones = todas.filter((p) => p.data.tipo === 'objecion');
 const personajes = todas.filter((p) => p.data.tipo === 'personaje');
 const deEpoca = (e: string) => objeciones.filter((o) => o.data.epoca === e);
 const personajesDe = (e: string) => personajes.filter((o) => o.data.epoca === e);
+const grupos = (Object.keys(GRUPOS) as Grupo[])
+  .map((g) => ({ clave: g, ...GRUPOS[g], lista: objeciones.filter((o) => o.data.grupo === g) }))
+  .filter((g) => g.lista.length > 0);
+const sinGrupo = objeciones.filter((o) => !o.data.grupo);
+const PESTANAS = [
+  { id: 'linea', nombre: 'Línea del tiempo', n: Object.keys(EPOCAS).length, unidad: 'épocas' },
+  { id: 'objeciones', nombre: 'Objeciones', n: objeciones.length, unidad: 'preguntas' },
+  { id: 'leer', nombre: 'Cómo leer la historia', n: principios.length, unidad: 'principios' },
+  { id: 'personajes', nombre: 'Personajes', n: personajes.length, unidad: 'fichas' },
+] as const;
 ---
 <Base titulo="Historia de la Iglesia" descripcion="La historia de la Iglesia leída con rigor: principios para interpretarla, línea del tiempo y respuesta a las objeciones históricas más frecuentes contra la fe católica.">
   <Encabezado titulo="Historia de la Iglesia" antetitulo="Historia y apologética" latin="Ecclesia semper eadem">
@@ -20,25 +30,16 @@ const personajesDe = (e: string) => personajes.filter((o) => o.data.epoca === e)
 
   <section class="contenedor">
     <p class="presentacion">Esta sección está pensada para cualquier lector, católico o no. La historia de la Iglesia es compleja y tiene páginas oscuras: aquí no se trata de esconderlas, sino de leerla entera, con los documentos originales y con criterio. Cada página indica sus fuentes para que puedan comprobarse.</p>
+    <div class="pestanas" role="tablist" aria-label="Secciones de Historia de la Iglesia">
+      {PESTANAS.map((t, i) => (
+        <a href={`#${t.id}`} role="tab" class="pestana" data-pestana={t.id} aria-selected={i === 0 ? 'true' : 'false'}>
+          <span class="p-nombre">{t.nombre}</span>
+          <span class="p-n">{t.n} {t.unidad}</span>
+        </a>
+      ))}
+    </div>
 
-    <section class="bloque" aria-labelledby="leer">
-      <h2 id="leer">Cómo leer la historia de la Iglesia</h2>
-      <p class="intro">Los principios que permiten no perderse entre los datos: qué pesa un Padre de la Iglesia, qué significa que una doctrina «se desarrolle», cómo se reconoce la Iglesia verdadera.</p>
-      <ol class="tarjetas">
-        {principios.map((p, i) => (
-          <li>
-            <a href={url(`/historia/${p.id}`)}>
-              <span class="num">{i + 1}</span>
-              <span class="titulo">{p.data.titulo}</span>
-              <span class="resumen">{p.data.resumen}</span>
-            </a>
-          </li>
-        ))}
-      </ol>
-    </section>
-
-    <Filete />
-
+    <div class="panel" data-panel="linea">
     <section class="bloque" aria-labelledby="linea">
       <h2 id="linea">Línea del tiempo</h2>
       <p class="intro">Las grandes etapas de la historia de la Iglesia, con algunos hitos y las objeciones históricas que ya tienen respuesta en esta sección. Se irá completando.</p>
@@ -68,27 +69,55 @@ const personajesDe = (e: string) => personajes.filter((o) => o.data.epoca === e)
         ))}
       </ol>
     </section>
+    </div>
 
-    <Filete />
-
+    <div class="panel" data-panel="objeciones">
     <section class="bloque" aria-labelledby="objeciones">
       <h2 id="objeciones">Objeciones históricas</h2>
-      <p class="intro">Las preguntas históricas que más se plantean contra la fe católica, formuladas con honradez y respondidas con las fuentes. También están, junto a las bíblicas, en las <a href={url('/preguntas')}>preguntas frecuentes</a> y en cada <a href={url('/temas')}>tema</a>.</p>
-      <ul class="tarjetas objeciones">
-        {objeciones.map((o) => (
+      <p class="intro">Las preguntas históricas que más se plantean contra la fe católica, agrupadas por temas y respondidas con las fuentes. También están, junto a las bíblicas, en las <a href={url('/preguntas')}>preguntas frecuentes</a> y en cada <a href={url('/temas')}>tema</a>.</p>
+      {grupos.map((g) => (
+        <section class="grupo" aria-labelledby={`grupo-${g.clave}`}>
+          <h3 id={`grupo-${g.clave}`}>{g.nombre}</h3>
+          <p class="grupo-texto">{g.texto}</p>
+          <ul class="preguntas">
+            {g.lista.map((o) => (
+              <li>
+                <a href={url(`/historia/${o.id}`)}>
+                  <span class="q">{o.data.titulo}</span>
+                  {o.data.fecha && <span class="fecha">{o.data.fecha}</span>}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+      {sinGrupo.length > 0 && (
+        <ul class="preguntas">
+          {sinGrupo.map((o) => <li><a href={url(`/historia/${o.id}`)}><span class="q">{o.data.titulo}</span></a></li>)}
+        </ul>
+      )}
+    </section>
+    </div>
+
+    <div class="panel" data-panel="leer">
+    <section class="bloque" aria-labelledby="leer">
+      <h2 id="leer">Cómo leer la historia de la Iglesia</h2>
+      <p class="intro">Los principios que permiten no perderse entre los datos: qué pesa un Padre de la Iglesia, qué significa que una doctrina «se desarrolle», cómo se reconoce la Iglesia verdadera.</p>
+      <ol class="tarjetas">
+        {principios.map((p, i) => (
           <li>
-            <a href={url(`/historia/${o.id}`)}>
-              {o.data.fecha && <span class="fecha">{o.data.fecha}</span>}
-              <span class="titulo">{o.data.titulo}</span>
-              <span class="resumen">{o.data.resumen}</span>
+            <a href={url(`/historia/${p.id}`)}>
+              <span class="num">{i + 1}</span>
+              <span class="titulo">{p.data.titulo}</span>
+              <span class="resumen">{p.data.resumen}</span>
             </a>
           </li>
         ))}
-      </ul>
+      </ol>
     </section>
+    </div>
 
-    <Filete />
-
+    <div class="panel" data-panel="personajes">
     <section class="bloque" aria-labelledby="personajes">
       <h2 id="personajes">Personajes</h2>
       <p class="intro">Padres, papas y teólogos que aparecen en esta sección: quiénes fueron y por qué importan para leer la historia de la Iglesia. Si un Padre se cita también en la Biblia Apologética, su página reúne además todos sus textos sobre la Escritura.</p>
@@ -104,8 +133,39 @@ const personajesDe = (e: string) => personajes.filter((o) => o.data.epoca === e)
         ))}
       </ul>
     </section>
+    </div>
   </section>
 </Base>
+
+<script>
+  // Pestañas: sin JavaScript se ven todos los bloques seguidos; con él, uno a uno.
+  const pestanas = Array.from(document.querySelectorAll<HTMLAnchorElement>('.pestana'));
+  const paneles = Array.from(document.querySelectorAll<HTMLElement>('.panel'));
+  function activar(id: string) {
+    pestanas.forEach((t) => t.setAttribute('aria-selected', String(t.dataset.pestana === id)));
+    paneles.forEach((p) => { p.hidden = p.dataset.panel !== id; });
+  }
+  function desdeHash(): string {
+    const h = decodeURIComponent(location.hash.slice(1));
+    if (!h) return 'linea';
+    const el = document.getElementById(h);
+    const panel = el?.closest<HTMLElement>('.panel');
+    return panel?.dataset.panel ?? 'linea';
+  }
+  document.documentElement.classList.add('con-pestanas');
+  activar(desdeHash());
+  const h0 = decodeURIComponent(location.hash.slice(1));
+  if (h0) document.getElementById(h0)?.scrollIntoView();
+  pestanas.forEach((t) => t.addEventListener('click', (e) => {
+    e.preventDefault();
+    activar(t.dataset.pestana!);
+    history.replaceState(null, '', `#${t.dataset.pestana}`);
+  }));
+  window.addEventListener('hashchange', () => {
+    activar(desdeHash());
+    document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
+  });
+</script>
 
 <style>
   .presentacion { max-width: var(--ancho-texto); margin: 0 auto 2.5rem; font-size: 1.2rem; text-align: center; font-style: italic; color: var(--tinta-suave); }
@@ -122,7 +182,6 @@ const personajesDe = (e: string) => personajes.filter((o) => o.data.epoca === e)
   .num, .fecha { font-family: var(--capitales); font-size: 0.75rem; letter-spacing: 0.18em; color: var(--rubrica); }
   .titulo { font-weight: 600; font-size: 1.2rem; line-height: 1.3; color: var(--burdeos-osc); }
   .resumen { font-size: 1rem; color: var(--tinta-suave); line-height: 1.4; }
-  .objeciones a { border-left-color: var(--oro); }
   .personajes a { border-left-color: var(--burdeos-osc); }
   .personas { font-size: 1rem; }
   .personas span { font-family: var(--capitales); font-size: 0.8rem; letter-spacing: 0.1em; color: var(--rubrica); }
@@ -147,4 +206,30 @@ const personajesDe = (e: string) => personajes.filter((o) => o.data.epoca === e)
     .epoca::before { left: 0; }
     .marca { text-align: left; }
   }
+
+  .pestanas { display: flex; justify-content: center; flex-wrap: wrap; gap: 0.4rem 0.6rem; margin: 0 auto 2.2rem; max-width: 62rem; }
+  .pestana {
+    display: flex; flex-direction: column; align-items: center; gap: 0.1rem; padding: 0.7rem 1.4rem; min-width: 11rem; text-decoration: none; color: inherit;
+    border: 1px solid var(--linea); border-bottom: 3px solid transparent; background: var(--velo); transition: background 0.2s;
+  }
+  .pestana:hover { background: var(--papel); }
+  .pestana[aria-selected='true'] { border-bottom-color: var(--rubrica); background: var(--papel); }
+  .p-nombre { font-family: var(--capitales); font-size: 0.95rem; letter-spacing: 0.06em; color: var(--burdeos-osc); }
+  .p-n { font-size: 0.85rem; color: var(--tinta-suave); }
+  @media (max-width: 640px) {
+    .pestanas { display: grid; grid-template-columns: 1fr 1fr; }
+    .pestana { min-width: 0; padding: 0.6rem 0.5rem; text-align: center; }
+  }
+  .panel[hidden] { display: none; }
+
+  .grupo { max-width: 52rem; margin: 2rem auto 0; }
+  .grupo h3 { margin: 0 0 0.2rem; font-size: 1.25rem; color: var(--burdeos-osc); border-bottom: 1px solid var(--oro-claro); padding-bottom: 0.3rem; }
+  .grupo-texto { margin: 0 0 0.6rem; font-size: 0.98rem; font-style: italic; color: var(--tinta-suave); }
+  .preguntas { list-style: none; margin: 0; padding: 0; }
+  .preguntas li { border-bottom: 1px solid var(--linea); }
+  .preguntas a { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: 0.7rem 0.3rem; text-decoration: none; color: inherit; }
+  .preguntas a:hover { background: var(--velo); }
+  .preguntas .q { font-weight: 600; color: var(--burdeos-osc); line-height: 1.3; }
+  .preguntas .q::before { content: '✠ '; color: var(--rubrica); font-weight: 400; }
+  .preguntas .fecha { flex: none; font-family: var(--capitales); font-size: 0.78rem; letter-spacing: 0.1em; color: var(--rubrica); }
 </style>

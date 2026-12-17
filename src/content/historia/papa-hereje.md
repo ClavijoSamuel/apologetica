@@ -5,6 +5,8 @@ orden: 64
 epoca: reforma
 fecha: 's. VII-XVII'
 resumen: 'Si el papa es infalible, ¿cómo pudo un concilio condenar al papa Honorio? Y si un papa enseñara herejía, ¿quién podría juzgarle? Los grandes teólogos de los siglos XVI y XVII se hicieron estas preguntas con toda seriedad.'
+grupo: papado
+breve: 'A Honorio se le condenó por no frenar el error, no por definirlo. La infalibilidad exige condiciones precisas, y los teólogos solo discuten, como hipótesis, cómo constatar la herejía de un papa.'
 objecion: 'Un concilio ecuménico condenó al papa Honorio, y los propios teólogos católicos admiten que un papa podría caer en herejía. Luego el papado no garantiza la fe, y en caso de duda cada fiel tendría que juzgar por sí mismo si el papa es legítimo.'
 alcance: 'Las respuestas de Belarmino, Cayetano o Juan de Santo Tomás son opiniones teológicas, no doctrina definida. Lo que sí está definido es la infalibilidad del papa cuando enseña ex cathedra (Vaticano I, 1870), que no se extiende a todos sus actos ni a sus opiniones privadas.'
 fuentes:

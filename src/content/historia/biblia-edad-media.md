@@ -5,6 +5,8 @@ orden: 57
 epoca: medieval
 fecha: 's. XII-XV'
 resumen: 'Una imagen muy difundida presenta la Biblia encadenada y oculta hasta la Reforma. La realidad medieval es más compleja: la Escritura estaba en el centro de la teología, de la liturgia y de la predicación, y hubo traducciones a las lenguas vulgares mucho antes de Lutero.'
+grupo: escritura
+breve: 'La Biblia estaba en el centro de la teología, de la liturgia y de la predicación medievales, y había traducciones a lenguas vulgares. Las restricciones fueron locales y contra versiones heréticas.'
 objecion: 'Durante la Edad Media la Iglesia mantuvo la Biblia en latín, lejos del pueblo, y llegó a prohibir su lectura. Solo con la Reforma la Escritura volvió a manos de los fieles.'
 alcance: 'Hubo restricciones reales y locales a las traducciones, sobre todo en tiempos de herejías que las usaban con fines polémicos, y el analfabetismo y el precio de los libros limitaban el acceso directo. Lo que no se sostiene es la idea de una Iglesia que ocultaba la Biblia o la despreciaba.'
 fuentes:

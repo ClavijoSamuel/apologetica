@@ -1,7 +1,7 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
-import { EPOCAS, DOCUMENTALES } from './data/historia';
+import { EPOCAS, DOCUMENTALES, GRUPOS } from './data/historia';
 
 /** Tipos de recurso de la biblioteca. */
 export const TIPOS = {
@@ -109,6 +109,10 @@ const historia = defineCollection({
     epoca: z.enum(Object.keys(EPOCAS) as [string, ...string[]]).optional(),
     /** Fecha o años del hecho discutido («359», «417-418»). */
     fecha: z.string().optional(),
+    /** Grupo temático en la portada (solo en tipo «objecion»). */
+    grupo: z.enum(Object.keys(GRUPOS) as [string, ...string[]]).optional(),
+    /** Respuesta en pocas líneas, antes del desarrollo (solo en tipo «objecion»). */
+    breve: z.string().optional(),
     /** La objeción, formulada con honradez (solo en tipo «objecion»). */
     objecion: z.string().optional(),
     /** Límites del argumento, en tono impersonal. */

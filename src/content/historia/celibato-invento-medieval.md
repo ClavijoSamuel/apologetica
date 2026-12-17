@@ -5,6 +5,8 @@ orden: 55
 epoca: altomedieval
 fecha: 's. IV-XII'
 resumen: 'Se suele decir que la Iglesia impuso el celibato en el siglo XII. Las fuentes muestran algo distinto: desde el siglo IV la ley exige a los clérigos casados vivir en continencia, y presenta esa norma como recibida de los apóstoles.'
+grupo: fe
+breve: 'La continencia de los clérigos casados se exige por ley desde Elvira (h. 300) y Cartago (390) como tradición apostólica. En el siglo XII solo se declaró inválido su matrimonio.'
 objecion: 'Pedro estaba casado y san Pablo pide que el obispo sea «marido de una sola mujer». El celibato obligatorio es una ley eclesiástica tardía, impuesta en Occidente en la Edad Media, sin raíz en la Iglesia primitiva.'
 alcance: 'El celibato es una ley eclesiástica, no un dogma, y la Iglesia católica admite clérigos casados en las Iglesias orientales y en casos concretos de la latina. La cuestión histórica es si la continencia del clero tiene raíz apostólica; varios historiadores lo sostienen con buenos argumentos, pero el debate entre especialistas sigue abierto.'
 fuentes:

@@ -5,6 +5,8 @@ orden: 70
 epoca: vaticanoI
 fecha: '1950'
 resumen: 'Pío XII definió en 1950 que María fue asunta en cuerpo y alma a la gloria celestial. Se objeta que los primeros siglos no dicen nada y que la creencia nació de relatos apócrifos. La teología católica nunca ha pretendido probarla como un hecho documentado.'
+grupo: fe
+breve: 'Nadie pretende probarla con documentos de los primeros siglos: se apoya en la fe unánime de la Iglesia, expresada en la liturgia, y en su relación con la maternidad divina.'
 objecion: 'Durante los cuatro primeros siglos nadie habla de la Asunción, y san Epifanio confiesa no saber cómo terminó María su vida. La creencia surge de textos apócrifos tardíos, y se definió como dogma solo porque Roma lo decidió.'
 alcance: 'Es cierto que no hay testimonios claros de los primeros siglos y que algunos autores medievales dudaron. El argumento católico no es histórico, sino teológico: se apoya en la fe unánime de la Iglesia, expresada en la liturgia, y en su relación con otras verdades reveladas.'
 fuentes:

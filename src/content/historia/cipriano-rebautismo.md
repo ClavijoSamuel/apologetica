@@ -5,6 +5,8 @@ orden: 10
 epoca: persecuciones
 fecha: '256'
 resumen: 'San Cipriano de Cartago defendió rebautizar a quienes venían de la herejía y se opuso al papa san Esteban. La Iglesia siguió a Esteban, y Cipriano es venerado como santo y mártir.'
+grupo: padres
+breve: 'Cipriano se equivocó en un punto de disciplina, pero nunca rompió la comunión. La Iglesia siguió la práctica de Roma, y Agustín y Vicente de Lerins lo citan como ejemplo de que un Padre aislado no es regla de fe.'
 objecion: 'Si un Padre tan grande como san Cipriano pudo resistir al obispo de Roma y aun así ser santo, la comunión con Roma no era decisiva en la Iglesia antigua, y los Padres no siempre coinciden con lo que hoy enseña la Iglesia.'
 alcance: 'El caso muestra que un Padre aislado puede errar y que el criterio de la fe no es la opinión de un autor, por grande que sea. No basta por sí solo para probar el primado romano, que se apoya en otros testimonios; sí muestra que la Iglesia acabó juzgando la cuestión como lo había hecho Roma.'
 fuentes:
