@@ -27,6 +27,7 @@ verTambien:
   - { texto: 'El purgatorio en los Padres de la Iglesia', ruta: '/biblioteca/purgatorio-padres-iglesia' }
   - { texto: 'Tradición y sola Scriptura en la Iglesia primitiva', ruta: '/biblioteca/tradicion-sola-scriptura-iglesia-primitiva' }
   - { texto: '¿Prueba san Cipriano que un Padre podía enfrentarse a Roma?', ruta: '/historia/cipriano-rebautismo' }
+temas: [escritura, difuntos]
 ---
 
 ## Qué significa «sola Scriptura»

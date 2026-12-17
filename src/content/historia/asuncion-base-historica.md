@@ -17,6 +17,7 @@ documentales:
 verTambien:
   - { texto: 'El desarrollo del dogma', ruta: '/historia/desarrollo-del-dogma' }
   - { texto: 'El consenso de los Padres', ruta: '/historia/consenso-de-los-padres' }
+temas: [maria]
 ---
 
 ## Las dificultades, sin rebajarlas

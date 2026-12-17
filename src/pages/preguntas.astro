@@ -1,0 +1,48 @@
+---
+import Base from '../layouts/Base.astro';
+import Encabezado from '../components/Encabezado.astro';
+import { CLAVES, TEMAS, PREGUNTAS_TODAS } from '../lib/temas';
+import { url } from '../lib/url';
+
+// Cada pregunta aparece una sola vez, en su tema principal (el primero de los suyos).
+const principal = (q: (typeof PREGUNTAS_TODAS)[number]) => q.temas.find((t) => CLAVES.includes(t));
+const grupos = CLAVES.map((t) => ({ t, lista: PREGUNTAS_TODAS.filter((q) => principal(q) === t) })).filter((g) => g.lista.length);
+const sueltas = PREGUNTAS_TODAS.filter((q) => !principal(q));
+---
+<Base titulo="Preguntas frecuentes" descripcion="Las preguntas más habituales sobre la fe católica, por temas, con acceso directo a la página que responde cada una: en la Escritura o en la historia de la Iglesia.">
+  <Encabezado titulo="Preguntas frecuentes" antetitulo="Doctrina">
+    <p>Las dudas más habituales, ordenadas por temas. Cada pregunta lleva a la página que la responde: una ficha de la <a href={url('/biblioteca/biblia-apologetica')}>Biblia Apologética</a> cuando la cuestión es bíblica, o una página de <a href={url('/historia')}>Historia de la Iglesia</a> cuando es histórica.</p>
+  </Encabezado>
+  <section class="contenedor">
+    {grupos.map(({ t, lista }) => (
+      <section class="grupo" aria-labelledby={`g-${t}`}>
+        <h2 id={`g-${t}`}><a href={url(`/temas/${t}`)}>{TEMAS[t].nombre}</a></h2>
+        <ul class="faq">
+          {lista.map((q) => <li><a href={q.href}><span class:list={['et', q.origen === 'Biblia' ? 'eb' : 'eh']}>{q.origen}</span><strong>{q.pregunta}</strong><span class="det">{q.detalle}</span></a></li>)}
+        </ul>
+      </section>
+    ))}
+    {sueltas.length > 0 && (
+      <section class="grupo">
+        <h2>Otras preguntas</h2>
+        <ul class="faq">
+          {sueltas.map((q) => <li><a href={q.href}><span class:list={['et', q.origen === 'Biblia' ? 'eb' : 'eh']}>{q.origen}</span><strong>{q.pregunta}</strong><span class="det">{q.detalle}</span></a></li>)}
+        </ul>
+      </section>
+    )}
+  </section>
+</Base>
+<style>
+  .grupo { max-width: 62rem; margin: 0 auto 2rem; }
+  .grupo h2 { font-size: 1.3rem; border-bottom: 1px solid var(--linea); padding-bottom: 0.3rem; }
+  .grupo h2 a { text-decoration: none; }
+  .faq { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
+  .faq a { display: block; height: 100%; padding: 0.7rem 0.9rem; text-decoration: none; color: inherit; border: 1px solid var(--linea); background: var(--velo); }
+  .faq a:hover { background: var(--papel); }
+  .faq strong { color: var(--burdeos-osc); }
+  .det { display: block; font-size: 0.92rem; color: var(--tinta-suave); }
+  .et { font-family: var(--capitales); font-size: 0.6rem; letter-spacing: 0.14em; padding: 0.05rem 0.45rem; margin-right: 0.45rem; border: 1px solid; vertical-align: 0.15em; }
+  .eb { color: var(--rubrica); }
+  .eh { color: var(--oro); }
+  @media (max-width: 760px) { .faq { grid-template-columns: minmax(0, 1fr); } }
+</style>

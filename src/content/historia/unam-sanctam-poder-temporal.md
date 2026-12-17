@@ -19,6 +19,7 @@ documentales:
 verTambien:
   - { texto: 'El primado de Pedro y el papado', ruta: '/biblioteca/primado-pedro-papado' }
   - { texto: 'El desarrollo del dogma', ruta: '/historia/desarrollo-del-dogma' }
+temas: [pedro, iglesia]
 ---
 
 ## Las dos potestades

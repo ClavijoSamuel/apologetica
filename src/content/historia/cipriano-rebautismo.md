@@ -20,6 +20,7 @@ verTambien:
   - { texto: 'El consenso de los Padres', ruta: '/historia/consenso-de-los-padres' }
   - { texto: 'El canon de san Vicente de Lerins', ruta: '/historia/canon-de-vicente-de-lerins' }
   - { texto: 'Cómo se reconoce la Iglesia verdadera', ruta: '/historia/notas-de-la-iglesia' }
+temas: [bautismo, pedro]
 ---
 
 ## Los hechos

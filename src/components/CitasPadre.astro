@@ -1,0 +1,39 @@
+---
+// Los textos de un Padre recogidos en la Biblia Apologética, agrupados por libro.
+// Se usa en su ficha única (Historia de la Iglesia o Biblia Apologética).
+import type { Cita } from '../lib/biblia-notas';
+
+interface Props { citas: Cita[] }
+const { citas } = Astro.props;
+const porLibro = new Map<string, Cita[]>();
+for (const c of citas) { if (!porLibro.has(c.libro.libro)) porLibro.set(c.libro.libro, []); porLibro.get(c.libro.libro)!.push(c); }
+---
+<div class="lamina citas">
+  {[...porLibro.entries()].map(([libro, lista]) => (
+    <section>
+      <h3>{libro}</h3>
+      <ol>
+        {lista.map((c) => (
+          <li>
+            <p class="pas"><a href={c.enlace}>{c.pasaje}</a>{c.ficha && <> · <span class="tem">{c.ficha.tema}</span></>}</p>
+            {c.texto.contexto && <p class="contexto"><span>Contexto, resumido por el editor (no es cita):</span> {c.texto.contexto}</p>}
+            <blockquote>«{c.texto.texto}»</blockquote>
+            <p class="ref"><cite>{c.texto.obra}</cite> {c.texto.ref}{c.texto.url && <> · <a href={c.texto.url} target="_blank" rel="noopener">texto completo</a></>}{c.texto.nota && <span> {c.texto.nota}</span>}</p>
+          </li>
+        ))}
+      </ol>
+    </section>
+  ))}
+</div>
+<style>
+  .citas { max-width: 52rem; margin: 0 auto; display: grid; gap: 1.6rem; text-align: left; }
+  .citas h3 { font-size: 1.4rem; margin: 0 0 0.6rem; border-bottom: 1px solid var(--linea); padding-bottom: 0.3rem; }
+  .citas ol { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
+  .pas { margin: 0; font-family: var(--capitales); font-size: 0.8rem; letter-spacing: 0.05em; }
+  .pas a { color: var(--oro); }
+  .tem { font-family: inherit; color: var(--tinta-suave); }
+  blockquote { margin: 0.3rem 0; font-style: italic; }
+  .contexto { font-size: 0.9rem; color: var(--tinta-suave); margin: 0.3rem 0 0; }
+  .contexto span { font-variant: small-caps; }
+  .ref { margin: 0; font-size: 0.9rem; color: var(--tinta-suave); }
+</style>

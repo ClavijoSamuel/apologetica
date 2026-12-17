@@ -19,6 +19,7 @@ documentales:
 verTambien:
   - { texto: 'La Trinidad y la divinidad de Cristo', ruta: '/biblioteca/trinidad-divinidad-cristo' }
   - { texto: 'El consenso de los Padres', ruta: '/historia/consenso-de-los-padres' }
+temas: [cristo]
 ---
 
 ## La objeción y su fondo

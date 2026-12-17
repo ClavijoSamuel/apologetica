@@ -3,6 +3,7 @@ import Base from '../../../../layouts/Base.astro';
 import Encabezado from '../../../../components/Encabezado.astro';
 import { PADRES } from '../../../../lib/biblia-notas';
 import { url } from '../../../../lib/url';
+import { hrefPadre } from '../../../../lib/padres';
 
 const siglo = (a: number) => ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'][Math.floor((a - 1) / 100)];
 const grupos = new Map<string, typeof PADRES>();
@@ -11,7 +12,7 @@ const total = PADRES.reduce((n, p) => n + p.citas.length, 0);
 ---
 <Base titulo="Los Padres de la Iglesia · Biblia Apologética" descripcion="Índice de los Padres de la Iglesia citados en la Biblia Apologética, por orden cronológico.">
   <Encabezado titulo="Los Padres de la Iglesia" antetitulo="Biblia Apologética">
-    <p>{PADRES.length} autores y escritos antiguos, con {total} textos sobre la Escritura, ordenados por época. Cada página reúne todo lo que se cita de un autor.</p>
+    <p>{PADRES.length} autores y escritos antiguos, con {total} textos sobre la Escritura, ordenados por época. Cada página reúne todo lo que se cita de un autor; los que tienen además página en Historia de la Iglesia se leen allí, con su biografía.</p>
     <p><a href={url('/biblioteca/biblia-apologetica')}>← Biblia Apologética</a></p>
   </Encabezado>
   <section class="contenedor">
@@ -21,7 +22,7 @@ const total = PADRES.reduce((n, p) => n + p.citas.length, 0);
           <h2>{s}</h2>
           <ul>
             {lista.map((p) => (
-              <li><a href={url(`/biblioteca/biblia-apologetica/padres/${p.slug}`)}><strong>{p.nombre}</strong> <span class="n">{p.citas.length}</span></a><span class="f">{p.info?.fechas}</span></li>
+              <li><a href={hrefPadre(p.nombre)}><strong>{p.nombre}</strong> <span class="n">{p.citas.length}</span></a><span class="f">{p.info?.fechas}</span></li>
             ))}
           </ul>
         </section>

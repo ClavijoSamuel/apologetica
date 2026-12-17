@@ -4,13 +4,13 @@
 // «Los Padres leen…»), sin repetir el rótulo en cada cita. El filete lateral lo pone el bloque.
 import type { TextoPadre } from '../data/biblia';
 import { url } from '../lib/url';
-import { slugAutor } from '../lib/biblia-notas';
+import { hrefPadre } from '../lib/padres';
 
 interface Props { t: TextoPadre; id?: string; enlaceAutor?: boolean }
 const { t, id, enlaceAutor = true } = Astro.props;
 ---
 <figure class="cita-padre" id={id}>
-  <p class="quien">{enlaceAutor ? <a href={url(`/biblioteca/biblia-apologetica/padres/${slugAutor(t.autor)}`)}>{t.autor}</a> : t.autor}</p>
+  <p class="quien">{enlaceAutor ? <a href={hrefPadre(t.autor)}>{t.autor}</a> : t.autor}</p>
   {t.contexto && <p class="contexto"><span>Contexto, resumido por el editor (no es cita):</span> {t.contexto}</p>}
   <blockquote>«{t.texto}»</blockquote>
   <figcaption><cite>{t.obra}</cite> {t.ref}{t.url && <> · <a href={t.url} target="_blank" rel="noopener">texto completo</a></>}{t.nota && <span class="nota-padre"> {t.nota}</span>}</figcaption>

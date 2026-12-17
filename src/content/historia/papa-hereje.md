@@ -17,6 +17,7 @@ documentales:
 verTambien:
   - { texto: 'El primado de Pedro y el papado', ruta: '/biblioteca/primado-pedro-papado' }
   - { texto: '¿Permiten Gálatas 1,8 y los bereanos juzgar al Magisterio?', ruta: '/historia/galatas-y-bereanos' }
+temas: [pedro]
 ---
 
 ## El caso de Honorio

@@ -18,6 +18,7 @@ verTambien:
   - { texto: 'La fe sola en los Padres de la Iglesia', ruta: '/biblioteca/sola-fides-padres-iglesia' }
   - { texto: 'Escritura, Tradición y canon', ruta: '/biblioteca/escritura-tradicion-canon' }
   - { texto: 'La gracia y la justificación', ruta: '/biblioteca/gracia-justificacion' }
+temas: [escritura, justificacion]
 ---
 
 ## Dos precisiones

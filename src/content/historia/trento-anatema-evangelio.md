@@ -17,6 +17,7 @@ verTambien:
   - { texto: 'La gracia y la justificación', ruta: '/biblioteca/gracia-justificacion' }
   - { texto: 'La fe sola en los Padres de la Iglesia', ruta: '/biblioteca/sola-fides-padres-iglesia' }
   - { texto: '¿Quitó Lutero la carta de Santiago de la Biblia?', ruta: '/historia/lutero-carta-de-santiago' }
+temas: [justificacion]
 ---
 
 ## Lo que dice el canon

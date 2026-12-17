@@ -21,6 +21,7 @@ documentales:
 verTambien:
   - { texto: 'Cómo se reconoce la Iglesia verdadera', ruta: '/historia/notas-de-la-iglesia' }
   - { texto: 'El desarrollo del dogma', ruta: '/historia/desarrollo-del-dogma' }
+temas: [iglesia]
 ---
 
 ## Qué se condenaba

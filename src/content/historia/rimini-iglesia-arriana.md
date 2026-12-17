@@ -15,6 +15,7 @@ documentales:
 verTambien:
   - { texto: 'Cómo se reconoce la Iglesia verdadera', ruta: '/historia/notas-de-la-iglesia' }
   - { texto: 'La Trinidad y la divinidad de Cristo', ruta: '/biblioteca/trinidad-divinidad-cristo' }
+temas: [cristo, iglesia]
 ---
 
 ## Los hechos

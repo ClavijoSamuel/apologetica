@@ -19,6 +19,7 @@ documentales:
 verTambien:
   - { texto: 'El desarrollo del dogma', ruta: '/historia/desarrollo-del-dogma' }
   - { texto: '¿No tiene base histórica la Asunción de María?', ruta: '/historia/asuncion-base-historica' }
+temas: [maria]
 ---
 
 ## Qué se definió

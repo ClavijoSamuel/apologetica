@@ -15,6 +15,7 @@ documentales:
 verTambien:
   - { texto: '«Siempre, en todas partes y por todos»', ruta: '/historia/canon-de-vicente-de-lerins' }
   - { texto: '«Ser profundo en historia»', ruta: '/historia/ser-profundo-en-historia' }
+temas: [iglesia, maria]
 ---
 
 Una objeción frecuente dice: «en el siglo II nadie habla de tal dogma; luego la Iglesia lo inventó después». La respuesta católica no consiste en buscar a la fuerza un texto antiguo para cada doctrina, sino en explicar **cómo crece la doctrina**.

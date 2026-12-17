@@ -1,0 +1,163 @@
+---
+import Base from '../../layouts/Base.astro';
+import Encabezado from '../../components/Encabezado.astro';
+import { CLAVES, TEMAS, contenidoDe, type Tema } from '../../lib/temas';
+import { NIVELES } from '../../data/biblia';
+import { url } from '../../lib/url';
+
+export function getStaticPaths() {
+  return CLAVES.map((tema) => ({ params: { tema }, props: { tema } }));
+}
+const { tema } = Astro.props as { tema: Tema };
+const info = TEMAS[tema];
+const c = contenidoDe(tema);
+const historia = [
+  ...c.historia.map((p) => ({ titulo: p.data.titulo, href: url(`/historia/${p.id}`), etiqueta: p.data.tipo === 'principio' ? 'Cómo leer la historia' : `Objeción histórica${p.data.fecha ? ` · ${p.data.fecha}` : ''}`, resumen: p.data.resumen })),
+  ...c.historiaBiblioteca.map((r) => ({ titulo: r.data.titulo, href: url(`/biblioteca/${r.id}`), etiqueta: 'Biblioteca', resumen: r.data.descripcion })),
+];
+// Apartados que existen para este tema, numerados por orden.
+const apartados = [
+  ['ensena', 'Lo que enseña la Iglesia', c.doctrinas.length + c.otras.length > 0],
+  ['preguntas', 'Preguntas', c.preguntas.length > 0],
+  ['escritura', 'Escritura', c.fichas.length > 0],
+  ['padres', 'Los Padres', c.padres.length + c.patristica.length > 0],
+  ['historia', 'Historia', historia.length > 0],
+].filter((a) => a[2]) as [string, string, boolean][];
+const ROMANOS = ['I', 'II', 'III', 'IV', 'V'];
+const num = (id: string) => ROMANOS[apartados.findIndex((a) => a[0] === id)];
+const otros = CLAVES.filter((t) => t !== tema);
+---
+<Base titulo={`${info.nombre} · Temas`} descripcion={`${info.descripcion} Lo que enseña la Iglesia, la Escritura, los Padres y la historia, reunidos en una página.`}>
+  <Encabezado titulo={info.nombre} antetitulo="Doctrina · Por temas">
+    <p>{info.descripcion} Aquí se reúne todo lo que hay en la web sobre este tema: lo que enseña la Iglesia, dónde está en la Escritura, qué dicen los Padres y qué objeciones plantea la historia.</p>
+    <p><a href={url('/temas')}>← Todos los temas</a></p>
+  </Encabezado>
+
+  <section class="contenedor hub">
+    <nav class="indice" aria-label="Apartados">
+      {apartados.map(([id, nombre], i) => <a href={`#${id}`}>{ROMANOS[i]} · {nombre}</a>)}
+    </nav>
+
+    {(c.doctrinas.length > 0 || c.otras.length > 0) && (
+      <section id="ensena" aria-labelledby="t-ensena">
+        <h2 id="t-ensena"><span class="n">{num('ensena')}</span>Lo que enseña la Iglesia</h2>
+        {c.doctrinas.length > 0 && <p class="sub">Empiece por aquí: la exposición completa, con sus fuentes en la Escritura, la Tradición y el Magisterio.</p>}
+        {c.doctrinas.map((r) => (
+          <a class="doc" href={url(`/biblioteca/${r.id}`)}>
+            <span class="etiqueta">Doctrinas explicadas{r.data.descarga && ' · PDF'}</span>
+            <strong>{r.data.titulo}</strong>
+            <span>{r.data.descripcion}</span>
+          </a>
+        ))}
+        {c.otras.length > 0 && (
+          <>
+            <p class="sub">{c.doctrinas.length > 0 ? 'Otras lecturas de la Biblioteca:' : 'Lecturas de la Biblioteca:'}</p>
+            <ul class="lecturas">{c.otras.map((r) => <li><a href={url(`/biblioteca/${r.id}`)}>{r.data.titulo}</a> <span>· {r.data.autor}</span></li>)}</ul>
+          </>
+        )}
+      </section>
+    )}
+
+    {c.preguntas.length > 0 && (
+      <section id="preguntas" aria-labelledby="t-preguntas">
+        <h2 id="t-preguntas"><span class="n">{num('preguntas')}</span>Preguntas frecuentes</h2>
+        <p class="sub">Cada pregunta lleva a la página que la responde. La etiqueta indica si la respuesta está en la Biblia Apologética o en Historia de la Iglesia. <a href={url('/preguntas')}>Ver todas las preguntas</a>.</p>
+        <ul class="faq">
+          {c.preguntas.map((q) => (
+            <li><a href={q.href}><span class:list={['et', q.origen === 'Biblia' ? 'eb' : 'eh']}>{q.origen}</span><strong>{q.pregunta}</strong><span class="det">{q.detalle}</span></a></li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    {c.fichas.length > 0 && (
+      <section id="escritura" aria-labelledby="t-escritura">
+        <h2 id="t-escritura"><span class="n">{num('escritura')}</span>En la Escritura <small>{c.fichas.length} {c.fichas.length === 1 ? 'ficha' : 'fichas'}</small></h2>
+        <p class="sub">Los pasajes que se discuten, con la objeción, la respuesta católica y el alcance de cada argumento. Para empezar:</p>
+        <ol class="fichas">
+          {c.destacadas.map((x) => (
+            <li><a href={x.href}><span class="pas">{x.pasaje}</span> {x.f.tema}</a> <span class="nivel">{NIVELES[x.f.nivel].nombre}</span></li>
+          ))}
+        </ol>
+        {c.fichas.length > c.destacadas.length && <p class="mas"><a href={url(`/biblioteca/biblia-apologetica/temas/${tema}`)}>Ver las {c.fichas.length} fichas de la Biblia Apologética →</a></p>}
+      </section>
+    )}
+
+    <div class="dos">
+      {(c.padres.length > 0 || c.patristica.length > 0) && (
+        <section id="padres" aria-labelledby="t-padres">
+          <h2 id="t-padres"><span class="n">{num('padres')}</span>Los Padres</h2>
+          {c.padres.length > 0 && (
+            <>
+              <p class="sub">Padres citados en las fichas de este tema, por orden cronológico. Cada nombre lleva a su ficha, con todos sus textos.</p>
+              <ul class="padres">{c.padres.map((p) => <li><a href={p.href}>{p.nombre}<i>{p.textos}</i></a></li>)}</ul>
+            </>
+          )}
+          {c.patristica.map((r) => (
+            <a class="art" href={url(`/biblioteca/${r.id}`)}><strong>{r.data.titulo}</strong><span>{r.data.descripcion}</span></a>
+          ))}
+        </section>
+      )}
+      {historia.length > 0 && (
+        <section id="historia" aria-labelledby="t-historia">
+          <h2 id="t-historia"><span class="n">{num('historia')}</span>En la historia</h2>
+          <p class="sub">Lo que la historia de la Iglesia dice sobre este tema, y las objeciones que plantea.</p>
+          {historia.map((h) => (
+            <a class="art hist" href={h.href}><span class="etiqueta">{h.etiqueta}</span><strong>{h.titulo}</strong><span>{h.resumen}</span></a>
+          ))}
+        </section>
+      )}
+    </div>
+
+    <nav class="otros" aria-label="Otros temas">
+      <h2>Otros temas</h2>
+      <ul>{otros.map((t) => <li><a href={url(`/temas/${t}`)}>{TEMAS[t].nombre}</a></li>)}</ul>
+    </nav>
+  </section>
+</Base>
+
+<style>
+  .hub { max-width: 64rem; }
+  .indice { display: flex; justify-content: center; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 1rem; }
+  .indice a { font-family: var(--capitales); font-size: 0.72rem; letter-spacing: 0.1em; border: 1px solid var(--linea); padding: 0.35rem 0.8rem; text-decoration: none; background: var(--velo); }
+  .indice a:hover { background: var(--papel); }
+  h2 { display: flex; align-items: baseline; gap: 0.7rem; flex-wrap: wrap; margin: 2.2rem 0 0.3rem; font-size: 1.4rem; }
+  h2 .n { font-family: var(--capitales); color: var(--rubrica); font-size: 0.9rem; }
+  h2 small { font-family: var(--capitales); font-size: 0.75rem; letter-spacing: 0.12em; color: var(--tinta-suave); }
+  .sub { margin: 0 0 0.9rem; font-style: italic; color: var(--tinta-suave); font-size: 1rem; }
+  .etiqueta { font-family: var(--capitales); font-size: 0.68rem; letter-spacing: 0.16em; color: var(--rubrica); }
+  .doc, .art { display: flex; flex-direction: column; gap: 0.25rem; padding: 1rem 1.2rem; margin-bottom: 0.7rem; text-decoration: none; color: inherit; border: 1px solid var(--linea); border-left: 3px solid var(--rubrica); background: var(--velo); transition: background 0.2s; }
+  .doc:hover, .art:hover { background: var(--papel); }
+  .doc strong, .art strong { color: var(--burdeos-osc); font-size: 1.15rem; line-height: 1.3; }
+  .doc > span:last-child, .art > span:last-child { font-size: 1rem; color: var(--tinta-suave); line-height: 1.4; }
+  .art { border-left-color: var(--oro); }
+  .art strong { font-size: 1.05rem; }
+  .lecturas { margin: 0; padding-left: 1.2rem; font-size: 1rem; }
+  .lecturas span { color: var(--tinta-suave); }
+  .faq { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
+  .faq a { display: block; height: 100%; padding: 0.7rem 0.9rem; text-decoration: none; color: inherit; border: 1px solid var(--linea); background: var(--velo); }
+  .faq a:hover { background: var(--papel); }
+  .faq strong { color: var(--burdeos-osc); }
+  .faq .det { display: block; font-size: 0.92rem; color: var(--tinta-suave); }
+  .et { font-family: var(--capitales); font-size: 0.6rem; letter-spacing: 0.14em; padding: 0.05rem 0.45rem; margin-right: 0.45rem; border: 1px solid; vertical-align: 0.15em; }
+  .eb { color: var(--rubrica); }
+  .eh { color: var(--oro); }
+  .fichas { margin: 0; padding-left: 1.4rem; font-size: 1.02rem; }
+  .fichas li { margin: 0.25rem 0; }
+  .fichas a { text-decoration: none; color: inherit; }
+  .fichas a:hover { text-decoration: underline; }
+  .pas { color: var(--rubrica); }
+  .nivel { font-family: var(--capitales); font-size: 0.6rem; letter-spacing: 0.1em; color: var(--oro); white-space: nowrap; }
+  .mas { font-size: 1rem; }
+  .dos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2rem; }
+  .padres { list-style: none; margin: 0 0 0.9rem; padding: 0; display: flex; flex-wrap: wrap; gap: 0.45rem; }
+  .padres a { display: inline-block; border: 1px solid var(--oro-claro); border-radius: 2rem; padding: 0.1rem 0.75rem; font-size: 0.95rem; text-decoration: none; background: var(--velo); }
+  .padres a:hover { background: var(--papel); }
+  .padres i { font-style: normal; font-family: var(--capitales); font-size: 0.62rem; color: var(--oro); margin-left: 0.35rem; }
+  .otros { margin-top: 3rem; padding-top: 1.2rem; border-top: 1px solid var(--linea); text-align: center; }
+  .otros h2 { justify-content: center; font-size: 1.1rem; margin-top: 0; }
+  .otros ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.3rem 1.2rem; font-size: 1rem; }
+  @media (max-width: 760px) {
+    .faq, .dos { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>

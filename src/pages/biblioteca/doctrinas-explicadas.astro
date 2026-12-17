@@ -14,7 +14,7 @@ const doctrinas = (await getCollection('biblioteca', (r) => r.data.seccion === '
     <p>Las doctrinas de la Iglesia explicadas con sus fuentes en la Escritura, la Tradición y el Magisterio.</p>
   </Encabezado>
   <section class="contenedor">
-    <p><a href={url('/biblioteca')}>Volver a la Biblioteca</a></p>
+    <p><a href={url('/biblioteca')}>Volver a la Biblioteca</a> · <a href={url('/temas')}>Ver la doctrina por temas</a>, con la Escritura, los Padres y la historia de cada uno</p>
     <ul class="rejilla">{doctrinas.map((r) => <Tarjeta recurso={r} />)}</ul>
   </section>
 </Base>
