@@ -29,7 +29,7 @@ const PESTANAS = [
   </Encabezado>
 
   <section class="contenedor">
-    <p class="presentacion">Esta sección está pensada para cualquier lector, católico o no. La historia de la Iglesia es compleja y tiene páginas oscuras: aquí no se trata de esconderlas, sino de leerla entera, con los documentos originales y con criterio. Cada página indica sus fuentes para que puedan comprobarse.</p>
+    <p class="presentacion">Esta sección está pensada para cualquier lector, católico o no. La historia de la Iglesia es compleja y tiene páginas oscuras: aquí no se trata de esconderlas, sino de leerla entera, con los documentos originales y con criterio. Cada página indica sus fuentes para que puedan comprobarse, y están reunidas en el <a href={url('/historia/fuentes')}>índice de fuentes</a>.</p>
     <div class="pestanas" role="tablist" aria-label="Secciones de Historia de la Iglesia">
       {PESTANAS.map((t, i) => (
         <a href={`#${t.id}`} role="tab" class="pestana" data-pestana={t.id} aria-selected={i === 0 ? 'true' : 'false'}>
